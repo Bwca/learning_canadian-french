@@ -1,0 +1,112 @@
+{
+ "title": {
+  "en": "Être and avoir in the past (set 4: the job interview)",
+  "uk": "Être та avoir у минулому (набір 4: співбесіда)"
+ },
+ "sounds": [
+  "j'avais",
+  "j'étais",
+  "était",
+  "a été",
+  "j'ai eu",
+  "avait"
+ ],
+ "focus": {
+  "en": "The forms in red are être and avoir in the past. « j'étais / j'avais » (imparfait) describe how things were — the scene, a state, age, feelings; « j'ai été / j'ai eu » (passé composé) tell what happened, or a state with limits (« pendant deux semaines »). -ais, -ait and -aient all sound [ɛ]: « j'étais », « il était », « ils étaient » rhyme. Listen for the liaison in « ils‿étaient » [z] and « nous‿avions » [z]. « J'avais peur » = I was afraid (a feeling in the background); « j'ai eu peur » would be « I got scared » at one moment.",
+  "uk": "Червоним позначено être й avoir у минулому. « j'étais / j'avais » (imparfait) описують, як було: обстановку, стан, вік, відчуття; « j'ai été / j'ai eu » (passé composé) розповідають, що сталося, або про стан із межами (« pendant deux semaines »). -ais, -ait і -aient звучать однаково [ɛ]: « j'étais », « il était », « ils étaient » римуються. Слухайте зв'язування в « ils‿étaient » [z] і « nous‿avions » [z]. « J'avais peur » = я боявся (відчуття як тло); « j'ai eu peur » означало б «я злякався» в певну мить."
+ },
+ "sentences": [
+  {
+   "fr": "Mardi passé, [j'avais] une entrevue dans une pharmacie.",
+   "uk": "Минулого вівторка в мене була співбесіда в аптеці.",
+   "en": "Last Tuesday, I had an interview at a pharmacy."
+  },
+  {
+   "fr": "[J'avais] peur parce que mon français n'[était] pas parfait.",
+   "uk": "Я боявся, бо моя французька була не ідеальна.",
+   "en": "I was afraid because my French wasn't perfect."
+  },
+  {
+   "fr": "Le bureau [était] petit et il y avait des boîtes partout.",
+   "uk": "Кабінет був маленький, і скрізь стояли коробки.",
+   "en": "The office was small and there were boxes everywhere."
+  },
+  {
+   "fr": "La gérante [avait] l'air sérieuse, mais elle [était] gentille.",
+   "uk": "Керівниця мала серйозний вигляд, але була приязна.",
+   "en": "The manager looked serious, but she was nice."
+  },
+  {
+   "fr": "L'entrevue [a été] courte: vingt minutes seulement.",
+   "uk": "Співбесіда була короткою: лише двадцять хвилин.",
+   "en": "The interview was short: only twenty minutes."
+  },
+  {
+   "fr": "Elle m'a posé une question difficile, et [j'ai eu] un blanc.",
+   "uk": "Вона поставила мені складне запитання, і в мене все вилетіло з голови.",
+   "en": "She asked me a hard question, and my mind went blank."
+  },
+  {
+   "fr": "Puis j'ai répondu, et elle a souri.",
+   "uk": "Потім я відповів, і вона всміхнулася.",
+   "en": "Then I answered, and she smiled."
+  },
+  {
+   "fr": "Deux jours plus tard, [j'ai eu] un appel: [j'ai eu] le poste!",
+   "uk": "Через два дні мені зателефонували: мене взяли на роботу!",
+   "en": "Two days later, I got a call: I got the job!"
+  },
+  {
+   "fr": "[J'étais] tellement fier que j'ai appelé ma mère tout de suite.",
+   "uk": "Я так пишався, що одразу подзвонив мамі.",
+   "en": "I was so proud that I called my mother right away."
+  }
+ ],
+ "vocab": [
+  {
+   "fr": "l'entrevue (f.)",
+   "en": "job interview (Québec; France: l'entretien)",
+   "uk": "співбесіда (у Квебеку; у Франції: l'entretien)"
+  },
+  {
+   "fr": "la pharmacie",
+   "en": "pharmacy, drugstore",
+   "uk": "аптека"
+  },
+  {
+   "fr": "avoir peur",
+   "en": "to be afraid",
+   "uk": "боятися"
+  },
+  {
+   "fr": "la boîte",
+   "en": "box",
+   "uk": "коробка"
+  },
+  {
+   "fr": "la gérante",
+   "en": "manager (fem.)",
+   "uk": "керівниця, менеджерка"
+  },
+  {
+   "fr": "avoir l'air",
+   "en": "to look, to seem",
+   "uk": "мати вигляд"
+  },
+  {
+   "fr": "avoir un blanc",
+   "en": "to have one's mind go blank",
+   "uk": "забути все, «зависнути»"
+  },
+  {
+   "fr": "le poste",
+   "en": "job, position",
+   "uk": "посада"
+  },
+  {
+   "fr": "fier, fière",
+   "en": "proud",
+   "uk": "гордий, горда"
+  }
+ ]
+}

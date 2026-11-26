@@ -1,0 +1,122 @@
+{
+ "title": {
+  "en": "Être and avoir in the past (set 3: the ice storm)",
+  "uk": "Être та avoir у минулому (набір 3: крижаний шторм)"
+ },
+ "sounds": [
+  "il y avait",
+  "il y a eu",
+  "c'était",
+  "nous avions",
+  "nous avons eu",
+  "ont été"
+ ],
+ "focus": {
+  "en": "The forms in red are être and avoir in the past. « j'étais / j'avais » (imparfait) describe how things were — the scene, a state, age, feelings; « j'ai été / j'ai eu » (passé composé) tell what happened, or a state with limits (« pendant deux semaines »). -ais, -ait and -aient all sound [ɛ]: « j'étais », « il était », « ils étaient » rhyme. Listen for the liaison in « ils‿étaient » [z] and « nous‿avions » [z]. « Il y avait » sets the scene (there was ice everywhere); « il y a eu » reports an event (there was a power outage).",
+  "uk": "Червоним позначено être й avoir у минулому. « j'étais / j'avais » (imparfait) описують, як було: обстановку, стан, вік, відчуття; « j'ai été / j'ai eu » (passé composé) розповідають, що сталося, або про стан із межами (« pendant deux semaines »). -ais, -ait і -aient звучать однаково [ɛ]: « j'étais », « il était », « ils étaient » римуються. Слухайте зв'язування в « ils‿étaient » [z] і « nous‿avions » [z]. « Il y avait » описує обстановку (скрізь була крига); « il y a eu » повідомляє про подію (сталося відключення світла)."
+ },
+ "sentences": [
+  {
+   "fr": "En janvier 1998, [il y a eu] une grande tempête de verglas au Québec.",
+   "uk": "У січні 1998 року в Квебеку був сильний крижаний шторм.",
+   "en": "In January 1998, there was a big ice storm in Québec."
+  },
+  {
+   "fr": "Ma grand-mère raconte souvent cette histoire: [elle avait] cinquante ans.",
+   "uk": "Моя бабуся часто розповідає цю історію: їй було п'ятдесят.",
+   "en": "My grandmother often tells this story: she was fifty."
+  },
+  {
+   "fr": "[Il y avait] de la glace partout, sur les arbres, les autos et les fils électriques.",
+   "uk": "Скрізь була крига: на деревах, машинах і дротах.",
+   "en": "There was ice everywhere, on the trees, the cars and the power lines."
+  },
+  {
+   "fr": "Puis [il y a eu] une panne d'électricité.",
+   "uk": "Потім вимкнули світло.",
+   "en": "Then there was a power outage."
+  },
+  {
+   "fr": "La maison [était] froide et [c'était] très sombre le soir.",
+   "uk": "У будинку було холодно, а ввечері дуже темно.",
+   "en": "The house was cold and it was very dark in the evening."
+  },
+  {
+   "fr": "Heureusement, [nous avions] un poêle à bois et des chandelles.",
+   "uk": "На щастя, ми мали дров'яну піч і свічки.",
+   "en": "Luckily, we had a wood stove and candles."
+  },
+  {
+   "fr": "Les voisins n'[avaient] pas de chauffage, alors ils sont venus chez nous.",
+   "uk": "Сусіди не мали опалення, тож прийшли до нас.",
+   "en": "The neighbours had no heating, so they came to our place."
+  },
+  {
+   "fr": "[Nous avons eu] froid, mais [nous avons eu] du plaisir ensemble.",
+   "uk": "Ми мерзли, але нам було весело разом.",
+   "en": "We were cold, but we had fun together."
+  },
+  {
+   "fr": "Les gens [ont été] sans électricité pendant presque trois semaines.",
+   "uk": "Люди були без світла майже три тижні.",
+   "en": "People were without power for almost three weeks."
+  }
+ ],
+ "vocab": [
+  {
+   "fr": "la tempête de verglas",
+   "en": "ice storm",
+   "uk": "крижаний шторм"
+  },
+  {
+   "fr": "raconter",
+   "en": "to tell (a story)",
+   "uk": "розповідати"
+  },
+  {
+   "fr": "la glace",
+   "en": "ice",
+   "uk": "крига, лід"
+  },
+  {
+   "fr": "l'auto (f.)",
+   "en": "car (Québec; also la voiture)",
+   "uk": "машина (у Квебеку; також la voiture)"
+  },
+  {
+   "fr": "les fils électriques (m.)",
+   "en": "power lines",
+   "uk": "електродроти"
+  },
+  {
+   "fr": "la panne d'électricité",
+   "en": "power outage",
+   "uk": "відключення світла"
+  },
+  {
+   "fr": "sombre",
+   "en": "dark",
+   "uk": "темний"
+  },
+  {
+   "fr": "le poêle à bois",
+   "en": "wood stove",
+   "uk": "дров'яна піч"
+  },
+  {
+   "fr": "la chandelle",
+   "en": "candle (Québec; France: la bougie)",
+   "uk": "свічка (у Квебеку; у Франції: la bougie)"
+  },
+  {
+   "fr": "le chauffage",
+   "en": "heating",
+   "uk": "опалення"
+  },
+  {
+   "fr": "avoir du plaisir",
+   "en": "to have fun (Québec)",
+   "uk": "розважатися, мати задоволення (у Квебеку)"
+  }
+ ]
+}

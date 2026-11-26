@@ -1,0 +1,112 @@
+{
+ "title": {
+  "en": "Être and avoir in the past (set 1: my childhood in Kharkiv)",
+  "uk": "Être та avoir у минулому (набір 1: моє дитинство в Харкові)"
+ },
+ "sounds": [
+  "j'étais",
+  "j'avais",
+  "c'était",
+  "il y avait",
+  "était",
+  "avait"
+ ],
+ "focus": {
+  "en": "The forms in red are être and avoir in the past. « j'étais / j'avais » (imparfait) describe how things were — the scene, a state, age, feelings; « j'ai été / j'ai eu » (passé composé) tell what happened, or a state with limits (« pendant deux semaines »). -ais, -ait and -aient all sound [ɛ]: « j'étais », « il était », « ils étaient » rhyme. Listen for the liaison in « ils‿étaient » [z] and « nous‿avions » [z]. A childhood memory is background, so almost everything here is imparfait.",
+  "uk": "Червоним позначено être й avoir у минулому. « j'étais / j'avais » (imparfait) описують, як було: обстановку, стан, вік, відчуття; « j'ai été / j'ai eu » (passé composé) розповідають, що сталося, або про стан із межами (« pendant deux semaines »). -ais, -ait і -aient звучать однаково [ɛ]: « j'étais », « il était », « ils étaient » римуються. Слухайте зв'язування в « ils‿étaient » [z] і « nous‿avions » [z]. Спогад про дитинство — це тло, тож майже все тут в imparfait."
+ },
+ "sentences": [
+  {
+   "fr": "Quand [j'étais] petite, nous habitions à Kharkiv.",
+   "uk": "Коли я була маленькою, ми жили в Харкові.",
+   "en": "When I was little, we lived in Kharkiv."
+  },
+  {
+   "fr": "[J'avais] un frère et une chatte qui s'appelait Murka.",
+   "uk": "У мене був брат і кішка на ім'я Мурка.",
+   "en": "I had a brother and a cat called Murka."
+  },
+  {
+   "fr": "Notre appartement [était] petit, mais [c'était] chaud et confortable.",
+   "uk": "Наша квартира була маленька, але тепла й затишна.",
+   "en": "Our apartment was small, but it was warm and comfortable."
+  },
+  {
+   "fr": "Devant l'immeuble, [il y avait] un parc avec de grands arbres.",
+   "uk": "Перед будинком був парк із великими деревами.",
+   "en": "In front of the building, there was a park with big trees."
+  },
+  {
+   "fr": "Mon père [était] ingénieur et ma mère [était] infirmière.",
+   "uk": "Мій тато був інженером, а мама — медсестрою.",
+   "en": "My father was an engineer and my mother was a nurse."
+  },
+  {
+   "fr": "Ils [avaient] peu de temps, mais le dimanche, nous allions à la rivière.",
+   "uk": "Вони мали мало часу, але щонеділі ми ходили на річку.",
+   "en": "They had little time, but on Sundays we went to the river."
+  },
+  {
+   "fr": "Mes grands-parents [avaient] une maison à la campagne.",
+   "uk": "Мої дідусь і бабуся мали будинок у селі.",
+   "en": "My grandparents had a house in the country."
+  },
+  {
+   "fr": "En hiver, [il y avait] beaucoup de neige, comme ici au Québec.",
+   "uk": "Узимку було багато снігу, як тут, у Квебеку.",
+   "en": "In winter, there was a lot of snow, like here in Québec."
+  },
+  {
+   "fr": "Un jour, [j'ai eu] un vélo rouge pour mon anniversaire.",
+   "uk": "Одного дня я отримала на день народження червоний велосипед.",
+   "en": "One day, I got a red bike for my birthday."
+  },
+  {
+   "fr": "[J'étais] tellement contente!",
+   "uk": "Я була така щаслива!",
+   "en": "I was so happy!"
+  }
+ ],
+ "vocab": [
+  {
+   "fr": "quand j'étais petite",
+   "en": "when I was little (fem.)",
+   "uk": "коли я була маленькою"
+  },
+  {
+   "fr": "s'appeler",
+   "en": "to be called",
+   "uk": "називатися, звати"
+  },
+  {
+   "fr": "l'immeuble (m.)",
+   "en": "apartment building",
+   "uk": "багатоквартирний будинок"
+  },
+  {
+   "fr": "l'ingénieur (m.)",
+   "en": "engineer",
+   "uk": "інженер"
+  },
+  {
+   "fr": "l'infirmière (f.)",
+   "en": "nurse (fem.)",
+   "uk": "медсестра"
+  },
+  {
+   "fr": "nous allions",
+   "en": "we used to go (imparfait of aller)",
+   "uk": "ми ходили (imparfait від aller)"
+  },
+  {
+   "fr": "la campagne",
+   "en": "the country(side)",
+   "uk": "село, сільська місцевість"
+  },
+  {
+   "fr": "tellement",
+   "en": "so (very)",
+   "uk": "такий, так"
+  }
+ ]
+}

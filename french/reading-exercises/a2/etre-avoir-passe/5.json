@@ -1,0 +1,117 @@
+{
+ "title": {
+  "en": "Être and avoir in the past (set 5: vacation in the Gaspé)",
+  "uk": "Être та avoir у минулому (набір 5: відпустка на Гаспезі)"
+ },
+ "sounds": [
+  "c'était",
+  "il y avait",
+  "nous avions",
+  "a été",
+  "avons eu",
+  "étaient"
+ ],
+ "focus": {
+  "en": "The forms in red are être and avoir in the past. « j'étais / j'avais » (imparfait) describe how things were — the scene, a state, age, feelings; « j'ai été / j'ai eu » (passé composé) tell what happened, or a state with limits (« pendant deux semaines »). -ais, -ait and -aient all sound [ɛ]: « j'étais », « il était », « ils étaient » rhyme. Listen for the liaison in « ils‿étaient » [z] and « nous‿avions » [z]. « C'était le fun » is how Québec says « it was fun ». A whole trip summed up afterwards takes the passé composé: « Le voyage a été extraordinaire ».",
+  "uk": "Червоним позначено être й avoir у минулому. « j'étais / j'avais » (imparfait) описують, як було: обстановку, стан, вік, відчуття; « j'ai été / j'ai eu » (passé composé) розповідають, що сталося, або про стан із межами (« pendant deux semaines »). -ais, -ait і -aient звучать однаково [ɛ]: « j'étais », « il était », « ils étaient » римуються. Слухайте зв'язування в « ils‿étaient » [z] і « nous‿avions » [z]. « C'était le fun » — так у Квебеку кажуть «було весело». Підсумок усієї подорожі — у passé composé: « Le voyage a été extraordinaire »."
+ },
+ "sentences": [
+  {
+   "fr": "L'été passé, nous sommes partis une semaine en Gaspésie.",
+   "uk": "Минулого літа ми на тиждень поїхали на Гаспезі.",
+   "en": "Last summer, we went to the Gaspé for a week."
+  },
+  {
+   "fr": "[Nous avions] une petite tente et un vieux char.",
+   "uk": "Ми мали маленький намет і стару машину.",
+   "en": "We had a little tent and an old car."
+  },
+  {
+   "fr": "La route [était] longue, mais les paysages [étaient] magnifiques.",
+   "uk": "Дорога була довга, але краєвиди були чудові.",
+   "en": "The road was long, but the landscapes were magnificent."
+  },
+  {
+   "fr": "À Percé, [il y avait] des milliers d'oiseaux sur l'île Bonaventure.",
+   "uk": "У Персе на острові Бонавентюр були тисячі птахів.",
+   "en": "In Percé, there were thousands of birds on Bonaventure Island."
+  },
+  {
+   "fr": "Mon fils [avait] six ans et il [était] fasciné par les fous de Bassan.",
+   "uk": "Моєму синові було шість, і він був у захваті від олуш.",
+   "en": "My son was six and he was fascinated by the gannets."
+  },
+  {
+   "fr": "Mercredi, il a plu toute la journée: [ça a été] long dans la tente!",
+   "uk": "У середу цілий день ішов дощ: у наметі час тягнувся довго!",
+   "en": "On Wednesday, it rained all day: it felt long in the tent!"
+  },
+  {
+   "fr": "Jeudi, mon mari [a été] malade à cause des fruits de mer.",
+   "uk": "У четвер мій чоловік захворів через морепродукти.",
+   "en": "On Thursday, my husband was sick because of the seafood."
+  },
+  {
+   "fr": "Mais vendredi, [nous avons eu] du beau temps et nous avons vu des baleines.",
+   "uk": "Але в п'ятницю була гарна погода, і ми бачили китів.",
+   "en": "But on Friday, we had good weather and we saw whales."
+  },
+  {
+   "fr": "[C'était] le fun! Le voyage [a été] extraordinaire.",
+   "uk": "Було весело! Подорож була неймовірна.",
+   "en": "It was fun! The trip was amazing."
+  }
+ ],
+ "vocab": [
+  {
+   "fr": "la Gaspésie",
+   "en": "the Gaspé Peninsula (Québec)",
+   "uk": "півострів Гаспе (Квебек)"
+  },
+  {
+   "fr": "la tente",
+   "en": "tent",
+   "uk": "намет"
+  },
+  {
+   "fr": "le char",
+   "en": "car (Québec, informal; France: la voiture)",
+   "uk": "машина (у Квебеку, розмовне; у Франції: la voiture)"
+  },
+  {
+   "fr": "le paysage",
+   "en": "landscape",
+   "uk": "краєвид"
+  },
+  {
+   "fr": "des milliers de",
+   "en": "thousands of",
+   "uk": "тисячі"
+  },
+  {
+   "fr": "l'oiseau (m.)",
+   "en": "bird",
+   "uk": "птах"
+  },
+  {
+   "fr": "le fou de Bassan",
+   "en": "northern gannet",
+   "uk": "північна олуша"
+  },
+  {
+   "fr": "ça a été long",
+   "en": "it took / felt long (that time)",
+   "uk": "це тривало довго"
+  },
+  {
+   "fr": "les fruits de mer (m.)",
+   "en": "seafood",
+   "uk": "морепродукти"
+  },
+  {
+   "fr": "c'est le fun",
+   "en": "it's fun (Québec)",
+   "uk": "весело (у Квебеку)"
+  }
+ ]
+}

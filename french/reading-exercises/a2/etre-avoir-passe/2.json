@@ -1,0 +1,112 @@
+{
+ "title": {
+  "en": "Être and avoir in the past (set 2: my first year in Montréal)",
+  "uk": "Être та avoir у минулому (набір 2: мій перший рік у Монреалі)"
+ },
+ "sounds": [
+  "j'étais",
+  "j'avais",
+  "j'ai été",
+  "j'ai eu",
+  "c'était",
+  "a été"
+ ],
+ "focus": {
+  "en": "The forms in red are être and avoir in the past. « j'étais / j'avais » (imparfait) describe how things were — the scene, a state, age, feelings; « j'ai été / j'ai eu » (passé composé) tell what happened, or a state with limits (« pendant deux semaines »). -ais, -ait and -aient all sound [ɛ]: « j'étais », « il était », « ils étaient » rhyme. Listen for the liaison in « ils‿étaient » [z] and « nous‿avions » [z]. Compare: « J'étais nerveuse » (how I felt) but « J'ai été malade pendant deux semaines » (a sickness with a start and an end).",
+  "uk": "Червоним позначено être й avoir у минулому. « j'étais / j'avais » (imparfait) описують, як було: обстановку, стан, вік, відчуття; « j'ai été / j'ai eu » (passé composé) розповідають, що сталося, або про стан із межами (« pendant deux semaines »). -ais, -ait і -aient звучать однаково [ɛ]: « j'étais », « il était », « ils étaient » римуються. Слухайте зв'язування в « ils‿étaient » [z] і « nous‿avions » [z]. Порівняйте: « J'étais nerveuse » (як я почувалася), але « J'ai été malade pendant deux semaines » (хвороба з початком і кінцем)."
+ },
+ "sentences": [
+  {
+   "fr": "Quand je suis arrivée à Montréal, [j'étais] nerveuse.",
+   "uk": "Коли я приїхала до Монреаля, я хвилювалася.",
+   "en": "When I arrived in Montréal, I was nervous."
+  },
+  {
+   "fr": "Je ne parlais pas bien français et [je n'avais] pas d'amis.",
+   "uk": "Я погано говорила французькою й не мала друзів.",
+   "en": "I didn't speak French well and I had no friends."
+  },
+  {
+   "fr": "[C'était] le mois de janvier et il faisait très froid.",
+   "uk": "Був січень, і стояли сильні морози.",
+   "en": "It was the month of January and it was very cold."
+  },
+  {
+   "fr": "La première semaine, [j'ai été] malade pendant cinq jours.",
+   "uk": "Першого тижня я хворіла п'ять днів.",
+   "en": "The first week, I was sick for five days."
+  },
+  {
+   "fr": "Ma voisine, Mme Gagnon, [a été] très gentille avec moi.",
+   "uk": "Моя сусідка, пані Ганьйон, була дуже добра до мене.",
+   "en": "My neighbour, Mrs. Gagnon, was very kind to me."
+  },
+  {
+   "fr": "Elle m'a apporté de la soupe: [j'ai eu] de la chance!",
+   "uk": "Вона принесла мені супу: мені пощастило!",
+   "en": "She brought me soup: I was lucky!"
+  },
+  {
+   "fr": "Au printemps, [j'avais] un travail et un cours de français.",
+   "uk": "Навесні я вже мала роботу й курс французької.",
+   "en": "By spring, I had a job and a French course."
+  },
+  {
+   "fr": "Mes collègues [étaient] patients et drôles.",
+   "uk": "Мої колеги були терплячими й веселими.",
+   "en": "My colleagues were patient and funny."
+  },
+  {
+   "fr": "En décembre, [j'ai eu] ma première fête de Noël québécoise.",
+   "uk": "У грудні я була на своїй першій квебекській різдвяній вечірці.",
+   "en": "In December, I had my first Québec Christmas party."
+  },
+  {
+   "fr": "Cette année-là [a été] difficile, mais [c'était] une belle année.",
+   "uk": "Той рік був важким, але це був гарний рік.",
+   "en": "That year was hard, but it was a good year."
+  }
+ ],
+ "vocab": [
+  {
+   "fr": "nerveux, nerveuse",
+   "en": "nervous",
+   "uk": "знервований, знервована"
+  },
+  {
+   "fr": "il faisait froid",
+   "en": "it was cold (weather)",
+   "uk": "було холодно (про погоду)"
+  },
+  {
+   "fr": "pendant",
+   "en": "for (a length of time)",
+   "uk": "протягом"
+  },
+  {
+   "fr": "la voisine",
+   "en": "neighbour (fem.)",
+   "uk": "сусідка"
+  },
+  {
+   "fr": "avoir de la chance → j'ai eu de la chance",
+   "en": "to be lucky → I was lucky (that time)",
+   "uk": "щастити → мені пощастило"
+  },
+  {
+   "fr": "le collègue",
+   "en": "colleague",
+   "uk": "колега"
+  },
+  {
+   "fr": "drôle",
+   "en": "funny",
+   "uk": "смішний, веселий"
+  },
+  {
+   "fr": "cette année-là",
+   "en": "that year",
+   "uk": "того року"
+  }
+ ]
+}
