@@ -1,0 +1,110 @@
+{
+ "title": {
+  "en": "Les mois — months, seasons and dates (set 5: review — a Québec year)",
+  "uk": "Les mois — місяці, пори року й дати (набір 5: повторення — рік у Квебеку)"
+ },
+ "exercises": [
+  {
+   "en": "In January, I start a French course.",
+   "uk": "У січні я починаю курс французької.",
+   "fr": "En janvier, je commence un cours de français.",
+   "vocab": []
+  },
+  {
+   "en": "The course is on Mondays and Wednesdays.",
+   "uk": "Курс — по понеділках і середах.",
+   "fr": "Le cours est le lundi et le mercredi.",
+   "vocab": []
+  },
+  {
+   "en": "My daughter's birthday is February 14.",
+   "uk": "День народження моєї доньки — 14 лютого.",
+   "fr": "L'anniversaire de ma fille est le 14 février.",
+   "vocab": [
+    {
+     "fr": "le 3 mars",
+     "en": "March 3 — le + number + month, numbers in digits",
+     "uk": "3 березня — le + число + місяць, числа цифрами"
+    }
+   ]
+  },
+  {
+   "en": "In March, it's spring break.",
+   "uk": "У березні — весняні канікули.",
+   "fr": "En mars, c'est la semaine de relâche.",
+   "vocab": [
+    {
+     "fr": "la semaine de relâche",
+     "en": "spring break (Québec schools)",
+     "uk": "весняні канікули (у школах Квебеку)"
+    }
+   ]
+  },
+  {
+   "en": "In Québec, moving day is July first.",
+   "uk": "У Квебеку день переїзду — перше липня.",
+   "fr": "Au Québec, le jour du déménagement est le premier juillet.",
+   "vocab": [
+    {
+     "fr": "le déménagement",
+     "en": "move (to a new home)",
+     "uk": "переїзд"
+    }
+   ]
+  },
+  {
+   "en": "In August, we go camping.",
+   "uk": "У серпні ми їдемо в похід із наметами.",
+   "fr": "En août, nous faisons du camping.",
+   "vocab": [
+    {
+     "fr": "faire du camping",
+     "en": "to go camping",
+     "uk": "відпочивати з наметом"
+    }
+   ]
+  },
+  {
+   "en": "The children go back to school at the end of August.",
+   "uk": "Діти повертаються до школи наприкінці серпня.",
+   "fr": "Les enfants retournent à l'école à la fin d'août.",
+   "vocab": [
+    {
+     "fr": "à la fin de",
+     "en": "at the end of",
+     "uk": "наприкінці"
+    }
+   ]
+  },
+  {
+   "en": "Thanksgiving is in October.",
+   "uk": "День подяки — у жовтні.",
+   "fr": "L'Action de grâce est en octobre.",
+   "vocab": [
+    {
+     "fr": "l'Action de grâce (f.)",
+     "en": "Thanksgiving (Canada)",
+     "uk": "День подяки (Канада)"
+    }
+   ]
+  },
+  {
+   "en": "On December 31, we have a party.",
+   "uk": "31 грудня в нас вечірка.",
+   "fr": "Le 31 décembre, nous faisons une fête.",
+   "vocab": [
+    {
+     "fr": "faire une fête",
+     "en": "to have a party",
+     "uk": "влаштовувати вечірку"
+    }
+   ]
+  },
+  {
+   "en": "Happy New Year!",
+   "uk": "З Новим роком!",
+   "fr": "Bonne année!",
+   "vocab": []
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "title": {
+  "en": "Les mois — months, seasons and dates (set 3: dates)",
+  "uk": "Les mois — місяці, пори року й дати (набір 3: дати)"
+ },
+ "exercises": [
+  {
+   "en": "Today is March 3.",
+   "uk": "Сьогодні 3 березня.",
+   "fr": "Aujourd'hui, c'est le 3 mars.",
+   "vocab": [
+    {
+     "fr": "le 3 mars",
+     "en": "March 3 — le + number + month, numbers in digits",
+     "uk": "3 березня — le + число + місяць, числа цифрами"
+    }
+   ]
+  },
+  {
+   "en": "My birthday is May 21.",
+   "uk": "Мій день народження — 21 травня.",
+   "fr": "Mon anniversaire est le 21 mai.",
+   "vocab": [
+    {
+     "fr": "le 3 mars",
+     "en": "March 3 — le + number + month, numbers in digits",
+     "uk": "3 березня — le + число + місяць, числа цифрами"
+    }
+   ]
+  },
+  {
+   "en": "It's January first.",
+   "uk": "Сьогодні перше січня.",
+   "fr": "C'est le premier janvier.",
+   "vocab": [
+    {
+     "fr": "le premier",
+     "en": "the first (of the month) — the only date with an ordinal; written 1er",
+     "uk": "перше (число) — єдина дата з порядковим числівником; пишеться 1er"
+    }
+   ]
+  },
+  {
+   "en": "Canada Day is July first.",
+   "uk": "День Канади — перше липня.",
+   "fr": "La fête du Canada est le premier juillet.",
+   "vocab": [
+    {
+     "fr": "la fête du Canada",
+     "en": "Canada Day",
+     "uk": "День Канади"
+    }
+   ]
+  },
+  {
+   "en": "Québec's Fête nationale is June 24.",
+   "uk": "Національне свято Квебеку — 24 червня.",
+   "fr": "La Fête nationale du Québec est le 24 juin.",
+   "vocab": [
+    {
+     "fr": "la Fête nationale",
+     "en": "Québec's national holiday (Saint-Jean-Baptiste)",
+     "uk": "національне свято Квебеку (день святого Іоанна Хрестителя)"
+    }
+   ]
+  },
+  {
+   "en": "Christmas is December 25.",
+   "uk": "Різдво — 25 грудня.",
+   "fr": "Noël est le 25 décembre.",
+   "vocab": [
+    {
+     "fr": "Noël",
+     "en": "Christmas",
+     "uk": "Різдво"
+    }
+   ]
+  },
+  {
+   "en": "What's the date today?",
+   "uk": "Яке сьогодні число?",
+   "fr": "Quelle est la date aujourd'hui?",
+   "vocab": [
+    {
+     "fr": "la date",
+     "en": "date",
+     "uk": "дата, число"
+    }
+   ]
+  },
+  {
+   "en": "Today is Tuesday, October 14.",
+   "uk": "Сьогодні вівторок, 14 жовтня.",
+   "fr": "Aujourd'hui, c'est le mardi 14 octobre.",
+   "vocab": [
+    {
+     "fr": "le mardi 14 octobre",
+     "en": "Tuesday, October 14 — le + day + number + month",
+     "uk": "вівторок, 14 жовтня — le + день + число + місяць"
+    }
+   ]
+  },
+  {
+   "en": "The course starts on Monday, September 8.",
+   "uk": "Курс починається в понеділок, 8 вересня.",
+   "fr": "Le cours commence le lundi 8 septembre.",
+   "vocab": []
+  },
+  {
+   "en": "I arrive on August 2.",
+   "uk": "Я приїжджаю 2 серпня.",
+   "fr": "J'arrive le 2 août.",
+   "vocab": [
+    {
+     "fr": "le 2 août",
+     "en": "on August 2 — no word for « on »",
+     "uk": "2 серпня — без прийменника"
+    }
+   ]
+  }
+ ]
+}

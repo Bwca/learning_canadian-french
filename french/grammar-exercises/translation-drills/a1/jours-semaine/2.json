@@ -1,0 +1,132 @@
+{
+ "title": {
+  "en": "Les jours — days of the week (set 2: lundi or le lundi?)",
+  "uk": "Les jours — дні тижня (набір 2: lundi чи le lundi?)"
+ },
+ "exercises": [
+  {
+   "en": "I work on Monday.",
+   "uk": "Я працюю в понеділок.",
+   "fr": "Je travaille lundi.",
+   "vocab": [
+    {
+     "fr": "lundi",
+     "en": "on Monday (this one) — no article, no « sur »",
+     "uk": "у понеділок (цей) — без артикля"
+    }
+   ]
+  },
+  {
+   "en": "I work on Mondays.",
+   "uk": "Я працюю по понеділках.",
+   "fr": "Je travaille le lundi.",
+   "vocab": [
+    {
+     "fr": "le lundi, le samedi…",
+     "en": "on Mondays, on Saturdays… (le = every)",
+     "uk": "по понеділках, по суботах… (le = щоразу)"
+    }
+   ]
+  },
+  {
+   "en": "On Saturdays, we go to the market.",
+   "uk": "По суботах ми ходимо на ринок.",
+   "fr": "Le samedi, nous allons au marché.",
+   "vocab": [
+    {
+     "fr": "le lundi, le samedi…",
+     "en": "on Mondays, on Saturdays… (le = every)",
+     "uk": "по понеділках, по суботах… (le = щоразу)"
+    },
+    {
+     "fr": "le marché",
+     "en": "market",
+     "uk": "ринок"
+    }
+   ]
+  },
+  {
+   "en": "The store is closed on Sundays.",
+   "uk": "По неділях магазин зачинений.",
+   "fr": "Le magasin est fermé le dimanche.",
+   "vocab": [
+    {
+     "fr": "fermé",
+     "en": "closed",
+     "uk": "зачинений"
+    }
+   ]
+  },
+  {
+   "en": "See you Friday!",
+   "uk": "До п'ятниці!",
+   "fr": "À vendredi!",
+   "vocab": [
+    {
+     "fr": "à + day",
+     "en": "see you (day)!",
+     "uk": "до (дня)!"
+    }
+   ]
+  },
+  {
+   "en": "My French class is on Tuesdays and Thursdays.",
+   "uk": "Мій урок французької — по вівторках і четвергах.",
+   "fr": "Mon cours de français est le mardi et le jeudi.",
+   "vocab": [
+    {
+     "fr": "le cours",
+     "en": "class, course",
+     "uk": "урок, курс"
+    }
+   ]
+  },
+  {
+   "en": "She plays hockey every Wednesday.",
+   "uk": "Вона грає в хокей щосереди.",
+   "fr": "Elle joue au hockey tous les mercredis.",
+   "vocab": [
+    {
+     "fr": "tous les mercredis",
+     "en": "every Wednesday",
+     "uk": "щосереди"
+    }
+   ]
+  },
+  {
+   "en": "We eat at the restaurant on Friday evening.",
+   "uk": "У п'ятницю ввечері ми їмо в ресторані.",
+   "fr": "Nous mangeons au restaurant vendredi soir.",
+   "vocab": [
+    {
+     "fr": "vendredi soir",
+     "en": "Friday evening",
+     "uk": "у п'ятницю ввечері"
+    }
+   ]
+  },
+  {
+   "en": "On Sunday mornings, I sleep late.",
+   "uk": "У неділю зранку я довго сплю.",
+   "fr": "Le dimanche matin, je dors tard.",
+   "vocab": [
+    {
+     "fr": "le dimanche matin",
+     "en": "on Sunday mornings",
+     "uk": "по неділях зранку"
+    },
+    {
+     "fr": "tard",
+     "en": "late",
+     "uk": "пізно, довго"
+    }
+   ]
+  },
+  {
+   "en": "See you Monday morning!",
+   "uk": "До понеділка, до ранку!",
+   "fr": "À lundi matin!",
+   "vocab": []
+  }
+ ]
+}

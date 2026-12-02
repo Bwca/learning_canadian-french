@@ -1,0 +1,126 @@
+{
+ "title": {
+  "en": "Les mois — months, seasons and dates (set 4: the seasons)",
+  "uk": "Les mois — місяці, пори року й дати (набір 4: пори року)"
+ },
+ "exercises": [
+  {
+   "en": "In winter, it snows in December, January and February.",
+   "uk": "Узимку сніг іде в грудні, січні й лютому.",
+   "fr": "En hiver, il neige en décembre, en janvier et en février.",
+   "vocab": [
+    {
+     "fr": "l'hiver (m.)",
+     "en": "winter — en hiver",
+     "uk": "зима — en hiver"
+    },
+    {
+     "fr": "il neige",
+     "en": "it snows",
+     "uk": "іде сніг"
+    }
+   ]
+  },
+  {
+   "en": "Spring starts in March.",
+   "uk": "Весна починається в березні.",
+   "fr": "Le printemps commence en mars.",
+   "vocab": [
+    {
+     "fr": "le printemps",
+     "en": "spring — au printemps (not « en »!)",
+     "uk": "весна — au printemps (не « en »!)"
+    }
+   ]
+  },
+  {
+   "en": "In spring, we make maple syrup.",
+   "uk": "Навесні ми робимо кленовий сироп.",
+   "fr": "Au printemps, nous faisons du sirop d'érable.",
+   "vocab": [
+    {
+     "fr": "le sirop d'érable",
+     "en": "maple syrup",
+     "uk": "кленовий сироп"
+    }
+   ]
+  },
+  {
+   "en": "Summer is short in Québec.",
+   "uk": "Літо в Квебеку коротке.",
+   "fr": "L'été est court au Québec.",
+   "vocab": [
+    {
+     "fr": "l'été (m.)",
+     "en": "summer — en été",
+     "uk": "літо — en été"
+    }
+   ]
+  },
+  {
+   "en": "In summer, we go to the beach.",
+   "uk": "Влітку ми їдемо на пляж.",
+   "fr": "En été, nous allons à la plage.",
+   "vocab": [
+    {
+     "fr": "la plage",
+     "en": "beach",
+     "uk": "пляж"
+    }
+   ]
+  },
+  {
+   "en": "In fall, the leaves are red and yellow.",
+   "uk": "Восени листя червоне й жовте.",
+   "fr": "En automne, les feuilles sont rouges et jaunes.",
+   "vocab": [
+    {
+     "fr": "l'automne (m.)",
+     "en": "fall, autumn — en automne; the m is silent",
+     "uk": "осінь — en automne; m німе"
+    },
+    {
+     "fr": "la feuille",
+     "en": "leaf",
+     "uk": "листок"
+    }
+   ]
+  },
+  {
+   "en": "October is in the fall.",
+   "uk": "Жовтень — осінній місяць.",
+   "fr": "Octobre est en automne.",
+   "vocab": []
+  },
+  {
+   "en": "My favourite season is winter.",
+   "uk": "Моя улюблена пора року — зима.",
+   "fr": "Ma saison préférée est l'hiver.",
+   "vocab": [
+    {
+     "fr": "la saison",
+     "en": "season",
+     "uk": "пора року"
+    }
+   ]
+  },
+  {
+   "en": "There are four seasons.",
+   "uk": "Є чотири пори року.",
+   "fr": "Il y a quatre saisons.",
+   "vocab": []
+  },
+  {
+   "en": "The holidays are in December.",
+   "uk": "Свята — у грудні.",
+   "fr": "Les fêtes sont en décembre.",
+   "vocab": [
+    {
+     "fr": "les fêtes (f.)",
+     "en": "the holidays (Québec: le temps des Fêtes)",
+     "uk": "свята (у Квебеку: le temps des Fêtes)"
+    }
+   ]
+  }
+ ]
+}

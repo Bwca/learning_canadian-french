@@ -1,0 +1,104 @@
+{
+ "title": {
+  "en": "Les mois — months, seasons and dates (set 2: in January, in the month of May)",
+  "uk": "Les mois — місяці, пори року й дати (набір 2: у січні, у травні)"
+ },
+ "exercises": [
+  {
+   "en": "My birthday is in March.",
+   "uk": "Мій день народження в березні.",
+   "fr": "Mon anniversaire est en mars.",
+   "vocab": [
+    {
+     "fr": "en + month",
+     "en": "in (month); also « au mois de »",
+     "uk": "у (місяці); також « au mois de »"
+    }
+   ]
+  },
+  {
+   "en": "We go to Ukraine in July.",
+   "uk": "У липні ми їдемо в Україну.",
+   "fr": "Nous allons en Ukraine en juillet.",
+   "vocab": []
+  },
+  {
+   "en": "School starts in September.",
+   "uk": "Школа починається у вересні.",
+   "fr": "L'école commence en septembre.",
+   "vocab": [
+    {
+     "fr": "commencer",
+     "en": "to start",
+     "uk": "починатися"
+    }
+   ]
+  },
+  {
+   "en": "In April, it rains a lot.",
+   "uk": "У квітні часто йде дощ.",
+   "fr": "En avril, il pleut beaucoup.",
+   "vocab": [
+    {
+     "fr": "il pleut",
+     "en": "it rains",
+     "uk": "іде дощ"
+    }
+   ]
+  },
+  {
+   "en": "In the month of May, there are a lot of flowers.",
+   "uk": "У травні багато квітів.",
+   "fr": "Au mois de mai, il y a beaucoup de fleurs.",
+   "vocab": [
+    {
+     "fr": "au mois de",
+     "en": "in the month of",
+     "uk": "у місяці"
+    }
+   ]
+  },
+  {
+   "en": "I have vacation in August.",
+   "uk": "У серпні в мене відпустка.",
+   "fr": "J'ai des vacances en août.",
+   "vocab": [
+    {
+     "fr": "les vacances (f.)",
+     "en": "vacation (always plural)",
+     "uk": "відпустка, канікули (завжди множина)"
+    }
+   ]
+  },
+  {
+   "en": "Is your (informal) exam in June?",
+   "uk": "Твій іспит у червні?",
+   "fr": "Est-ce que ton examen est en juin?",
+   "vocab": []
+  },
+  {
+   "en": "No, it's in January.",
+   "uk": "Ні, у січні.",
+   "fr": "Non, il est en janvier.",
+   "vocab": []
+  },
+  {
+   "en": "The snow arrives in November.",
+   "uk": "Сніг випадає в листопаді.",
+   "fr": "La neige arrive en novembre.",
+   "vocab": []
+  },
+  {
+   "en": "From December to March, it's very cold.",
+   "uk": "З грудня по березень дуже холодно.",
+   "fr": "De décembre à mars, il fait très froid.",
+   "vocab": [
+    {
+     "fr": "de… à…",
+     "en": "from… to…",
+     "uk": "з… по…"
+    }
+   ]
+  }
+ ]
+}

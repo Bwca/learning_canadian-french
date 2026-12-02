@@ -1,0 +1,168 @@
+{
+ "title": {
+  "en": "Les jours — days of the week (set 1: the seven days)",
+  "uk": "Les jours — дні тижня (набір 1: сім днів)"
+ },
+ "exercises": [
+  {
+   "en": "Today is Monday.",
+   "uk": "Сьогодні понеділок.",
+   "fr": "Aujourd'hui, c'est lundi.",
+   "vocab": [
+    {
+     "fr": "lundi",
+     "en": "Monday (no capital letter)",
+     "uk": "понеділок (з малої літери)"
+    },
+    {
+     "fr": "aujourd'hui",
+     "en": "today",
+     "uk": "сьогодні"
+    }
+   ]
+  },
+  {
+   "en": "Tomorrow is Tuesday.",
+   "uk": "Завтра вівторок.",
+   "fr": "Demain, c'est mardi.",
+   "vocab": [
+    {
+     "fr": "mardi",
+     "en": "Tuesday (no capital letter)",
+     "uk": "вівторок (з малої літери)"
+    },
+    {
+     "fr": "demain",
+     "en": "tomorrow",
+     "uk": "завтра"
+    }
+   ]
+  },
+  {
+   "en": "Yesterday was Sunday.",
+   "uk": "Учора була неділя.",
+   "fr": "Hier, c'était dimanche.",
+   "vocab": [
+    {
+     "fr": "dimanche",
+     "en": "Sunday (no capital letter)",
+     "uk": "неділя (з малої літери)"
+    },
+    {
+     "fr": "hier",
+     "en": "yesterday",
+     "uk": "учора"
+    },
+    {
+     "fr": "c'était",
+     "en": "it was",
+     "uk": "це було"
+    }
+   ]
+  },
+  {
+   "en": "Wednesday is in the middle of the week.",
+   "uk": "Середа — посередині тижня.",
+   "fr": "Mercredi est au milieu de la semaine.",
+   "vocab": [
+    {
+     "fr": "mercredi",
+     "en": "Wednesday (no capital letter)",
+     "uk": "середа (з малої літери)"
+    },
+    {
+     "fr": "au milieu de",
+     "en": "in the middle of",
+     "uk": "посередині"
+    }
+   ]
+  },
+  {
+   "en": "What day is it today?",
+   "uk": "Який сьогодні день?",
+   "fr": "On est quel jour aujourd'hui?",
+   "vocab": [
+    {
+     "fr": "On est quel jour?",
+     "en": "What day is it? (everyday speech)",
+     "uk": "Який сьогодні день? (розмовне)"
+    }
+   ]
+  },
+  {
+   "en": "It's Thursday.",
+   "uk": "Сьогодні четвер.",
+   "fr": "On est jeudi.",
+   "vocab": [
+    {
+     "fr": "jeudi",
+     "en": "Thursday (no capital letter)",
+     "uk": "четвер (з малої літери)"
+    },
+    {
+     "fr": "on est + day",
+     "en": "it's (day)",
+     "uk": "сьогодні (день)"
+    }
+   ]
+  },
+  {
+   "en": "Friday is my favourite day.",
+   "uk": "П'ятниця — мій улюблений день.",
+   "fr": "Vendredi est mon jour préféré.",
+   "vocab": [
+    {
+     "fr": "vendredi",
+     "en": "Friday (no capital letter)",
+     "uk": "п'ятниця (з малої літери)"
+    },
+    {
+     "fr": "préféré",
+     "en": "favourite",
+     "uk": "улюблений"
+    }
+   ]
+  },
+  {
+   "en": "Saturday and Sunday are the weekend.",
+   "uk": "Субота й неділя — це вихідні.",
+   "fr": "Samedi et dimanche, c'est la fin de semaine.",
+   "vocab": [
+    {
+     "fr": "samedi",
+     "en": "Saturday (no capital letter)",
+     "uk": "субота (з малої літери)"
+    },
+    {
+     "fr": "la fin de semaine",
+     "en": "weekend (Québec; France: le week-end)",
+     "uk": "вихідні (у Квебеку; у Франції: le week-end)"
+    }
+   ]
+  },
+  {
+   "en": "There are seven days in a week.",
+   "uk": "У тижні сім днів.",
+   "fr": "Il y a sept jours dans une semaine.",
+   "vocab": [
+    {
+     "fr": "la semaine",
+     "en": "week",
+     "uk": "тиждень"
+    }
+   ]
+  },
+  {
+   "en": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.",
+   "uk": "Понеділок, вівторок, середа, четвер, п'ятниця, субота, неділя.",
+   "fr": "Lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche.",
+   "vocab": [
+    {
+     "fr": "lundi… dimanche",
+     "en": "the week starts on Monday; all days are masculine",
+     "uk": "тиждень починається з понеділка; усі дні чоловічого роду"
+    }
+   ]
+  }
+ ]
+}

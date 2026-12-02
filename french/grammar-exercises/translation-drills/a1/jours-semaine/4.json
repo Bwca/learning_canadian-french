@@ -1,0 +1,92 @@
+{
+ "title": {
+  "en": "Les jours — days of the week (set 4: questions about days)",
+  "uk": "Les jours — дні тижня (набір 4: запитання про дні)"
+ },
+ "exercises": [
+  {
+   "en": "What day is your (informal) birthday?",
+   "uk": "У який день твій день народження?",
+   "fr": "Quel jour est ton anniversaire?",
+   "vocab": [
+    {
+     "fr": "l'anniversaire (m.)",
+     "en": "birthday",
+     "uk": "день народження"
+    }
+   ]
+  },
+  {
+   "en": "Are you (informal) working on Saturday?",
+   "uk": "Ти працюєш у суботу?",
+   "fr": "Est-ce que tu travailles samedi?",
+   "vocab": []
+  },
+  {
+   "en": "Is the store open on Sunday?",
+   "uk": "Магазин відчинений у неділю?",
+   "fr": "Est-ce que le magasin est ouvert dimanche?",
+   "vocab": [
+    {
+     "fr": "ouvert",
+     "en": "open",
+     "uk": "відчинений"
+    }
+   ]
+  },
+  {
+   "en": "Which day are you (informal) free?",
+   "uk": "Якого дня ти вільний?",
+   "fr": "Quel jour est-ce que tu es libre?",
+   "vocab": []
+  },
+  {
+   "en": "Do you (informal) have class on Monday?",
+   "uk": "У тебе є урок у понеділок?",
+   "fr": "Est-ce que tu as un cours lundi?",
+   "vocab": []
+  },
+  {
+   "en": "No, I don't work on Sundays.",
+   "uk": "Ні, по неділях я не працюю.",
+   "fr": "Non, je ne travaille pas le dimanche.",
+   "vocab": []
+  },
+  {
+   "en": "Is Thursday OK for you (informal)?",
+   "uk": "Четвер тобі підходить?",
+   "fr": "Jeudi, ça te va?",
+   "vocab": [
+    {
+     "fr": "ça te va?",
+     "en": "does that suit you?",
+     "uk": "тобі підходить?"
+    }
+   ]
+  },
+  {
+   "en": "Yes, Thursday is perfect.",
+   "uk": "Так, четвер — ідеально.",
+   "fr": "Oui, jeudi, c'est parfait.",
+   "vocab": []
+  },
+  {
+   "en": "What do you (informal) do on Fridays?",
+   "uk": "Що ти робиш по п'ятницях?",
+   "fr": "Qu'est-ce que tu fais le vendredi?",
+   "vocab": []
+  },
+  {
+   "en": "On Fridays, I go to the gym.",
+   "uk": "По п'ятницях я ходжу в спортзал.",
+   "fr": "Le vendredi, je vais au gym.",
+   "vocab": [
+    {
+     "fr": "le gym",
+     "en": "gym (Québec; France: la salle de sport)",
+     "uk": "спортзал (у Квебеку; у Франції: la salle de sport)"
+    }
+   ]
+  }
+ ]
+}

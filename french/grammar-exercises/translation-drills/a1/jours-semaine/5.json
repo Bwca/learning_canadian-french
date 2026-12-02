@@ -1,0 +1,98 @@
+{
+ "title": {
+  "en": "Les jours — days of the week (set 5: review — my week)",
+  "uk": "Les jours — дні тижня (набір 5: повторення — мій тиждень)"
+ },
+ "exercises": [
+  {
+   "en": "On Monday, I go to work by bus.",
+   "uk": "У понеділок я їду на роботу автобусом.",
+   "fr": "Lundi, je vais au travail en autobus.",
+   "vocab": [
+    {
+     "fr": "l'autobus (m.)",
+     "en": "bus (Québec; France: le bus)",
+     "uk": "автобус (у Квебеку; у Франції: le bus)"
+    }
+   ]
+  },
+  {
+   "en": "On Tuesday evening, I have my French class.",
+   "uk": "У вівторок увечері в мене урок французької.",
+   "fr": "Mardi soir, j'ai mon cours de français.",
+   "vocab": []
+  },
+  {
+   "en": "On Wednesdays, my son plays soccer.",
+   "uk": "По середах мій син грає у футбол.",
+   "fr": "Le mercredi, mon fils joue au soccer.",
+   "vocab": [
+    {
+     "fr": "le soccer",
+     "en": "soccer (Québec; France: le foot)",
+     "uk": "футбол (у Квебеку; у Франції: le foot)"
+    }
+   ]
+  },
+  {
+   "en": "Thursday is a long day.",
+   "uk": "Четвер — довгий день.",
+   "fr": "Jeudi, c'est une longue journée.",
+   "vocab": [
+    {
+     "fr": "la journée",
+     "en": "day (the whole day)",
+     "uk": "день (увесь)"
+    }
+   ]
+  },
+  {
+   "en": "On Friday, we eat pizza.",
+   "uk": "У п'ятницю ми їмо піцу.",
+   "fr": "Vendredi, nous mangeons de la pizza.",
+   "vocab": []
+  },
+  {
+   "en": "On Saturday morning, I go shopping.",
+   "uk": "У суботу вранці я ходжу по магазинах.",
+   "fr": "Samedi matin, je magasine.",
+   "vocab": [
+    {
+     "fr": "magasiner",
+     "en": "to go shopping (Québec)",
+     "uk": "ходити по магазинах (у Квебеку)"
+    }
+   ]
+  },
+  {
+   "en": "On Sunday, we go to my grandmother's.",
+   "uk": "У неділю ми їдемо до бабусі.",
+   "fr": "Dimanche, nous allons chez ma grand-mère.",
+   "vocab": [
+    {
+     "fr": "chez",
+     "en": "at / to someone's place",
+     "uk": "до (когось), у (когось)"
+    }
+   ]
+  },
+  {
+   "en": "There are five work days in the week.",
+   "uk": "У тижні п'ять робочих днів.",
+   "fr": "Il y a cinq jours de travail dans la semaine.",
+   "vocab": []
+  },
+  {
+   "en": "My favourite day is Saturday.",
+   "uk": "Мій улюблений день — субота.",
+   "fr": "Mon jour préféré, c'est le samedi.",
+   "vocab": []
+  },
+  {
+   "en": "Have a good week!",
+   "uk": "Гарного тижня!",
+   "fr": "Bonne semaine!",
+   "vocab": []
+  }
+ ]
+}

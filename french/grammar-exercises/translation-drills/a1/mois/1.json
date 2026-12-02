@@ -1,0 +1,115 @@
+{
+ "title": {
+  "en": "Les mois — months, seasons and dates (set 1: the twelve months)",
+  "uk": "Les mois — місяці, пори року й дати (набір 1: дванадцять місяців)"
+ },
+ "exercises": [
+  {
+   "en": "January, February, March, April, May, June.",
+   "uk": "Січень, лютий, березень, квітень, травень, червень.",
+   "fr": "Janvier, février, mars, avril, mai, juin.",
+   "vocab": [
+    {
+     "fr": "janvier… juin",
+     "en": "months have no capital letter and are masculine",
+     "uk": "місяці пишуться з малої літери й мають чоловічий рід"
+    }
+   ]
+  },
+  {
+   "en": "July, August, September, October, November, December.",
+   "uk": "Липень, серпень, вересень, жовтень, листопад, грудень.",
+   "fr": "Juillet, août, septembre, octobre, novembre, décembre.",
+   "vocab": [
+    {
+     "fr": "août",
+     "en": "August — said [u] or [ut]",
+     "uk": "серпень — вимовляється [u] або [ut]"
+    }
+   ]
+  },
+  {
+   "en": "There are twelve months in a year.",
+   "uk": "У році дванадцять місяців.",
+   "fr": "Il y a douze mois dans une année.",
+   "vocab": [
+    {
+     "fr": "le mois",
+     "en": "month (same form in the plural)",
+     "uk": "місяць (однакова форма в множині)"
+    }
+   ]
+  },
+  {
+   "en": "January is a cold month.",
+   "uk": "Січень — холодний місяць.",
+   "fr": "Janvier est un mois froid.",
+   "vocab": []
+  },
+  {
+   "en": "My favourite month is October.",
+   "uk": "Мій улюблений місяць — жовтень.",
+   "fr": "Mon mois préféré est octobre.",
+   "vocab": []
+  },
+  {
+   "en": "February is a short month.",
+   "uk": "Лютий — короткий місяць.",
+   "fr": "Février est un mois court.",
+   "vocab": [
+    {
+     "fr": "court",
+     "en": "short",
+     "uk": "короткий"
+    }
+   ]
+  },
+  {
+   "en": "In Québec, it's hot in July.",
+   "uk": "У Квебеку в липні спекотно.",
+   "fr": "Au Québec, il fait chaud en juillet.",
+   "vocab": [
+    {
+     "fr": "en + month",
+     "en": "in (month); also « au mois de »",
+     "uk": "у (місяці); також « au mois de »"
+    },
+    {
+     "fr": "il fait chaud",
+     "en": "it's hot (weather)",
+     "uk": "спекотно (про погоду)"
+    }
+   ]
+  },
+  {
+   "en": "It's August.",
+   "uk": "Зараз серпень.",
+   "fr": "On est en août.",
+   "vocab": [
+    {
+     "fr": "on est en + month",
+     "en": "it's (month)",
+     "uk": "зараз (місяць)"
+    }
+   ]
+  },
+  {
+   "en": "What month is it?",
+   "uk": "Який зараз місяць?",
+   "fr": "On est en quel mois?",
+   "vocab": []
+  },
+  {
+   "en": "December is the last month of the year.",
+   "uk": "Грудень — останній місяць року.",
+   "fr": "Décembre est le dernier mois de l'année.",
+   "vocab": [
+    {
+     "fr": "dernier",
+     "en": "last",
+     "uk": "останній"
+    }
+   ]
+  }
+ ]
+}

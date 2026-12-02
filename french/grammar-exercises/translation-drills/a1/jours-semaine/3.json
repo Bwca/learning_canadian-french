@@ -1,0 +1,127 @@
+{
+ "title": {
+  "en": "Les jours — days of the week (set 3: this week, next week)",
+  "uk": "Les jours — дні тижня (набір 3: цього тижня, наступного тижня)"
+ },
+ "exercises": [
+  {
+   "en": "What are you (informal) doing this weekend?",
+   "uk": "Що ти робиш на цих вихідних?",
+   "fr": "Qu'est-ce que tu fais cette fin de semaine?",
+   "vocab": [
+    {
+     "fr": "la fin de semaine",
+     "en": "weekend (Québec; France: le week-end)",
+     "uk": "вихідні (у Квебеку; у Франції: le week-end)"
+    }
+   ]
+  },
+  {
+   "en": "Next week, I have an exam on Wednesday.",
+   "uk": "Наступного тижня в мене іспит у середу.",
+   "fr": "La semaine prochaine, j'ai un examen mercredi.",
+   "vocab": [
+    {
+     "fr": "la semaine prochaine",
+     "en": "next week",
+     "uk": "наступного тижня"
+    }
+   ]
+  },
+  {
+   "en": "The day after tomorrow is Saturday.",
+   "uk": "Післязавтра субота.",
+   "fr": "Après-demain, c'est samedi.",
+   "vocab": [
+    {
+     "fr": "après-demain",
+     "en": "the day after tomorrow",
+     "uk": "післязавтра"
+    }
+   ]
+  },
+  {
+   "en": "The day before yesterday was Thursday.",
+   "uk": "Позавчора був четвер.",
+   "fr": "Avant-hier, c'était jeudi.",
+   "vocab": [
+    {
+     "fr": "avant-hier",
+     "en": "the day before yesterday",
+     "uk": "позавчора"
+    }
+   ]
+  },
+  {
+   "en": "I'm free next Tuesday.",
+   "uk": "Я вільний наступного вівторка.",
+   "fr": "Je suis libre mardi prochain.",
+   "vocab": [
+    {
+     "fr": "mardi prochain",
+     "en": "next Tuesday",
+     "uk": "наступного вівторка"
+    },
+    {
+     "fr": "libre",
+     "en": "free (available)",
+     "uk": "вільний"
+    }
+   ]
+  },
+  {
+   "en": "The library is open from Monday to Saturday.",
+   "uk": "Бібліотека відчинена з понеділка по суботу.",
+   "fr": "La bibliothèque est ouverte du lundi au samedi.",
+   "vocab": [
+    {
+     "fr": "du lundi au samedi",
+     "en": "from Monday to Saturday",
+     "uk": "з понеділка по суботу"
+    }
+   ]
+  },
+  {
+   "en": "I work from Monday to Friday.",
+   "uk": "Я працюю з понеділка по п'ятницю.",
+   "fr": "Je travaille du lundi au vendredi.",
+   "vocab": []
+  },
+  {
+   "en": "Have a good weekend!",
+   "uk": "Гарних вихідних!",
+   "fr": "Bonne fin de semaine!",
+   "vocab": [
+    {
+     "fr": "la fin de semaine",
+     "en": "weekend (Québec; France: le week-end)",
+     "uk": "вихідні (у Квебеку; у Франції: le week-end)"
+    }
+   ]
+  },
+  {
+   "en": "We have a long weekend in May.",
+   "uk": "У травні в нас довгі вихідні.",
+   "fr": "Nous avons une longue fin de semaine en mai.",
+   "vocab": [
+    {
+     "fr": "long, longue",
+     "en": "long",
+     "uk": "довгий, довга"
+    }
+   ]
+  },
+  {
+   "en": "Every day, I learn ten words.",
+   "uk": "Щодня я вчу десять слів.",
+   "fr": "Chaque jour, j'apprends dix mots.",
+   "vocab": [
+    {
+     "fr": "chaque jour",
+     "en": "every day",
+     "uk": "щодня"
+    }
+   ]
+  }
+ ]
+}
