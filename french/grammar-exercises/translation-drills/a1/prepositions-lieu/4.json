@@ -1,0 +1,136 @@
+{
+ "title": {
+  "en": "Les prépositions de lieu — prepositions of place (set 4: near, far, on the corner, around)",
+  "uk": "Les prépositions de lieu — прийменники місця (набір 4: близько, далеко, на розі, навколо)"
+ },
+ "exercises": [
+  {
+   "en": "I live near the metro.",
+   "uk": "Я живу біля метро.",
+   "fr": "J'habite près du métro.",
+   "vocab": [
+    {
+     "fr": "près de",
+     "en": "near",
+     "uk": "біля, недалеко від"
+    },
+    {
+     "fr": "du, des",
+     "en": "de + le = du, de + les = des (à côté du parc, en face des magasins)",
+     "uk": "de + le = du, de + les = des (à côté du parc, en face des magasins)"
+    }
+   ]
+  },
+  {
+   "en": "The airport is far from downtown.",
+   "uk": "Аеропорт далеко від центру.",
+   "fr": "L'aéroport est loin du centre-ville.",
+   "vocab": [
+    {
+     "fr": "loin de",
+     "en": "far from",
+     "uk": "далеко від"
+    },
+    {
+     "fr": "le centre-ville",
+     "en": "downtown",
+     "uk": "центр міста"
+    }
+   ]
+  },
+  {
+   "en": "The café is on the corner of the street.",
+   "uk": "Кав'ярня на розі вулиці.",
+   "fr": "Le café est au coin de la rue.",
+   "vocab": [
+    {
+     "fr": "au coin de",
+     "en": "on the corner of",
+     "uk": "на розі"
+    }
+   ]
+  },
+  {
+   "en": "The bank is on the corner of Sainte-Catherine and Saint-Laurent.",
+   "uk": "Банк на розі Сент-Катрін і Сен-Лоран.",
+   "fr": "La banque est au coin de Sainte-Catherine et Saint-Laurent.",
+   "vocab": [
+    {
+     "fr": "au coin de … et …",
+     "en": "at the corner of … and … (how Montrealers give an address)",
+     "uk": "на розі … і … (так у Монреалі називають адресу)"
+    }
+   ]
+  },
+  {
+   "en": "Is it far? No, it's close.",
+   "uk": "Це далеко? Ні, близько.",
+   "fr": "C'est loin? Non, c'est proche.",
+   "vocab": [
+    {
+     "fr": "proche",
+     "en": "close, nearby (also: c'est près)",
+     "uk": "близько (також: c'est près)"
+    }
+   ]
+  },
+  {
+   "en": "There are trees around the lake.",
+   "uk": "Навколо озера дерева.",
+   "fr": "Il y a des arbres autour du lac.",
+   "vocab": [
+    {
+     "fr": "autour de",
+     "en": "around",
+     "uk": "навколо"
+    }
+   ]
+  },
+  {
+   "en": "The table is in the middle of the room.",
+   "uk": "Стіл посеред кімнати.",
+   "fr": "La table est au milieu de la pièce.",
+   "vocab": [
+    {
+     "fr": "au milieu de",
+     "en": "in the middle of",
+     "uk": "посеред"
+    },
+    {
+     "fr": "la pièce",
+     "en": "room",
+     "uk": "кімната"
+    }
+   ]
+  },
+  {
+   "en": "The bathroom is at the end of the hallway.",
+   "uk": "Ванна кімната в кінці коридору.",
+   "fr": "La salle de bain est au bout du corridor.",
+   "vocab": [
+    {
+     "fr": "au bout de",
+     "en": "at the end of",
+     "uk": "у кінці"
+    },
+    {
+     "fr": "le corridor",
+     "en": "hallway (Québec; France: le couloir)",
+     "uk": "коридор (у Квебеку; у Франції: le couloir)"
+    }
+   ]
+  },
+  {
+   "en": "We live far from our family.",
+   "uk": "Ми живемо далеко від родини.",
+   "fr": "Nous habitons loin de notre famille.",
+   "vocab": []
+  },
+  {
+   "en": "The school is near the library.",
+   "uk": "Школа біля бібліотеки.",
+   "fr": "L'école est près de la bibliothèque.",
+   "vocab": []
+  }
+ ]
+}

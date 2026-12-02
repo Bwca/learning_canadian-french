@@ -1,0 +1,121 @@
+{
+ "title": {
+  "en": "Les prépositions de lieu — prepositions of place (set 6: in a city, a country, at someone's place)",
+  "uk": "Les prépositions de lieu — прийменники місця (набір 6: у місті, у країні, у когось)"
+ },
+ "exercises": [
+  {
+   "en": "I live in Montréal.",
+   "uk": "Я живу в Монреалі.",
+   "fr": "J'habite à Montréal.",
+   "vocab": [
+    {
+     "fr": "à + city",
+     "en": "in, to a city",
+     "uk": "у місті, до міста"
+    }
+   ]
+  },
+  {
+   "en": "We live in Canada.",
+   "uk": "Ми живемо в Канаді.",
+   "fr": "Nous habitons au Canada.",
+   "vocab": [
+    {
+     "fr": "au + masc. country",
+     "en": "in a masculine country (au Canada, au Japon)",
+     "uk": "у країні чоловічого роду (au Canada, au Japon)"
+    }
+   ]
+  },
+  {
+   "en": "My parents live in Ukraine.",
+   "uk": "Мої батьки живуть в Україні.",
+   "fr": "Mes parents habitent en Ukraine.",
+   "vocab": [
+    {
+     "fr": "en + fem. country",
+     "en": "in a feminine country (en Ukraine, en France)",
+     "uk": "у країні жіночого роду (en Ukraine, en France)"
+    }
+   ]
+  },
+  {
+   "en": "She works in Québec City.",
+   "uk": "Вона працює в місті Квебек.",
+   "fr": "Elle travaille à Québec.",
+   "vocab": []
+  },
+  {
+   "en": "I live in Québec (the province).",
+   "uk": "Я живу в Квебеку (провінції).",
+   "fr": "J'habite au Québec.",
+   "vocab": [
+    {
+     "fr": "au Québec, à Québec",
+     "en": "in the province, in the city",
+     "uk": "у провінції, у місті"
+    }
+   ]
+  },
+  {
+   "en": "He lives in the United States.",
+   "uk": "Він живе в США.",
+   "fr": "Il habite aux États-Unis.",
+   "vocab": [
+    {
+     "fr": "aux + plural country",
+     "en": "in a plural country (aux États-Unis)",
+     "uk": "у країні в множині (aux États-Unis)"
+    }
+   ]
+  },
+  {
+   "en": "I'm going to the dentist.",
+   "uk": "Я йду до стоматолога.",
+   "fr": "Je vais chez le dentiste.",
+   "vocab": [
+    {
+     "fr": "chez",
+     "en": "at/to someone's place or business",
+     "uk": "у когось, до когось"
+    }
+   ]
+  },
+  {
+   "en": "We're at my sister's place.",
+   "uk": "Ми в моєї сестри.",
+   "fr": "Nous sommes chez ma sœur.",
+   "vocab": []
+  },
+  {
+   "en": "The metro is five minutes away on foot.",
+   "uk": "Метро за п'ять хвилин пішки.",
+   "fr": "Le métro est à cinq minutes à pied.",
+   "vocab": [
+    {
+     "fr": "à + distance",
+     "en": "… away (à cinq minutes, à deux kilomètres)",
+     "uk": "за … (à cinq minutes, à deux kilomètres)"
+    },
+    {
+     "fr": "à pied",
+     "en": "on foot",
+     "uk": "пішки"
+    }
+   ]
+  },
+  {
+   "en": "The school is two kilometres from here.",
+   "uk": "Школа за два кілометри звідси.",
+   "fr": "L'école est à deux kilomètres d'ici.",
+   "vocab": [
+    {
+     "fr": "d'ici",
+     "en": "from here",
+     "uk": "звідси"
+    }
+   ]
+  }
+ ]
+}

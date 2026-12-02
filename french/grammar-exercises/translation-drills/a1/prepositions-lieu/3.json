@@ -1,0 +1,126 @@
+{
+ "title": {
+  "en": "Les prépositions de lieu — prepositions of place (set 3: left, right, next to, across from)",
+  "uk": "Les prépositions de lieu — прийменники місця (набір 3: ліворуч, праворуч, поруч, навпроти)"
+ },
+ "exercises": [
+  {
+   "en": "The bank is to the left of the post office.",
+   "uk": "Банк ліворуч від пошти.",
+   "fr": "La banque est à gauche du bureau de poste.",
+   "vocab": [
+    {
+     "fr": "à gauche de",
+     "en": "to the left of",
+     "uk": "ліворуч від"
+    },
+    {
+     "fr": "du, des",
+     "en": "de + le = du, de + les = des (à côté du parc, en face des magasins)",
+     "uk": "de + le = du, de + les = des (à côté du parc, en face des magasins)"
+    }
+   ]
+  },
+  {
+   "en": "The pharmacy is to the right of the bank.",
+   "uk": "Аптека праворуч від банку.",
+   "fr": "La pharmacie est à droite de la banque.",
+   "vocab": [
+    {
+     "fr": "à droite de",
+     "en": "to the right of",
+     "uk": "праворуч від"
+    }
+   ]
+  },
+  {
+   "en": "The school is next to the park.",
+   "uk": "Школа поруч із парком.",
+   "fr": "L'école est à côté du parc.",
+   "vocab": [
+    {
+     "fr": "à côté de",
+     "en": "next to",
+     "uk": "поруч із"
+    },
+    {
+     "fr": "du, des",
+     "en": "de + le = du, de + les = des (à côté du parc, en face des magasins)",
+     "uk": "de + le = du, de + les = des (à côté du parc, en face des magasins)"
+    }
+   ]
+  },
+  {
+   "en": "The café is across from the hotel.",
+   "uk": "Кав'ярня навпроти готелю.",
+   "fr": "Le café est en face de l'hôtel.",
+   "vocab": [
+    {
+     "fr": "en face de",
+     "en": "across from, opposite",
+     "uk": "навпроти"
+    }
+   ]
+  },
+  {
+   "en": "The convenience store is next to my house.",
+   "uk": "Магазинчик поруч із моїм будинком.",
+   "fr": "Le dépanneur est à côté de ma maison.",
+   "vocab": [
+    {
+     "fr": "le dépanneur",
+     "en": "convenience store (Québec)",
+     "uk": "магазин біля дому (у Квебеку)"
+    }
+   ]
+  },
+  {
+   "en": "I live across from the church.",
+   "uk": "Я живу навпроти церкви.",
+   "fr": "J'habite en face de l'église.",
+   "vocab": []
+  },
+  {
+   "en": "The bathroom is on the left.",
+   "uk": "Ванна кімната ліворуч.",
+   "fr": "La salle de bain est à gauche.",
+   "vocab": [
+    {
+     "fr": "à gauche, à droite",
+     "en": "on the left, on the right — no « de » when nothing follows",
+     "uk": "ліворуч, праворуч — без « de », коли далі нічого немає"
+    }
+   ]
+  },
+  {
+   "en": "The kitchen is on the right.",
+   "uk": "Кухня праворуч.",
+   "fr": "La cuisine est à droite.",
+   "vocab": []
+  },
+  {
+   "en": "My daughter is sitting next to her friends.",
+   "uk": "Моя донька сидить поруч із подругами.",
+   "fr": "Ma fille est assise à côté de ses amies.",
+   "vocab": [
+    {
+     "fr": "assise",
+     "en": "sitting — feminine agreement",
+     "uk": "сидить — узгодження в жіночому роді"
+    }
+   ]
+  },
+  {
+   "en": "The restaurant is across from the stores.",
+   "uk": "Ресторан навпроти магазинів.",
+   "fr": "Le restaurant est en face des magasins.",
+   "vocab": [
+    {
+     "fr": "du, des",
+     "en": "de + le = du, de + les = des (à côté du parc, en face des magasins)",
+     "uk": "de + le = du, de + les = des (à côté du parc, en face des magasins)"
+    }
+   ]
+  }
+ ]
+}

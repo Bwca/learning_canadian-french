@@ -1,0 +1,121 @@
+{
+ "title": {
+  "en": "Les prépositions de lieu — prepositions of place (set 1: in, on, under)",
+  "uk": "Les prépositions de lieu — прийменники місця (набір 1: у, на, під)"
+ },
+ "exercises": [
+  {
+   "en": "The cat is under the bed.",
+   "uk": "Кіт під ліжком.",
+   "fr": "Le chat est sous le lit.",
+   "vocab": [
+    {
+     "fr": "sous",
+     "en": "under",
+     "uk": "під"
+    }
+   ]
+  },
+  {
+   "en": "The keys are on the table.",
+   "uk": "Ключі на столі.",
+   "fr": "Les clés sont sur la table.",
+   "vocab": [
+    {
+     "fr": "sur",
+     "en": "on",
+     "uk": "на"
+    }
+   ]
+  },
+  {
+   "en": "The milk is in the fridge.",
+   "uk": "Молоко в холодильнику.",
+   "fr": "Le lait est dans le frigo.",
+   "vocab": [
+    {
+     "fr": "dans",
+     "en": "in, inside",
+     "uk": "у, всередині"
+    },
+    {
+     "fr": "le frigo",
+     "en": "fridge (Québec also: le frigidaire)",
+     "uk": "холодильник (у Квебеку також: le frigidaire)"
+    }
+   ]
+  },
+  {
+   "en": "My phone is in my bag.",
+   "uk": "Мій телефон у сумці.",
+   "fr": "Mon cellulaire est dans mon sac.",
+   "vocab": [
+    {
+     "fr": "le cellulaire",
+     "en": "cell phone (Québec; France: le portable)",
+     "uk": "мобільний (у Квебеку; у Франції: le portable)"
+    }
+   ]
+  },
+  {
+   "en": "The book is under the chair.",
+   "uk": "Книжка під стільцем.",
+   "fr": "Le livre est sous la chaise.",
+   "vocab": []
+  },
+  {
+   "en": "There's a picture on the wall.",
+   "uk": "На стіні картина.",
+   "fr": "Il y a un tableau sur le mur.",
+   "vocab": [
+    {
+     "fr": "le tableau",
+     "en": "picture, painting",
+     "uk": "картина"
+    }
+   ]
+  },
+  {
+   "en": "The children are in the park.",
+   "uk": "Діти в парку.",
+   "fr": "Les enfants sont dans le parc.",
+   "vocab": []
+  },
+  {
+   "en": "The shoes are under the bed.",
+   "uk": "Взуття під ліжком.",
+   "fr": "Les souliers sont sous le lit.",
+   "vocab": [
+    {
+     "fr": "les souliers (m.)",
+     "en": "shoes (Québec; France: les chaussures)",
+     "uk": "взуття (у Квебеку; у Франції: les chaussures)"
+    }
+   ]
+  },
+  {
+   "en": "There's snow on the car.",
+   "uk": "На машині сніг.",
+   "fr": "Il y a de la neige sur l'auto.",
+   "vocab": [
+    {
+     "fr": "l'auto (f.)",
+     "en": "car (Québec; also la voiture)",
+     "uk": "машина (у Квебеку; також la voiture)"
+    }
+   ]
+  },
+  {
+   "en": "My coat is in the closet.",
+   "uk": "Моє пальто в шафі.",
+   "fr": "Mon manteau est dans la garde-robe.",
+   "vocab": [
+    {
+     "fr": "la garde-robe",
+     "en": "closet (Québec; France: le placard)",
+     "uk": "шафа, гардероб (у Квебеку; у Франції: le placard)"
+    }
+   ]
+  }
+ ]
+}

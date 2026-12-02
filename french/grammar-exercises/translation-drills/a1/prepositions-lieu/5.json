@@ -1,0 +1,132 @@
+{
+ "title": {
+  "en": "Les prépositions de lieu — prepositions of place (set 5: inside, outside, above, below)",
+  "uk": "Les prépositions de lieu — прийменники місця (набір 5: всередині, надворі, над, під)"
+ },
+ "exercises": [
+  {
+   "en": "The children are playing inside.",
+   "uk": "Діти граються всередині.",
+   "fr": "Les enfants jouent à l'intérieur.",
+   "vocab": [
+    {
+     "fr": "à l'intérieur (de)",
+     "en": "inside, within",
+     "uk": "всередині"
+    }
+   ]
+  },
+  {
+   "en": "It's cold outside.",
+   "uk": "Надворі холодно.",
+   "fr": "Il fait froid dehors.",
+   "vocab": [
+    {
+     "fr": "dehors",
+     "en": "outside (on its own; with a noun: à l'extérieur de)",
+     "uk": "надворі (окремо; з іменником: à l'extérieur de)"
+    }
+   ]
+  },
+  {
+   "en": "Wait (formal) outside the building.",
+   "uk": "Зачекайте надворі, біля будинку.",
+   "fr": "Attendez à l'extérieur de l'immeuble.",
+   "vocab": [
+    {
+     "fr": "à l'extérieur de",
+     "en": "outside (of)",
+     "uk": "зовні, за межами"
+    },
+    {
+     "fr": "l'immeuble (m.)",
+     "en": "building",
+     "uk": "будинок, будівля"
+    }
+   ]
+  },
+  {
+   "en": "The lamp is above the table.",
+   "uk": "Лампа над столом.",
+   "fr": "La lampe est au-dessus de la table.",
+   "vocab": [
+    {
+     "fr": "au-dessus de",
+     "en": "above, over",
+     "uk": "над"
+    }
+   ]
+  },
+  {
+   "en": "The neighbours live below us.",
+   "uk": "Сусіди живуть під нами.",
+   "fr": "Les voisins habitent en dessous de nous.",
+   "vocab": [
+    {
+     "fr": "en dessous de",
+     "en": "below, underneath (also: au-dessous de)",
+     "uk": "під, нижче (також: au-dessous de)"
+    }
+   ]
+  },
+  {
+   "en": "My room is upstairs.",
+   "uk": "Моя кімната нагорі.",
+   "fr": "Ma chambre est en haut.",
+   "vocab": [
+    {
+     "fr": "en haut, en bas",
+     "en": "upstairs, downstairs",
+     "uk": "нагорі, внизу"
+    }
+   ]
+  },
+  {
+   "en": "The kitchen is downstairs.",
+   "uk": "Кухня внизу.",
+   "fr": "La cuisine est en bas.",
+   "vocab": []
+  },
+  {
+   "en": "The hotel is at the top of the hill.",
+   "uk": "Готель на вершині пагорба.",
+   "fr": "L'hôtel est en haut de la côte.",
+   "vocab": [
+    {
+     "fr": "en haut de, en bas de",
+     "en": "at the top of, at the bottom of",
+     "uk": "угорі, унизу (чогось)"
+    },
+    {
+     "fr": "la côte",
+     "en": "hill, slope (Québec)",
+     "uk": "пагорб, схил (у Квебеку)"
+    }
+   ]
+  },
+  {
+   "en": "My keys are at the bottom of my bag.",
+   "uk": "Мої ключі на дні сумки.",
+   "fr": "Mes clés sont au fond de mon sac.",
+   "vocab": [
+    {
+     "fr": "au fond de",
+     "en": "at the bottom of, at the back of",
+     "uk": "на дні, у глибині"
+    }
+   ]
+  },
+  {
+   "en": "We walk along the river.",
+   "uk": "Ми гуляємо вздовж річки.",
+   "fr": "Nous marchons le long de la rivière.",
+   "vocab": [
+    {
+     "fr": "le long de",
+     "en": "along",
+     "uk": "вздовж"
+    }
+   ]
+  }
+ ]
+}

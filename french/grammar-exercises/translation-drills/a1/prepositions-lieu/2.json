@@ -1,0 +1,127 @@
+{
+ "title": {
+  "en": "Les prépositions de lieu — prepositions of place (set 2: in front of, behind, between)",
+  "uk": "Les prépositions de lieu — прийменники місця (набір 2: перед, за, між)"
+ },
+ "exercises": [
+  {
+   "en": "The car is in front of the house.",
+   "uk": "Машина перед будинком.",
+   "fr": "L'auto est devant la maison.",
+   "vocab": [
+    {
+     "fr": "devant",
+     "en": "in front of",
+     "uk": "перед"
+    }
+   ]
+  },
+  {
+   "en": "The yard is behind the house.",
+   "uk": "Подвір'я за будинком.",
+   "fr": "La cour est derrière la maison.",
+   "vocab": [
+    {
+     "fr": "derrière",
+     "en": "behind",
+     "uk": "за, позаду"
+    },
+    {
+     "fr": "la cour",
+     "en": "yard (Québec: la cour arrière = backyard)",
+     "uk": "подвір'я (у Квебеку: la cour arrière = задній двір)"
+    }
+   ]
+  },
+  {
+   "en": "The bank is between the pharmacy and the café.",
+   "uk": "Банк між аптекою і кав'ярнею.",
+   "fr": "La banque est entre la pharmacie et le café.",
+   "vocab": [
+    {
+     "fr": "entre",
+     "en": "between",
+     "uk": "між"
+    }
+   ]
+  },
+  {
+   "en": "I'm in front of the school.",
+   "uk": "Я перед школою.",
+   "fr": "Je suis devant l'école.",
+   "vocab": []
+  },
+  {
+   "en": "Who's behind you?",
+   "uk": "Хто за тобою?",
+   "fr": "Qui est derrière toi?",
+   "vocab": [
+    {
+     "fr": "toi, moi, lui, elle",
+     "en": "after a preposition: stressed pronouns (derrière toi, devant moi)",
+     "uk": "після прийменника — наголошені займенники (derrière toi, devant moi)"
+    }
+   ]
+  },
+  {
+   "en": "The bus stop is in front of the library.",
+   "uk": "Зупинка автобуса перед бібліотекою.",
+   "fr": "L'arrêt d'autobus est devant la bibliothèque.",
+   "vocab": [
+    {
+     "fr": "l'arrêt d'autobus (m.)",
+     "en": "bus stop",
+     "uk": "автобусна зупинка"
+    }
+   ]
+  },
+  {
+   "en": "The cat is between the chair and the sofa.",
+   "uk": "Кіт між стільцем і диваном.",
+   "fr": "Le chat est entre la chaise et le divan.",
+   "vocab": [
+    {
+     "fr": "le divan",
+     "en": "sofa (Québec; France: le canapé)",
+     "uk": "диван (у Квебеку; у Франції: le canapé)"
+    }
+   ]
+  },
+  {
+   "en": "My brother is sitting in front of me.",
+   "uk": "Мій брат сидить переді мною.",
+   "fr": "Mon frère est assis devant moi.",
+   "vocab": [
+    {
+     "fr": "être assis",
+     "en": "to be sitting",
+     "uk": "сидіти"
+    }
+   ]
+  },
+  {
+   "en": "The parking lot is behind the store.",
+   "uk": "Парковка за магазином.",
+   "fr": "Le stationnement est derrière le magasin.",
+   "vocab": [
+    {
+     "fr": "le stationnement",
+     "en": "parking lot (Québec; France: le parking)",
+     "uk": "парковка (у Квебеку; у Франції: le parking)"
+    }
+   ]
+  },
+  {
+   "en": "Montréal is between Toronto and Québec City.",
+   "uk": "Монреаль між Торонто і містом Квебек.",
+   "fr": "Montréal est entre Toronto et Québec.",
+   "vocab": [
+    {
+     "fr": "Québec",
+     "en": "Québec City (la ville de Québec); the province is « le Québec »",
+     "uk": "місто Квебек (la ville de Québec); провінція — « le Québec »"
+    }
+   ]
+  }
+ ]
+}

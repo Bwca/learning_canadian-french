@@ -1,0 +1,116 @@
+{
+ "title": {
+  "en": "Les prépositions de lieu — prepositions of place (set 7: giving directions)",
+  "uk": "Les prépositions de lieu — прийменники місця (набір 7: як пояснити дорогу)"
+ },
+ "exercises": [
+  {
+   "en": "Excuse me, where is the metro?",
+   "uk": "Перепрошую, де метро?",
+   "fr": "Excusez-moi, où est le métro?",
+   "vocab": []
+  },
+  {
+   "en": "Turn (formal) left.",
+   "uk": "Поверніть ліворуч.",
+   "fr": "Tournez à gauche.",
+   "vocab": [
+    {
+     "fr": "tourner",
+     "en": "to turn",
+     "uk": "повертати"
+    }
+   ]
+  },
+  {
+   "en": "Turn right at the lights.",
+   "uk": "Поверніть праворуч на світлофорі.",
+   "fr": "Tournez à droite au feu.",
+   "vocab": [
+    {
+     "fr": "le feu",
+     "en": "traffic light (Québec speech: les lumières)",
+     "uk": "світлофор (розмовне в Квебеку: les lumières)"
+    }
+   ]
+  },
+  {
+   "en": "Go straight ahead.",
+   "uk": "Ідіть прямо.",
+   "fr": "Continuez tout droit.",
+   "vocab": [
+    {
+     "fr": "tout droit",
+     "en": "straight ahead — not « à droite » (right)!",
+     "uk": "прямо — не плутати з « à droite » (праворуч)!"
+    }
+   ]
+  },
+  {
+   "en": "Cross the street.",
+   "uk": "Перейдіть вулицю.",
+   "fr": "Traversez la rue.",
+   "vocab": [
+    {
+     "fr": "traverser",
+     "en": "to cross",
+     "uk": "переходити"
+    }
+   ]
+  },
+  {
+   "en": "Take the second street on the right.",
+   "uk": "Поверніть на другу вулицю праворуч.",
+   "fr": "Prenez la deuxième rue à droite.",
+   "vocab": []
+  },
+  {
+   "en": "Go to the end of the street.",
+   "uk": "Дійдіть до кінця вулиці.",
+   "fr": "Allez jusqu'au bout de la rue.",
+   "vocab": [
+    {
+     "fr": "jusqu'au bout de",
+     "en": "to the end of",
+     "uk": "до кінця"
+    }
+   ]
+  },
+  {
+   "en": "The museum is on your left.",
+   "uk": "Музей буде ліворуч від вас.",
+   "fr": "Le musée est sur votre gauche.",
+   "vocab": [
+    {
+     "fr": "sur votre gauche",
+     "en": "on your left",
+     "uk": "ліворуч від вас"
+    }
+   ]
+  },
+  {
+   "en": "The station is across from the park.",
+   "uk": "Вокзал навпроти парку.",
+   "fr": "La gare est en face du parc.",
+   "vocab": [
+    {
+     "fr": "la gare",
+     "en": "train station",
+     "uk": "вокзал"
+    }
+   ]
+  },
+  {
+   "en": "It's on the corner, next to the convenience store.",
+   "uk": "Це на розі, поруч із магазинчиком.",
+   "fr": "C'est au coin, à côté du dépanneur.",
+   "vocab": [
+    {
+     "fr": "le dépanneur",
+     "en": "convenience store (Québec)",
+     "uk": "магазин біля дому (у Квебеку)"
+    }
+   ]
+  }
+ ]
+}
