@@ -1,0 +1,98 @@
+{
+ "title": {
+  "en": "Les nombres — numbers (set 10: review; write the numbers in words)",
+  "uk": "Les nombres — числівники (набір 10: повторення; пишіть числа словами)"
+ },
+ "exercises": [
+  {
+   "en": "I'm 34 and my wife is 31.",
+   "uk": "Мені 34, а моїй дружині 31.",
+   "fr": "J'ai trente-quatre ans et ma femme a trente et un ans.",
+   "vocab": [
+    {
+     "fr": "avoir … ans",
+     "en": "to be … years old (« ans » is never left out)",
+     "uk": "мати … років (« ans » не пропускають)"
+    }
+   ]
+  },
+  {
+   "en": "Our children are 4, 9 and 12.",
+   "uk": "Нашим дітям 4, 9 і 12 років.",
+   "fr": "Nos enfants ont quatre, neuf et douze ans.",
+   "vocab": []
+  },
+  {
+   "en": "We live in a 4 and a half.",
+   "uk": "Ми живемо в квартирі «4 з половиною».",
+   "fr": "Nous habitons dans un quatre et demie.",
+   "vocab": [
+    {
+     "fr": "un quatre et demie",
+     "en": "a Québec apartment size: 4 rooms + a bathroom (= 2 bedrooms)",
+     "uk": "розмір квартири в Квебеку: 4 кімнати + ванна (= 2 спальні)"
+    }
+   ]
+  },
+  {
+   "en": "The rent is 1350 dollars.",
+   "uk": "Оренда — 1350 доларів.",
+   "fr": "Le loyer est de mille trois cent cinquante dollars.",
+   "vocab": [
+    {
+     "fr": "le loyer",
+     "en": "rent",
+     "uk": "орендна плата"
+    }
+   ]
+  },
+  {
+   "en": "I work 40 hours a week.",
+   "uk": "Я працюю 40 годин на тиждень.",
+   "fr": "Je travaille quarante heures par semaine.",
+   "vocab": []
+  },
+  {
+   "en": "The bus comes every 15 minutes.",
+   "uk": "Автобус ходить кожні 15 хвилин.",
+   "fr": "L'autobus passe toutes les quinze minutes.",
+   "vocab": [
+    {
+     "fr": "toutes les quinze minutes",
+     "en": "every 15 minutes",
+     "uk": "кожні 15 хвилин"
+    }
+   ]
+  },
+  {
+   "en": "It's minus 30 with the wind!",
+   "uk": "З вітром мінус 30!",
+   "fr": "Il fait moins trente avec le vent!",
+   "vocab": []
+  },
+  {
+   "en": "The concert costs 85 dollars.",
+   "uk": "Концерт коштує 85 доларів.",
+   "fr": "Le concert coûte quatre-vingt-cinq dollars.",
+   "vocab": []
+  },
+  {
+   "en": "My grandmother is 91.",
+   "uk": "Моїй бабусі 91 рік.",
+   "fr": "Ma grand-mère a quatre-vingt-onze ans.",
+   "vocab": [
+    {
+     "fr": "quatre-vingt-onze",
+     "en": "91 = 4 × 20 + 11, no « et »",
+     "uk": "91 = 4 × 20 + 11, без « et »"
+    }
+   ]
+  },
+  {
+   "en": "I have 2 cats and 21 fish!",
+   "uk": "У мене 2 коти й 21 рибка!",
+   "fr": "J'ai deux chats et vingt et un poissons!",
+   "vocab": []
+  }
+ ]
+}

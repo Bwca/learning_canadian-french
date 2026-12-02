@@ -1,0 +1,110 @@
+{
+ "title": {
+  "en": "Les nombres — numbers (set 4: 70–99; write the numbers in words)",
+  "uk": "Les nombres — числівники (набір 4: 70–99; пишіть числа словами)"
+ },
+ "exercises": [
+  {
+   "en": "My grandfather is 70.",
+   "uk": "Моєму дідусеві 70 років.",
+   "fr": "Mon grand-père a soixante-dix ans.",
+   "vocab": [
+    {
+     "fr": "soixante-dix",
+     "en": "70 = 60 + 10 (Québec and France; « septante » is Belgian/Swiss)",
+     "uk": "70 = 60 + 10 (Квебек і Франція; « septante » — Бельгія/Швейцарія)"
+    }
+   ]
+  },
+  {
+   "en": "There are 71 pages in this book.",
+   "uk": "У цій книжці 71 сторінка.",
+   "fr": "Il y a soixante et onze pages dans ce livre.",
+   "vocab": [
+    {
+     "fr": "soixante et onze",
+     "en": "71 = 60 + 11, with « et »",
+     "uk": "71 = 60 + 11, з « et »"
+    }
+   ]
+  },
+  {
+   "en": "My grandmother is 75.",
+   "uk": "Моїй бабусі 75 років.",
+   "fr": "Ma grand-mère a soixante-quinze ans.",
+   "vocab": []
+  },
+  {
+   "en": "My great-grandmother is 80.",
+   "uk": "Моїй прабабусі 80 років.",
+   "fr": "Mon arrière-grand-mère a quatre-vingts ans.",
+   "vocab": [
+    {
+     "fr": "quatre-vingts",
+     "en": "80 = 4 × 20; takes -s only when nothing follows (quatre-vingt-un)",
+     "uk": "80 = 4 × 20; має -s, лише коли далі нічого немає (quatre-vingt-un)"
+    }
+   ]
+  },
+  {
+   "en": "There are 81 apartments in the building.",
+   "uk": "У будинку 81 квартира.",
+   "fr": "Il y a quatre-vingt-un appartements dans l'immeuble.",
+   "vocab": [
+    {
+     "fr": "quatre-vingt-un",
+     "en": "81 — no « et », no -s",
+     "uk": "81 — без « et » і без -s"
+    }
+   ]
+  },
+  {
+   "en": "He drives at 90 kilometres an hour.",
+   "uk": "Він їде зі швидкістю 90 кілометрів на годину.",
+   "fr": "Il roule à quatre-vingt-dix kilomètres à l'heure.",
+   "vocab": [
+    {
+     "fr": "quatre-vingt-dix",
+     "en": "90 = 4 × 20 + 10 (« nonante » is Belgian/Swiss)",
+     "uk": "90 = 4 × 20 + 10 (« nonante » — Бельгія/Швейцарія)"
+    }
+   ]
+  },
+  {
+   "en": "The shoes cost 99 dollars.",
+   "uk": "Черевики коштують 99 доларів.",
+   "fr": "Les souliers coûtent quatre-vingt-dix-neuf dollars.",
+   "vocab": [
+    {
+     "fr": "les souliers (m.)",
+     "en": "shoes (Québec; France: les chaussures)",
+     "uk": "взуття (у Квебеку; у Франції: les chaussures)"
+    }
+   ]
+  },
+  {
+   "en": "My grandmother lives at number 77.",
+   "uk": "Моя бабуся живе в будинку номер 77.",
+   "fr": "Ma grand-mère habite au numéro soixante-dix-sept.",
+   "vocab": []
+  },
+  {
+   "en": "There are 88 keys on a piano.",
+   "uk": "У піаніно 88 клавіш.",
+   "fr": "Il y a quatre-vingt-huit touches sur un piano.",
+   "vocab": [
+    {
+     "fr": "la touche",
+     "en": "key (piano, keyboard)",
+     "uk": "клавіша"
+    }
+   ]
+  },
+  {
+   "en": "I have 95 dollars.",
+   "uk": "У мене 95 доларів.",
+   "fr": "J'ai quatre-vingt-quinze dollars.",
+   "vocab": []
+  }
+ ]
+}

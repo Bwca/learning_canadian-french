@@ -1,0 +1,133 @@
+{
+ "title": {
+  "en": "L'heure — telling time (set 2: quarter and half; write the numbers in words)",
+  "uk": "L'heure — котра година (набір 2: чверть і пів; пишіть числа словами)"
+ },
+ "exercises": [
+  {
+   "en": "It's 2:15.",
+   "uk": "Зараз 2:15.",
+   "fr": "Il est deux heures et quart.",
+   "vocab": [
+    {
+     "fr": "et quart",
+     "en": "quarter past (also: … heures quinze)",
+     "uk": "чверть по (також: … heures quinze)"
+    }
+   ]
+  },
+  {
+   "en": "It's 2:30.",
+   "uk": "Зараз 2:30.",
+   "fr": "Il est deux heures et demie.",
+   "vocab": [
+    {
+     "fr": "et demie",
+     "en": "half past — « demie » agrees with the feminine « heure »",
+     "uk": "пів по — « demie » узгоджується з жіночим « heure »"
+    }
+   ]
+  },
+  {
+   "en": "It's 1:30.",
+   "uk": "Зараз 1:30.",
+   "fr": "Il est une heure et demie.",
+   "vocab": [
+    {
+     "fr": "et demie",
+     "en": "half past — « demie » agrees with the feminine « heure »",
+     "uk": "пів по — « demie » узгоджується з жіночим « heure »"
+    }
+   ]
+  },
+  {
+   "en": "It's noon.",
+   "uk": "Зараз полудень.",
+   "fr": "Il est midi.",
+   "vocab": [
+    {
+     "fr": "midi, minuit",
+     "en": "noon, midnight — no « heures » after them",
+     "uk": "полудень, північ — без « heures » після них"
+    }
+   ]
+  },
+  {
+   "en": "It's 12:30 (in the afternoon).",
+   "uk": "Зараз 12:30 (дня).",
+   "fr": "Il est midi et demi.",
+   "vocab": [
+    {
+     "fr": "midi et demi",
+     "en": "« demi » without e after midi/minuit (both masculine); « midi et demie » is also accepted",
+     "uk": "« demi » без e після midi/minuit (чоловічого роду); « midi et demie » теж приймають"
+    }
+   ]
+  },
+  {
+   "en": "It's a quarter past midnight.",
+   "uk": "Зараз чверть на першу ночі.",
+   "fr": "Il est minuit et quart.",
+   "vocab": [
+    {
+     "fr": "midi, minuit",
+     "en": "noon, midnight — no « heures » after them",
+     "uk": "полудень, північ — без « heures » після них"
+    }
+   ]
+  },
+  {
+   "en": "The class starts at 9:30.",
+   "uk": "Урок починається о 9:30.",
+   "fr": "Le cours commence à neuf heures et demie.",
+   "vocab": [
+    {
+     "fr": "à + time",
+     "en": "at (time)",
+     "uk": "о (годині)"
+    }
+   ]
+  },
+  {
+   "en": "I eat lunch at 12:30.",
+   "uk": "Я обідаю о 12:30.",
+   "fr": "Je dîne à midi et demi.",
+   "vocab": [
+    {
+     "fr": "dîner",
+     "en": "to eat lunch (Québec; France: déjeuner)",
+     "uk": "обідати (у Квебеку; у Франції: déjeuner)"
+    }
+   ]
+  },
+  {
+   "en": "I wait half an hour.",
+   "uk": "Я чекаю пів години.",
+   "fr": "J'attends une demi-heure.",
+   "vocab": [
+    {
+     "fr": "une demi-heure",
+     "en": "half an hour — « demi » before a noun never changes",
+     "uk": "пів години — « demi » перед іменником не змінюється"
+    }
+   ]
+  },
+  {
+   "en": "The bus arrives in a quarter of an hour.",
+   "uk": "Автобус приїде за чверть години.",
+   "fr": "L'autobus arrive dans un quart d'heure.",
+   "vocab": [
+    {
+     "fr": "un quart d'heure",
+     "en": "a quarter of an hour",
+     "uk": "чверть години"
+    },
+    {
+     "fr": "dans + time",
+     "en": "in (time from now)",
+     "uk": "через (час)"
+    }
+   ]
+  }
+ ]
+}

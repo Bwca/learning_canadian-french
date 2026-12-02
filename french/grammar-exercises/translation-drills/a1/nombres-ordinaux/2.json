@@ -1,0 +1,115 @@
+{
+ "title": {
+  "en": "Les nombres ordinaux — ordinal numbers (set 2: floors and rankings)",
+  "uk": "Les nombres ordinaux — порядкові числівники (набір 2: поверхи й місця)"
+ },
+ "exercises": [
+  {
+   "en": "I live on the first floor.",
+   "uk": "Я живу на першому поверсі.",
+   "fr": "J'habite au premier étage.",
+   "vocab": [
+    {
+     "fr": "l'étage (m.)",
+     "en": "floor, storey",
+     "uk": "поверх"
+    },
+    {
+     "fr": "au premier étage",
+     "en": "in Québec, often the ground floor (North American count); in France, the floor above it",
+     "uk": "у Квебеку часто перший (наземний) поверх; у Франції — поверх над ним"
+    }
+   ]
+  },
+  {
+   "en": "The office is on the twelfth floor.",
+   "uk": "Офіс на дванадцятому поверсі.",
+   "fr": "Le bureau est au douzième étage.",
+   "vocab": [
+    {
+     "fr": "douzième",
+     "en": "twelfth — the e of douze drops",
+     "uk": "дванадцятий — e в douze зникає"
+    }
+   ]
+  },
+  {
+   "en": "He finishes first.",
+   "uk": "Він фінішує першим.",
+   "fr": "Il finit premier.",
+   "vocab": [
+    {
+     "fr": "premier, première",
+     "en": "first (masc., fem.) — the only irregular one",
+     "uk": "перший, перша — єдиний неправильний"
+    }
+   ]
+  },
+  {
+   "en": "She finishes first.",
+   "uk": "Вона фінішує першою.",
+   "fr": "Elle finit première.",
+   "vocab": [
+    {
+     "fr": "premier, première",
+     "en": "first (masc., fem.) — the only irregular one",
+     "uk": "перший, перша — єдиний неправильний"
+    }
+   ]
+  },
+  {
+   "en": "Our team is second.",
+   "uk": "Наша команда друга.",
+   "fr": "Notre équipe est deuxième.",
+   "vocab": []
+  },
+  {
+   "en": "We're on the twenty-first floor.",
+   "uk": "Ми на двадцять першому поверсі.",
+   "fr": "Nous sommes au vingt et unième étage.",
+   "vocab": [
+    {
+     "fr": "vingt et unième",
+     "en": "21st — « premier » is used only for 1st itself",
+     "uk": "21-й — « premier » уживають лише для 1-го"
+    }
+   ]
+  },
+  {
+   "en": "It's the last one.",
+   "uk": "Це останній.",
+   "fr": "C'est le dernier.",
+   "vocab": [
+    {
+     "fr": "dernier, dernière",
+     "en": "last",
+     "uk": "останній, остання"
+    }
+   ]
+  },
+  {
+   "en": "The first and the last.",
+   "uk": "Перший і останній.",
+   "fr": "Le premier et le dernier.",
+   "vocab": []
+  },
+  {
+   "en": "It's the hundredth day of school.",
+   "uk": "Це сотий день навчання.",
+   "fr": "C'est le centième jour d'école.",
+   "vocab": [
+    {
+     "fr": "centième",
+     "en": "hundredth",
+     "uk": "сотий"
+    }
+   ]
+  },
+  {
+   "en": "This is my first apartment in Canada.",
+   "uk": "Це моя перша квартира в Канаді.",
+   "fr": "C'est mon premier appartement au Canada.",
+   "vocab": []
+  }
+ ]
+}

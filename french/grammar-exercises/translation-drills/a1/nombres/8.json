@@ -1,0 +1,122 @@
+{
+ "title": {
+  "en": "Les nombres — numbers (set 8: telling time; write the numbers in words)",
+  "uk": "Les nombres — числівники (набір 8: котра година; пишіть числа словами)"
+ },
+ "exercises": [
+  {
+   "en": "It's 8 o'clock.",
+   "uk": "Зараз 8 година.",
+   "fr": "Il est huit heures.",
+   "vocab": [
+    {
+     "fr": "il est … heures",
+     "en": "it's … o'clock",
+     "uk": "зараз … година"
+    }
+   ]
+  },
+  {
+   "en": "It's 1 o'clock.",
+   "uk": "Зараз перша година.",
+   "fr": "Il est une heure.",
+   "vocab": [
+    {
+     "fr": "une heure",
+     "en": "1 o'clock — « une », because « heure » is feminine",
+     "uk": "перша година — « une », бо « heure » жіночого роду"
+    }
+   ]
+  },
+  {
+   "en": "It's 3:15.",
+   "uk": "Зараз 3:15.",
+   "fr": "Il est trois heures et quart.",
+   "vocab": [
+    {
+     "fr": "et quart",
+     "en": "quarter past",
+     "uk": "чверть на (… і 15)"
+    }
+   ]
+  },
+  {
+   "en": "It's 6:30.",
+   "uk": "Зараз 6:30.",
+   "fr": "Il est six heures et demie.",
+   "vocab": [
+    {
+     "fr": "et demie",
+     "en": "half past",
+     "uk": "пів на (… і 30)"
+    }
+   ]
+  },
+  {
+   "en": "It's 10:45.",
+   "uk": "Зараз 10:45.",
+   "fr": "Il est onze heures moins le quart.",
+   "vocab": [
+    {
+     "fr": "moins le quart",
+     "en": "quarter to (Québec speech often: moins quart)",
+     "uk": "за чверть (у Квебеку часто: moins quart)"
+    }
+   ]
+  },
+  {
+   "en": "It's noon.",
+   "uk": "Зараз полудень.",
+   "fr": "Il est midi.",
+   "vocab": [
+    {
+     "fr": "midi, minuit",
+     "en": "noon, midnight",
+     "uk": "полудень, північ"
+    }
+   ]
+  },
+  {
+   "en": "The movie starts at 9:10 in the evening.",
+   "uk": "Фільм починається о 9:10 вечора.",
+   "fr": "Le film commence à neuf heures dix du soir.",
+   "vocab": [
+    {
+     "fr": "du soir, du matin",
+     "en": "p.m., a.m.",
+     "uk": "вечора, ранку"
+    }
+   ]
+  },
+  {
+   "en": "I get up at 6:40.",
+   "uk": "Я встаю о 6:40.",
+   "fr": "Je me lève à six heures quarante.",
+   "vocab": []
+  },
+  {
+   "en": "The store closes at 21:00.",
+   "uk": "Магазин зачиняється о 21:00.",
+   "fr": "Le magasin ferme à vingt et une heures.",
+   "vocab": [
+    {
+     "fr": "vingt et une heures",
+     "en": "21:00 — official times use the 24-hour clock (written 21 h)",
+     "uk": "21:00 — офіційний час подають у 24-годинному форматі (пишуть 21 h)"
+    }
+   ]
+  },
+  {
+   "en": "What time is it? It's 4:55.",
+   "uk": "Котра година? 4:55.",
+   "fr": "Quelle heure est-il? Il est cinq heures moins cinq.",
+   "vocab": [
+    {
+     "fr": "cinq heures moins cinq",
+     "en": "4:55 = five to five; « quatre heures cinquante-cinq » is also fine",
+     "uk": "4:55 = за п'ять п'ята; « quatre heures cinquante-cinq » теж правильно"
+    }
+   ]
+  }
+ ]
+}

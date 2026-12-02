@@ -1,0 +1,127 @@
+{
+ "title": {
+  "en": "Les nombres ordinaux — ordinal numbers (set 1: first to tenth)",
+  "uk": "Les nombres ordinaux — порядкові числівники (набір 1: від першого до десятого)"
+ },
+ "exercises": [
+  {
+   "en": "It's my first day.",
+   "uk": "Це мій перший день.",
+   "fr": "C'est mon premier jour.",
+   "vocab": [
+    {
+     "fr": "premier, première",
+     "en": "first (masc., fem.) — the only irregular one",
+     "uk": "перший, перша — єдиний неправильний"
+    }
+   ]
+  },
+  {
+   "en": "It's my first week.",
+   "uk": "Це мій перший тиждень.",
+   "fr": "C'est ma première semaine.",
+   "vocab": [
+    {
+     "fr": "premier, première",
+     "en": "first (masc., fem.) — the only irregular one",
+     "uk": "перший, перша — єдиний неправильний"
+    }
+   ]
+  },
+  {
+   "en": "This is my second coffee.",
+   "uk": "Це моя друга кава.",
+   "fr": "C'est mon deuxième café.",
+   "vocab": [
+    {
+     "fr": "deuxième",
+     "en": "second (also « second », said [səɡɔ̃])",
+     "uk": "другий (також « second », вимовляється [səɡɔ̃])"
+    }
+   ]
+  },
+  {
+   "en": "Take (formal) the third street on the right.",
+   "uk": "Поверніть на третю вулицю праворуч.",
+   "fr": "Prenez la troisième rue à droite.",
+   "vocab": [
+    {
+     "fr": "-ième",
+     "en": "number + -ième makes the ordinal (trois → troisième)",
+     "uk": "число + -ième = порядковий (trois → troisième)"
+    }
+   ]
+  },
+  {
+   "en": "My son is in fourth grade.",
+   "uk": "Мій син у четвертому класі.",
+   "fr": "Mon fils est en quatrième année.",
+   "vocab": [
+    {
+     "fr": "en … année",
+     "en": "in … grade (Québec school: en première année = grade 1)",
+     "uk": "у … класі (школа в Квебеку: en première année = 1 клас)"
+    },
+    {
+     "fr": "quatrième",
+     "en": "fourth — the final e of « quatre » drops",
+     "uk": "четвертий — кінцеве e в « quatre » зникає"
+    }
+   ]
+  },
+  {
+   "en": "It's the fifth time!",
+   "uk": "Це вже вп'яте!",
+   "fr": "C'est la cinquième fois!",
+   "vocab": [
+    {
+     "fr": "cinquième",
+     "en": "fifth — add a u: cinq → cinquième",
+     "uk": "п'ятий — додають u: cinq → cinquième"
+    }
+   ]
+  },
+  {
+   "en": "My daughter is in sixth grade.",
+   "uk": "Моя донька в шостому класі.",
+   "fr": "Ma fille est en sixième année.",
+   "vocab": [
+    {
+     "fr": "en … année",
+     "en": "in … grade (Québec school: en première année = grade 1)",
+     "uk": "у … класі (школа в Квебеку: en première année = 1 клас)"
+    }
+   ]
+  },
+  {
+   "en": "Our apartment is on the seventh floor.",
+   "uk": "Наша квартира на сьомому поверсі.",
+   "fr": "Notre appartement est au septième étage.",
+   "vocab": [
+    {
+     "fr": "l'étage (m.)",
+     "en": "floor, storey",
+     "uk": "поверх"
+    }
+   ]
+  },
+  {
+   "en": "It's the ninth month of the year.",
+   "uk": "Це дев'ятий місяць року.",
+   "fr": "C'est le neuvième mois de l'année.",
+   "vocab": [
+    {
+     "fr": "neuvième",
+     "en": "ninth — f becomes v: neuf → neuvième",
+     "uk": "дев'ятий — f стає v: neuf → neuvième"
+    }
+   ]
+  },
+  {
+   "en": "This is the tenth lesson.",
+   "uk": "Це десятий урок.",
+   "fr": "C'est la dixième leçon.",
+   "vocab": []
+  }
+ ]
+}

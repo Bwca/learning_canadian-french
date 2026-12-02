@@ -1,0 +1,104 @@
+{
+ "title": {
+  "en": "Les nombres — numbers (set 5: 100–999; write the numbers in words)",
+  "uk": "Les nombres — числівники (набір 5: 100–999; пишіть числа словами)"
+ },
+ "exercises": [
+  {
+   "en": "There are 100 people at the party.",
+   "uk": "На вечірці 100 людей.",
+   "fr": "Il y a cent personnes à la fête.",
+   "vocab": [
+    {
+     "fr": "cent",
+     "en": "100 — no « un » in front",
+     "uk": "100 — без « un » попереду"
+    }
+   ]
+  },
+  {
+   "en": "The bike costs 200 dollars.",
+   "uk": "Велосипед коштує 200 доларів.",
+   "fr": "Le vélo coûte deux cents dollars.",
+   "vocab": [
+    {
+     "fr": "deux cents / deux cent cinq",
+     "en": "« cent » takes -s when multiplied and nothing follows",
+     "uk": "« cent » має -s, коли помножене й далі нічого немає"
+    }
+   ]
+  },
+  {
+   "en": "The TV costs 250 dollars.",
+   "uk": "Телевізор коштує 250 доларів.",
+   "fr": "La télé coûte deux cent cinquante dollars.",
+   "vocab": [
+    {
+     "fr": "deux cents / deux cent cinq",
+     "en": "« cent » takes -s when multiplied and nothing follows",
+     "uk": "« cent » має -s, коли помножене й далі нічого немає"
+    }
+   ]
+  },
+  {
+   "en": "Bus 747 goes to the airport.",
+   "uk": "Автобус 747 їде в аеропорт.",
+   "fr": "L'autobus sept cent quarante-sept va à l'aéroport.",
+   "vocab": [
+    {
+     "fr": "le 747",
+     "en": "Montréal's airport bus",
+     "uk": "автобус до аеропорту Монреаля"
+    }
+   ]
+  },
+  {
+   "en": "I live in apartment 101.",
+   "uk": "Я живу у квартирі 101.",
+   "fr": "J'habite dans l'appartement cent un.",
+   "vocab": [
+    {
+     "fr": "cent un",
+     "en": "101 — no « et »",
+     "uk": "101 — без « et »"
+    }
+   ]
+  },
+  {
+   "en": "I pay 500 dollars a month.",
+   "uk": "Я плачу 500 доларів на місяць.",
+   "fr": "Je paie cinq cents dollars par mois.",
+   "vocab": [
+    {
+     "fr": "deux cents / deux cent cinq",
+     "en": "« cent » takes -s when multiplied and nothing follows",
+     "uk": "« cent » має -s, коли помножене й далі нічого немає"
+    }
+   ]
+  },
+  {
+   "en": "There are 900 students in this school.",
+   "uk": "У цій школі 900 учнів.",
+   "fr": "Il y a neuf cents élèves dans cette école.",
+   "vocab": []
+  },
+  {
+   "en": "The book has 300 pages.",
+   "uk": "У книжці 300 сторінок.",
+   "fr": "Le livre a trois cents pages.",
+   "vocab": []
+  },
+  {
+   "en": "The ticket costs 999 dollars.",
+   "uk": "Квиток коштує 999 доларів.",
+   "fr": "Le billet coûte neuf cent quatre-vingt-dix-neuf dollars.",
+   "vocab": []
+  },
+  {
+   "en": "Room 212 is on the left.",
+   "uk": "Кімната 212 — ліворуч.",
+   "fr": "La salle deux cent douze est à gauche.",
+   "vocab": []
+  }
+ ]
+}

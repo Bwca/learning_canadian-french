@@ -1,0 +1,115 @@
+{
+ "title": {
+  "en": "Les nombres — numbers (set 3: 21–69; write the numbers in words)",
+  "uk": "Les nombres — числівники (набір 3: 21–69; пишіть числа словами)"
+ },
+ "exercises": [
+  {
+   "en": "I'm 21.",
+   "uk": "Мені 21 рік.",
+   "fr": "J'ai vingt et un ans.",
+   "vocab": [
+    {
+     "fr": "vingt et un, trente et un…",
+     "en": "21, 31, 41, 51, 61, 71 use « et »; 1990 spelling: vingt-et-un",
+     "uk": "21, 31, 41, 51, 61, 71 — з « et »; правопис 1990: vingt-et-un"
+    },
+    {
+     "fr": "avoir … ans",
+     "en": "to be … years old (« ans » is never left out)",
+     "uk": "мати … років (« ans » не пропускають)"
+    }
+   ]
+  },
+  {
+   "en": "There are 21 girls on the team.",
+   "uk": "У команді 21 дівчина.",
+   "fr": "Il y a vingt et une filles dans l'équipe.",
+   "vocab": [
+    {
+     "fr": "vingt et une",
+     "en": "« un » becomes « une » before a feminine noun",
+     "uk": "« un » стає « une » перед іменником жіночого роду"
+    }
+   ]
+  },
+  {
+   "en": "My mother is 45.",
+   "uk": "Моїй мамі 45 років.",
+   "fr": "Ma mère a quarante-cinq ans.",
+   "vocab": [
+    {
+     "fr": "quarante-cinq",
+     "en": "45 — tens and units joined by a hyphen",
+     "uk": "45 — десятки й одиниці через дефіс"
+    }
+   ]
+  },
+  {
+   "en": "There are 32 chairs in the room.",
+   "uk": "У залі 32 стільці.",
+   "fr": "Il y a trente-deux chaises dans la salle.",
+   "vocab": []
+  },
+  {
+   "en": "February has 28 days.",
+   "uk": "У лютому 28 днів.",
+   "fr": "Février a vingt-huit jours.",
+   "vocab": [
+    {
+     "fr": "vingt-huit",
+     "en": "28 — the t of vingt is heard [vɛ̃tɥit]",
+     "uk": "28 — t у vingt чути [vɛ̃tɥit]"
+    }
+   ]
+  },
+  {
+   "en": "March has 31 days.",
+   "uk": "У березні 31 день.",
+   "fr": "Mars a trente et un jours.",
+   "vocab": [
+    {
+     "fr": "vingt et un, trente et un…",
+     "en": "21, 31, 41, 51, 61, 71 use « et »; 1990 spelling: vingt-et-un",
+     "uk": "21, 31, 41, 51, 61, 71 — з « et »; правопис 1990: vingt-et-un"
+    }
+   ]
+  },
+  {
+   "en": "The train leaves in 50 minutes.",
+   "uk": "Потяг відходить через 50 хвилин.",
+   "fr": "Le train part dans cinquante minutes.",
+   "vocab": []
+  },
+  {
+   "en": "My father is 61.",
+   "uk": "Моєму татові 61 рік.",
+   "fr": "Mon père a soixante et un ans.",
+   "vocab": [
+    {
+     "fr": "soixante",
+     "en": "60 — x sounds [s]: [swasɑ̃t]",
+     "uk": "60 — x звучить [s]: [swasɑ̃t]"
+    }
+   ]
+  },
+  {
+   "en": "I read 33 pages.",
+   "uk": "Я читаю 33 сторінки.",
+   "fr": "Je lis trente-trois pages.",
+   "vocab": []
+  },
+  {
+   "en": "The coat costs 69 dollars.",
+   "uk": "Пальто коштує 69 доларів.",
+   "fr": "Le manteau coûte soixante-neuf dollars.",
+   "vocab": [
+    {
+     "fr": "le dollar",
+     "en": "dollar (casual Québec: la piastre)",
+     "uk": "долар (розмовне в Квебеку: la piastre)"
+    }
+   ]
+  }
+ ]
+}

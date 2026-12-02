@@ -1,0 +1,128 @@
+{
+ "title": {
+  "en": "L'heure — telling time (set 4: morning, afternoon, evening — 12-hour clock; write the numbers in words)",
+  "uk": "L'heure — котра година (набір 4: ранок, день, вечір — 12-годинний формат; пишіть числа словами)"
+ },
+ "exercises": [
+  {
+   "en": "It's 7 in the morning.",
+   "uk": "Зараз 7 ранку.",
+   "fr": "Il est sept heures du matin.",
+   "vocab": [
+    {
+     "fr": "du matin, de l'après-midi, du soir",
+     "en": "a.m., in the afternoon, p.m. — with the 12-hour clock",
+     "uk": "ранку, дня, вечора — з 12-годинним форматом"
+    }
+   ]
+  },
+  {
+   "en": "It's 3 in the afternoon.",
+   "uk": "Зараз 3 дня.",
+   "fr": "Il est trois heures de l'après-midi.",
+   "vocab": [
+    {
+     "fr": "du matin, de l'après-midi, du soir",
+     "en": "a.m., in the afternoon, p.m. — with the 12-hour clock",
+     "uk": "ранку, дня, вечора — з 12-годинним форматом"
+    }
+   ]
+  },
+  {
+   "en": "It's 8 in the evening.",
+   "uk": "Зараз 8 вечора.",
+   "fr": "Il est huit heures du soir.",
+   "vocab": [
+    {
+     "fr": "du matin, de l'après-midi, du soir",
+     "en": "a.m., in the afternoon, p.m. — with the 12-hour clock",
+     "uk": "ранку, дня, вечора — з 12-годинним форматом"
+    }
+   ]
+  },
+  {
+   "en": "It's 2 in the morning.",
+   "uk": "Зараз 2 ночі.",
+   "fr": "Il est deux heures du matin.",
+   "vocab": [
+    {
+     "fr": "deux heures du matin",
+     "en": "night hours after midnight use « du matin » (« de la nuit » is also heard)",
+     "uk": "нічні години після півночі — « du matin » (буває й « de la nuit »)"
+    }
+   ]
+  },
+  {
+   "en": "I get up at 6:30 in the morning.",
+   "uk": "Я встаю о 6:30 ранку.",
+   "fr": "Je me lève à six heures et demie du matin.",
+   "vocab": [
+    {
+     "fr": "se lever",
+     "en": "to get up",
+     "uk": "вставати"
+    }
+   ]
+  },
+  {
+   "en": "The store closes at 9 p.m.",
+   "uk": "Магазин зачиняється о 9 вечора.",
+   "fr": "Le magasin ferme à neuf heures du soir.",
+   "vocab": [
+    {
+     "fr": "du matin, de l'après-midi, du soir",
+     "en": "a.m., in the afternoon, p.m. — with the 12-hour clock",
+     "uk": "ранку, дня, вечора — з 12-годинним форматом"
+    }
+   ]
+  },
+  {
+   "en": "The meeting is at 2:15 p.m.",
+   "uk": "Зустріч о 2:15 дня.",
+   "fr": "La réunion est à deux heures et quart de l'après-midi.",
+   "vocab": [
+    {
+     "fr": "la réunion",
+     "en": "meeting",
+     "uk": "зустріч, нарада"
+    }
+   ]
+  },
+  {
+   "en": "I work this morning and this afternoon.",
+   "uk": "Я працюю сьогодні вранці й удень.",
+   "fr": "Je travaille ce matin et cet après-midi.",
+   "vocab": [
+    {
+     "fr": "ce matin, cet après-midi, ce soir",
+     "en": "this morning, this afternoon, tonight — « cet » before a vowel",
+     "uk": "сьогодні вранці, удень, увечері — « cet » перед голосним"
+    }
+   ]
+  },
+  {
+   "en": "Tonight, I go to bed at 11.",
+   "uk": "Сьогодні ввечері я лягаю спати об 11.",
+   "fr": "Ce soir, je me couche à onze heures.",
+   "vocab": [
+    {
+     "fr": "se coucher",
+     "en": "to go to bed",
+     "uk": "лягати спати"
+    }
+   ]
+  },
+  {
+   "en": "In the morning, I drink coffee.",
+   "uk": "Вранці я п'ю каву.",
+   "fr": "Le matin, je bois du café.",
+   "vocab": [
+    {
+     "fr": "le matin",
+     "en": "in the morning (habitually) — no preposition",
+     "uk": "вранці (зазвичай) — без прийменника"
+    }
+   ]
+  }
+ ]
+}

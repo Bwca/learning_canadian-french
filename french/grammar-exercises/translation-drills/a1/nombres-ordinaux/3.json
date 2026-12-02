@@ -1,0 +1,110 @@
+{
+ "title": {
+  "en": "Les nombres ordinaux — ordinal numbers (set 3: dates, centuries, kings and queens)",
+  "uk": "Les nombres ordinaux — порядкові числівники (набір 3: дати, століття, королі й королеви)"
+ },
+ "exercises": [
+  {
+   "en": "Today is the first of May.",
+   "uk": "Сьогодні перше травня.",
+   "fr": "Aujourd'hui, c'est le premier mai.",
+   "vocab": [
+    {
+     "fr": "le premier mai",
+     "en": "the 1st — the only date with an ordinal",
+     "uk": "1-ше — єдина дата з порядковим числівником"
+    }
+   ]
+  },
+  {
+   "en": "Tomorrow is the second of May.",
+   "uk": "Завтра друге травня.",
+   "fr": "Demain, c'est le deux mai.",
+   "vocab": [
+    {
+     "fr": "le deux mai",
+     "en": "the 2nd — other dates use plain numbers",
+     "uk": "2-ге — інші дати з кількісними числівниками"
+    }
+   ]
+  },
+  {
+   "en": "We live in the twenty-first century.",
+   "uk": "Ми живемо у двадцять першому столітті.",
+   "fr": "Nous vivons au vingt et unième siècle.",
+   "vocab": [
+    {
+     "fr": "le siècle",
+     "en": "century — au XXIe siècle",
+     "uk": "століття — au XXIe siècle"
+    }
+   ]
+  },
+  {
+   "en": "This house is from the nineteenth century.",
+   "uk": "Цей будинок дев'ятнадцятого століття.",
+   "fr": "Cette maison date du dix-neuvième siècle.",
+   "vocab": []
+  },
+  {
+   "en": "Queen Elizabeth the Second.",
+   "uk": "Королева Єлизавета Друга.",
+   "fr": "La reine Élisabeth deux.",
+   "vocab": [
+    {
+     "fr": "Élisabeth II = deux",
+     "en": "kings and queens use plain numbers, except « premier »",
+     "uk": "королі й королеви — з кількісними числівниками, крім « premier »"
+    }
+   ]
+  },
+  {
+   "en": "Charles the Third is the king of Canada.",
+   "uk": "Карл Третій — король Канади.",
+   "fr": "Charles trois est le roi du Canada.",
+   "vocab": []
+  },
+  {
+   "en": "It's his fortieth birthday.",
+   "uk": "Це його сороковий день народження.",
+   "fr": "C'est son quarantième anniversaire.",
+   "vocab": [
+    {
+     "fr": "quarantième",
+     "en": "fortieth — the e of quarante drops",
+     "uk": "сороковий — e в quarante зникає"
+    }
+   ]
+  },
+  {
+   "en": "It's our tenth wedding anniversary.",
+   "uk": "Це десята річниця нашого весілля.",
+   "fr": "C'est notre dixième anniversaire de mariage.",
+   "vocab": [
+    {
+     "fr": "l'anniversaire de mariage",
+     "en": "wedding anniversary",
+     "uk": "річниця весілля"
+    }
+   ]
+  },
+  {
+   "en": "The second week of June.",
+   "uk": "Другий тиждень червня.",
+   "fr": "La deuxième semaine de juin.",
+   "vocab": []
+  },
+  {
+   "en": "The first Monday of September is Labour Day.",
+   "uk": "Перший понеділок вересня — День праці.",
+   "fr": "Le premier lundi de septembre, c'est la fête du Travail.",
+   "vocab": [
+    {
+     "fr": "la fête du Travail",
+     "en": "Labour Day",
+     "uk": "День праці"
+    }
+   ]
+  }
+ ]
+}

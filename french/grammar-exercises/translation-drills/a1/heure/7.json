@@ -1,0 +1,104 @@
+{
+ "title": {
+  "en": "L'heure — telling time (set 7: review — my day; write the numbers in words)",
+  "uk": "L'heure — котра година (набір 7: повторення — мій день; пишіть числа словами)"
+ },
+ "exercises": [
+  {
+   "en": "I get up at 6:15 in the morning.",
+   "uk": "Я встаю о 6:15 ранку.",
+   "fr": "Je me lève à six heures et quart du matin.",
+   "vocab": []
+  },
+  {
+   "en": "I take the bus at 7:40.",
+   "uk": "Я сідаю на автобус о 7:40.",
+   "fr": "Je prends l'autobus à huit heures moins vingt.",
+   "vocab": [
+    {
+     "fr": "l'autobus (m.)",
+     "en": "bus (Québec; France: le bus)",
+     "uk": "автобус (у Квебеку; у Франції: le bus)"
+    }
+   ]
+  },
+  {
+   "en": "I start work at 8:30.",
+   "uk": "Я починаю роботу о 8:30.",
+   "fr": "Je commence le travail à huit heures et demie.",
+   "vocab": []
+  },
+  {
+   "en": "I eat lunch at noon.",
+   "uk": "Я обідаю опівдні.",
+   "fr": "Je dîne à midi.",
+   "vocab": [
+    {
+     "fr": "dîner",
+     "en": "to eat lunch (Québec; France: déjeuner)",
+     "uk": "обідати (у Квебеку; у Франції: déjeuner)"
+    }
+   ]
+  },
+  {
+   "en": "I finish at a quarter to 5 in the afternoon.",
+   "uk": "Я закінчую за чверть п'ята дня.",
+   "fr": "Je finis à cinq heures moins le quart de l'après-midi.",
+   "vocab": [
+    {
+     "fr": "moins le quart",
+     "en": "quarter to (Québec speech often: moins quart)",
+     "uk": "за чверть (у Квебеку часто: moins quart)"
+    }
+   ]
+  },
+  {
+   "en": "The gym opens at 5:00 and closes at 23:00.",
+   "uk": "Спортзал відчиняється о 5:00 і зачиняється о 23:00.",
+   "fr": "Le gym ouvre à cinq heures et ferme à vingt-trois heures.",
+   "vocab": [
+    {
+     "fr": "le gym",
+     "en": "gym (Québec; France: la salle de sport)",
+     "uk": "спортзал (у Квебеку; у Франції: la salle de sport)"
+    }
+   ]
+  },
+  {
+   "en": "My train is at 18:20.",
+   "uk": "Мій потяг о 18:20.",
+   "fr": "Mon train est à dix-huit heures vingt.",
+   "vocab": []
+  },
+  {
+   "en": "We eat supper at 7 in the evening.",
+   "uk": "Ми вечеряємо о 7 вечора.",
+   "fr": "Nous soupons à sept heures du soir.",
+   "vocab": [
+    {
+     "fr": "souper",
+     "en": "to eat supper (Québec; France: dîner)",
+     "uk": "вечеряти (у Квебеку; у Франції: dîner)"
+    }
+   ]
+  },
+  {
+   "en": "I go to bed at 10:30.",
+   "uk": "Я лягаю спати о 10:30.",
+   "fr": "Je me couche à dix heures et demie.",
+   "vocab": []
+  },
+  {
+   "en": "It's already midnight!",
+   "uk": "Вже північ!",
+   "fr": "Il est déjà minuit!",
+   "vocab": [
+    {
+     "fr": "déjà",
+     "en": "already",
+     "uk": "вже"
+    }
+   ]
+  }
+ ]
+}

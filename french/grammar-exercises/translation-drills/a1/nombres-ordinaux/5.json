@@ -1,0 +1,92 @@
+{
+ "title": {
+  "en": "Les nombres ordinaux — ordinal numbers (set 5: review)",
+  "uk": "Les nombres ordinaux — порядкові числівники (набір 5: повторення)"
+ },
+ "exercises": [
+  {
+   "en": "The Second World War.",
+   "uk": "Друга світова війна.",
+   "fr": "La Seconde Guerre mondiale.",
+   "vocab": [
+    {
+     "fr": "second, seconde",
+     "en": "second — usually when there are only two, and in set phrases",
+     "uk": "другий — зазвичай коли їх лише два, і в сталих виразах"
+    }
+   ]
+  },
+  {
+   "en": "Take (formal) the second street on the left.",
+   "uk": "Поверніть на другу вулицю ліворуч.",
+   "fr": "Prenez la deuxième rue à gauche.",
+   "vocab": []
+  },
+  {
+   "en": "My son is first in his class.",
+   "uk": "Мій син перший у класі.",
+   "fr": "Mon fils est premier de sa classe.",
+   "vocab": []
+  },
+  {
+   "en": "It's my first winter in Canada.",
+   "uk": "Це моя перша зима в Канаді.",
+   "fr": "C'est mon premier hiver au Canada.",
+   "vocab": [
+    {
+     "fr": "premier hiver",
+     "en": "first winter — the r links: [pʁəmjeʁ‿ivɛʁ]",
+     "uk": "перша зима — r зв'язується: [pʁəmjeʁ‿ivɛʁ]"
+    }
+   ]
+  },
+  {
+   "en": "It's my first time in Québec.",
+   "uk": "Я вперше в Квебеку.",
+   "fr": "C'est ma première fois au Québec.",
+   "vocab": []
+  },
+  {
+   "en": "The pharmacy is on the ground floor.",
+   "uk": "Аптека на першому (наземному) поверсі.",
+   "fr": "La pharmacie est au rez-de-chaussée.",
+   "vocab": [
+    {
+     "fr": "le rez-de-chaussée",
+     "en": "ground floor",
+     "uk": "перший (наземний) поверх"
+    }
+   ]
+  },
+  {
+   "en": "My daughter is in first grade.",
+   "uk": "Моя донька в першому класі.",
+   "fr": "Ma fille est en première année.",
+   "vocab": [
+    {
+     "fr": "en … année",
+     "en": "in … grade (Québec school: en première année = grade 1)",
+     "uk": "у … класі (школа в Квебеку: en première année = 1 клас)"
+    }
+   ]
+  },
+  {
+   "en": "It's the third Saturday of the month.",
+   "uk": "Це третя субота місяця.",
+   "fr": "C'est le troisième samedi du mois.",
+   "vocab": []
+  },
+  {
+   "en": "It's my fifty-first birthday.",
+   "uk": "Це мій п'ятдесят перший день народження.",
+   "fr": "C'est mon cinquante et unième anniversaire.",
+   "vocab": []
+  },
+  {
+   "en": "Who's first? Me!",
+   "uk": "Хто перший? Я!",
+   "fr": "Qui est le premier? Moi!",
+   "vocab": []
+  }
+ ]
+}

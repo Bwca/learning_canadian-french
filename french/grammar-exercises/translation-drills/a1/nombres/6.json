@@ -1,0 +1,115 @@
+{
+ "title": {
+  "en": "Les nombres — numbers (set 6: thousands, millions, years; write the numbers in words)",
+  "uk": "Les nombres — числівники (набір 6: тисячі, мільйони, роки; пишіть числа словами)"
+ },
+ "exercises": [
+  {
+   "en": "There are 1000 students in this school.",
+   "uk": "У цій школі 1000 учнів.",
+   "fr": "Il y a mille élèves dans cette école.",
+   "vocab": [
+    {
+     "fr": "mille",
+     "en": "1000 — never takes -s",
+     "uk": "1000 — ніколи не має -s"
+    }
+   ]
+  },
+  {
+   "en": "The car costs 25,000 dollars.",
+   "uk": "Машина коштує 25 000 доларів.",
+   "fr": "L'auto coûte vingt-cinq mille dollars.",
+   "vocab": [
+    {
+     "fr": "mille",
+     "en": "1000 — never takes -s",
+     "uk": "1000 — ніколи не має -s"
+    },
+    {
+     "fr": "l'auto (f.)",
+     "en": "car (Québec; also la voiture)",
+     "uk": "машина (у Квебеку; також la voiture)"
+    }
+   ]
+  },
+  {
+   "en": "There are 3000 people at the concert.",
+   "uk": "На концерті 3000 людей.",
+   "fr": "Il y a trois mille personnes au concert.",
+   "vocab": [
+    {
+     "fr": "mille",
+     "en": "1000 — never takes -s",
+     "uk": "1000 — ніколи не має -s"
+    }
+   ]
+  },
+  {
+   "en": "Vancouver is 4500 kilometres from Montréal.",
+   "uk": "Ванкувер за 4500 кілометрів від Монреаля.",
+   "fr": "Vancouver est à quatre mille cinq cents kilomètres de Montréal.",
+   "vocab": []
+  },
+  {
+   "en": "Montréal has about 2 million inhabitants.",
+   "uk": "У Монреалі близько 2 мільйонів жителів.",
+   "fr": "Montréal a environ deux millions d'habitants.",
+   "vocab": [
+    {
+     "fr": "un million de",
+     "en": "a million (+ de before a noun); takes -s",
+     "uk": "мільйон (+ de перед іменником); має -s"
+    }
+   ]
+  },
+  {
+   "en": "Canada has 40 million inhabitants.",
+   "uk": "У Канаді 40 мільйонів жителів.",
+   "fr": "Le Canada a quarante millions d'habitants.",
+   "vocab": []
+  },
+  {
+   "en": "It's 2026.",
+   "uk": "Зараз 2026 рік.",
+   "fr": "Nous sommes en deux mille vingt-six.",
+   "vocab": [
+    {
+     "fr": "en + year",
+     "en": "in (year)",
+     "uk": "у (році)"
+    }
+   ]
+  },
+  {
+   "en": "Québec City dates from 1608.",
+   "uk": "Місто Квебек засноване 1608 року.",
+   "fr": "La ville de Québec date de mille six cent huit.",
+   "vocab": [
+    {
+     "fr": "mille six cent huit",
+     "en": "1608 — Québec also says « seize cent huit »",
+     "uk": "1608 — у Квебеку також кажуть « seize cent huit »"
+    }
+   ]
+  },
+  {
+   "en": "Our house dates from 1950.",
+   "uk": "Наш будинок 1950 року.",
+   "fr": "Notre maison date de mille neuf cent cinquante.",
+   "vocab": [
+    {
+     "fr": "mille neuf cent cinquante",
+     "en": "1950 — in Québec often « dix-neuf cent cinquante »",
+     "uk": "1950 — у Квебеку часто « dix-neuf cent cinquante »"
+    }
+   ]
+  },
+  {
+   "en": "A million dollars!",
+   "uk": "Мільйон доларів!",
+   "fr": "Un million de dollars!",
+   "vocab": []
+  }
+ ]
+}

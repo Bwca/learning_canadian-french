@@ -1,0 +1,110 @@
+{
+ "title": {
+  "en": "L'heure — telling time (set 3: minutes to; write the numbers in words)",
+  "uk": "L'heure — котра година (набір 3: за … хвилин; пишіть числа словами)"
+ },
+ "exercises": [
+  {
+   "en": "It's 10 to 3 (2:50).",
+   "uk": "Зараз за 10 хвилин третя (2:50).",
+   "fr": "Il est trois heures moins dix.",
+   "vocab": [
+    {
+     "fr": "moins dix",
+     "en": "… to: French names the next hour, then takes minutes off (moins = minus)",
+     "uk": "за … до: французи називають наступну годину й віднімають хвилини (moins = мінус)"
+    }
+   ]
+  },
+  {
+   "en": "It's a quarter to 5 (4:45).",
+   "uk": "Зараз за чверть п'ята (4:45).",
+   "fr": "Il est cinq heures moins le quart.",
+   "vocab": [
+    {
+     "fr": "moins le quart",
+     "en": "quarter to (Québec speech often: moins quart)",
+     "uk": "за чверть (у Квебеку часто: moins quart)"
+    }
+   ]
+  },
+  {
+   "en": "It's 20 to 8 (7:40).",
+   "uk": "Зараз за 20 хвилин восьма (7:40).",
+   "fr": "Il est huit heures moins vingt.",
+   "vocab": [
+    {
+     "fr": "moins dix",
+     "en": "… to: French names the next hour, then takes minutes off (moins = minus)",
+     "uk": "за … до: французи називають наступну годину й віднімають хвилини (moins = мінус)"
+    }
+   ]
+  },
+  {
+   "en": "It's 5 to noon (11:55).",
+   "uk": "Зараз за 5 хвилин полудень (11:55).",
+   "fr": "Il est midi moins cinq.",
+   "vocab": [
+    {
+     "fr": "midi, minuit",
+     "en": "noon, midnight — no « heures » after them",
+     "uk": "полудень, північ — без « heures » після них"
+    }
+   ]
+  },
+  {
+   "en": "It's a quarter to midnight (11:45 p.m.).",
+   "uk": "Зараз за чверть північ (23:45).",
+   "fr": "Il est minuit moins le quart.",
+   "vocab": [
+    {
+     "fr": "moins le quart",
+     "en": "quarter to (Québec speech often: moins quart)",
+     "uk": "за чверть (у Квебеку часто: moins quart)"
+    }
+   ]
+  },
+  {
+   "en": "It's 25 to 1 (12:35).",
+   "uk": "Зараз за 25 хвилин перша (12:35).",
+   "fr": "Il est une heure moins vingt-cinq.",
+   "vocab": []
+  },
+  {
+   "en": "It's 10 to 9 (8:50).",
+   "uk": "Зараз за 10 хвилин дев'ята (8:50).",
+   "fr": "Il est neuf heures moins dix.",
+   "vocab": []
+  },
+  {
+   "en": "The train leaves at a quarter to 7 (6:45).",
+   "uk": "Потяг відходить за чверть сьома (6:45).",
+   "fr": "Le train part à sept heures moins le quart.",
+   "vocab": [
+    {
+     "fr": "moins le quart",
+     "en": "quarter to (Québec speech often: moins quart)",
+     "uk": "за чверть (у Квебеку часто: moins quart)"
+    }
+   ]
+  },
+  {
+   "en": "I arrive at 5 to 6 (5:55).",
+   "uk": "Я приїжджаю за 5 хвилин шоста (5:55).",
+   "fr": "J'arrive à six heures moins cinq.",
+   "vocab": []
+  },
+  {
+   "en": "It's 1:50.",
+   "uk": "Зараз 1:50.",
+   "fr": "Il est deux heures moins dix.",
+   "vocab": [
+    {
+     "fr": "deux heures moins dix",
+     "en": "past :30 French usually counts down to the next hour; « une heure cinquante » is also correct",
+     "uk": "після :30 зазвичай рахують до наступної години; « une heure cinquante » теж правильно"
+    }
+   ]
+  }
+ ]
+}

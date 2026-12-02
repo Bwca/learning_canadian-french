@@ -1,0 +1,115 @@
+{
+ "title": {
+  "en": "Les nombres — numbers (set 1: 0–10; write the numbers in words)",
+  "uk": "Les nombres — числівники (набір 1: 0–10; пишіть числа словами)"
+ },
+ "exercises": [
+  {
+   "en": "I have 2 brothers and 1 sister.",
+   "uk": "У мене 2 брати й 1 сестра.",
+   "fr": "J'ai deux frères et une sœur.",
+   "vocab": [
+    {
+     "fr": "un, une",
+     "en": "one (masc., fem.) — also « a »",
+     "uk": "один, одна — також неозначений артикль"
+    }
+   ]
+  },
+  {
+   "en": "My son is 7.",
+   "uk": "Моєму синові 7 років.",
+   "fr": "Mon fils a sept ans.",
+   "vocab": [
+    {
+     "fr": "avoir … ans",
+     "en": "to be … years old (« ans » is never left out)",
+     "uk": "мати … років (« ans » не пропускають)"
+    },
+    {
+     "fr": "sept",
+     "en": "7 — the p is silent [sɛt]",
+     "uk": "7 — p німе [sɛt]"
+    }
+   ]
+  },
+  {
+   "en": "There are 3 apples on the table.",
+   "uk": "На столі 3 яблука.",
+   "fr": "Il y a trois pommes sur la table.",
+   "vocab": []
+  },
+  {
+   "en": "I have 4 cousins.",
+   "uk": "У мене 4 двоюрідні брати.",
+   "fr": "J'ai quatre cousins.",
+   "vocab": []
+  },
+  {
+   "en": "The store opens at 9 o'clock.",
+   "uk": "Магазин відкривається о 9 годині.",
+   "fr": "Le magasin ouvre à neuf heures.",
+   "vocab": [
+    {
+     "fr": "neuf heures",
+     "en": "9 o'clock — f sounds [v] before « heures »: [nœvœʁ]",
+     "uk": "9 година — f звучить [v] перед « heures »: [nœvœʁ]"
+    }
+   ]
+  },
+  {
+   "en": "5 plus 5 equals 10.",
+   "uk": "5 плюс 5 дорівнює 10.",
+   "fr": "Cinq plus cinq égale dix.",
+   "vocab": [
+    {
+     "fr": "égale",
+     "en": "equals",
+     "uk": "дорівнює"
+    }
+   ]
+  },
+  {
+   "en": "We have 6 chairs.",
+   "uk": "У нас 6 стільців.",
+   "fr": "Nous avons six chaises.",
+   "vocab": [
+    {
+     "fr": "six chaises",
+     "en": "6 chairs — x is silent before a consonant [si]",
+     "uk": "6 стільців — x німе перед приголосним [si]"
+    }
+   ]
+  },
+  {
+   "en": "She has 8 cats!",
+   "uk": "У неї 8 котів!",
+   "fr": "Elle a huit chats!",
+   "vocab": []
+  },
+  {
+   "en": "It's 0 degrees.",
+   "uk": "Нуль градусів.",
+   "fr": "Il fait zéro degré.",
+   "vocab": [
+    {
+     "fr": "zéro degré",
+     "en": "0 degrees — singular after zéro",
+     "uk": "нуль градусів — однина після zéro"
+    }
+   ]
+  },
+  {
+   "en": "I take bus number 10.",
+   "uk": "Я їжджу автобусом номер 10.",
+   "fr": "Je prends l'autobus numéro dix.",
+   "vocab": [
+    {
+     "fr": "l'autobus (m.)",
+     "en": "bus (Québec; France: le bus)",
+     "uk": "автобус (у Квебеку; у Франції: le bus)"
+    }
+   ]
+  }
+ ]
+}

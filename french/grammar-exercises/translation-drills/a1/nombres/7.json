@@ -1,0 +1,104 @@
+{
+ "title": {
+  "en": "Les nombres — numbers (set 7: prices; write the numbers in words)",
+  "uk": "Les nombres — числівники (набір 7: ціни; пишіть числа словами)"
+ },
+ "exercises": [
+  {
+   "en": "The coffee costs 3 dollars.",
+   "uk": "Кава коштує 3 долари.",
+   "fr": "Le café coûte trois dollars.",
+   "vocab": [
+    {
+     "fr": "le dollar",
+     "en": "dollar (casual Québec: la piastre)",
+     "uk": "долар (розмовне в Квебеку: la piastre)"
+    }
+   ]
+  },
+  {
+   "en": "How much is it?",
+   "uk": "Скільки це коштує?",
+   "fr": "C'est combien?",
+   "vocab": [
+    {
+     "fr": "C'est combien?",
+     "en": "How much is it?",
+     "uk": "Скільки коштує?"
+    }
+   ]
+  },
+  {
+   "en": "It's 12 dollars 50.",
+   "uk": "12 доларів 50.",
+   "fr": "C'est douze dollars cinquante.",
+   "vocab": [
+    {
+     "fr": "douze dollars cinquante",
+     "en": "$12.50 — written 12,50 $ in Québec",
+     "uk": "12,50 $ — так пишуть у Квебеку"
+    }
+   ]
+  },
+  {
+   "en": "The bread costs 4 dollars 25.",
+   "uk": "Хліб коштує 4 долари 25.",
+   "fr": "Le pain coûte quatre dollars vingt-cinq.",
+   "vocab": []
+  },
+  {
+   "en": "A bus ticket costs 3 dollars 75.",
+   "uk": "Квиток на автобус коштує 3 долари 75.",
+   "fr": "Un billet d'autobus coûte trois dollars soixante-quinze.",
+   "vocab": []
+  },
+  {
+   "en": "The milk is 5 dollars 99.",
+   "uk": "Молоко — 5 доларів 99.",
+   "fr": "Le lait est à cinq dollars quatre-vingt-dix-neuf.",
+   "vocab": [
+    {
+     "fr": "être à + price",
+     "en": "to cost (in a store)",
+     "uk": "коштувати (у магазині)"
+    }
+   ]
+  },
+  {
+   "en": "I have 20 dollars and 50 cents.",
+   "uk": "У мене 20 доларів і 50 центів.",
+   "fr": "J'ai vingt dollars et cinquante sous.",
+   "vocab": [
+    {
+     "fr": "le sou",
+     "en": "cent (Québec; casual: la cenne)",
+     "uk": "цент (у Квебеку; розмовне: la cenne)"
+    }
+   ]
+  },
+  {
+   "en": "The total is 87 dollars.",
+   "uk": "Разом 87 доларів.",
+   "fr": "Le total est de quatre-vingt-sept dollars.",
+   "vocab": []
+  },
+  {
+   "en": "The shirt is on sale for 15 dollars.",
+   "uk": "Сорочка зі знижкою за 15 доларів.",
+   "fr": "La chemise est en solde à quinze dollars.",
+   "vocab": [
+    {
+     "fr": "en solde",
+     "en": "on sale",
+     "uk": "зі знижкою"
+    }
+   ]
+  },
+  {
+   "en": "It's 2 for 5 dollars.",
+   "uk": "2 за 5 доларів.",
+   "fr": "C'est deux pour cinq dollars.",
+   "vocab": []
+  }
+ ]
+}

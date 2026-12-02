@@ -1,0 +1,115 @@
+{
+ "title": {
+  "en": "L'heure — telling time (set 1: o'clock and minutes past; write the numbers in words)",
+  "uk": "L'heure — котра година (набір 1: рівно й хвилини після; пишіть числа словами)"
+ },
+ "exercises": [
+  {
+   "en": "It's 2 o'clock.",
+   "uk": "Зараз 2 година.",
+   "fr": "Il est deux heures.",
+   "vocab": [
+    {
+     "fr": "il est … heures",
+     "en": "it's … o'clock — always « heures », even when English drops « o'clock »",
+     "uk": "зараз … година — « heures » ніколи не пропускають"
+    },
+    {
+     "fr": "deux heures",
+     "en": "the s links: [døzœʁ]",
+     "uk": "s зв'язується: [døzœʁ]"
+    }
+   ]
+  },
+  {
+   "en": "It's 1 o'clock.",
+   "uk": "Зараз 1 година.",
+   "fr": "Il est une heure.",
+   "vocab": [
+    {
+     "fr": "une heure",
+     "en": "« une », because « heure » is feminine; singular",
+     "uk": "« une », бо « heure » жіночого роду; однина"
+    }
+   ]
+  },
+  {
+   "en": "It's 3:10.",
+   "uk": "Зараз 3:10.",
+   "fr": "Il est trois heures dix.",
+   "vocab": [
+    {
+     "fr": "trois heures dix",
+     "en": "minutes past: just add the number, no « et », no « minutes »",
+     "uk": "хвилини після години: просто додають число, без « et » і « minutes »"
+    }
+   ]
+  },
+  {
+   "en": "It's 4:20.",
+   "uk": "Зараз 4:20.",
+   "fr": "Il est quatre heures vingt.",
+   "vocab": [
+    {
+     "fr": "trois heures dix",
+     "en": "minutes past: just add the number, no « et », no « minutes »",
+     "uk": "хвилини після години: просто додають число, без « et » і « minutes »"
+    }
+   ]
+  },
+  {
+   "en": "It's 5:25.",
+   "uk": "Зараз 5:25.",
+   "fr": "Il est cinq heures vingt-cinq.",
+   "vocab": []
+  },
+  {
+   "en": "It's 7:05.",
+   "uk": "Зараз 7:05.",
+   "fr": "Il est sept heures cinq.",
+   "vocab": []
+  },
+  {
+   "en": "It's 9:12.",
+   "uk": "Зараз 9:12.",
+   "fr": "Il est neuf heures douze.",
+   "vocab": [
+    {
+     "fr": "neuf heures",
+     "en": "f sounds [v]: [nœvœʁ]",
+     "uk": "f звучить [v]: [nœvœʁ]"
+    }
+   ]
+  },
+  {
+   "en": "It's 10:01.",
+   "uk": "Зараз 10:01.",
+   "fr": "Il est dix heures une.",
+   "vocab": [
+    {
+     "fr": "dix heures une",
+     "en": "« une » (minute) is feminine",
+     "uk": "« une » (minute) жіночого роду"
+    }
+   ]
+  },
+  {
+   "en": "It's 11:20.",
+   "uk": "Зараз 11:20.",
+   "fr": "Il est onze heures vingt.",
+   "vocab": []
+  },
+  {
+   "en": "It's 6 o'clock sharp.",
+   "uk": "Зараз рівно 6.",
+   "fr": "Il est six heures pile.",
+   "vocab": [
+    {
+     "fr": "pile",
+     "en": "sharp, exactly (also: juste)",
+     "uk": "рівно (також: juste)"
+    }
+   ]
+  }
+ ]
+}

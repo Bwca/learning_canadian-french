@@ -1,0 +1,104 @@
+{
+ "title": {
+  "en": "Les nombres — numbers (set 9: maths and quantities; write the numbers in words)",
+  "uk": "Les nombres — числівники (набір 9: арифметика й кількість; пишіть числа словами)"
+ },
+ "exercises": [
+  {
+   "en": "2 plus 3 equals 5.",
+   "uk": "2 плюс 3 дорівнює 5.",
+   "fr": "Deux plus trois égale cinq.",
+   "vocab": []
+  },
+  {
+   "en": "10 minus 4 equals 6.",
+   "uk": "10 мінус 4 дорівнює 6.",
+   "fr": "Dix moins quatre égale six.",
+   "vocab": [
+    {
+     "fr": "moins",
+     "en": "minus",
+     "uk": "мінус"
+    }
+   ]
+  },
+  {
+   "en": "3 times 4 equals 12.",
+   "uk": "3 помножити на 4 дорівнює 12.",
+   "fr": "Trois fois quatre égale douze.",
+   "vocab": [
+    {
+     "fr": "fois",
+     "en": "times",
+     "uk": "помножити на"
+    }
+   ]
+  },
+  {
+   "en": "20 divided by 5 equals 4.",
+   "uk": "20 поділити на 5 дорівнює 4.",
+   "fr": "Vingt divisé par cinq égale quatre.",
+   "vocab": [
+    {
+     "fr": "divisé par",
+     "en": "divided by",
+     "uk": "поділити на"
+    }
+   ]
+  },
+  {
+   "en": "Half of 100 is 50.",
+   "uk": "Половина від 100 — 50.",
+   "fr": "La moitié de cent, c'est cinquante.",
+   "vocab": [
+    {
+     "fr": "la moitié",
+     "en": "half",
+     "uk": "половина"
+    }
+   ]
+  },
+  {
+   "en": "I want a dozen eggs.",
+   "uk": "Я хочу дюжину яєць.",
+   "fr": "Je veux une douzaine d'œufs.",
+   "vocab": [
+    {
+     "fr": "une douzaine de",
+     "en": "a dozen",
+     "uk": "дюжина"
+    }
+   ]
+  },
+  {
+   "en": "There are about fifteen people.",
+   "uk": "Там близько п'ятнадцяти людей.",
+   "fr": "Il y a une quinzaine de personnes.",
+   "vocab": [
+    {
+     "fr": "une quinzaine de",
+     "en": "about fifteen (also une dizaine, une vingtaine…)",
+     "uk": "близько п'ятнадцяти (також une dizaine, une vingtaine…)"
+    }
+   ]
+  },
+  {
+   "en": "There are 60 minutes in an hour.",
+   "uk": "У годині 60 хвилин.",
+   "fr": "Il y a soixante minutes dans une heure.",
+   "vocab": []
+  },
+  {
+   "en": "There are 365 days in a year.",
+   "uk": "У році 365 днів.",
+   "fr": "Il y a trois cent soixante-cinq jours dans une année.",
+   "vocab": []
+  },
+  {
+   "en": "There are 24 hours in a day.",
+   "uk": "У добі 24 години.",
+   "fr": "Il y a vingt-quatre heures dans une journée.",
+   "vocab": []
+  }
+ ]
+}

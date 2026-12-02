@@ -1,0 +1,128 @@
+{
+ "title": {
+  "en": "L'heure — telling time (set 6: asking the time, schedules; write the numbers in words)",
+  "uk": "L'heure — котра година (набір 6: як спитати час, розклад; пишіть числа словами)"
+ },
+ "exercises": [
+  {
+   "en": "What time is it?",
+   "uk": "Котра година?",
+   "fr": "Quelle heure est-il?",
+   "vocab": [
+    {
+     "fr": "Quelle heure est-il?",
+     "en": "What time is it? (Québec speech: Quelle heure qu'il est?)",
+     "uk": "Котра година? (розмовне в Квебеку: Quelle heure qu'il est?)"
+    }
+   ]
+  },
+  {
+   "en": "What time does the class start?",
+   "uk": "О котрій починається урок?",
+   "fr": "À quelle heure est-ce que le cours commence?",
+   "vocab": [
+    {
+     "fr": "à quelle heure",
+     "en": "at what time",
+     "uk": "о котрій"
+    }
+   ]
+  },
+  {
+   "en": "Do you have the time?",
+   "uk": "Котра година, не підкажеш?",
+   "fr": "Tu as l'heure?",
+   "vocab": [
+    {
+     "fr": "avoir l'heure",
+     "en": "to know the time (lit. to have the time)",
+     "uk": "знати, котра година"
+    }
+   ]
+  },
+  {
+   "en": "I'm on time.",
+   "uk": "Я вчасно.",
+   "fr": "Je suis à l'heure.",
+   "vocab": [
+    {
+     "fr": "à l'heure",
+     "en": "on time",
+     "uk": "вчасно"
+    }
+   ]
+  },
+  {
+   "en": "You're late!",
+   "uk": "Ти запізнюєшся!",
+   "fr": "Tu es en retard!",
+   "vocab": [
+    {
+     "fr": "en retard",
+     "en": "late",
+     "uk": "із запізненням"
+    }
+   ]
+  },
+  {
+   "en": "She's early.",
+   "uk": "Вона рано.",
+   "fr": "Elle est en avance.",
+   "vocab": [
+    {
+     "fr": "en avance",
+     "en": "early (ahead of time)",
+     "uk": "заздалегідь, раніше часу"
+    }
+   ]
+  },
+  {
+   "en": "I work from 9 to 5.",
+   "uk": "Я працюю з 9 до 5.",
+   "fr": "Je travaille de neuf heures à cinq heures.",
+   "vocab": [
+    {
+     "fr": "de … à …",
+     "en": "from … to …",
+     "uk": "з … до …"
+    }
+   ]
+  },
+  {
+   "en": "I arrive around 8.",
+   "uk": "Я приїду близько 8.",
+   "fr": "J'arrive vers huit heures.",
+   "vocab": [
+    {
+     "fr": "vers",
+     "en": "around, at about (time)",
+     "uk": "близько (про час)"
+    }
+   ]
+  },
+  {
+   "en": "The store is open until 6 p.m.",
+   "uk": "Магазин працює до 6 вечора.",
+   "fr": "Le magasin est ouvert jusqu'à six heures du soir.",
+   "vocab": [
+    {
+     "fr": "jusqu'à",
+     "en": "until",
+     "uk": "до"
+    }
+   ]
+  },
+  {
+   "en": "The meeting lasts an hour and a half.",
+   "uk": "Зустріч триває півтори години.",
+   "fr": "La réunion dure une heure et demie.",
+   "vocab": [
+    {
+     "fr": "durer",
+     "en": "to last",
+     "uk": "тривати"
+    }
+   ]
+  }
+ ]
+}

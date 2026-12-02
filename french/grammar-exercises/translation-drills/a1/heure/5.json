@@ -1,0 +1,121 @@
+{
+ "title": {
+  "en": "L'heure — telling time (set 5: 24-hour clock; write the numbers in words)",
+  "uk": "L'heure — котра година (набір 5: 24-годинний формат; пишіть числа словами)"
+ },
+ "exercises": [
+  {
+   "en": "It's 13:00.",
+   "uk": "Зараз 13:00.",
+   "fr": "Il est treize heures.",
+   "vocab": [
+    {
+     "fr": "treize heures",
+     "en": "13:00 — written 13 h in Québec; schedules, TV and stores use the 24-hour clock",
+     "uk": "13:00 — у Квебеку пишуть 13 h; розклади, ТБ і магазини — у 24-годинному форматі"
+    }
+   ]
+  },
+  {
+   "en": "The train leaves at 14:30.",
+   "uk": "Потяг відходить о 14:30.",
+   "fr": "Le train part à quatorze heures trente.",
+   "vocab": [
+    {
+     "fr": "quatorze heures trente",
+     "en": "24-hour clock: say the minutes as a number — no « et quart », « et demie » or « moins »",
+     "uk": "24-годинний формат: хвилини числом — без « et quart », « et demie » чи « moins »"
+    }
+   ]
+  },
+  {
+   "en": "The store opens at 10:00 and closes at 21:00.",
+   "uk": "Магазин відчиняється о 10:00 і зачиняється о 21:00.",
+   "fr": "Le magasin ouvre à dix heures et ferme à vingt et une heures.",
+   "vocab": [
+    {
+     "fr": "vingt et une heures",
+     "en": "21:00 — « une », because « heure » is feminine",
+     "uk": "21:00 — « une », бо « heure » жіночого роду"
+    }
+   ]
+  },
+  {
+   "en": "The flight leaves at 17:45.",
+   "uk": "Рейс відлітає о 17:45.",
+   "fr": "Le vol part à dix-sept heures quarante-cinq.",
+   "vocab": [
+    {
+     "fr": "quatorze heures trente",
+     "en": "24-hour clock: say the minutes as a number — no « et quart », « et demie » or « moins »",
+     "uk": "24-годинний формат: хвилини числом — без « et quart », « et demie » чи « moins »"
+    },
+    {
+     "fr": "le vol",
+     "en": "flight",
+     "uk": "рейс"
+    }
+   ]
+  },
+  {
+   "en": "The movie is at 19:15.",
+   "uk": "Фільм о 19:15.",
+   "fr": "Le film est à dix-neuf heures quinze.",
+   "vocab": [
+    {
+     "fr": "quatorze heures trente",
+     "en": "24-hour clock: say the minutes as a number — no « et quart », « et demie » or « moins »",
+     "uk": "24-годинний формат: хвилини числом — без « et quart », « et demie » чи « moins »"
+    }
+   ]
+  },
+  {
+   "en": "It's 0:30.",
+   "uk": "Зараз 0:30.",
+   "fr": "Il est zéro heure trente.",
+   "vocab": [
+    {
+     "fr": "zéro heure trente",
+     "en": "0:30 — in speech usually « minuit et demi »",
+     "uk": "0:30 — у розмові зазвичай « minuit et demi »"
+    }
+   ]
+  },
+  {
+   "en": "The office is open from 8:00 to 16:00.",
+   "uk": "Офіс працює з 8:00 до 16:00.",
+   "fr": "Le bureau est ouvert de huit heures à seize heures.",
+   "vocab": [
+    {
+     "fr": "de … à …",
+     "en": "from … to …",
+     "uk": "з … до …"
+    }
+   ]
+  },
+  {
+   "en": "The meeting is at 15:10.",
+   "uk": "Зустріч о 15:10.",
+   "fr": "La réunion est à quinze heures dix.",
+   "vocab": []
+  },
+  {
+   "en": "The pharmacy closes at 22:00.",
+   "uk": "Аптека зачиняється о 22:00.",
+   "fr": "La pharmacie ferme à vingt-deux heures.",
+   "vocab": []
+  },
+  {
+   "en": "It's 12:00.",
+   "uk": "Зараз 12:00.",
+   "fr": "Il est douze heures.",
+   "vocab": [
+    {
+     "fr": "douze heures",
+     "en": "12:00 on the 24-hour clock; in conversation « midi »",
+     "uk": "12:00 у 24-годинному форматі; у розмові « midi »"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "title": {
+  "en": "Les nombres ordinaux — ordinal numbers (set 4: spelling traps)",
+  "uk": "Les nombres ordinaux — порядкові числівники (набір 4: пастки правопису)"
+ },
+ "exercises": [
+  {
+   "en": "It's the fourth day of the trip.",
+   "uk": "Це четвертий день подорожі.",
+   "fr": "C'est le quatrième jour du voyage.",
+   "vocab": []
+  },
+  {
+   "en": "My office is on the fifth floor.",
+   "uk": "Мій кабінет на п'ятому поверсі.",
+   "fr": "Mon bureau est au cinquième étage.",
+   "vocab": []
+  },
+  {
+   "en": "The ninth question is difficult.",
+   "uk": "Дев'яте запитання складне.",
+   "fr": "La neuvième question est difficile.",
+   "vocab": []
+  },
+  {
+   "en": "It's the eleventh day.",
+   "uk": "Це одинадцятий день.",
+   "fr": "C'est le onzième jour.",
+   "vocab": [
+    {
+     "fr": "le onzième",
+     "en": "the eleventh — no elision: « le », not « l' »",
+     "uk": "одинадцятий — без елізії: « le », а не « l' »"
+    }
+   ]
+  },
+  {
+   "en": "He is sixteenth in the race.",
+   "uk": "Він шістнадцятий у перегонах.",
+   "fr": "Il est seizième à la course.",
+   "vocab": []
+  },
+  {
+   "en": "It's the twentieth time!",
+   "uk": "Це вже вдвадцяте!",
+   "fr": "C'est la vingtième fois!",
+   "vocab": []
+  },
+  {
+   "en": "It's his thirtieth birthday.",
+   "uk": "Це його тридцятий день народження.",
+   "fr": "C'est son trentième anniversaire.",
+   "vocab": []
+  },
+  {
+   "en": "It's my grandmother's eightieth birthday.",
+   "uk": "Це вісімдесятий день народження моєї бабусі.",
+   "fr": "C'est le quatre-vingtième anniversaire de ma grand-mère.",
+   "vocab": [
+    {
+     "fr": "quatre-vingtième",
+     "en": "eightieth — no s",
+     "uk": "вісімдесятий — без s"
+    }
+   ]
+  },
+  {
+   "en": "It's the thousandth customer!",
+   "uk": "Це тисячний клієнт!",
+   "fr": "C'est le millième client!",
+   "vocab": [
+    {
+     "fr": "millième",
+     "en": "thousandth",
+     "uk": "тисячний"
+    }
+   ]
+  },
+  {
+   "en": "We're on the twenty-second floor.",
+   "uk": "Ми на двадцять другому поверсі.",
+   "fr": "Nous sommes au vingt-deuxième étage.",
+   "vocab": []
+  }
+ ]
+}

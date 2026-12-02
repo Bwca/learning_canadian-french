@@ -1,0 +1,122 @@
+{
+ "title": {
+  "en": "Les nombres — numbers (set 2: 11–20; write the numbers in words)",
+  "uk": "Les nombres — числівники (набір 2: 11–20; пишіть числа словами)"
+ },
+ "exercises": [
+  {
+   "en": "My daughter is 11.",
+   "uk": "Моїй доньці 11 років.",
+   "fr": "Ma fille a onze ans.",
+   "vocab": [
+    {
+     "fr": "avoir … ans",
+     "en": "to be … years old (« ans » is never left out)",
+     "uk": "мати … років (« ans » не пропускають)"
+    }
+   ]
+  },
+  {
+   "en": "There are 12 eggs in the box.",
+   "uk": "У коробці 12 яєць.",
+   "fr": "Il y a douze œufs dans la boîte.",
+   "vocab": [
+    {
+     "fr": "les œufs",
+     "en": "eggs — f and s silent in the plural [lezø]",
+     "uk": "яйця — f і s німі в множині [lezø]"
+    }
+   ]
+  },
+  {
+   "en": "There are 13 students in the class.",
+   "uk": "У класі 13 учнів.",
+   "fr": "Il y a treize élèves dans la classe.",
+   "vocab": [
+    {
+     "fr": "l'élève",
+     "en": "student, pupil",
+     "uk": "учень, учениця"
+    }
+   ]
+  },
+  {
+   "en": "He is 14.",
+   "uk": "Йому 14 років.",
+   "fr": "Il a quatorze ans.",
+   "vocab": [
+    {
+     "fr": "avoir … ans",
+     "en": "to be … years old (« ans » is never left out)",
+     "uk": "мати … років (« ans » не пропускають)"
+    }
+   ]
+  },
+  {
+   "en": "The movie starts in 15 minutes.",
+   "uk": "Фільм починається через 15 хвилин.",
+   "fr": "Le film commence dans quinze minutes.",
+   "vocab": [
+    {
+     "fr": "dans + time",
+     "en": "in (time from now)",
+     "uk": "через (час)"
+    }
+   ]
+  },
+  {
+   "en": "I work 16 hours a week.",
+   "uk": "Я працюю 16 годин на тиждень.",
+   "fr": "Je travaille seize heures par semaine.",
+   "vocab": [
+    {
+     "fr": "par semaine",
+     "en": "a week, per week",
+     "uk": "на тиждень"
+    }
+   ]
+  },
+  {
+   "en": "My brother is 17 and my sister is 18.",
+   "uk": "Моєму братові 17, а сестрі 18.",
+   "fr": "Mon frère a dix-sept ans et ma sœur a dix-huit ans.",
+   "vocab": [
+    {
+     "fr": "dix-sept, dix-huit, dix-neuf",
+     "en": "17, 18, 19 = 10 + 7, 8, 9, with a hyphen",
+     "uk": "17, 18, 19 = 10 + 7, 8, 9, через дефіс"
+    }
+   ]
+  },
+  {
+   "en": "There are 19 people in the room.",
+   "uk": "У залі 19 людей.",
+   "fr": "Il y a dix-neuf personnes dans la salle.",
+   "vocab": []
+  },
+  {
+   "en": "The book costs 20 dollars.",
+   "uk": "Книжка коштує 20 доларів.",
+   "fr": "Le livre coûte vingt dollars.",
+   "vocab": [
+    {
+     "fr": "le dollar",
+     "en": "dollar (casual Québec: la piastre)",
+     "uk": "долар (розмовне в Квебеку: la piastre)"
+    }
+   ]
+  },
+  {
+   "en": "It's minus 20 outside!",
+   "uk": "Надворі мінус 20!",
+   "fr": "Il fait moins vingt dehors!",
+   "vocab": [
+    {
+     "fr": "moins",
+     "en": "minus",
+     "uk": "мінус"
+    }
+   ]
+  }
+ ]
+}
