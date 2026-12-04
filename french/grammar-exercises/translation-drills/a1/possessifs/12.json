@@ -1,0 +1,122 @@
+{
+ "title": {
+  "en": "Possessifs — c'est à moi (set 12: whose is it?)",
+  "uk": "Присвійні — c'est à moi (набір 12: чиє це?)"
+ },
+ "exercises": [
+  {
+   "en": "Whose is it?",
+   "uk": "Чиє це?",
+   "fr": "C'est à qui?",
+   "vocab": [
+    {
+     "fr": "à qui",
+     "en": "whose (lit. to whom)",
+     "uk": "чиє (букв. кому)"
+    }
+   ]
+  },
+  {
+   "en": "It's mine.",
+   "uk": "Це моє.",
+   "fr": "C'est à moi.",
+   "vocab": [
+    {
+     "fr": "à moi, à toi, à lui, à elle, à nous, à vous, à eux, à elles",
+     "en": "être à + stressed pronoun = to belong to (mine, yours…)",
+     "uk": "être à + наголошений займенник = належати (мій, твій…)"
+    }
+   ]
+  },
+  {
+   "en": "Is this pen yours?",
+   "uk": "Ця ручка твоя?",
+   "fr": "Est-ce que ce stylo est à toi?",
+   "vocab": [
+    {
+     "fr": "à moi, à toi, à lui, à elle, à nous, à vous, à eux, à elles",
+     "en": "être à + stressed pronoun = to belong to (mine, yours…)",
+     "uk": "être à + наголошений займенник = належати (мій, твій…)"
+    }
+   ]
+  },
+  {
+   "en": "These keys are hers.",
+   "uk": "Ці ключі її.",
+   "fr": "Ces clés sont à elle.",
+   "vocab": [
+    {
+     "fr": "à elle, à lui",
+     "en": "hers, his — clearer than son/sa, which don't show the owner's gender",
+     "uk": "її, його — чіткіше, ніж son/sa, які не показують рід власника"
+    }
+   ]
+  },
+  {
+   "en": "This car is ours.",
+   "uk": "Ця машина наша.",
+   "fr": "Cette auto est à nous.",
+   "vocab": [
+    {
+     "fr": "l'auto (f.)",
+     "en": "car (Québec; also la voiture)",
+     "uk": "машина (у Квебеку; також la voiture)"
+    }
+   ]
+  },
+  {
+   "en": "Is this coat yours, sir?",
+   "uk": "Це ваше пальто, пане?",
+   "fr": "Est-ce que ce manteau est à vous, monsieur?",
+   "vocab": []
+  },
+  {
+   "en": "The dog is theirs.",
+   "uk": "Собака їхній.",
+   "fr": "Le chien est à eux.",
+   "vocab": [
+    {
+     "fr": "à eux, à elles",
+     "en": "theirs (masc. or mixed, fem.)",
+     "uk": "їхній (чол. або змішаний, жін.)"
+    }
+   ]
+  },
+  {
+   "en": "It's his bike, not hers.",
+   "uk": "Це його велосипед, а не її.",
+   "fr": "C'est son vélo à lui, pas à elle.",
+   "vocab": [
+    {
+     "fr": "son vélo à lui",
+     "en": "his bike — « à lui » adds who owns it",
+     "uk": "його велосипед — « à lui » уточнює власника"
+    }
+   ]
+  },
+  {
+   "en": "The red tuque is mine.",
+   "uk": "Червона шапка моя.",
+   "fr": "La tuque rouge est à moi.",
+   "vocab": [
+    {
+     "fr": "la tuque",
+     "en": "winter hat (Québec; France: le bonnet)",
+     "uk": "зимова шапка (у Квебеку; у Франції: le bonnet)"
+    }
+   ]
+  },
+  {
+   "en": "These boots are my brother's.",
+   "uk": "Ці чоботи мого брата.",
+   "fr": "Ces bottes sont à mon frère.",
+   "vocab": [
+    {
+     "fr": "être à + person",
+     "en": "to belong to someone (no 's in French)",
+     "uk": "належати комусь (без 's)"
+    }
+   ]
+  }
+ ]
+}

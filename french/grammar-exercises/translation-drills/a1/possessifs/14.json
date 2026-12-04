@@ -1,0 +1,115 @@
+{
+ "title": {
+  "en": "Possessifs — body parts (set 14: le/la/les or mon/ma/mes?)",
+  "uk": "Присвійні — частини тіла (набір 14: le/la/les чи mon/ma/mes?)"
+ },
+ "exercises": [
+  {
+   "en": "I have a headache.",
+   "uk": "У мене болить голова.",
+   "fr": "J'ai mal à la tête.",
+   "vocab": [
+    {
+     "fr": "j'ai mal à la tête",
+     "en": "body parts usually take le/la/les, not mon/ma/mes, when it's clear whose they are",
+     "uk": "з частинами тіла зазвичай le/la/les, а не mon/ma/mes, коли зрозуміло, чиї вони"
+    },
+    {
+     "fr": "avoir mal à",
+     "en": "to have a pain in, to hurt",
+     "uk": "боліти"
+    }
+   ]
+  },
+  {
+   "en": "My feet hurt.",
+   "uk": "У мене болять ноги.",
+   "fr": "J'ai mal aux pieds.",
+   "vocab": [
+    {
+     "fr": "aux",
+     "en": "à + les",
+     "uk": "à + les"
+    }
+   ]
+  },
+  {
+   "en": "She has blue eyes.",
+   "uk": "У неї блакитні очі.",
+   "fr": "Elle a les yeux bleus.",
+   "vocab": [
+    {
+     "fr": "avoir les yeux bleus",
+     "en": "to have blue eyes — « les », not « ses »",
+     "uk": "мати блакитні очі — « les », а не « ses »"
+    }
+   ]
+  },
+  {
+   "en": "He has short hair.",
+   "uk": "У нього коротке волосся.",
+   "fr": "Il a les cheveux courts.",
+   "vocab": [
+    {
+     "fr": "les cheveux (m. pl.)",
+     "en": "hair (on the head) — plural in French",
+     "uk": "волосся — у французькій множина"
+    }
+   ]
+  },
+  {
+   "en": "He raises his hand.",
+   "uk": "Він піднімає руку.",
+   "fr": "Il lève la main.",
+   "vocab": [
+    {
+     "fr": "j'ai mal à la tête",
+     "en": "body parts usually take le/la/les, not mon/ma/mes, when it's clear whose they are",
+     "uk": "з частинами тіла зазвичай le/la/les, а не mon/ma/mes, коли зрозуміло, чиї вони"
+    }
+   ]
+  },
+  {
+   "en": "I close my eyes.",
+   "uk": "Я заплющую очі.",
+   "fr": "Je ferme les yeux.",
+   "vocab": []
+  },
+  {
+   "en": "My back hurts.",
+   "uk": "У мене болить спина.",
+   "fr": "J'ai mal au dos.",
+   "vocab": []
+  },
+  {
+   "en": "My eyes are tired.",
+   "uk": "Мої очі втомлені.",
+   "fr": "Mes yeux sont fatigués.",
+   "vocab": [
+    {
+     "fr": "mes yeux",
+     "en": "as the subject, a body part takes the possessive",
+     "uk": "як підмет частина тіла вживається з присвійним"
+    }
+   ]
+  },
+  {
+   "en": "Her hair is long.",
+   "uk": "Її волосся довге.",
+   "fr": "Ses cheveux sont longs.",
+   "vocab": []
+  },
+  {
+   "en": "His hands are cold.",
+   "uk": "Його руки холодні.",
+   "fr": "Ses mains sont froides.",
+   "vocab": [
+    {
+     "fr": "la main",
+     "en": "hand (feminine)",
+     "uk": "рука, кисть (жін. рід)"
+    }
+   ]
+  }
+ ]
+}
