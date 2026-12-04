@@ -1,0 +1,104 @@
+{
+ "title": {
+  "en": "Verbes pronominaux — me, te, se… (set 5: questions with est-ce que)",
+  "uk": "Verbes pronominaux — me, te, se… (набір 5: питання з est-ce que)"
+ },
+ "exercises": [
+  {
+   "en": "What time do you get up?",
+   "uk": "О котрій ти встаєш?",
+   "fr": "À quelle heure est-ce que tu te lèves?",
+   "vocab": [
+    {
+     "fr": "se lever",
+     "en": "to get up (je me lève, nous nous levons)",
+     "uk": "вставати (je me lève, nous nous levons)"
+    }
+   ]
+  },
+  {
+   "en": "Do you shower in the evening?",
+   "uk": "Ти приймаєш душ увечері?",
+   "fr": "Est-ce que tu te douches le soir?",
+   "vocab": []
+  },
+  {
+   "en": "Does she take care of the dog?",
+   "uk": "Вона доглядає собаку?",
+   "fr": "Est-ce qu'elle s'occupe du chien?",
+   "vocab": [
+    {
+     "fr": "s'occuper de",
+     "en": "to take care of",
+     "uk": "доглядати"
+    }
+   ]
+  },
+  {
+   "en": "Are you (plural) having fun?",
+   "uk": "Вам весело?",
+   "fr": "Est-ce que vous vous amusez?",
+   "vocab": [
+    {
+     "fr": "s'amuser",
+     "en": "to have fun",
+     "uk": "розважатися, веселитися"
+    }
+   ]
+  },
+  {
+   "en": "Where are we meeting?",
+   "uk": "Де ми зустрічаємося?",
+   "fr": "Où est-ce qu'on se voit?",
+   "vocab": [
+    {
+     "fr": "se voir",
+     "en": "to see each other, to meet",
+     "uk": "бачитися, зустрічатися"
+    }
+   ]
+  },
+  {
+   "en": "Is he interested in politics?",
+   "uk": "Він цікавиться політикою?",
+   "fr": "Est-ce qu'il s'intéresse à la politique?",
+   "vocab": []
+  },
+  {
+   "en": "Why do they argue?",
+   "uk": "Чому вони сваряться?",
+   "fr": "Pourquoi est-ce qu'ils se chicanent?",
+   "vocab": [
+    {
+     "fr": "se chicaner",
+     "en": "to argue, to squabble (Québec; France: se disputer)",
+     "uk": "сваритися (у Квебеку; у Франції: se disputer)"
+    }
+   ]
+  },
+  {
+   "en": "Do you (formal) feel better?",
+   "uk": "Вам краще?",
+   "fr": "Est-ce que vous vous sentez mieux?",
+   "vocab": [
+    {
+     "fr": "se sentir",
+     "en": "to feel (je me sens, vous vous sentez)",
+     "uk": "почуватися (je me sens, vous vous sentez)"
+    }
+   ]
+  },
+  {
+   "en": "How do you feel?",
+   "uk": "Як ти почуваєшся?",
+   "fr": "Comment est-ce que tu te sens?",
+   "vocab": []
+  },
+  {
+   "en": "Is your son called Max?",
+   "uk": "Твого сина звати Макс?",
+   "fr": "Est-ce que ton fils s'appelle Max?",
+   "vocab": []
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "title": {
+  "en": "Verbes pronominaux — me, te, se… (set 9: before an infinitive)",
+  "uk": "Verbes pronominaux — me, te, se… (набір 9: перед інфінітивом)"
+ },
+ "exercises": [
+  {
+   "en": "I'm going to go to bed.",
+   "uk": "Я піду спати.",
+   "fr": "Je vais me coucher.",
+   "vocab": [
+    {
+     "fr": "je vais me coucher",
+     "en": "before an infinitive the pronoun still matches the subject (tu vas te coucher)",
+     "uk": "перед інфінітивом займенник теж відповідає підмету (tu vas te coucher)"
+    }
+   ]
+  },
+  {
+   "en": "You have to rest.",
+   "uk": "Тобі треба відпочити.",
+   "fr": "Tu dois te reposer.",
+   "vocab": [
+    {
+     "fr": "je vais me coucher",
+     "en": "before an infinitive the pronoun still matches the subject (tu vas te coucher)",
+     "uk": "перед інфінітивом займенник теж відповідає підмету (tu vas te coucher)"
+    }
+   ]
+  },
+  {
+   "en": "We're going to have fun!",
+   "uk": "Буде весело!",
+   "fr": "On va s'amuser!",
+   "vocab": []
+  },
+  {
+   "en": "I want to sit down.",
+   "uk": "Я хочу сісти.",
+   "fr": "Je veux m'asseoir.",
+   "vocab": [
+    {
+     "fr": "s'asseoir",
+     "en": "to sit down",
+     "uk": "сідати"
+    }
+   ]
+  },
+  {
+   "en": "She has to hurry.",
+   "uk": "Їй треба поспішати.",
+   "fr": "Elle doit se dépêcher.",
+   "vocab": [
+    {
+     "fr": "se dépêcher",
+     "en": "to hurry",
+     "uk": "поспішати"
+    }
+   ]
+  },
+  {
+   "en": "We're going to get married.",
+   "uk": "Ми збираємося одружитися.",
+   "fr": "Nous allons nous marier.",
+   "vocab": []
+  },
+  {
+   "en": "You (plural) can sit down.",
+   "uk": "Можете сідати.",
+   "fr": "Vous pouvez vous asseoir.",
+   "vocab": []
+  },
+  {
+   "en": "I don't want to get up!",
+   "uk": "Я не хочу вставати!",
+   "fr": "Je ne veux pas me lever!",
+   "vocab": [
+    {
+     "fr": "ne … pas + infinitive",
+     "en": "ne … pas goes around the conjugated verb",
+     "uk": "ne … pas стоїть навколо відмінюваного дієслова"
+    }
+   ]
+  },
+  {
+   "en": "They're going to see each other tomorrow.",
+   "uk": "Вони побачаться завтра.",
+   "fr": "Ils vont se voir demain.",
+   "vocab": []
+  },
+  {
+   "en": "I like going for walks in the park.",
+   "uk": "Я люблю гуляти в парку.",
+   "fr": "J'aime me promener dans le parc.",
+   "vocab": []
+  }
+ ]
+}

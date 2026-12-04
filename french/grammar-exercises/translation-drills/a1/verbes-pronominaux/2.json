@@ -1,0 +1,143 @@
+{
+ "title": {
+  "en": "Verbes pronominaux — me, te, se… (set 2: il se, nous nous, vous vous, ils se)",
+  "uk": "Verbes pronominaux — me, te, se… (набір 2: il se, nous nous, vous vous, ils se)"
+ },
+ "exercises": [
+  {
+   "en": "He gets up at six.",
+   "uk": "Він встає о шостій.",
+   "fr": "Il se lève à six heures.",
+   "vocab": [
+    {
+     "fr": "se lever",
+     "en": "to get up (je me lève, nous nous levons)",
+     "uk": "вставати (je me lève, nous nous levons)"
+    }
+   ]
+  },
+  {
+   "en": "Her name is Marie.",
+   "uk": "Її звати Марі.",
+   "fr": "Elle s'appelle Marie.",
+   "vocab": [
+    {
+     "fr": "s'appeler",
+     "en": "to be called (je m'appelle, nous nous appelons)",
+     "uk": "звуватися (je m'appelle, nous nous appelons)"
+    }
+   ]
+  },
+  {
+   "en": "We get up early.",
+   "uk": "Ми встаємо рано.",
+   "fr": "Nous nous levons tôt.",
+   "vocab": [
+    {
+     "fr": "se lever",
+     "en": "to get up (je me lève, nous nous levons)",
+     "uk": "вставати (je me lève, nous nous levons)"
+    },
+    {
+     "fr": "nous nous",
+     "en": "the first « nous » is the subject, the second the reflexive pronoun",
+     "uk": "перше « nous » — підмет, друге — зворотний займенник"
+    }
+   ]
+  },
+  {
+   "en": "You (plural) get up early.",
+   "uk": "Ви встаєте рано.",
+   "fr": "Vous vous levez tôt.",
+   "vocab": [
+    {
+     "fr": "se lever",
+     "en": "to get up (je me lève, nous nous levons)",
+     "uk": "вставати (je me lève, nous nous levons)"
+    }
+   ]
+  },
+  {
+   "en": "They go to bed at nine.",
+   "uk": "Вони лягають спати о дев'ятій.",
+   "fr": "Ils se couchent à neuf heures.",
+   "vocab": [
+    {
+     "fr": "se coucher",
+     "en": "to go to bed",
+     "uk": "лягати спати"
+    }
+   ]
+  },
+  {
+   "en": "We rest on the weekend.",
+   "uk": "Ми відпочиваємо на вихідних.",
+   "fr": "Nous nous reposons la fin de semaine.",
+   "vocab": [
+    {
+     "fr": "se reposer",
+     "en": "to rest",
+     "uk": "відпочивати"
+    },
+    {
+     "fr": "la fin de semaine",
+     "en": "weekend (Québec; France: le week-end)",
+     "uk": "вихідні (у Квебеку; у Франції: le week-end)"
+    }
+   ]
+  },
+  {
+   "en": "They (f.) are having fun at the party.",
+   "uk": "Вони (жін.) веселяться на вечірці.",
+   "fr": "Elles s'amusent à la fête.",
+   "vocab": [
+    {
+     "fr": "s'amuser",
+     "en": "to have fun",
+     "uk": "розважатися, веселитися"
+    }
+   ]
+  },
+  {
+   "en": "We're having a good time!",
+   "uk": "Нам весело!",
+   "fr": "On s'amuse bien!",
+   "vocab": [
+    {
+     "fr": "s'amuser",
+     "en": "to have fun",
+     "uk": "розважатися, веселитися"
+    },
+    {
+     "fr": "on se",
+     "en": "on = nous in everyday speech, with the « se » form",
+     "uk": "on = nous у розмові, з формою « se »"
+    }
+   ]
+  },
+  {
+   "en": "You (plural) are hurrying.",
+   "uk": "Ви поспішаєте.",
+   "fr": "Vous vous dépêchez.",
+   "vocab": [
+    {
+     "fr": "se dépêcher",
+     "en": "to hurry",
+     "uk": "поспішати"
+    }
+   ]
+  },
+  {
+   "en": "My children are called Anna and Max.",
+   "uk": "Моїх дітей звати Анна й Макс.",
+   "fr": "Mes enfants s'appellent Anna et Max.",
+   "vocab": [
+    {
+     "fr": "s'appeler",
+     "en": "to be called (je m'appelle, nous nous appelons)",
+     "uk": "звуватися (je m'appelle, nous nous appelons)"
+    }
+   ]
+  }
+ ]
+}

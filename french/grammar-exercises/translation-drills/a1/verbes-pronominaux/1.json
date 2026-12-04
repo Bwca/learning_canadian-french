@@ -1,0 +1,133 @@
+{
+ "title": {
+  "en": "Verbes pronominaux — me, te, se… (set 1: je me, tu te)",
+  "uk": "Verbes pronominaux — me, te, se… (набір 1: je me, tu te)"
+ },
+ "exercises": [
+  {
+   "en": "My name is Olena.",
+   "uk": "Мене звати Олена.",
+   "fr": "Je m'appelle Olena.",
+   "vocab": [
+    {
+     "fr": "s'appeler",
+     "en": "to be called (je m'appelle, nous nous appelons)",
+     "uk": "звуватися (je m'appelle, nous nous appelons)"
+    },
+    {
+     "fr": "me, te, se, nous, vous, se",
+     "en": "reflexive pronouns: same person as the subject, before the verb; me/te/se → m'/t'/s' before a vowel",
+     "uk": "зворотні займенники: та сама особа, що й підмет, перед дієсловом; me/te/se → m'/t'/s' перед голосним"
+    }
+   ]
+  },
+  {
+   "en": "What's your name?",
+   "uk": "Як тебе звати?",
+   "fr": "Comment tu t'appelles?",
+   "vocab": [
+    {
+     "fr": "s'appeler",
+     "en": "to be called (je m'appelle, nous nous appelons)",
+     "uk": "звуватися (je m'appelle, nous nous appelons)"
+    }
+   ]
+  },
+  {
+   "en": "I get up at seven.",
+   "uk": "Я встаю о сьомій.",
+   "fr": "Je me lève à sept heures.",
+   "vocab": [
+    {
+     "fr": "se lever",
+     "en": "to get up (je me lève, nous nous levons)",
+     "uk": "вставати (je me lève, nous nous levons)"
+    }
+   ]
+  },
+  {
+   "en": "Do you get up early?",
+   "uk": "Ти рано встаєш?",
+   "fr": "Est-ce que tu te lèves tôt?",
+   "vocab": [
+    {
+     "fr": "se lever",
+     "en": "to get up (je me lève, nous nous levons)",
+     "uk": "вставати (je me lève, nous nous levons)"
+    }
+   ]
+  },
+  {
+   "en": "I go to bed late.",
+   "uk": "Я пізно лягаю спати.",
+   "fr": "Je me couche tard.",
+   "vocab": [
+    {
+     "fr": "se coucher",
+     "en": "to go to bed",
+     "uk": "лягати спати"
+    }
+   ]
+  },
+  {
+   "en": "I get dressed.",
+   "uk": "Я одягаюся.",
+   "fr": "Je m'habille.",
+   "vocab": [
+    {
+     "fr": "s'habiller",
+     "en": "to get dressed",
+     "uk": "одягатися"
+    }
+   ]
+  },
+  {
+   "en": "You get dressed quickly.",
+   "uk": "Ти швидко одягаєшся.",
+   "fr": "Tu t'habilles vite.",
+   "vocab": [
+    {
+     "fr": "s'habiller",
+     "en": "to get dressed",
+     "uk": "одягатися"
+    }
+   ]
+  },
+  {
+   "en": "I shower in the morning.",
+   "uk": "Я приймаю душ уранці.",
+   "fr": "Je me douche le matin.",
+   "vocab": [
+    {
+     "fr": "se doucher",
+     "en": "to shower",
+     "uk": "приймати душ"
+    }
+   ]
+  },
+  {
+   "en": "I'm hurrying!",
+   "uk": "Я поспішаю!",
+   "fr": "Je me dépêche!",
+   "vocab": [
+    {
+     "fr": "se dépêcher",
+     "en": "to hurry",
+     "uk": "поспішати"
+    }
+   ]
+  },
+  {
+   "en": "You rest on Sundays.",
+   "uk": "Ти відпочиваєш у неділю.",
+   "fr": "Tu te reposes le dimanche.",
+   "vocab": [
+    {
+     "fr": "se reposer",
+     "en": "to rest",
+     "uk": "відпочивати"
+    }
+   ]
+  }
+ ]
+}

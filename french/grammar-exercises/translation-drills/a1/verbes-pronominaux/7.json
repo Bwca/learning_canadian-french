@@ -1,0 +1,110 @@
+{
+ "title": {
+  "en": "Verbes pronominaux — me, te, se… (set 7: with or without se?)",
+  "uk": "Verbes pronominaux — me, te, se… (набір 7: з se чи без?)"
+ },
+ "exercises": [
+  {
+   "en": "I wash the car.",
+   "uk": "Я мию машину.",
+   "fr": "Je lave l'auto.",
+   "vocab": [
+    {
+     "fr": "laver / se laver",
+     "en": "to wash something / to wash (oneself)",
+     "uk": "мити щось / митися"
+    }
+   ]
+  },
+  {
+   "en": "I wash.",
+   "uk": "Я миюся.",
+   "fr": "Je me lave.",
+   "vocab": [
+    {
+     "fr": "se laver",
+     "en": "to wash (oneself)",
+     "uk": "митися"
+    }
+   ]
+  },
+  {
+   "en": "I put the children to bed, then I go to bed.",
+   "uk": "Я вкладаю дітей, потім лягаю сам.",
+   "fr": "Je couche les enfants, puis je me couche.",
+   "vocab": [
+    {
+     "fr": "coucher / se coucher",
+     "en": "to put to bed / to go to bed",
+     "uk": "вкладати спати / лягати спати"
+    }
+   ]
+  },
+  {
+   "en": "I call my mother.",
+   "uk": "Я телефоную мамі.",
+   "fr": "J'appelle ma mère.",
+   "vocab": [
+    {
+     "fr": "appeler / s'appeler",
+     "en": "to call / to be called",
+     "uk": "телефонувати, кликати / звуватися"
+    }
+   ]
+  },
+  {
+   "en": "My mother's name is Nadia.",
+   "uk": "Мою маму звати Надія.",
+   "fr": "Ma mère s'appelle Nadia.",
+   "vocab": []
+  },
+  {
+   "en": "She wakes the children up at seven.",
+   "uk": "Вона будить дітей о сьомій.",
+   "fr": "Elle réveille les enfants à sept heures.",
+   "vocab": [
+    {
+     "fr": "réveiller / se réveiller",
+     "en": "to wake someone up / to wake up",
+     "uk": "будити / прокидатися"
+    }
+   ]
+  },
+  {
+   "en": "She wakes up at six.",
+   "uk": "Вона прокидається о шостій.",
+   "fr": "Elle se réveille à six heures.",
+   "vocab": []
+  },
+  {
+   "en": "We walk the dog.",
+   "uk": "Ми вигулюємо собаку.",
+   "fr": "Nous promenons le chien.",
+   "vocab": [
+    {
+     "fr": "promener / se promener",
+     "en": "to walk (a dog) / to go for a walk",
+     "uk": "вигулювати / гуляти"
+    }
+   ]
+  },
+  {
+   "en": "We go for a walk.",
+   "uk": "Ми гуляємо.",
+   "fr": "Nous nous promenons.",
+   "vocab": []
+  },
+  {
+   "en": "He dresses the baby, then he gets dressed.",
+   "uk": "Він одягає малюка, потім одягається сам.",
+   "fr": "Il habille le bébé, puis il s'habille.",
+   "vocab": [
+    {
+     "fr": "habiller / s'habiller",
+     "en": "to dress someone / to get dressed",
+     "uk": "одягати когось / одягатися"
+    }
+   ]
+  }
+ ]
+}

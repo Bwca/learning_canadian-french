@@ -1,0 +1,122 @@
+{
+ "title": {
+  "en": "Verbes pronominaux — me, te, se… (set 4: negation)",
+  "uk": "Verbes pronominaux — me, te, se… (набір 4: заперечення)"
+ },
+ "exercises": [
+  {
+   "en": "I don't get up early.",
+   "uk": "Я не встаю рано.",
+   "fr": "Je ne me lève pas tôt.",
+   "vocab": [
+    {
+     "fr": "ne + pronoun + verb + pas",
+     "en": "the reflexive pronoun stays glued to the verb, inside ne … pas",
+     "uk": "зворотний займенник стоїть біля дієслова, всередині ne … pas"
+    }
+   ]
+  },
+  {
+   "en": "You don't go to bed late.",
+   "uk": "Ти не лягаєш пізно.",
+   "fr": "Tu ne te couches pas tard.",
+   "vocab": [
+    {
+     "fr": "ne + pronoun + verb + pas",
+     "en": "the reflexive pronoun stays glued to the verb, inside ne … pas",
+     "uk": "зворотний займенник стоїть біля дієслова, всередині ne … pas"
+    }
+   ]
+  },
+  {
+   "en": "He doesn't shave.",
+   "uk": "Він не голиться.",
+   "fr": "Il ne se rase pas.",
+   "vocab": [
+    {
+     "fr": "se raser",
+     "en": "to shave",
+     "uk": "голитися"
+    }
+   ]
+  },
+  {
+   "en": "We don't hurry.",
+   "uk": "Ми не поспішаємо.",
+   "fr": "Nous ne nous dépêchons pas.",
+   "vocab": [
+    {
+     "fr": "se dépêcher",
+     "en": "to hurry",
+     "uk": "поспішати"
+    }
+   ]
+  },
+  {
+   "en": "I'm not bored.",
+   "uk": "Мені не нудно.",
+   "fr": "Je ne m'ennuie pas.",
+   "vocab": [
+    {
+     "fr": "s'ennuyer",
+     "en": "to be bored (je m'ennuie, nous nous ennuyons)",
+     "uk": "нудьгувати (je m'ennuie, nous nous ennuyons)"
+    }
+   ]
+  },
+  {
+   "en": "Her name isn't Sophie.",
+   "uk": "Її звуть не Софі.",
+   "fr": "Elle ne s'appelle pas Sophie.",
+   "vocab": []
+  },
+  {
+   "en": "They don't argue.",
+   "uk": "Вони не сваряться.",
+   "fr": "Ils ne se chicanent pas.",
+   "vocab": [
+    {
+     "fr": "se chicaner",
+     "en": "to argue, to squabble (Québec; France: se disputer)",
+     "uk": "сваритися (у Квебеку; у Франції: se disputer)"
+    }
+   ]
+  },
+  {
+   "en": "You (plural) don't rest enough.",
+   "uk": "Ви недостатньо відпочиваєте.",
+   "fr": "Vous ne vous reposez pas assez.",
+   "vocab": [
+    {
+     "fr": "se reposer",
+     "en": "to rest",
+     "uk": "відпочивати"
+    }
+   ]
+  },
+  {
+   "en": "I never get up before eight.",
+   "uk": "Я ніколи не встаю до восьмої.",
+   "fr": "Je ne me lève jamais avant huit heures.",
+   "vocab": [
+    {
+     "fr": "ne … jamais",
+     "en": "never",
+     "uk": "ніколи"
+    }
+   ]
+  },
+  {
+   "en": "The children don't get dressed on their own.",
+   "uk": "Діти не одягаються самі.",
+   "fr": "Les enfants ne s'habillent pas seuls.",
+   "vocab": [
+    {
+     "fr": "seul, seuls",
+     "en": "alone, on one's own",
+     "uk": "сам, самі"
+    }
+   ]
+  }
+ ]
+}

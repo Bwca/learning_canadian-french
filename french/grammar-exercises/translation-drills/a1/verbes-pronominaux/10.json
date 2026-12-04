@@ -1,0 +1,104 @@
+{
+ "title": {
+  "en": "Verbes pronominaux — me, te, se… (set 10: review — my morning)",
+  "uk": "Verbes pronominaux — me, te, se… (набір 10: повторення — мій ранок)"
+ },
+ "exercises": [
+  {
+   "en": "I wake up at half past six.",
+   "uk": "Я прокидаюся о пів на сьому.",
+   "fr": "Je me réveille à six heures et demie.",
+   "vocab": []
+  },
+  {
+   "en": "I get up right away.",
+   "uk": "Я одразу встаю.",
+   "fr": "Je me lève tout de suite.",
+   "vocab": [
+    {
+     "fr": "tout de suite",
+     "en": "right away",
+     "uk": "одразу"
+    }
+   ]
+  },
+  {
+   "en": "I shower and get dressed.",
+   "uk": "Я приймаю душ і одягаюся.",
+   "fr": "Je me douche et je m'habille.",
+   "vocab": [
+    {
+     "fr": "je me douche et je m'habille",
+     "en": "repeat the subject and pronoun with each verb",
+     "uk": "підмет і займенник повторюють з кожним дієсловом"
+    }
+   ]
+  },
+  {
+   "en": "My husband shaves and brushes his teeth.",
+   "uk": "Мій чоловік голиться й чистить зуби.",
+   "fr": "Mon mari se rase et se brosse les dents.",
+   "vocab": [
+    {
+     "fr": "se brosser les dents",
+     "en": "to brush one's teeth — the reflexive shows whose, so « les », not « mes »",
+     "uk": "чистити зуби — зворотний займенник показує чиї, тому « les », а не « mes »"
+    }
+   ]
+  },
+  {
+   "en": "The children don't want to get up.",
+   "uk": "Діти не хочуть вставати.",
+   "fr": "Les enfants ne veulent pas se lever.",
+   "vocab": []
+  },
+  {
+   "en": "We hurry because the bus comes at eight.",
+   "uk": "Ми поспішаємо, бо автобус приходить о восьмій.",
+   "fr": "On se dépêche parce que l'autobus passe à huit heures.",
+   "vocab": [
+    {
+     "fr": "l'autobus (m.)",
+     "en": "bus (Québec; France: le bus)",
+     "uk": "автобус (у Квебеку; у Франції: le bus)"
+    }
+   ]
+  },
+  {
+   "en": "In winter, we dress warmly.",
+   "uk": "Узимку ми тепло одягаємося.",
+   "fr": "L'hiver, on s'habille chaudement.",
+   "vocab": [
+    {
+     "fr": "chaudement",
+     "en": "warmly",
+     "uk": "тепло"
+    }
+   ]
+  },
+  {
+   "en": "In the evening, we rest.",
+   "uk": "Увечері ми відпочиваємо.",
+   "fr": "Le soir, on se repose.",
+   "vocab": []
+  },
+  {
+   "en": "I miss my family in Ukraine.",
+   "uk": "Я сумую за родиною в Україні.",
+   "fr": "Je m'ennuie de ma famille en Ukraine.",
+   "vocab": [
+    {
+     "fr": "s'ennuyer de",
+     "en": "to miss someone (Québec; France: … me manque)",
+     "uk": "сумувати за кимось (у Квебеку; у Франції: … me manque)"
+    }
+   ]
+  },
+  {
+   "en": "We go to bed at eleven.",
+   "uk": "Ми лягаємо спати об одинадцятій.",
+   "fr": "Nous nous couchons à onze heures.",
+   "vocab": []
+  }
+ ]
+}
