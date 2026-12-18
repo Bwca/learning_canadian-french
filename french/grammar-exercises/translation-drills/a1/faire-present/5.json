@@ -1,0 +1,116 @@
+{
+ "title": {
+  "en": "Faire — present tense (set 5: chores and errands)",
+  "uk": "Faire — теперішній час (набір 5: хатні справи й доручення)"
+ },
+ "exercises": [
+  {
+   "en": "I do the groceries on Saturday.",
+   "uk": "Я купую продукти в суботу.",
+   "fr": "Je fais l'épicerie le samedi.",
+   "vocab": [
+    {
+     "fr": "faire l'épicerie",
+     "en": "to do the grocery shopping (Québec; France: faire les courses)",
+     "uk": "купувати продукти (у Квебеку; у Франції: faire les courses)"
+    }
+   ]
+  },
+  {
+   "en": "He does the laundry.",
+   "uk": "Він пере білизну.",
+   "fr": "Il fait le lavage.",
+   "vocab": [
+    {
+     "fr": "faire le lavage",
+     "en": "to do the laundry (Québec; France: faire la lessive)",
+     "uk": "прати (у Квебеку; у Франції: faire la lessive)"
+    }
+   ]
+  },
+  {
+   "en": "You do the dishes and I clean.",
+   "uk": "Ти миєш посуд, а я прибираю.",
+   "fr": "Tu fais la vaisselle et je fais le ménage.",
+   "vocab": []
+  },
+  {
+   "en": "The children make their beds.",
+   "uk": "Діти застеляють ліжка.",
+   "fr": "Les enfants font leur lit.",
+   "vocab": [
+    {
+     "fr": "faire son lit",
+     "en": "to make one's bed",
+     "uk": "застеляти ліжко"
+    }
+   ]
+  },
+  {
+   "en": "I run errands downtown.",
+   "uk": "Я ходжу по справах у центрі.",
+   "fr": "Je fais des commissions au centre-ville.",
+   "vocab": [
+    {
+     "fr": "faire des commissions",
+     "en": "to run errands (Québec)",
+     "uk": "ходити по справах (у Квебеку)"
+    }
+   ]
+  },
+  {
+   "en": "We wait in line at the bank.",
+   "uk": "Ми стоїмо в черзі в банку.",
+   "fr": "Nous faisons la file à la banque.",
+   "vocab": [
+    {
+     "fr": "faire la file",
+     "en": "to wait in line (Québec; France: faire la queue)",
+     "uk": "стояти в черзі (у Квебеку; у Франції: faire la queue)"
+    }
+   ]
+  },
+  {
+   "en": "My husband fills up the car.",
+   "uk": "Мій чоловік заправляє машину.",
+   "fr": "Mon mari fait le plein.",
+   "vocab": [
+    {
+     "fr": "faire le plein",
+     "en": "to fill up (gas)",
+     "uk": "заправлятися (пальним)"
+    }
+   ]
+  },
+  {
+   "en": "They (f.) do the shopping at the market.",
+   "uk": "Вони (жін.) купують продукти на ринку.",
+   "fr": "Elles font les courses au marché.",
+   "vocab": [
+    {
+     "fr": "faire les courses",
+     "en": "to do the shopping (France; Québec: faire l'épicerie)",
+     "uk": "купувати продукти (у Франції; у Квебеку: faire l'épicerie)"
+    }
+   ]
+  },
+  {
+   "en": "Who cooks at your place?",
+   "uk": "Хто у вас удома готує?",
+   "fr": "Qui fait la cuisine chez vous?",
+   "vocab": []
+  },
+  {
+   "en": "I'm not doing the dishes tonight!",
+   "uk": "Сьогодні ввечері я не мию посуд!",
+   "fr": "Je ne fais pas la vaisselle ce soir!",
+   "vocab": [
+    {
+     "fr": "ne … pas la",
+     "en": "« la » stays: only du / de la / des / un / une become « de »",
+     "uk": "« la » лишається: на « de » змінюються лише du / de la / des / un / une"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "title": {
+  "en": "Prendre, apprendre, comprendre — present tense (set 5: negation and questions)",
+  "uk": "Prendre, apprendre, comprendre — теперішній час (набір 5: заперечення й питання)"
+ },
+ "exercises": [
+  {
+   "en": "I don't take the car in winter.",
+   "uk": "Узимку я не їжджу машиною.",
+   "fr": "Je ne prends pas l'auto l'hiver.",
+   "vocab": [
+    {
+     "fr": "l'auto (f.)",
+     "en": "car (Québec; also la voiture)",
+     "uk": "машина (у Квебеку; також la voiture)"
+    }
+   ]
+  },
+  {
+   "en": "What are you having?",
+   "uk": "Що ти будеш?",
+   "fr": "Qu'est-ce que tu prends?",
+   "vocab": []
+  },
+  {
+   "en": "She doesn't take sugar.",
+   "uk": "Вона п'є без цукру.",
+   "fr": "Elle ne prend pas de sucre.",
+   "vocab": [
+    {
+     "fr": "ne … pas de",
+     "en": "du becomes « de » after a negative",
+     "uk": "du після заперечення стає « de »"
+    }
+   ]
+  },
+  {
+   "en": "Which bus are you taking?",
+   "uk": "Яким автобусом ти їдеш?",
+   "fr": "Quel autobus est-ce que tu prends?",
+   "vocab": [
+    {
+     "fr": "quel",
+     "en": "which (masc.)",
+     "uk": "який (чол. рід)"
+    }
+   ]
+  },
+  {
+   "en": "We don't understand the rules.",
+   "uk": "Ми не розуміємо правил.",
+   "fr": "Nous ne comprenons pas les règles.",
+   "vocab": []
+  },
+  {
+   "en": "Are the children learning French at school?",
+   "uk": "Діти вчать французьку в школі?",
+   "fr": "Est-ce que les enfants apprennent le français à l'école?",
+   "vocab": []
+  },
+  {
+   "en": "Why aren't you taking the metro?",
+   "uk": "Чому ти не їдеш на метро?",
+   "fr": "Pourquoi est-ce que tu ne prends pas le métro?",
+   "vocab": []
+  },
+  {
+   "en": "They don't take vacations.",
+   "uk": "Вони не беруть відпустки.",
+   "fr": "Ils ne prennent pas de vacances.",
+   "vocab": []
+  },
+  {
+   "en": "What are you (plural) learning?",
+   "uk": "Що ви вчите?",
+   "fr": "Qu'est-ce que vous apprenez?",
+   "vocab": []
+  },
+  {
+   "en": "I don't understand why.",
+   "uk": "Я не розумію чому.",
+   "fr": "Je ne comprends pas pourquoi.",
+   "vocab": []
+  }
+ ]
+}

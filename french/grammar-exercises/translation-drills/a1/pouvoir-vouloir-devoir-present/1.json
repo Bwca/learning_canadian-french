@@ -1,0 +1,97 @@
+{
+ "title": {
+  "en": "Pouvoir, vouloir, devoir — present tense (set 1: pouvoir)",
+  "uk": "Pouvoir, vouloir, devoir — теперішній час (набір 1: pouvoir)"
+ },
+ "exercises": [
+  {
+   "en": "I can come.",
+   "uk": "Я можу прийти.",
+   "fr": "Je peux venir.",
+   "vocab": [
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to (je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent)",
+     "uk": "могти (je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent)"
+    },
+    {
+     "fr": "+ infinitive",
+     "en": "the second verb stays in the infinitive: je peux venir",
+     "uk": "друге дієслово лишається в інфінітиві: je peux venir"
+    }
+   ]
+  },
+  {
+   "en": "Can you help me?",
+   "uk": "Можеш мені допомогти?",
+   "fr": "Est-ce que tu peux m'aider?",
+   "vocab": [
+    {
+     "fr": "m'aider",
+     "en": "to help me — « me » goes before the infinitive",
+     "uk": "допомогти мені — « me » стоїть перед інфінітивом"
+    }
+   ]
+  },
+  {
+   "en": "He can drive.",
+   "uk": "Він уміє водити.",
+   "fr": "Il peut conduire.",
+   "vocab": []
+  },
+  {
+   "en": "We can leave.",
+   "uk": "Ми можемо йти.",
+   "fr": "Nous pouvons partir.",
+   "vocab": []
+  },
+  {
+   "en": "Can you (formal) repeat?",
+   "uk": "Можете повторити?",
+   "fr": "Est-ce que vous pouvez répéter?",
+   "vocab": []
+  },
+  {
+   "en": "They can stay.",
+   "uk": "Вони можуть залишитися.",
+   "fr": "Ils peuvent rester.",
+   "vocab": [
+    {
+     "fr": "ils peuvent",
+     "en": "the vowel changes: [pœv]",
+     "uk": "голосний змінюється: [pœv]"
+    }
+   ]
+  },
+  {
+   "en": "She can speak three languages.",
+   "uk": "Вона розмовляє трьома мовами.",
+   "fr": "Elle peut parler trois langues.",
+   "vocab": []
+  },
+  {
+   "en": "We can start.",
+   "uk": "Можемо починати.",
+   "fr": "On peut commencer.",
+   "vocab": []
+  },
+  {
+   "en": "I can't sleep.",
+   "uk": "Я не можу заснути.",
+   "fr": "Je ne peux pas dormir.",
+   "vocab": [
+    {
+     "fr": "ne … pas",
+     "en": "wraps the first verb only: je ne peux pas venir",
+     "uk": "охоплює лише перше дієслово: je ne peux pas venir"
+    }
+   ]
+  },
+  {
+   "en": "The children can play outside.",
+   "uk": "Діти можуть гратися надворі.",
+   "fr": "Les enfants peuvent jouer dehors.",
+   "vocab": []
+  }
+ ]
+}

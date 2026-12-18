@@ -1,0 +1,127 @@
+{
+ "title": {
+  "en": "Prendre, apprendre, comprendre — present tense (set 1: prendre, all persons)",
+  "uk": "Prendre, apprendre, comprendre — теперішній час (набір 1: prendre, усі особи)"
+ },
+ "exercises": [
+  {
+   "en": "I take the bus.",
+   "uk": "Я їжджу автобусом.",
+   "fr": "Je prends l'autobus.",
+   "vocab": [
+    {
+     "fr": "prendre",
+     "en": "to take (je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent)",
+     "uk": "брати (je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent)"
+    },
+    {
+     "fr": "l'autobus (m.)",
+     "en": "bus (Québec; France: le bus)",
+     "uk": "автобус (у Квебеку; у Франції: le bus)"
+    }
+   ]
+  },
+  {
+   "en": "Are you having a coffee?",
+   "uk": "Ти будеш каву?",
+   "fr": "Est-ce que tu prends un café?",
+   "vocab": [
+    {
+     "fr": "prendre + food or drink",
+     "en": "to have (eat or drink)",
+     "uk": "їсти чи пити, брати (страву, напій)"
+    }
+   ]
+  },
+  {
+   "en": "He's taking a shower.",
+   "uk": "Він приймає душ.",
+   "fr": "Il prend une douche.",
+   "vocab": [
+    {
+     "fr": "prendre une douche",
+     "en": "to take a shower",
+     "uk": "приймати душ"
+    }
+   ]
+  },
+  {
+   "en": "We take the metro.",
+   "uk": "Ми їздимо на метро.",
+   "fr": "Nous prenons le métro.",
+   "vocab": [
+    {
+     "fr": "nous prenons, vous prenez",
+     "en": "one n, said [pʁənɔ̃], [pʁəne]",
+     "uk": "одне n, вимовляють [pʁənɔ̃], [pʁəne]"
+    }
+   ]
+  },
+  {
+   "en": "Do you (formal) take sugar?",
+   "uk": "Ви п'єте із цукром?",
+   "fr": "Est-ce que vous prenez du sucre?",
+   "vocab": [
+    {
+     "fr": "nous prenons, vous prenez",
+     "en": "one n, said [pʁənɔ̃], [pʁəne]",
+     "uk": "одне n, вимовляють [pʁənɔ̃], [pʁəne]"
+    }
+   ]
+  },
+  {
+   "en": "They take the train.",
+   "uk": "Вони їдуть потягом.",
+   "fr": "Ils prennent le train.",
+   "vocab": [
+    {
+     "fr": "ils prennent",
+     "en": "double n, and you hear it: [pʁɛn]",
+     "uk": "подвійне n, і його чути: [pʁɛn]"
+    }
+   ]
+  },
+  {
+   "en": "She has breakfast at seven.",
+   "uk": "Вона снідає о сьомій.",
+   "fr": "Elle prend son déjeuner à sept heures.",
+   "vocab": [
+    {
+     "fr": "le déjeuner",
+     "en": "breakfast (Québec; France: le petit-déjeuner)",
+     "uk": "сніданок (у Квебеку; у Франції: le petit-déjeuner)"
+    }
+   ]
+  },
+  {
+   "en": "We're taking a taxi.",
+   "uk": "Ми беремо таксі.",
+   "fr": "On prend un taxi.",
+   "vocab": []
+  },
+  {
+   "en": "I'm taking a picture.",
+   "uk": "Я фотографую.",
+   "fr": "Je prends une photo.",
+   "vocab": [
+    {
+     "fr": "prendre une photo",
+     "en": "to take a picture",
+     "uk": "фотографувати"
+    }
+   ]
+  },
+  {
+   "en": "The children have their snack.",
+   "uk": "Діти їдять перекус.",
+   "fr": "Les enfants prennent leur collation.",
+   "vocab": [
+    {
+     "fr": "la collation",
+     "en": "snack (Québec; France: le goûter)",
+     "uk": "перекус (у Квебеку; у Франції: le goûter)"
+    }
+   ]
+  }
+ ]
+}

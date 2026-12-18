@@ -1,0 +1,115 @@
+{
+ "title": {
+  "en": "Pouvoir, vouloir, devoir — present tense (set 4: je voudrais — asking politely)",
+  "uk": "Pouvoir, vouloir, devoir — теперішній час (набір 4: je voudrais — ввічливе прохання)"
+ },
+ "exercises": [
+  {
+   "en": "I would like a coffee, please.",
+   "uk": "Я хотів би каву, будь ласка.",
+   "fr": "Je voudrais un café, s'il vous plaît.",
+   "vocab": [
+    {
+     "fr": "je voudrais",
+     "en": "I would like — the polite way to ask for something",
+     "uk": "я хотів би / хотіла б — ввічливе прохання"
+    }
+   ]
+  },
+  {
+   "en": "I would like to book a table.",
+   "uk": "Я хотіла б забронювати столик.",
+   "fr": "Je voudrais réserver une table.",
+   "vocab": [
+    {
+     "fr": "je voudrais",
+     "en": "I would like — the polite way to ask for something",
+     "uk": "я хотів би / хотіла б — ввічливе прохання"
+    },
+    {
+     "fr": "réserver",
+     "en": "to book",
+     "uk": "бронювати"
+    }
+   ]
+  },
+  {
+   "en": "We would like two tickets.",
+   "uk": "Ми хотіли б два квитки.",
+   "fr": "Nous voudrions deux billets.",
+   "vocab": [
+    {
+     "fr": "nous voudrions",
+     "en": "we would like",
+     "uk": "ми хотіли б"
+    }
+   ]
+  },
+  {
+   "en": "I would like to speak to Mrs. Roy.",
+   "uk": "Я хотів би поговорити з пані Руа.",
+   "fr": "Je voudrais parler à madame Roy.",
+   "vocab": []
+  },
+  {
+   "en": "I would like to try on this dress.",
+   "uk": "Я хотіла б приміряти цю сукню.",
+   "fr": "Je voudrais essayer cette robe.",
+   "vocab": []
+  },
+  {
+   "en": "Would you (formal) like something to drink?",
+   "uk": "Хочете чогось випити?",
+   "fr": "Est-ce que vous voulez quelque chose à boire?",
+   "vocab": [
+    {
+     "fr": "quelque chose à boire",
+     "en": "something to drink",
+     "uk": "щось випити"
+    }
+   ]
+  },
+  {
+   "en": "Do you want a coffee? Yes, I'd love one.",
+   "uk": "Хочеш кави? Так, із задоволенням.",
+   "fr": "Tu veux un café? Oui, je veux bien.",
+   "vocab": [
+    {
+     "fr": "je veux bien",
+     "en": "yes please, gladly",
+     "uk": "так, із задоволенням"
+    }
+   ]
+  },
+  {
+   "en": "I would like an appointment.",
+   "uk": "Я хотіла б записатися на прийом.",
+   "fr": "Je voudrais un rendez-vous.",
+   "vocab": []
+  },
+  {
+   "en": "I would like to know the price.",
+   "uk": "Я хотів би дізнатися ціну.",
+   "fr": "Je voudrais savoir le prix.",
+   "vocab": [
+    {
+     "fr": "savoir",
+     "en": "to know",
+     "uk": "знати"
+    }
+   ]
+  },
+  {
+   "en": "I'd like a poutine and a soft drink.",
+   "uk": "Я хотів би путін і газовану воду.",
+   "fr": "Je voudrais une poutine et une liqueur.",
+   "vocab": [
+    {
+     "fr": "la liqueur",
+     "en": "soft drink (Québec; France: la boisson gazeuse, le soda)",
+     "uk": "газований напій (у Квебеку; у Франції: la boisson gazeuse, le soda)"
+    }
+   ]
+  }
+ ]
+}

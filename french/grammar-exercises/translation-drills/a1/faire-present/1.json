@@ -1,0 +1,133 @@
+{
+ "title": {
+  "en": "Faire — present tense (set 1: je, tu, il, elle)",
+  "uk": "Faire — теперішній час (набір 1: je, tu, il, elle)"
+ },
+ "exercises": [
+  {
+   "en": "I'm doing my homework.",
+   "uk": "Я роблю домашнє завдання.",
+   "fr": "Je fais mes devoirs.",
+   "vocab": [
+    {
+     "fr": "faire",
+     "en": "to do, to make (je fais, tu fais, il fait, nous faisons, vous faites, ils font)",
+     "uk": "робити (je fais, tu fais, il fait, nous faisons, vous faites, ils font)"
+    },
+    {
+     "fr": "les devoirs (m.)",
+     "en": "homework",
+     "uk": "домашнє завдання"
+    }
+   ]
+  },
+  {
+   "en": "What are you doing?",
+   "uk": "Що ти робиш?",
+   "fr": "Qu'est-ce que tu fais?",
+   "vocab": [
+    {
+     "fr": "Qu'est-ce que tu fais?",
+     "en": "What are you doing? / What do you do?",
+     "uk": "Що ти робиш?"
+    }
+   ]
+  },
+  {
+   "en": "He's cooking.",
+   "uk": "Він готує їсти.",
+   "fr": "Il fait la cuisine.",
+   "vocab": [
+    {
+     "fr": "faire la cuisine",
+     "en": "to cook",
+     "uk": "готувати їжу"
+    }
+   ]
+  },
+  {
+   "en": "She does yoga.",
+   "uk": "Вона займається йогою.",
+   "fr": "Elle fait du yoga.",
+   "vocab": [
+    {
+     "fr": "faire du / de la / des",
+     "en": "to do a sport or activity (faire du ski, de la natation)",
+     "uk": "займатися спортом чи заняттям (faire du ski, de la natation)"
+    }
+   ]
+  },
+  {
+   "en": "I'm cleaning the house.",
+   "uk": "Я прибираю в домі.",
+   "fr": "Je fais le ménage.",
+   "vocab": [
+    {
+     "fr": "faire le ménage",
+     "en": "to clean, to do the housework",
+     "uk": "прибирати"
+    }
+   ]
+  },
+  {
+   "en": "Do you play sports?",
+   "uk": "Ти займаєшся спортом?",
+   "fr": "Est-ce que tu fais du sport?",
+   "vocab": [
+    {
+     "fr": "faire du / de la / des",
+     "en": "to do a sport or activity (faire du ski, de la natation)",
+     "uk": "займатися спортом чи заняттям (faire du ski, de la natation)"
+    }
+   ]
+  },
+  {
+   "en": "We're taking a break.",
+   "uk": "Ми робимо перерву.",
+   "fr": "On fait une pause.",
+   "vocab": [
+    {
+     "fr": "on fait",
+     "en": "on = nous in speech, with the « il » form",
+     "uk": "on = nous у розмові, з формою « il »"
+    }
+   ]
+  },
+  {
+   "en": "My father makes supper.",
+   "uk": "Мій тато готує вечерю.",
+   "fr": "Mon père fait le souper.",
+   "vocab": [
+    {
+     "fr": "le souper",
+     "en": "supper (Québec; France: le dîner)",
+     "uk": "вечеря (у Квебеку; у Франції: le dîner)"
+    }
+   ]
+  },
+  {
+   "en": "I'm making a cake.",
+   "uk": "Я печу торт.",
+   "fr": "Je fais un gâteau.",
+   "vocab": [
+    {
+     "fr": "le gâteau",
+     "en": "cake",
+     "uk": "торт"
+    }
+   ]
+  },
+  {
+   "en": "You make a lot of mistakes.",
+   "uk": "Ти робиш багато помилок.",
+   "fr": "Tu fais beaucoup d'erreurs.",
+   "vocab": [
+    {
+     "fr": "beaucoup de",
+     "en": "a lot of — « de », not « des »",
+     "uk": "багато — « de », а не « des »"
+    }
+   ]
+  }
+ ]
+}

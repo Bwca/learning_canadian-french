@@ -1,0 +1,116 @@
+{
+ "title": {
+  "en": "Aller — present tense (set 1: all persons)",
+  "uk": "Aller — теперішній час (набір 1: усі особи)"
+ },
+ "exercises": [
+  {
+   "en": "I'm going to school.",
+   "uk": "Я йду до школи.",
+   "fr": "Je vais à l'école.",
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go (je vais, tu vas, il va, nous allons, vous allez, ils vont)",
+     "uk": "іти, їхати (je vais, tu vas, il va, nous allons, vous allez, ils vont)"
+    }
+   ]
+  },
+  {
+   "en": "Are you going to work?",
+   "uk": "Ти йдеш на роботу?",
+   "fr": "Est-ce que tu vas au travail?",
+   "vocab": [
+    {
+     "fr": "au, à la, à l', aux",
+     "en": "à + le = au, à + les = aux; à la and à l' don't change",
+     "uk": "à + le = au, à + les = aux; à la і à l' не змінюються"
+    }
+   ]
+  },
+  {
+   "en": "He's going to Québec City.",
+   "uk": "Він їде в місто Квебек.",
+   "fr": "Il va à Québec.",
+   "vocab": [
+    {
+     "fr": "à + city",
+     "en": "to a city",
+     "uk": "до міста"
+    }
+   ]
+  },
+  {
+   "en": "We're going to the park.",
+   "uk": "Ми йдемо в парк.",
+   "fr": "Nous allons au parc.",
+   "vocab": [
+    {
+     "fr": "nous allons",
+     "en": "liaison: [nu z‿alɔ̃]",
+     "uk": "зв'язування: [nu z‿alɔ̃]"
+    }
+   ]
+  },
+  {
+   "en": "Are you (formal) well?",
+   "uk": "Як ви почуваєтеся?",
+   "fr": "Vous allez bien?",
+   "vocab": [
+    {
+     "fr": "aller bien",
+     "en": "to be well (health)",
+     "uk": "мати добре самопочуття"
+    }
+   ]
+  },
+  {
+   "en": "They (f.) are going to the movies.",
+   "uk": "Вони (жін.) йдуть у кіно.",
+   "fr": "Elles vont au cinéma.",
+   "vocab": [
+    {
+     "fr": "ils vont, elles vont",
+     "en": "they go — no liaison here",
+     "uk": "вони йдуть — тут без зв'язування"
+    }
+   ]
+  },
+  {
+   "en": "We're going to the restaurant.",
+   "uk": "Ми йдемо в ресторан.",
+   "fr": "On va au restaurant.",
+   "vocab": []
+  },
+  {
+   "en": "I'm going to the doctor's.",
+   "uk": "Я йду до лікаря.",
+   "fr": "Je vais chez le médecin.",
+   "vocab": [
+    {
+     "fr": "chez",
+     "en": "to someone's place or office",
+     "uk": "до когось"
+    }
+   ]
+  },
+  {
+   "en": "My parents are going to Ukraine.",
+   "uk": "Мої батьки їдуть в Україну.",
+   "fr": "Mes parents vont en Ukraine.",
+   "vocab": [
+    {
+     "fr": "en + fem. country",
+     "en": "to a feminine country",
+     "uk": "до країни жіночого роду"
+    }
+   ]
+  },
+  {
+   "en": "Where are you going?",
+   "uk": "Куди ти йдеш?",
+   "fr": "Où est-ce que tu vas?",
+   "vocab": []
+  }
+ ]
+}

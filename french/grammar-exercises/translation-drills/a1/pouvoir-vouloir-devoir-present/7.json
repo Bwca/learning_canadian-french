@@ -1,0 +1,98 @@
+{
+ "title": {
+  "en": "Pouvoir, vouloir, devoir — present tense (set 7: negation)",
+  "uk": "Pouvoir, vouloir, devoir — теперішній час (набір 7: заперечення)"
+ },
+ "exercises": [
+  {
+   "en": "I can't come.",
+   "uk": "Я не можу прийти.",
+   "fr": "Je ne peux pas venir.",
+   "vocab": [
+    {
+     "fr": "ne … pas",
+     "en": "wraps the first verb only: je ne peux pas venir",
+     "uk": "охоплює лише перше дієслово: je ne peux pas venir"
+    }
+   ]
+  },
+  {
+   "en": "You mustn't smoke here.",
+   "uk": "Тобі не можна тут курити.",
+   "fr": "Tu ne dois pas fumer ici.",
+   "vocab": [
+    {
+     "fr": "ne pas être obligé de",
+     "en": "not to have to — « tu ne dois pas » means « you mustn't »",
+     "uk": "не бути зобов'язаним — « tu ne dois pas » означає « тобі не можна »"
+    }
+   ]
+  },
+  {
+   "en": "You don't have to come.",
+   "uk": "Ти не мусиш приходити.",
+   "fr": "Tu n'es pas obligé de venir.",
+   "vocab": [
+    {
+     "fr": "ne pas être obligé de",
+     "en": "not to have to — « tu ne dois pas » means « you mustn't »",
+     "uk": "не бути зобов'язаним — « tu ne dois pas » означає « тобі не можна »"
+    }
+   ]
+  },
+  {
+   "en": "He doesn't want to eat.",
+   "uk": "Він не хоче їсти.",
+   "fr": "Il ne veut pas manger.",
+   "vocab": []
+  },
+  {
+   "en": "We can't stay.",
+   "uk": "Ми не можемо залишитися.",
+   "fr": "Nous ne pouvons pas rester.",
+   "vocab": []
+  },
+  {
+   "en": "They don't want to leave.",
+   "uk": "Вони не хочуть іти.",
+   "fr": "Ils ne veulent pas partir.",
+   "vocab": []
+  },
+  {
+   "en": "I don't want any coffee.",
+   "uk": "Я не хочу кави.",
+   "fr": "Je ne veux pas de café.",
+   "vocab": [
+    {
+     "fr": "ne … pas de",
+     "en": "un / du become « de » after a negative",
+     "uk": "un / du після заперечення стають « de »"
+    }
+   ]
+  },
+  {
+   "en": "She can't sleep.",
+   "uk": "Вона не може заснути.",
+   "fr": "Elle ne peut pas dormir.",
+   "vocab": []
+  },
+  {
+   "en": "We mustn't forget.",
+   "uk": "Не можна забувати.",
+   "fr": "On ne doit pas oublier.",
+   "vocab": []
+  },
+  {
+   "en": "You (formal) don't have to pay.",
+   "uk": "Ви не мусите платити.",
+   "fr": "Vous n'êtes pas obligé de payer.",
+   "vocab": [
+    {
+     "fr": "ne pas être obligé de",
+     "en": "not to have to — « tu ne dois pas » means « you mustn't »",
+     "uk": "не бути зобов'язаним — « tu ne dois pas » означає « тобі не можна »"
+    }
+   ]
+  }
+ ]
+}

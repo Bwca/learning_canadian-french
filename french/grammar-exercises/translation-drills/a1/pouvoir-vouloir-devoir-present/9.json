@@ -1,0 +1,86 @@
+{
+ "title": {
+  "en": "Pouvoir, vouloir, devoir — present tense (set 9: with reflexive verbs)",
+  "uk": "Pouvoir, vouloir, devoir — теперішній час (набір 9: зі зворотними дієсловами)"
+ },
+ "exercises": [
+  {
+   "en": "I have to get up at six.",
+   "uk": "Мені треба вставати о шостій.",
+   "fr": "Je dois me lever à six heures.",
+   "vocab": [
+    {
+     "fr": "je dois me lever",
+     "en": "the reflexive pronoun matches the subject and goes before the infinitive",
+     "uk": "зворотний займенник відповідає підмету й стоїть перед інфінітивом"
+    }
+   ]
+  },
+  {
+   "en": "You can sit down.",
+   "uk": "Можеш сідати.",
+   "fr": "Tu peux t'asseoir.",
+   "vocab": [
+    {
+     "fr": "s'asseoir",
+     "en": "to sit down",
+     "uk": "сідати"
+    }
+   ]
+  },
+  {
+   "en": "He wants to rest.",
+   "uk": "Він хоче відпочити.",
+   "fr": "Il veut se reposer.",
+   "vocab": []
+  },
+  {
+   "en": "We have to hurry.",
+   "uk": "Нам треба поспішати.",
+   "fr": "Nous devons nous dépêcher.",
+   "vocab": []
+  },
+  {
+   "en": "You (formal) can sit here.",
+   "uk": "Можете сісти тут.",
+   "fr": "Vous pouvez vous asseoir ici.",
+   "vocab": []
+  },
+  {
+   "en": "They (f.) want to have fun.",
+   "uk": "Вони (жін.) хочуть розважитися.",
+   "fr": "Elles veulent s'amuser.",
+   "vocab": []
+  },
+  {
+   "en": "I don't want to go to bed!",
+   "uk": "Я не хочу спати!",
+   "fr": "Je ne veux pas me coucher!",
+   "vocab": []
+  },
+  {
+   "en": "You have to brush your teeth.",
+   "uk": "Тобі треба почистити зуби.",
+   "fr": "Tu dois te brosser les dents.",
+   "vocab": []
+  },
+  {
+   "en": "Can we see each other tomorrow?",
+   "uk": "Можемо побачитися завтра?",
+   "fr": "Est-ce qu'on peut se voir demain?",
+   "vocab": []
+  },
+  {
+   "en": "I want to be able to speak French.",
+   "uk": "Я хочу вміти говорити французькою.",
+   "fr": "Je veux pouvoir parler français.",
+   "vocab": [
+    {
+     "fr": "vouloir pouvoir",
+     "en": "to want to be able to",
+     "uk": "хотіти вміти"
+    }
+   ]
+  }
+ ]
+}

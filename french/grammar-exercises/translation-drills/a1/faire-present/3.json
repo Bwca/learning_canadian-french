@@ -1,0 +1,122 @@
+{
+ "title": {
+  "en": "Faire — present tense (set 3: the weather)",
+  "uk": "Faire — теперішній час (набір 3: погода)"
+ },
+ "exercises": [
+  {
+   "en": "The weather is nice.",
+   "uk": "Гарна погода.",
+   "fr": "Il fait beau.",
+   "vocab": [
+    {
+     "fr": "il fait + adjective",
+     "en": "weather: it's … (il fait beau, froid, chaud)",
+     "uk": "погода: … (il fait beau, froid, chaud)"
+    }
+   ]
+  },
+  {
+   "en": "It's cold.",
+   "uk": "Холодно.",
+   "fr": "Il fait froid.",
+   "vocab": [
+    {
+     "fr": "il fait + adjective",
+     "en": "weather: it's … (il fait beau, froid, chaud)",
+     "uk": "погода: … (il fait beau, froid, chaud)"
+    }
+   ]
+  },
+  {
+   "en": "It's hot today.",
+   "uk": "Сьогодні спекотно.",
+   "fr": "Il fait chaud aujourd'hui.",
+   "vocab": []
+  },
+  {
+   "en": "What's the weather like?",
+   "uk": "Яка погода?",
+   "fr": "Il fait quel temps?",
+   "vocab": [
+    {
+     "fr": "Il fait quel temps?",
+     "en": "What's the weather like? (also: Quel temps fait-il?)",
+     "uk": "Яка погода? (також: Quel temps fait-il?)"
+    }
+   ]
+  },
+  {
+   "en": "It's sunny.",
+   "uk": "Сонячно.",
+   "fr": "Il fait soleil.",
+   "vocab": [
+    {
+     "fr": "il fait soleil",
+     "en": "it's sunny (Québec; France: il y a du soleil)",
+     "uk": "сонячно (у Квебеку; у Франції: il y a du soleil)"
+    }
+   ]
+  },
+  {
+   "en": "The weather is bad.",
+   "uk": "Погана погода.",
+   "fr": "Il fait mauvais.",
+   "vocab": [
+    {
+     "fr": "mauvais",
+     "en": "bad",
+     "uk": "поганий"
+    }
+   ]
+  },
+  {
+   "en": "It's grey this morning.",
+   "uk": "Сьогодні вранці похмуро.",
+   "fr": "Il fait gris ce matin.",
+   "vocab": [
+    {
+     "fr": "il fait gris",
+     "en": "it's overcast, grey",
+     "uk": "похмуро"
+    }
+   ]
+  },
+  {
+   "en": "It's cool tonight.",
+   "uk": "Сьогодні ввечері прохолодно.",
+   "fr": "Il fait frais ce soir.",
+   "vocab": [
+    {
+     "fr": "frais",
+     "en": "cool, fresh",
+     "uk": "прохолодний, свіжий"
+    }
+   ]
+  },
+  {
+   "en": "It's dark at five o'clock.",
+   "uk": "О п'ятій уже темно.",
+   "fr": "Il fait noir à cinq heures.",
+   "vocab": [
+    {
+     "fr": "il fait noir",
+     "en": "it's dark (Québec, common; also: il fait nuit)",
+     "uk": "темно (у Квебеку поширене; також: il fait nuit)"
+    }
+   ]
+  },
+  {
+   "en": "It's not cold, it's mild.",
+   "uk": "Не холодно, тепло.",
+   "fr": "Il ne fait pas froid, il fait doux.",
+   "vocab": [
+    {
+     "fr": "doux",
+     "en": "mild (weather); soft",
+     "uk": "м'який, теплий (про погоду)"
+    }
+   ]
+  }
+ ]
+}

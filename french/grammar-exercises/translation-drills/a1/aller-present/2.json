@@ -1,0 +1,120 @@
+{
+ "title": {
+  "en": "Aller — present tense (set 2: au, à la, à l', aux)",
+  "uk": "Aller — теперішній час (набір 2: au, à la, à l', aux)"
+ },
+ "exercises": [
+  {
+   "en": "I'm going to the convenience store.",
+   "uk": "Я йду в магазинчик.",
+   "fr": "Je vais au dépanneur.",
+   "vocab": [
+    {
+     "fr": "au, à la, à l', aux",
+     "en": "à + le = au, à + les = aux; à la and à l' don't change",
+     "uk": "à + le = au, à + les = aux; à la і à l' не змінюються"
+    },
+    {
+     "fr": "le dépanneur",
+     "en": "convenience store (Québec)",
+     "uk": "магазин біля дому (у Квебеку)"
+    }
+   ]
+  },
+  {
+   "en": "She's going to the pharmacy.",
+   "uk": "Вона йде в аптеку.",
+   "fr": "Elle va à la pharmacie.",
+   "vocab": [
+    {
+     "fr": "au, à la, à l', aux",
+     "en": "à + le = au, à + les = aux; à la and à l' don't change",
+     "uk": "à + le = au, à + les = aux; à la і à l' не змінюються"
+    }
+   ]
+  },
+  {
+   "en": "We're going to the hospital.",
+   "uk": "Ми їдемо в лікарню.",
+   "fr": "Nous allons à l'hôpital.",
+   "vocab": [
+    {
+     "fr": "au, à la, à l', aux",
+     "en": "à + le = au, à + les = aux; à la and à l' don't change",
+     "uk": "à + le = au, à + les = aux; à la і à l' не змінюються"
+    }
+   ]
+  },
+  {
+   "en": "The children are going to the bathroom.",
+   "uk": "Діти йдуть у туалет.",
+   "fr": "Les enfants vont aux toilettes.",
+   "vocab": [
+    {
+     "fr": "au, à la, à l', aux",
+     "en": "à + le = au, à + les = aux; à la and à l' don't change",
+     "uk": "à + le = au, à + les = aux; à la і à l' не змінюються"
+    },
+    {
+     "fr": "les toilettes (f. pl.)",
+     "en": "restroom — always plural",
+     "uk": "туалет — завжди множина"
+    }
+   ]
+  },
+  {
+   "en": "Are you going to the beach?",
+   "uk": "Ти йдеш на пляж?",
+   "fr": "Est-ce que tu vas à la plage?",
+   "vocab": []
+  },
+  {
+   "en": "We're going to the mall.",
+   "uk": "Ми йдемо в торговий центр.",
+   "fr": "On va au centre commercial.",
+   "vocab": [
+    {
+     "fr": "le centre commercial",
+     "en": "mall",
+     "uk": "торговий центр"
+    }
+   ]
+  },
+  {
+   "en": "I'm going to the grocery store.",
+   "uk": "Я йду в продуктовий.",
+   "fr": "Je vais à l'épicerie.",
+   "vocab": []
+  },
+  {
+   "en": "They're going to the United States.",
+   "uk": "Вони їдуть у США.",
+   "fr": "Ils vont aux États-Unis.",
+   "vocab": [
+    {
+     "fr": "aux États-Unis",
+     "en": "to the US (plural country)",
+     "uk": "у США (країна в множині)"
+    }
+   ]
+  },
+  {
+   "en": "He goes to the gym every morning.",
+   "uk": "Він ходить у спортзал щоранку.",
+   "fr": "Il va au gym tous les matins.",
+   "vocab": [
+    {
+     "fr": "le gym",
+     "en": "gym (Québec)",
+     "uk": "спортзал (у Квебеку)"
+    }
+   ]
+  },
+  {
+   "en": "You (formal) are going to the bank on Monday.",
+   "uk": "Ви йдете в банк у понеділок.",
+   "fr": "Vous allez à la banque lundi.",
+   "vocab": []
+  }
+ ]
+}

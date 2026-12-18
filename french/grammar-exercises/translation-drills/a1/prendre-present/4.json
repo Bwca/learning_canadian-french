@@ -1,0 +1,98 @@
+{
+ "title": {
+  "en": "Prendre, apprendre, comprendre — present tense (set 4: comprendre)",
+  "uk": "Prendre, apprendre, comprendre — теперішній час (набір 4: comprendre)"
+ },
+ "exercises": [
+  {
+   "en": "I don't understand.",
+   "uk": "Я не розумію.",
+   "fr": "Je ne comprends pas.",
+   "vocab": [
+    {
+     "fr": "comprendre",
+     "en": "to understand — conjugated like prendre",
+     "uk": "розуміти — як prendre"
+    }
+   ]
+  },
+  {
+   "en": "Do you (formal) understand?",
+   "uk": "Ви розумієте?",
+   "fr": "Est-ce que vous comprenez?",
+   "vocab": []
+  },
+  {
+   "en": "She understands English.",
+   "uk": "Вона розуміє англійську.",
+   "fr": "Elle comprend l'anglais.",
+   "vocab": []
+  },
+  {
+   "en": "We understand the problem.",
+   "uk": "Ми розуміємо проблему.",
+   "fr": "Nous comprenons le problème.",
+   "vocab": []
+  },
+  {
+   "en": "They don't understand the Québec accent.",
+   "uk": "Вони не розуміють квебекського акценту.",
+   "fr": "Ils ne comprennent pas l'accent québécois.",
+   "vocab": [
+    {
+     "fr": "ils prennent",
+     "en": "double n, and you hear it: [pʁɛn]",
+     "uk": "подвійне n, і його чути: [pʁɛn]"
+    }
+   ]
+  },
+  {
+   "en": "I understand a little French.",
+   "uk": "Я трохи розумію французьку.",
+   "fr": "Je comprends un peu le français.",
+   "vocab": [
+    {
+     "fr": "un peu",
+     "en": "a little",
+     "uk": "трохи"
+    }
+   ]
+  },
+  {
+   "en": "Do you understand?",
+   "uk": "Ти розумієш?",
+   "fr": "Est-ce que tu comprends?",
+   "vocab": []
+  },
+  {
+   "en": "My parents understand French.",
+   "uk": "Мої батьки розуміють французьку.",
+   "fr": "Mes parents comprennent le français.",
+   "vocab": []
+  },
+  {
+   "en": "Sorry, I don't understand the question.",
+   "uk": "Вибачте, я не розумію запитання.",
+   "fr": "Désolé, je ne comprends pas la question.",
+   "vocab": [
+    {
+     "fr": "désolé(e)",
+     "en": "sorry",
+     "uk": "перепрошую, вибачте"
+    }
+   ]
+  },
+  {
+   "en": "I understand everything now!",
+   "uk": "Тепер я все розумію!",
+   "fr": "Je comprends tout maintenant!",
+   "vocab": [
+    {
+     "fr": "tout",
+     "en": "everything",
+     "uk": "усе"
+    }
+   ]
+  }
+ ]
+}

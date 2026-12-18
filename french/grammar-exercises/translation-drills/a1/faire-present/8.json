@@ -1,0 +1,115 @@
+{
+ "title": {
+  "en": "Faire — present tense (set 8: review — a Québec winter)",
+  "uk": "Faire — теперішній час (набір 8: повторення — квебекська зима)"
+ },
+ "exercises": [
+  {
+   "en": "In January, it's very cold.",
+   "uk": "У січні дуже холодно.",
+   "fr": "En janvier, il fait très froid.",
+   "vocab": []
+  },
+  {
+   "en": "We go skating on the lake.",
+   "uk": "Ми катаємося на ковзанах на озері.",
+   "fr": "Nous faisons du patin sur le lac.",
+   "vocab": [
+    {
+     "fr": "faire du patin",
+     "en": "to skate (Québec; France: faire du patin à glace)",
+     "uk": "кататися на ковзанах (у Квебеку; у Франції: faire du patin à glace)"
+    }
+   ]
+  },
+  {
+   "en": "The children make a snowman.",
+   "uk": "Діти ліплять сніговика.",
+   "fr": "Les enfants font un bonhomme de neige.",
+   "vocab": [
+    {
+     "fr": "le bonhomme de neige",
+     "en": "snowman",
+     "uk": "сніговик"
+    }
+   ]
+  },
+  {
+   "en": "My father clears the snow.",
+   "uk": "Мій тато прибирає сніг.",
+   "fr": "Mon père fait le déneigement.",
+   "vocab": [
+    {
+     "fr": "le déneigement",
+     "en": "snow clearing (Québec)",
+     "uk": "прибирання снігу (у Квебеку)"
+    }
+   ]
+  },
+  {
+   "en": "What do you do when it snows?",
+   "uk": "Що ти робиш, коли падає сніг?",
+   "fr": "Qu'est-ce que tu fais quand il neige?",
+   "vocab": [
+    {
+     "fr": "il neige",
+     "en": "it's snowing",
+     "uk": "падає сніг"
+    }
+   ]
+  },
+  {
+   "en": "I make hot chocolate.",
+   "uk": "Я варю гарячий шоколад.",
+   "fr": "Je fais du chocolat chaud.",
+   "vocab": []
+  },
+  {
+   "en": "We go snowshoeing in the woods.",
+   "uk": "Ми ходимо в ліс на снігоступах.",
+   "fr": "On fait de la raquette dans le bois.",
+   "vocab": [
+    {
+     "fr": "faire de la raquette",
+     "en": "to go snowshoeing",
+     "uk": "ходити на снігоступах"
+    },
+    {
+     "fr": "le bois",
+     "en": "the woods",
+     "uk": "ліс"
+    }
+   ]
+  },
+  {
+   "en": "Are you (plural) doing the groceries before the storm?",
+   "uk": "Ви купуєте продукти перед бурею?",
+   "fr": "Vous faites l'épicerie avant la tempête?",
+   "vocab": [
+    {
+     "fr": "la tempête",
+     "en": "storm (de neige: snowstorm)",
+     "uk": "буря (de neige: заметіль)"
+    }
+   ]
+  },
+  {
+   "en": "It's dark at half past four!",
+   "uk": "О пів на п'яту вже темно!",
+   "fr": "Il fait noir à quatre heures et demie!",
+   "vocab": []
+  },
+  {
+   "en": "The weather isn't nice, but it's fun!",
+   "uk": "Погода не гарна, але весело!",
+   "fr": "Il ne fait pas beau, mais c'est le fun!",
+   "vocab": [
+    {
+     "fr": "c'est le fun",
+     "en": "it's fun (Québec)",
+     "uk": "весело (у Квебеку)"
+    }
+   ]
+  }
+ ]
+}

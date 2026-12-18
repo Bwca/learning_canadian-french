@@ -1,0 +1,104 @@
+{
+ "title": {
+  "en": "Aller — present tense (set 4: ça va? — health and how things are going)",
+  "uk": "Aller — теперішній час (набір 4: ça va? — самопочуття й справи)"
+ },
+ "exercises": [
+  {
+   "en": "How are you?",
+   "uk": "Як справи?",
+   "fr": "Comment ça va?",
+   "vocab": [
+    {
+     "fr": "ça va",
+     "en": "it's going (fine) — the everyday « how are you »",
+     "uk": "справи йдуть — повсякденне «як справи»"
+    }
+   ]
+  },
+  {
+   "en": "I'm fine, thanks.",
+   "uk": "Добре, дякую.",
+   "fr": "Ça va bien, merci.",
+   "vocab": []
+  },
+  {
+   "en": "I'm feeling better.",
+   "uk": "Мені краще.",
+   "fr": "Je vais mieux.",
+   "vocab": [
+    {
+     "fr": "aller mieux",
+     "en": "to feel better",
+     "uk": "почуватися краще"
+    }
+   ]
+  },
+  {
+   "en": "My grandmother is feeling better.",
+   "uk": "Бабусі краще.",
+   "fr": "Ma grand-mère va mieux.",
+   "vocab": []
+  },
+  {
+   "en": "Things aren't going well.",
+   "uk": "Не все гаразд.",
+   "fr": "Ça ne va pas.",
+   "vocab": []
+  },
+  {
+   "en": "Not bad!",
+   "uk": "Непогано!",
+   "fr": "Pas pire!",
+   "vocab": [
+    {
+     "fr": "pas pire",
+     "en": "not bad, pretty good (Québec)",
+     "uk": "непогано, досить добре (у Квебеку)"
+    }
+   ]
+  },
+  {
+   "en": "That suits you well.",
+   "uk": "Тобі це личить.",
+   "fr": "Ça te va bien.",
+   "vocab": [
+    {
+     "fr": "aller bien à",
+     "en": "to suit (clothes)",
+     "uk": "личити (про одяг)"
+    }
+   ]
+  },
+  {
+   "en": "Are your children well?",
+   "uk": "Як ваші діти?",
+   "fr": "Vos enfants vont bien?",
+   "vocab": []
+  },
+  {
+   "en": "Let's go!",
+   "uk": "Ходімо!",
+   "fr": "On y va!",
+   "vocab": [
+    {
+     "fr": "On y va!",
+     "en": "Let's go! (y = there)",
+     "uk": "Ходімо! (y = туди)"
+    }
+   ]
+  },
+  {
+   "en": "Is everything all right? Yes, everything's fine.",
+   "uk": "Усе гаразд? Так, усе добре.",
+   "fr": "Ça va? Oui, tout va bien.",
+   "vocab": [
+    {
+     "fr": "tout va bien",
+     "en": "everything's fine",
+     "uk": "усе добре"
+    }
+   ]
+  }
+ ]
+}

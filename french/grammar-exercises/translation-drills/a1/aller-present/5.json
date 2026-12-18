@@ -1,0 +1,92 @@
+{
+ "title": {
+  "en": "Aller — present tense (set 5: negation and questions)",
+  "uk": "Aller — теперішній час (набір 5: заперечення й питання)"
+ },
+ "exercises": [
+  {
+   "en": "I'm not going to work today.",
+   "uk": "Сьогодні я не йду на роботу.",
+   "fr": "Je ne vais pas au travail aujourd'hui.",
+   "vocab": []
+  },
+  {
+   "en": "Are you (plural) going to the party?",
+   "uk": "Ви йдете на вечірку?",
+   "fr": "Est-ce que vous allez à la fête?",
+   "vocab": []
+  },
+  {
+   "en": "She never goes to the movies.",
+   "uk": "Вона ніколи не ходить у кіно.",
+   "fr": "Elle ne va jamais au cinéma.",
+   "vocab": [
+    {
+     "fr": "ne … jamais",
+     "en": "never",
+     "uk": "ніколи"
+    }
+   ]
+  },
+  {
+   "en": "They don't go to school on Saturdays.",
+   "uk": "Вони не ходять до школи в суботу.",
+   "fr": "Ils ne vont pas à l'école le samedi.",
+   "vocab": [
+    {
+     "fr": "le samedi",
+     "en": "on Saturdays (every week)",
+     "uk": "щосуботи"
+    }
+   ]
+  },
+  {
+   "en": "When are we going to Québec City?",
+   "uk": "Коли ми їдемо в місто Квебек?",
+   "fr": "Quand est-ce qu'on va à Québec?",
+   "vocab": []
+  },
+  {
+   "en": "Who's going to the store?",
+   "uk": "Хто йде в магазин?",
+   "fr": "Qui va au magasin?",
+   "vocab": [
+    {
+     "fr": "qui",
+     "en": "who — the verb follows directly",
+     "uk": "хто — дієслово йде одразу"
+    }
+   ]
+  },
+  {
+   "en": "Why aren't you going to the doctor's?",
+   "uk": "Чому ти не йдеш до лікаря?",
+   "fr": "Pourquoi est-ce que tu ne vas pas chez le médecin?",
+   "vocab": []
+  },
+  {
+   "en": "We don't go to the restaurant often.",
+   "uk": "Ми нечасто ходимо в ресторан.",
+   "fr": "Nous n'allons pas souvent au restaurant.",
+   "vocab": [
+    {
+     "fr": "n'allons",
+     "en": "ne → n' before a vowel",
+     "uk": "ne → n' перед голосним"
+    }
+   ]
+  },
+  {
+   "en": "Is he going to Ottawa by train?",
+   "uk": "Він їде в Оттаву потягом?",
+   "fr": "Est-ce qu'il va à Ottawa en train?",
+   "vocab": []
+  },
+  {
+   "en": "Where do your children go to school?",
+   "uk": "Де вчаться ваші діти?",
+   "fr": "Où est-ce que vos enfants vont à l'école?",
+   "vocab": []
+  }
+ ]
+}

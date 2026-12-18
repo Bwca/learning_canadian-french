@@ -1,0 +1,86 @@
+{
+ "title": {
+  "en": "Prendre, apprendre, comprendre — present tense (set 6: review — at the café)",
+  "uk": "Prendre, apprendre, comprendre — теперішній час (набір 6: повторення — у кав'ярні)"
+ },
+ "exercises": [
+  {
+   "en": "What will you have, ma'am?",
+   "uk": "Що ви будете, пані?",
+   "fr": "Qu'est-ce que vous prenez, madame?",
+   "vocab": []
+  },
+  {
+   "en": "I'll have a latte and a muffin.",
+   "uk": "Я буду лате й мафін.",
+   "fr": "Je prends un café au lait et un muffin.",
+   "vocab": []
+  },
+  {
+   "en": "My husband has tea without sugar.",
+   "uk": "Мій чоловік п'є чай без цукру.",
+   "fr": "Mon mari prend un thé sans sucre.",
+   "vocab": [
+    {
+     "fr": "sans",
+     "en": "without",
+     "uk": "без"
+    }
+   ]
+  },
+  {
+   "en": "We're taking it to go.",
+   "uk": "Ми беремо з собою.",
+   "fr": "Nous prenons pour emporter.",
+   "vocab": [
+    {
+     "fr": "pour emporter",
+     "en": "to go, takeout (Québec also: pour apporter)",
+     "uk": "з собою (у Квебеку також: pour apporter)"
+    }
+   ]
+  },
+  {
+   "en": "Do you take debit?",
+   "uk": "Ви приймаєте дебетові картки?",
+   "fr": "Est-ce que vous prenez le débit?",
+   "vocab": [
+    {
+     "fr": "le débit",
+     "en": "debit card payment (Québec: payer par débit / par Interac)",
+     "uk": "оплата дебетовою карткою (у Квебеку: payer par débit / par Interac)"
+    }
+   ]
+  },
+  {
+   "en": "Sorry, I don't understand the waiter.",
+   "uk": "Вибачте, я не розумію офіціанта.",
+   "fr": "Désolé, je ne comprends pas le serveur.",
+   "vocab": []
+  },
+  {
+   "en": "He speaks fast, but I'm learning!",
+   "uk": "Він говорить швидко, але я вчуся!",
+   "fr": "Il parle vite, mais j'apprends!",
+   "vocab": []
+  },
+  {
+   "en": "The children are having hot chocolate.",
+   "uk": "Діти п'ють гарячий шоколад.",
+   "fr": "Les enfants prennent un chocolat chaud.",
+   "vocab": []
+  },
+  {
+   "en": "I'm taking a photo of the croissants.",
+   "uk": "Я фотографую круасани.",
+   "fr": "Je prends une photo des croissants.",
+   "vocab": []
+  },
+  {
+   "en": "After the café, we're taking the bus.",
+   "uk": "Після кав'ярні ми сідаємо на автобус.",
+   "fr": "Après le café, on prend l'autobus.",
+   "vocab": []
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "title": {
+  "en": "Faire — present tense (set 2: nous, vous, ils, elles)",
+  "uk": "Faire — теперішній час (набір 2: nous, vous, ils, elles)"
+ },
+ "exercises": [
+  {
+   "en": "We're going for a walk.",
+   "uk": "Ми гуляємо.",
+   "fr": "Nous faisons une promenade.",
+   "vocab": [
+    {
+     "fr": "nous faisons",
+     "en": "said [fəzɔ̃], as if « fesons »",
+     "uk": "вимовляють [fəzɔ̃], ніби « fesons »"
+    },
+    {
+     "fr": "faire une promenade",
+     "en": "to go for a walk",
+     "uk": "гуляти"
+    }
+   ]
+  },
+  {
+   "en": "What are you (plural) doing tonight?",
+   "uk": "Що ви робите сьогодні ввечері?",
+   "fr": "Qu'est-ce que vous faites ce soir?",
+   "vocab": [
+    {
+     "fr": "vous faites",
+     "en": "irregular: not « faisez »",
+     "uk": "неправильна форма: не « faisez »"
+    }
+   ]
+  },
+  {
+   "en": "They're making noise.",
+   "uk": "Вони шумлять.",
+   "fr": "Ils font du bruit.",
+   "vocab": [
+    {
+     "fr": "ils font",
+     "en": "they do — like « ils vont », « ils sont », « ils ont »",
+     "uk": "вони роблять — як « ils vont », « ils sont », « ils ont »"
+    },
+    {
+     "fr": "le bruit",
+     "en": "noise",
+     "uk": "шум"
+    }
+   ]
+  },
+  {
+   "en": "What do you do for a living?",
+   "uk": "Ким ви працюєте?",
+   "fr": "Qu'est-ce que vous faites dans la vie?",
+   "vocab": [
+    {
+     "fr": "faire dans la vie",
+     "en": "to do for a living",
+     "uk": "чим займатися в житті, ким працювати"
+    }
+   ]
+  },
+  {
+   "en": "We're packing our suitcases.",
+   "uk": "Ми пакуємо валізи.",
+   "fr": "Nous faisons nos valises.",
+   "vocab": [
+    {
+     "fr": "faire sa valise",
+     "en": "to pack (one's suitcase)",
+     "uk": "пакувати валізу"
+    }
+   ]
+  },
+  {
+   "en": "They (f.) are doing the dishes.",
+   "uk": "Вони (жін.) миють посуд.",
+   "fr": "Elles font la vaisselle.",
+   "vocab": [
+    {
+     "fr": "faire la vaisselle",
+     "en": "to do the dishes",
+     "uk": "мити посуд"
+    }
+   ]
+  },
+  {
+   "en": "Do you (plural) ski?",
+   "uk": "Ви катаєтеся на лижах?",
+   "fr": "Est-ce que vous faites du ski?",
+   "vocab": [
+    {
+     "fr": "faire du / de la / des",
+     "en": "to do a sport or activity (faire du ski, de la natation)",
+     "uk": "займатися спортом чи заняттям (faire du ski, de la natation)"
+    }
+   ]
+  },
+  {
+   "en": "The children are doing their homework.",
+   "uk": "Діти роблять домашнє завдання.",
+   "fr": "Les enfants font leurs devoirs.",
+   "vocab": []
+  },
+  {
+   "en": "We're making pancakes.",
+   "uk": "Ми печемо млинці.",
+   "fr": "Nous faisons des crêpes.",
+   "vocab": [
+    {
+     "fr": "les crêpes (f.)",
+     "en": "pancakes, crêpes",
+     "uk": "млинці"
+    }
+   ]
+  },
+  {
+   "en": "My neighbours are having a party.",
+   "uk": "Мої сусіди влаштовують вечірку.",
+   "fr": "Mes voisins font un party.",
+   "vocab": [
+    {
+     "fr": "un party",
+     "en": "a party (Québec, masculine; France: une fête, une soirée)",
+     "uk": "вечірка (у Квебеку, чол. рід; у Франції: une fête, une soirée)"
+    }
+   ]
+  }
+ ]
+}

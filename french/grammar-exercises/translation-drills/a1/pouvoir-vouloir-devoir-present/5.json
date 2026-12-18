@@ -1,0 +1,97 @@
+{
+ "title": {
+  "en": "Pouvoir, vouloir, devoir — present tense (set 5: devoir — must, have to)",
+  "uk": "Pouvoir, vouloir, devoir — теперішній час (набір 5: devoir — мусити)"
+ },
+ "exercises": [
+  {
+   "en": "I have to work.",
+   "uk": "Я мушу працювати.",
+   "fr": "Je dois travailler.",
+   "vocab": [
+    {
+     "fr": "devoir",
+     "en": "must, to have to (je dois, tu dois, il doit, nous devons, vous devez, ils doivent)",
+     "uk": "мусити, бути повинним (je dois, tu dois, il doit, nous devons, vous devez, ils doivent)"
+    },
+    {
+     "fr": "+ infinitive",
+     "en": "the second verb stays in the infinitive: je peux venir",
+     "uk": "друге дієслово лишається в інфінітиві: je peux venir"
+    }
+   ]
+  },
+  {
+   "en": "You have to eat.",
+   "uk": "Тобі треба їсти.",
+   "fr": "Tu dois manger.",
+   "vocab": []
+  },
+  {
+   "en": "He has to leave.",
+   "uk": "Він мусить піти.",
+   "fr": "Il doit partir.",
+   "vocab": []
+  },
+  {
+   "en": "We have to pay the rent.",
+   "uk": "Ми мусимо заплатити за оренду.",
+   "fr": "Nous devons payer le loyer.",
+   "vocab": [
+    {
+     "fr": "le loyer",
+     "en": "rent",
+     "uk": "орендна плата"
+    }
+   ]
+  },
+  {
+   "en": "You (formal) have to fill out this form.",
+   "uk": "Ви повинні заповнити цей бланк.",
+   "fr": "Vous devez remplir ce formulaire.",
+   "vocab": [
+    {
+     "fr": "remplir",
+     "en": "to fill out",
+     "uk": "заповнювати"
+    }
+   ]
+  },
+  {
+   "en": "They have to study.",
+   "uk": "Вони мусять учитися.",
+   "fr": "Ils doivent étudier.",
+   "vocab": [
+    {
+     "fr": "ils doivent",
+     "en": "[dwav]: the v is heard",
+     "uk": "[dwav]: v чути"
+    }
+   ]
+  },
+  {
+   "en": "We have to get up early.",
+   "uk": "Нам треба рано вставати.",
+   "fr": "On doit se lever tôt.",
+   "vocab": []
+  },
+  {
+   "en": "She has to go to the dentist.",
+   "uk": "Їй треба до стоматолога.",
+   "fr": "Elle doit aller chez le dentiste.",
+   "vocab": []
+  },
+  {
+   "en": "I have to do the groceries.",
+   "uk": "Мені треба купити продукти.",
+   "fr": "Je dois faire l'épicerie.",
+   "vocab": []
+  },
+  {
+   "en": "The children have to sleep.",
+   "uk": "Дітям треба спати.",
+   "fr": "Les enfants doivent dormir.",
+   "vocab": []
+  }
+ ]
+}

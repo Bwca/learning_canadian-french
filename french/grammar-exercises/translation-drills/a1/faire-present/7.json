@@ -1,0 +1,98 @@
+{
+ "title": {
+  "en": "Faire — present tense (set 7: negation and questions)",
+  "uk": "Faire — теперішній час (набір 7: заперечення й питання)"
+ },
+ "exercises": [
+  {
+   "en": "I'm not doing anything.",
+   "uk": "Я нічого не роблю.",
+   "fr": "Je ne fais rien.",
+   "vocab": [
+    {
+     "fr": "ne … rien",
+     "en": "nothing, not anything",
+     "uk": "нічого"
+    }
+   ]
+  },
+  {
+   "en": "What are you doing on the weekend?",
+   "uk": "Що ти робиш на вихідних?",
+   "fr": "Qu'est-ce que tu fais la fin de semaine?",
+   "vocab": [
+    {
+     "fr": "la fin de semaine",
+     "en": "weekend (Québec; France: le week-end)",
+     "uk": "вихідні (у Квебеку; у Франції: le week-end)"
+    }
+   ]
+  },
+  {
+   "en": "Is the weather nice in Montréal?",
+   "uk": "У Монреалі гарна погода?",
+   "fr": "Est-ce qu'il fait beau à Montréal?",
+   "vocab": []
+  },
+  {
+   "en": "It isn't cold today.",
+   "uk": "Сьогодні не холодно.",
+   "fr": "Il ne fait pas froid aujourd'hui.",
+   "vocab": []
+  },
+  {
+   "en": "What are they doing?",
+   "uk": "Що вони роблять?",
+   "fr": "Qu'est-ce qu'ils font?",
+   "vocab": [
+    {
+     "fr": "ils font",
+     "en": "they do — like « ils vont », « ils sont », « ils ont »",
+     "uk": "вони роблять — як « ils vont », « ils sont », « ils ont »"
+    }
+   ]
+  },
+  {
+   "en": "We don't ski.",
+   "uk": "Ми не катаємося на лижах.",
+   "fr": "Nous ne faisons pas de ski.",
+   "vocab": [
+    {
+     "fr": "ne … pas de",
+     "en": "after a negative, du / de la / des become « de »: je ne fais pas de sport",
+     "uk": "після заперечення du / de la / des стають « de »: je ne fais pas de sport"
+    }
+   ]
+  },
+  {
+   "en": "Aren't you doing your homework?",
+   "uk": "Ти не робиш домашнього завдання?",
+   "fr": "Tu ne fais pas tes devoirs?",
+   "vocab": []
+  },
+  {
+   "en": "Do you cook?",
+   "uk": "Ти готуєш?",
+   "fr": "Est-ce que tu fais la cuisine?",
+   "vocab": []
+  },
+  {
+   "en": "Why are you doing that?",
+   "uk": "Навіщо ти це робиш?",
+   "fr": "Pourquoi est-ce que tu fais ça?",
+   "vocab": []
+  },
+  {
+   "en": "She doesn't make mistakes.",
+   "uk": "Вона не робить помилок.",
+   "fr": "Elle ne fait pas d'erreurs.",
+   "vocab": [
+    {
+     "fr": "ne … pas de",
+     "en": "after a negative, du / de la / des become « de »: je ne fais pas de sport",
+     "uk": "після заперечення du / de la / des стають « de »: je ne fais pas de sport"
+    }
+   ]
+  }
+ ]
+}

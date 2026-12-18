@@ -1,0 +1,92 @@
+{
+ "title": {
+  "en": "Aller — present tense (set 6: review — my week)",
+  "uk": "Aller — теперішній час (набір 6: повторення — мій тиждень)"
+ },
+ "exercises": [
+  {
+   "en": "On Monday, I go to work by metro.",
+   "uk": "У понеділок я їду на роботу на метро.",
+   "fr": "Lundi, je vais au travail en métro.",
+   "vocab": []
+  },
+  {
+   "en": "On Tuesday, my daughter goes to the dentist.",
+   "uk": "У вівторок донька йде до стоматолога.",
+   "fr": "Mardi, ma fille va chez le dentiste.",
+   "vocab": []
+  },
+  {
+   "en": "On Wednesday, we go to the pool.",
+   "uk": "У середу ми йдемо в басейн.",
+   "fr": "Mercredi, nous allons à la piscine.",
+   "vocab": [
+    {
+     "fr": "la piscine",
+     "en": "swimming pool",
+     "uk": "басейн"
+    }
+   ]
+  },
+  {
+   "en": "On Thursday, my husband goes to the gym.",
+   "uk": "У четвер мій чоловік іде в спортзал.",
+   "fr": "Jeudi, mon mari va au gym.",
+   "vocab": []
+  },
+  {
+   "en": "On Friday, we go to the restaurant with friends.",
+   "uk": "У п'ятницю ми йдемо в ресторан із друзями.",
+   "fr": "Vendredi, on va au restaurant avec des amis.",
+   "vocab": []
+  },
+  {
+   "en": "On Saturday, I go to the market on foot.",
+   "uk": "У суботу я йду на ринок пішки.",
+   "fr": "Samedi, je vais au marché à pied.",
+   "vocab": []
+  },
+  {
+   "en": "On Sunday, the children go to their grandparents'.",
+   "uk": "У неділю діти їдуть до бабусі й дідуся.",
+   "fr": "Dimanche, les enfants vont chez leurs grands-parents.",
+   "vocab": [
+    {
+     "fr": "les grands-parents",
+     "en": "grandparents",
+     "uk": "бабуся й дідусь"
+    }
+   ]
+  },
+  {
+   "en": "And you, where are you going this weekend?",
+   "uk": "А ти куди їдеш на вихідних?",
+   "fr": "Et toi, où est-ce que tu vas en fin de semaine?",
+   "vocab": [
+    {
+     "fr": "en fin de semaine",
+     "en": "this weekend, on the weekend (Québec)",
+     "uk": "на вихідних (у Квебеку)"
+    }
+   ]
+  },
+  {
+   "en": "I'm not going anywhere, I'm resting!",
+   "uk": "Я нікуди не йду, я відпочиваю!",
+   "fr": "Je ne vais nulle part, je me repose!",
+   "vocab": [
+    {
+     "fr": "ne … nulle part",
+     "en": "nowhere, not anywhere",
+     "uk": "нікуди"
+    }
+   ]
+  },
+  {
+   "en": "How are you? Not bad!",
+   "uk": "Як справи? Непогано!",
+   "fr": "Comment ça va? Pas pire!",
+   "vocab": []
+  }
+ ]
+}

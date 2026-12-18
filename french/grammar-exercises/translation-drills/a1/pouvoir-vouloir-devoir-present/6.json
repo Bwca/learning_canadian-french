@@ -1,0 +1,98 @@
+{
+ "title": {
+  "en": "Pouvoir, vouloir, devoir — present tense (set 6: devoir — to owe, must be)",
+  "uk": "Pouvoir, vouloir, devoir — теперішній час (набір 6: devoir — бути винним, мабуть)"
+ },
+ "exercises": [
+  {
+   "en": "I owe you ten dollars.",
+   "uk": "Я винен тобі десять доларів.",
+   "fr": "Je te dois dix dollars.",
+   "vocab": [
+    {
+     "fr": "devoir + noun",
+     "en": "to owe",
+     "uk": "бути винним (гроші)"
+    }
+   ]
+  },
+  {
+   "en": "How much do you owe me?",
+   "uk": "Скільки ти мені винен?",
+   "fr": "Tu me dois combien?",
+   "vocab": []
+  },
+  {
+   "en": "How much do I owe you?",
+   "uk": "Скільки я вам винен?",
+   "fr": "Combien est-ce que je vous dois?",
+   "vocab": [
+    {
+     "fr": "Combien est-ce que je vous dois?",
+     "en": "How much do I owe you? (paying)",
+     "uk": "Скільки я вам винен? (при оплаті)"
+    }
+   ]
+  },
+  {
+   "en": "He must be tired.",
+   "uk": "Він, мабуть, утомився.",
+   "fr": "Il doit être fatigué.",
+   "vocab": [
+    {
+     "fr": "devoir être",
+     "en": "must be (probably)",
+     "uk": "мабуть, напевно"
+    }
+   ]
+  },
+  {
+   "en": "She must be sick.",
+   "uk": "Вона, мабуть, хвора.",
+   "fr": "Elle doit être malade.",
+   "vocab": []
+  },
+  {
+   "en": "That must be expensive.",
+   "uk": "Це, мабуть, дорого.",
+   "fr": "Ça doit être cher.",
+   "vocab": []
+  },
+  {
+   "en": "They must be hungry.",
+   "uk": "Вони, мабуть, голодні.",
+   "fr": "Ils doivent avoir faim.",
+   "vocab": []
+  },
+  {
+   "en": "You (formal) must be Mrs. Roy?",
+   "uk": "Ви, мабуть, пані Руа?",
+   "fr": "Vous devez être madame Roy?",
+   "vocab": []
+  },
+  {
+   "en": "I owe money to my brother.",
+   "uk": "Я винен гроші братові.",
+   "fr": "Je dois de l'argent à mon frère.",
+   "vocab": [
+    {
+     "fr": "l'argent (m.)",
+     "en": "money",
+     "uk": "гроші"
+    }
+   ]
+  },
+  {
+   "en": "The bus should arrive soon.",
+   "uk": "Автобус має скоро приїхати.",
+   "fr": "L'autobus doit arriver bientôt.",
+   "vocab": [
+    {
+     "fr": "bientôt",
+     "en": "soon",
+     "uk": "скоро"
+    }
+   ]
+  }
+ ]
+}

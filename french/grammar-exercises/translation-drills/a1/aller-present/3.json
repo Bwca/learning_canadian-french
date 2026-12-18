@@ -1,0 +1,103 @@
+{
+ "title": {
+  "en": "Aller — present tense (set 3: by bus, on foot)",
+  "uk": "Aller — теперішній час (набір 3: автобусом, пішки)"
+ },
+ "exercises": [
+  {
+   "en": "I go to work by bus.",
+   "uk": "Я їжджу на роботу автобусом.",
+   "fr": "Je vais au travail en autobus.",
+   "vocab": [
+    {
+     "fr": "en / à + transport",
+     "en": "« en » when you're inside (en autobus, en métro); « à » when you're on it (à pied, à vélo)",
+     "uk": "« en » — коли всередині (en autobus, en métro); « à » — коли зверху (à pied, à vélo)"
+    },
+    {
+     "fr": "l'autobus (m.)",
+     "en": "bus (Québec; France: le bus)",
+     "uk": "автобус (у Квебеку; у Франції: le bus)"
+    }
+   ]
+  },
+  {
+   "en": "She goes downtown by metro.",
+   "uk": "Вона їде в центр на метро.",
+   "fr": "Elle va au centre-ville en métro.",
+   "vocab": [
+    {
+     "fr": "en / à + transport",
+     "en": "« en » when you're inside (en autobus, en métro); « à » when you're on it (à pied, à vélo)",
+     "uk": "« en » — коли всередині (en autobus, en métro); « à » — коли зверху (à pied, à vélo)"
+    }
+   ]
+  },
+  {
+   "en": "We go to school on foot.",
+   "uk": "Ми ходимо до школи пішки.",
+   "fr": "Nous allons à l'école à pied.",
+   "vocab": [
+    {
+     "fr": "en / à + transport",
+     "en": "« en » when you're inside (en autobus, en métro); « à » when you're on it (à pied, à vélo)",
+     "uk": "« en » — коли всередині (en autobus, en métro); « à » — коли зверху (à pied, à vélo)"
+    }
+   ]
+  },
+  {
+   "en": "He goes to the university by bike.",
+   "uk": "Він їздить до університету на велосипеді.",
+   "fr": "Il va à l'université à vélo.",
+   "vocab": [
+    {
+     "fr": "en / à + transport",
+     "en": "« en » when you're inside (en autobus, en métro); « à » when you're on it (à pied, à vélo)",
+     "uk": "« en » — коли всередині (en autobus, en métro); « à » — коли зверху (à pied, à vélo)"
+    }
+   ]
+  },
+  {
+   "en": "They're going to Vancouver by plane.",
+   "uk": "Вони летять у Ванкувер літаком.",
+   "fr": "Ils vont à Vancouver en avion.",
+   "vocab": []
+  },
+  {
+   "en": "Are you going to Toronto by train?",
+   "uk": "Ти їдеш у Торонто потягом?",
+   "fr": "Est-ce que tu vas à Toronto en train?",
+   "vocab": []
+  },
+  {
+   "en": "I'm going to the airport by taxi.",
+   "uk": "Я їду в аеропорт на таксі.",
+   "fr": "Je vais à l'aéroport en taxi.",
+   "vocab": []
+  },
+  {
+   "en": "We're going to the cottage by car.",
+   "uk": "Ми їдемо на дачу машиною.",
+   "fr": "On va au chalet en auto.",
+   "vocab": [
+    {
+     "fr": "en auto",
+     "en": "by car (Québec; also en voiture; slang: en char)",
+     "uk": "машиною (у Квебеку; також en voiture; сленг: en char)"
+    }
+   ]
+  },
+  {
+   "en": "How do you get to work?",
+   "uk": "Як ти добираєшся на роботу?",
+   "fr": "Comment est-ce que tu vas au travail?",
+   "vocab": []
+  },
+  {
+   "en": "In winter, I don't go to work by bike.",
+   "uk": "Узимку я не їжджу на роботу велосипедом.",
+   "fr": "L'hiver, je ne vais pas au travail à vélo.",
+   "vocab": []
+  }
+ ]
+}

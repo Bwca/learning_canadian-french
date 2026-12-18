@@ -1,0 +1,109 @@
+{
+ "title": {
+  "en": "Prendre, apprendre, comprendre — present tense (set 3: apprendre)",
+  "uk": "Prendre, apprendre, comprendre — теперішній час (набір 3: apprendre)"
+ },
+ "exercises": [
+  {
+   "en": "I'm learning French.",
+   "uk": "Я вчу французьку.",
+   "fr": "J'apprends le français.",
+   "vocab": [
+    {
+     "fr": "apprendre",
+     "en": "to learn — conjugated like prendre; apprendre à + infinitive",
+     "uk": "вчити, вчитися — як prendre; apprendre à + інфінітив"
+    }
+   ]
+  },
+  {
+   "en": "She's learning to drive.",
+   "uk": "Вона вчиться водити.",
+   "fr": "Elle apprend à conduire.",
+   "vocab": [
+    {
+     "fr": "apprendre",
+     "en": "to learn — conjugated like prendre; apprendre à + infinitive",
+     "uk": "вчити, вчитися — як prendre; apprendre à + інфінітив"
+    },
+    {
+     "fr": "conduire",
+     "en": "to drive",
+     "uk": "водити (авто)"
+    }
+   ]
+  },
+  {
+   "en": "We're learning English.",
+   "uk": "Ми вчимо англійську.",
+   "fr": "Nous apprenons l'anglais.",
+   "vocab": [
+    {
+     "fr": "nous prenons, vous prenez",
+     "en": "one n, said [pʁənɔ̃], [pʁəne]",
+     "uk": "одне n, вимовляють [pʁənɔ̃], [pʁəne]"
+    }
+   ]
+  },
+  {
+   "en": "The children are learning to swim.",
+   "uk": "Діти вчаться плавати.",
+   "fr": "Les enfants apprennent à nager.",
+   "vocab": [
+    {
+     "fr": "ils prennent",
+     "en": "double n, and you hear it: [pʁɛn]",
+     "uk": "подвійне n, і його чути: [pʁɛn]"
+    }
+   ]
+  },
+  {
+   "en": "You learn fast.",
+   "uk": "Ти швидко вчишся.",
+   "fr": "Tu apprends vite.",
+   "vocab": []
+  },
+  {
+   "en": "Are you (formal) learning the piano?",
+   "uk": "Ви вчитеся грати на піаніно?",
+   "fr": "Est-ce que vous apprenez le piano?",
+   "vocab": []
+  },
+  {
+   "en": "He's learning his lessons.",
+   "uk": "Він вчить уроки.",
+   "fr": "Il apprend ses leçons.",
+   "vocab": []
+  },
+  {
+   "en": "I'm learning a lot of words.",
+   "uk": "Я вчу багато слів.",
+   "fr": "J'apprends beaucoup de mots.",
+   "vocab": [
+    {
+     "fr": "beaucoup de",
+     "en": "a lot of",
+     "uk": "багато"
+    }
+   ]
+  },
+  {
+   "en": "What are you learning at school?",
+   "uk": "Що ти вчиш у школі?",
+   "fr": "Qu'est-ce que tu apprends à l'école?",
+   "vocab": []
+  },
+  {
+   "en": "We're learning to skate.",
+   "uk": "Ми вчимося кататися на ковзанах.",
+   "fr": "On apprend à patiner.",
+   "vocab": [
+    {
+     "fr": "patiner",
+     "en": "to skate",
+     "uk": "кататися на ковзанах"
+    }
+   ]
+  }
+ ]
+}

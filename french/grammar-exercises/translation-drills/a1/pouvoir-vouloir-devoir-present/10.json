@@ -1,0 +1,98 @@
+{
+ "title": {
+  "en": "Pouvoir, vouloir, devoir — present tense (set 10: review — everyday Québec)",
+  "uk": "Pouvoir, vouloir, devoir — теперішній час (набір 10: повторення — повсякденний Квебек)"
+ },
+ "exercises": [
+  {
+   "en": "I would like a large coffee, please.",
+   "uk": "Мені велику каву, будь ласка.",
+   "fr": "Je voudrais un grand café, s'il vous plaît.",
+   "vocab": []
+  },
+  {
+   "en": "Can I pay by debit?",
+   "uk": "Можна заплатити дебетовою карткою?",
+   "fr": "Est-ce que je peux payer par débit?",
+   "vocab": []
+  },
+  {
+   "en": "We have to clear the snow before work.",
+   "uk": "Ми мусимо прибрати сніг перед роботою.",
+   "fr": "Nous devons déneiger avant le travail.",
+   "vocab": [
+    {
+     "fr": "déneiger",
+     "en": "to clear the snow (Québec)",
+     "uk": "прибирати сніг (у Квебеку)"
+    }
+   ]
+  },
+  {
+   "en": "You can't park here in winter.",
+   "uk": "Тут не можна паркуватися взимку.",
+   "fr": "On ne peut pas stationner ici l'hiver.",
+   "vocab": []
+  },
+  {
+   "en": "Do you want to go shopping on Saturday?",
+   "uk": "Хочеш піти по магазинах у суботу?",
+   "fr": "Est-ce que tu veux magasiner samedi?",
+   "vocab": [
+    {
+     "fr": "magasiner",
+     "en": "to go shopping (Québec; France: faire du shopping)",
+     "uk": "ходити по магазинах (у Квебеку; у Франції: faire du shopping)"
+    }
+   ]
+  },
+  {
+   "en": "The children want to play hockey.",
+   "uk": "Діти хочуть грати в хокей.",
+   "fr": "Les enfants veulent jouer au hockey.",
+   "vocab": []
+  },
+  {
+   "en": "I have to renew my health card.",
+   "uk": "Мені треба поновити медичну картку.",
+   "fr": "Je dois renouveler ma carte d'assurance maladie.",
+   "vocab": [
+    {
+     "fr": "la carte d'assurance maladie",
+     "en": "health card (Québec: RAMQ card)",
+     "uk": "медична картка (у Квебеку: картка RAMQ)"
+    }
+   ]
+  },
+  {
+   "en": "You don't have to speak English here.",
+   "uk": "Тут не обов'язково говорити англійською.",
+   "fr": "Tu n'es pas obligé de parler anglais ici.",
+   "vocab": [
+    {
+     "fr": "ne pas être obligé de",
+     "en": "not to have to — « tu ne dois pas » means « you mustn't »",
+     "uk": "не бути зобов'язаним — « tu ne dois pas » означає « тобі не можна »"
+    }
+   ]
+  },
+  {
+   "en": "They can't come, they're sick.",
+   "uk": "Вони не можуть прийти, вони хворі.",
+   "fr": "Ils ne peuvent pas venir, ils sont malades.",
+   "vocab": []
+  },
+  {
+   "en": "It must be cold in Chicoutimi!",
+   "uk": "У Шикутімі, мабуть, холодно!",
+   "fr": "Il doit faire froid à Chicoutimi!",
+   "vocab": [
+    {
+     "fr": "il doit faire froid",
+     "en": "it must be cold (devoir + faire)",
+     "uk": "мабуть, холодно (devoir + faire)"
+    }
+   ]
+  }
+ ]
+}

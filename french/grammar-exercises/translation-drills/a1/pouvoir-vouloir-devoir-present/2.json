@@ -1,0 +1,110 @@
+{
+ "title": {
+  "en": "Pouvoir, vouloir, devoir — present tense (set 2: pouvoir — asking and permission)",
+  "uk": "Pouvoir, vouloir, devoir — теперішній час (набір 2: pouvoir — прохання й дозвіл)"
+ },
+ "exercises": [
+  {
+   "en": "Can I come in?",
+   "uk": "Можна ввійти?",
+   "fr": "Est-ce que je peux entrer?",
+   "vocab": []
+  },
+  {
+   "en": "Can I pay by card?",
+   "uk": "Можна оплатити карткою?",
+   "fr": "Est-ce que je peux payer par carte?",
+   "vocab": [
+    {
+     "fr": "payer par carte",
+     "en": "to pay by card",
+     "uk": "платити карткою"
+    }
+   ]
+  },
+  {
+   "en": "Can you (formal) speak more slowly?",
+   "uk": "Можете говорити повільніше?",
+   "fr": "Est-ce que vous pouvez parler plus lentement?",
+   "vocab": [
+    {
+     "fr": "plus lentement",
+     "en": "more slowly",
+     "uk": "повільніше"
+    }
+   ]
+  },
+  {
+   "en": "Can you close the door?",
+   "uk": "Можеш зачинити двері?",
+   "fr": "Tu peux fermer la porte?",
+   "vocab": []
+  },
+  {
+   "en": "Can we park here?",
+   "uk": "Тут можна паркуватися?",
+   "fr": "Est-ce qu'on peut stationner ici?",
+   "vocab": [
+    {
+     "fr": "stationner",
+     "en": "to park (Québec; France: se garer)",
+     "uk": "паркуватися (у Квебеку; у Франції: se garer)"
+    }
+   ]
+  },
+  {
+   "en": "You can't smoke here.",
+   "uk": "Тут не можна курити.",
+   "fr": "On ne peut pas fumer ici.",
+   "vocab": [
+    {
+     "fr": "on ne peut pas",
+     "en": "you can't, it's not allowed (general)",
+     "uk": "не можна (загалом)"
+    }
+   ]
+  },
+  {
+   "en": "Can I try on this sweater?",
+   "uk": "Можна приміряти цей светр?",
+   "fr": "Est-ce que je peux essayer ce chandail?",
+   "vocab": [
+    {
+     "fr": "le chandail",
+     "en": "sweater (Québec; France: le pull)",
+     "uk": "светр (у Квебеку; у Франції: le pull)"
+    }
+   ]
+  },
+  {
+   "en": "Can you (formal) repeat, please?",
+   "uk": "Повторіть, будь ласка.",
+   "fr": "Vous pouvez répéter, s'il vous plaît?",
+   "vocab": []
+  },
+  {
+   "en": "Can I have the bill?",
+   "uk": "Можна рахунок?",
+   "fr": "Est-ce que je peux avoir la facture?",
+   "vocab": [
+    {
+     "fr": "la facture",
+     "en": "the bill (Québec; France: l'addition)",
+     "uk": "рахунок (у Квебеку; у Франції: l'addition)"
+    }
+   ]
+  },
+  {
+   "en": "Can you help me? (Québec speech)",
+   "uk": "Допоможеш мені? (розмовне в Квебеку)",
+   "fr": "Tu peux-tu m'aider?",
+   "vocab": [
+    {
+     "fr": "-tu",
+     "en": "Québec speech marks a yes/no question with « -tu » after the verb; don't write it in formal French",
+     "uk": "у розмові в Квебеку « -tu » після дієслова позначає питання так/ні; у формальному письмі не вживають"
+    }
+   ]
+  }
+ ]
+}
