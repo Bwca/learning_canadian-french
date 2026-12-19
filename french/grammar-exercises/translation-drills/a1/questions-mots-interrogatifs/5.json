@@ -1,0 +1,104 @@
+{
+ "title": {
+  "en": "Question words — qui, quoi, quel, combien… (set 5: quand, à quelle heure — when)",
+  "uk": "Питальні слова — qui, quoi, quel, combien… (набір 5: quand, à quelle heure — коли)"
+ },
+ "exercises": [
+  {
+   "en": "When are you leaving?",
+   "uk": "Коли ти їдеш?",
+   "fr": "Quand est-ce que tu pars?",
+   "vocab": [
+    {
+     "fr": "est-ce que",
+     "en": "after a question word: « Où est-ce que tu vas? »",
+     "uk": "після питального слова: « Où est-ce que tu vas? »"
+    }
+   ]
+  },
+  {
+   "en": "When is your birthday?",
+   "uk": "Коли в тебе день народження?",
+   "fr": "C'est quand, ta fête?",
+   "vocab": [
+    {
+     "fr": "la fête",
+     "en": "here: birthday (Québec; France: l'anniversaire)",
+     "uk": "тут: день народження (у Квебеку; у Франції: l'anniversaire)"
+    }
+   ]
+  },
+  {
+   "en": "What time does the store open?",
+   "uk": "О котрій відкривається магазин?",
+   "fr": "À quelle heure est-ce que le magasin ouvre?",
+   "vocab": [
+    {
+     "fr": "à quelle heure",
+     "en": "at what time",
+     "uk": "о котрій годині"
+    }
+   ]
+  },
+  {
+   "en": "What time do you get up?",
+   "uk": "О котрій ти встаєш?",
+   "fr": "À quelle heure est-ce que tu te lèves?",
+   "vocab": []
+  },
+  {
+   "en": "When does the movie start?",
+   "uk": "Коли починається фільм?",
+   "fr": "Quand est-ce que le film commence?",
+   "vocab": []
+  },
+  {
+   "en": "When are your parents arriving?",
+   "uk": "Коли приїжджають твої батьки?",
+   "fr": "Quand est-ce que tes parents arrivent?",
+   "vocab": []
+  },
+  {
+   "en": "What time is supper?",
+   "uk": "О котрій вечеря?",
+   "fr": "Le souper est à quelle heure?",
+   "vocab": [
+    {
+     "fr": "le souper",
+     "en": "supper, evening meal (Québec; France: le dîner)",
+     "uk": "вечеря (у Квебеку; у Франції: le dîner)"
+    }
+   ]
+  },
+  {
+   "en": "Since when do you live in Montréal?",
+   "uk": "Відколи ти живеш у Монреалі?",
+   "fr": "Depuis quand est-ce que tu habites à Montréal?",
+   "vocab": [
+    {
+     "fr": "depuis quand",
+     "en": "since when — French uses the present: « tu habites »",
+     "uk": "відколи — французькою теперішній час: « tu habites »"
+    }
+   ]
+  },
+  {
+   "en": "Until when are you here?",
+   "uk": "До коли ти тут?",
+   "fr": "Jusqu'à quand est-ce que tu es ici?",
+   "vocab": [
+    {
+     "fr": "jusqu'à quand",
+     "en": "until when",
+     "uk": "до коли"
+    }
+   ]
+  },
+  {
+   "en": "When do we eat?",
+   "uk": "Коли ми їмо?",
+   "fr": "Quand est-ce qu'on mange?",
+   "vocab": []
+  }
+ ]
+}

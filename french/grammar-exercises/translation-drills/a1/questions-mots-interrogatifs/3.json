@@ -1,0 +1,116 @@
+{
+ "title": {
+  "en": "Question words — qui, quoi, quel, combien… (set 3: quel, quelle, quels, quelles — which, what)",
+  "uk": "Питальні слова — qui, quoi, quel, combien… (набір 3: quel, quelle, quels, quelles — який)"
+ },
+ "exercises": [
+  {
+   "en": "What is your name?",
+   "uk": "Як тебе звати?",
+   "fr": "Quel est ton nom?",
+   "vocab": [
+    {
+     "fr": "quel, quelle, quels, quelles",
+     "en": "which, what — agrees with the noun; all four sound the same [kɛl]",
+     "uk": "який, яка, які — узгоджується з іменником; усі чотири звучать однаково [kɛl]"
+    }
+   ]
+  },
+  {
+   "en": "What is your address?",
+   "uk": "Яка ваша адреса?",
+   "fr": "Quelle est votre adresse?",
+   "vocab": [
+    {
+     "fr": "l'adresse (f.)",
+     "en": "address",
+     "uk": "адреса"
+    }
+   ]
+  },
+  {
+   "en": "What is your phone number?",
+   "uk": "Який твій номер телефону?",
+   "fr": "Quel est ton numéro de téléphone?",
+   "vocab": []
+  },
+  {
+   "en": "What time is it?",
+   "uk": "Котра година?",
+   "fr": "Quelle heure est-il?",
+   "vocab": [
+    {
+     "fr": "Quelle heure est-il?",
+     "en": "What time is it? (fixed phrase)",
+     "uk": "Котра година? (стійкий вираз)"
+    }
+   ]
+  },
+  {
+   "en": "Which bus are you taking?",
+   "uk": "Яким автобусом ти їдеш?",
+   "fr": "Quel autobus est-ce que tu prends?",
+   "vocab": [
+    {
+     "fr": "l'autobus (m.)",
+     "en": "bus (Québec; France: le bus)",
+     "uk": "автобус (у Квебеку; у Франції: le bus)"
+    }
+   ]
+  },
+  {
+   "en": "What colour is your car?",
+   "uk": "Якого кольору твоя машина?",
+   "fr": "De quelle couleur est ton auto?",
+   "vocab": [
+    {
+     "fr": "de quelle couleur",
+     "en": "what colour",
+     "uk": "якого кольору"
+    }
+   ]
+  },
+  {
+   "en": "Which languages do you speak?",
+   "uk": "Якими мовами ти розмовляєш?",
+   "fr": "Quelles langues est-ce que tu parles?",
+   "vocab": [
+    {
+     "fr": "quel, quelle, quels, quelles",
+     "en": "which, what — agrees with the noun; all four sound the same [kɛl]",
+     "uk": "який, яка, які — узгоджується з іменником; усі чотири звучать однаково [kɛl]"
+    }
+   ]
+  },
+  {
+   "en": "Which shoes do you want?",
+   "uk": "Яке взуття ти хочеш?",
+   "fr": "Quels souliers est-ce que tu veux?",
+   "vocab": [
+    {
+     "fr": "les souliers (m.)",
+     "en": "shoes (Québec; France: les chaussures)",
+     "uk": "взуття (у Квебеку; у Франції: les chaussures)"
+    }
+   ]
+  },
+  {
+   "en": "What day is it today?",
+   "uk": "Який сьогодні день?",
+   "fr": "Quel jour est-ce qu'on est aujourd'hui?",
+   "vocab": []
+  },
+  {
+   "en": "How old are you?",
+   "uk": "Скільки тобі років?",
+   "fr": "Quel âge est-ce que tu as?",
+   "vocab": [
+    {
+     "fr": "quel âge",
+     "en": "how old — French asks « what age do you have »",
+     "uk": "скільки років — дослівно «який вік ти маєш»"
+    }
+   ]
+  }
+ ]
+}

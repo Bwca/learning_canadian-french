@@ -1,0 +1,110 @@
+{
+ "title": {
+  "en": "Question words — qui, quoi, quel, combien… (set 4: combien — how much, how many)",
+  "uk": "Питальні слова — qui, quoi, quel, combien… (набір 4: combien — скільки)"
+ },
+ "exercises": [
+  {
+   "en": "How much is it?",
+   "uk": "Скільки це коштує?",
+   "fr": "C'est combien?",
+   "vocab": [
+    {
+     "fr": "C'est combien?",
+     "en": "How much is it?",
+     "uk": "Скільки коштує?"
+    }
+   ]
+  },
+  {
+   "en": "How much does this sweater cost?",
+   "uk": "Скільки коштує цей светр?",
+   "fr": "Combien coûte ce chandail?",
+   "vocab": [
+    {
+     "fr": "le chandail",
+     "en": "sweater (Québec; France: le pull)",
+     "uk": "светр (у Квебеку; у Франції: le pull)"
+    }
+   ]
+  },
+  {
+   "en": "How many brothers do you have?",
+   "uk": "Скільки в тебе братів?",
+   "fr": "Combien de frères est-ce que tu as?",
+   "vocab": [
+    {
+     "fr": "combien de",
+     "en": "how many, how much + noun: « combien de frères »",
+     "uk": "скільки + іменник: « combien de frères »"
+    }
+   ]
+  },
+  {
+   "en": "How many people are there?",
+   "uk": "Скільки там людей?",
+   "fr": "Combien de personnes est-ce qu'il y a?",
+   "vocab": [
+    {
+     "fr": "combien de",
+     "en": "how many, how much + noun: « combien de frères »",
+     "uk": "скільки + іменник: « combien de frères »"
+    }
+   ]
+  },
+  {
+   "en": "How much money do you need?",
+   "uk": "Скільки тобі треба грошей?",
+   "fr": "De combien d'argent est-ce que tu as besoin?",
+   "vocab": [
+    {
+     "fr": "avoir besoin de",
+     "en": "to need — the « de » moves to the front: « De combien… »",
+     "uk": "потребувати — « de » переходить на початок: « De combien… »"
+    }
+   ]
+  },
+  {
+   "en": "How much do I owe you?",
+   "uk": "Скільки я вам винен?",
+   "fr": "Combien est-ce que je vous dois?",
+   "vocab": []
+  },
+  {
+   "en": "How many children do they have?",
+   "uk": "Скільки в них дітей?",
+   "fr": "Combien d'enfants est-ce qu'ils ont?",
+   "vocab": []
+  },
+  {
+   "en": "How many hours do you work?",
+   "uk": "Скільки годин ти працюєш?",
+   "fr": "Combien d'heures est-ce que tu travailles?",
+   "vocab": []
+  },
+  {
+   "en": "How much is the rent?",
+   "uk": "Скільки коштує оренда?",
+   "fr": "Le loyer, c'est combien?",
+   "vocab": [
+    {
+     "fr": "le loyer",
+     "en": "rent",
+     "uk": "орендна плата"
+    }
+   ]
+  },
+  {
+   "en": "How many times a week?",
+   "uk": "Скільки разів на тиждень?",
+   "fr": "Combien de fois par semaine?",
+   "vocab": [
+    {
+     "fr": "une fois",
+     "en": "once, a time",
+     "uk": "раз"
+    }
+   ]
+  }
+ ]
+}

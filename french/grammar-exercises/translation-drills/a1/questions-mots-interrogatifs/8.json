@@ -1,0 +1,104 @@
+{
+ "title": {
+  "en": "Question words — qui, quoi, quel, combien… (set 8: où, d'où — where, where from)",
+  "uk": "Питальні слова — qui, quoi, quel, combien… (набір 8: où, d'où — де, куди, звідки)"
+ },
+ "exercises": [
+  {
+   "en": "Where are the washrooms?",
+   "uk": "Де туалети?",
+   "fr": "Où sont les toilettes?",
+   "vocab": [
+    {
+     "fr": "les toilettes (f.)",
+     "en": "washroom — always plural (Québec also: la salle de bain)",
+     "uk": "туалет — завжди множина (у Квебеку також: la salle de bain)"
+    }
+   ]
+  },
+  {
+   "en": "Where do you live?",
+   "uk": "Де ти живеш?",
+   "fr": "Où est-ce que tu habites?",
+   "vocab": [
+    {
+     "fr": "est-ce que",
+     "en": "after a question word: « Où est-ce que tu vas? »",
+     "uk": "після питального слова: « Où est-ce que tu vas? »"
+    }
+   ]
+  },
+  {
+   "en": "Where are you going?",
+   "uk": "Куди ти йдеш?",
+   "fr": "Où est-ce que tu vas?",
+   "vocab": [
+    {
+     "fr": "où",
+     "en": "where — both « where » and « where to »",
+     "uk": "де й куди"
+    }
+   ]
+  },
+  {
+   "en": "Where are you from?",
+   "uk": "Звідки ти?",
+   "fr": "D'où est-ce que tu viens?",
+   "vocab": [
+    {
+     "fr": "d'où",
+     "en": "where from",
+     "uk": "звідки"
+    }
+   ]
+  },
+  {
+   "en": "Where do you (formal) work?",
+   "uk": "Де ви працюєте?",
+   "fr": "Où est-ce que vous travaillez?",
+   "vocab": []
+  },
+  {
+   "en": "Where is the nearest pharmacy?",
+   "uk": "Де найближча аптека?",
+   "fr": "Où est la pharmacie la plus proche?",
+   "vocab": [
+    {
+     "fr": "la plus proche",
+     "en": "the nearest",
+     "uk": "найближча"
+    }
+   ]
+  },
+  {
+   "en": "Where can I park?",
+   "uk": "Де можна припаркуватися?",
+   "fr": "Où est-ce que je peux stationner?",
+   "vocab": [
+    {
+     "fr": "stationner",
+     "en": "to park (Québec; France: se garer)",
+     "uk": "паркуватися (у Квебеку; у Франції: se garer)"
+    }
+   ]
+  },
+  {
+   "en": "Where are we eating tonight?",
+   "uk": "Де ми вечеряємо сьогодні?",
+   "fr": "Où est-ce qu'on mange ce soir?",
+   "vocab": []
+  },
+  {
+   "en": "Where are my keys?",
+   "uk": "Де мої ключі?",
+   "fr": "Où sont mes clés?",
+   "vocab": []
+  },
+  {
+   "en": "Where does this bus go?",
+   "uk": "Куди їде цей автобус?",
+   "fr": "Où est-ce que cet autobus va?",
+   "vocab": []
+  }
+ ]
+}

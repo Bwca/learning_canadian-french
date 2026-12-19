@@ -1,0 +1,114 @@
+{
+ "title": {
+  "en": "Question words — qui, quoi, quel, combien… (set 2: qu'est-ce que, quoi — what)",
+  "uk": "Питальні слова — qui, quoi, quel, combien… (набір 2: qu'est-ce que, quoi — що)"
+ },
+ "exercises": [
+  {
+   "en": "What is it?",
+   "uk": "Що це?",
+   "fr": "Qu'est-ce que c'est?",
+   "vocab": [
+    {
+     "fr": "Qu'est-ce que c'est?",
+     "en": "What is it?",
+     "uk": "Що це?"
+    }
+   ]
+  },
+  {
+   "en": "What are you doing?",
+   "uk": "Що ти робиш?",
+   "fr": "Qu'est-ce que tu fais?",
+   "vocab": [
+    {
+     "fr": "qu'est-ce que",
+     "en": "what (as the object): « Qu'est-ce que tu fais? »",
+     "uk": "що (як додаток): « Qu'est-ce que tu fais? »"
+    }
+   ]
+  },
+  {
+   "en": "What do you (formal) want?",
+   "uk": "Чого ви хочете?",
+   "fr": "Qu'est-ce que vous voulez?",
+   "vocab": []
+  },
+  {
+   "en": "What are you eating?",
+   "uk": "Що ти їси?",
+   "fr": "Qu'est-ce que tu manges?",
+   "vocab": []
+  },
+  {
+   "en": "What are we doing tonight?",
+   "uk": "Що ми робимо сьогодні ввечері?",
+   "fr": "Qu'est-ce qu'on fait ce soir?",
+   "vocab": [
+    {
+     "fr": "qu'est-ce qu'on",
+     "en": "que + est-ce que + on, with elision",
+     "uk": "que + est-ce que + on, з елізією"
+    }
+   ]
+  },
+  {
+   "en": "What does she study?",
+   "uk": "Що вона вивчає?",
+   "fr": "Qu'est-ce qu'elle étudie?",
+   "vocab": []
+  },
+  {
+   "en": "What's going on?",
+   "uk": "Що відбувається?",
+   "fr": "Qu'est-ce qui se passe?",
+   "vocab": [
+    {
+     "fr": "qu'est-ce qui",
+     "en": "what — as the subject: « Qu'est-ce qui se passe? »",
+     "uk": "що — як підмет: « Qu'est-ce qui se passe? »"
+    }
+   ]
+  },
+  {
+   "en": "What's that? (casual)",
+   "uk": "Що це таке? (розмовне)",
+   "fr": "C'est quoi, ça?",
+   "vocab": [
+    {
+     "fr": "quoi",
+     "en": "what — after a preposition or at the end in casual speech: « de quoi », « Tu fais quoi? »",
+     "uk": "що — після прийменника або в кінці в розмові: « de quoi », « Tu fais quoi? »"
+    },
+    {
+     "fr": "C'est quoi?",
+     "en": "What is it? — very common in Québec speech",
+     "uk": "Що це? — дуже поширене в Квебеку"
+    }
+   ]
+  },
+  {
+   "en": "What are you talking about?",
+   "uk": "Про що ти говориш?",
+   "fr": "De quoi est-ce que tu parles?",
+   "vocab": [
+    {
+     "fr": "quoi",
+     "en": "what — after a preposition or at the end in casual speech: « de quoi », « Tu fais quoi? »",
+     "uk": "що — після прийменника або в кінці в розмові: « de quoi », « Tu fais quoi? »"
+    },
+    {
+     "fr": "parler de",
+     "en": "to talk about",
+     "uk": "говорити про"
+    }
+   ]
+  },
+  {
+   "en": "What do you write with?",
+   "uk": "Чим ти пишеш?",
+   "fr": "Avec quoi est-ce que tu écris?",
+   "vocab": []
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "title": {
+  "en": "Question words — qui, quoi, quel, combien… (set 10: casual word order — Québec speech)",
+  "uk": "Питальні слова — qui, quoi, quel, combien… (набір 10: розмовний порядок слів — Квебек)"
+ },
+ "exercises": [
+  {
+   "en": "Where are you going? (casual)",
+   "uk": "Куди йдеш? (розмовне)",
+   "fr": "Tu vas où?",
+   "vocab": [
+    {
+     "fr": "Tu vas où?",
+     "en": "casual: the question word goes at the end, no est-ce que — very common in Québec",
+     "uk": "розмовне: питальне слово в кінці, без est-ce que — дуже поширене в Квебеку"
+    }
+   ]
+  },
+  {
+   "en": "What's your name? (casual)",
+   "uk": "Як тебе звати? (розмовне)",
+   "fr": "Tu t'appelles comment?",
+   "vocab": []
+  },
+  {
+   "en": "What are you doing? (casual)",
+   "uk": "Що робиш? (розмовне)",
+   "fr": "Tu fais quoi?",
+   "vocab": [
+    {
+     "fr": "quoi",
+     "en": "what — after a preposition or at the end in casual speech: « de quoi », « Tu fais quoi? »",
+     "uk": "що — після прийменника або в кінці в розмові: « de quoi », « Tu fais quoi? »"
+    }
+   ]
+  },
+  {
+   "en": "How much is it? (casual)",
+   "uk": "Скільки це? (розмовне)",
+   "fr": "Ça coûte combien?",
+   "vocab": []
+  },
+  {
+   "en": "When are you coming? (casual)",
+   "uk": "Коли прийдеш? (розмовне)",
+   "fr": "Tu arrives quand?",
+   "vocab": []
+  },
+  {
+   "en": "Who are you going with? (casual)",
+   "uk": "З ким ідеш? (розмовне)",
+   "fr": "Tu y vas avec qui?",
+   "vocab": [
+    {
+     "fr": "y",
+     "en": "there — goes before the verb",
+     "uk": "туди — стоїть перед дієсловом"
+    }
+   ]
+  },
+  {
+   "en": "What time do you finish? (casual)",
+   "uk": "О котрій закінчуєш? (розмовне)",
+   "fr": "Tu finis à quelle heure?",
+   "vocab": []
+  },
+  {
+   "en": "Which one do you want? (casual)",
+   "uk": "Який хочеш? (розмовне)",
+   "fr": "Tu veux lequel?",
+   "vocab": [
+    {
+     "fr": "lequel, laquelle",
+     "en": "which one",
+     "uk": "котрий, котра"
+    }
+   ]
+  },
+  {
+   "en": "Where do you work? (casual)",
+   "uk": "Де працюєш? (розмовне)",
+   "fr": "Tu travailles où?",
+   "vocab": []
+  },
+  {
+   "en": "Where are you from? (casual)",
+   "uk": "Звідки ти? (розмовне)",
+   "fr": "Tu viens d'où?",
+   "vocab": []
+  }
+ ]
+}

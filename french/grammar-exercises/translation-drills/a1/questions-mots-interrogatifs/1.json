@@ -1,0 +1,104 @@
+{
+ "title": {
+  "en": "Question words — qui, quoi, quel, combien… (set 1: qui — who)",
+  "uk": "Питальні слова — qui, quoi, quel, combien… (набір 1: qui — хто)"
+ },
+ "exercises": [
+  {
+   "en": "Who is it?",
+   "uk": "Хто це?",
+   "fr": "Qui est-ce?",
+   "vocab": [
+    {
+     "fr": "Qui est-ce?",
+     "en": "Who is it? Who is that?",
+     "uk": "Хто це?"
+    }
+   ]
+  },
+  {
+   "en": "Who's speaking?",
+   "uk": "Хто говорить?",
+   "fr": "Qui parle?",
+   "vocab": [
+    {
+     "fr": "qui",
+     "en": "who; as the subject it takes the verb directly: « Qui parle? »",
+     "uk": "хто; як підмет — одразу з дієсловом: « Qui parle? »"
+    }
+   ]
+  },
+  {
+   "en": "Who wants coffee?",
+   "uk": "Хто хоче кави?",
+   "fr": "Qui veut du café?",
+   "vocab": [
+    {
+     "fr": "qui",
+     "en": "who; as the subject it takes the verb directly: « Qui parle? »",
+     "uk": "хто; як підмет — одразу з дієсловом: « Qui parle? »"
+    }
+   ]
+  },
+  {
+   "en": "Who is your teacher?",
+   "uk": "Хто твій учитель?",
+   "fr": "Qui est ton professeur?",
+   "vocab": []
+  },
+  {
+   "en": "Who are you calling?",
+   "uk": "Кому ти телефонуєш?",
+   "fr": "Qui est-ce que tu appelles?",
+   "vocab": [
+    {
+     "fr": "qui est-ce que",
+     "en": "who(m) — as the object: « Qui est-ce que tu appelles? »",
+     "uk": "кого — як додаток: « Qui est-ce que tu appelles? »"
+    }
+   ]
+  },
+  {
+   "en": "Who do you know here?",
+   "uk": "Кого ти тут знаєш?",
+   "fr": "Qui est-ce que tu connais ici?",
+   "vocab": [
+    {
+     "fr": "connaître",
+     "en": "to know (a person, a place)",
+     "uk": "знати (людину, місце)"
+    }
+   ]
+  },
+  {
+   "en": "Who has the keys?",
+   "uk": "У кого ключі?",
+   "fr": "Qui a les clés?",
+   "vocab": []
+  },
+  {
+   "en": "Who's coming tonight?",
+   "uk": "Хто прийде сьогодні ввечері?",
+   "fr": "Qui vient ce soir?",
+   "vocab": []
+  },
+  {
+   "en": "Who lives here?",
+   "uk": "Хто тут живе?",
+   "fr": "Qui habite ici?",
+   "vocab": []
+  },
+  {
+   "en": "Who are these people?",
+   "uk": "Хто ці люди?",
+   "fr": "Qui sont ces personnes?",
+   "vocab": [
+    {
+     "fr": "ces personnes",
+     "en": "these people",
+     "uk": "ці люди"
+    }
+   ]
+  }
+ ]
+}

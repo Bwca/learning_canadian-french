@@ -1,0 +1,110 @@
+{
+ "title": {
+  "en": "Question words — qui, quoi, quel, combien… (set 6: comment — how)",
+  "uk": "Питальні слова — qui, quoi, quel, combien… (набір 6: comment — як)"
+ },
+ "exercises": [
+  {
+   "en": "What's your name?",
+   "uk": "Як тебе звати?",
+   "fr": "Comment est-ce que tu t'appelles?",
+   "vocab": [
+    {
+     "fr": "s'appeler",
+     "en": "to be called — French asks « how do you call yourself »",
+     "uk": "називатися — дослівно «як ти себе називаєш»"
+    }
+   ]
+  },
+  {
+   "en": "How are you (formal)?",
+   "uk": "Як ви?",
+   "fr": "Comment allez-vous?",
+   "vocab": [
+    {
+     "fr": "Comment allez-vous?",
+     "en": "fixed polite phrase — a rare inversion you learn as a whole",
+     "uk": "сталий ввічливий вираз — рідкісна інверсія, яку вчать цілком"
+    }
+   ]
+  },
+  {
+   "en": "How do you spell that?",
+   "uk": "Як це пишеться?",
+   "fr": "Comment ça s'écrit?",
+   "vocab": [
+    {
+     "fr": "Comment ça s'écrit?",
+     "en": "How is that spelled?",
+     "uk": "Як це пишеться?"
+    }
+   ]
+  },
+  {
+   "en": "How do you say « thank you » in French?",
+   "uk": "Як сказати «дякую» французькою?",
+   "fr": "Comment est-ce qu'on dit « thank you » en français?",
+   "vocab": []
+  },
+  {
+   "en": "How do you go to work?",
+   "uk": "Як ти їздиш на роботу?",
+   "fr": "Comment est-ce que tu vas au travail?",
+   "vocab": []
+  },
+  {
+   "en": "What is your apartment like?",
+   "uk": "Яка в тебе квартира?",
+   "fr": "Comment est ton appartement?",
+   "vocab": [
+    {
+     "fr": "Comment est…?",
+     "en": "What is … like? (describing)",
+     "uk": "Який…? (опис)"
+    }
+   ]
+  },
+  {
+   "en": "What is your sister like?",
+   "uk": "Яка твоя сестра?",
+   "fr": "Comment est ta sœur?",
+   "vocab": []
+  },
+  {
+   "en": "How does it work?",
+   "uk": "Як це працює?",
+   "fr": "Comment est-ce que ça marche?",
+   "vocab": [
+    {
+     "fr": "marcher",
+     "en": "here: to work (a machine)",
+     "uk": "тут: працювати (про пристрій)"
+    }
+   ]
+  },
+  {
+   "en": "How was it?",
+   "uk": "Як було?",
+   "fr": "C'était comment?",
+   "vocab": [
+    {
+     "fr": "C'était comment?",
+     "en": "How was it?",
+     "uk": "Як було?"
+    }
+   ]
+  },
+  {
+   "en": "Sorry? (I didn't hear)",
+   "uk": "Перепрошую? (я не розчув)",
+   "fr": "Comment?",
+   "vocab": [
+    {
+     "fr": "Comment?",
+     "en": "Sorry? Pardon? — when you didn't hear",
+     "uk": "Що? Перепрошую? — коли не розчув"
+    }
+   ]
+  }
+ ]
+}

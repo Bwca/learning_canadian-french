@@ -1,0 +1,98 @@
+{
+ "title": {
+  "en": "Question words — qui, quoi, quel, combien… (set 7: pourquoi, parce que — why, because)",
+  "uk": "Питальні слова — qui, quoi, quel, combien… (набір 7: pourquoi, parce que — чому, тому що)"
+ },
+ "exercises": [
+  {
+   "en": "Why are you laughing?",
+   "uk": "Чому ти смієшся?",
+   "fr": "Pourquoi est-ce que tu ris?",
+   "vocab": [
+    {
+     "fr": "rire",
+     "en": "to laugh (je ris, tu ris)",
+     "uk": "сміятися (je ris, tu ris)"
+    }
+   ]
+  },
+  {
+   "en": "Because it's funny.",
+   "uk": "Тому що це смішно.",
+   "fr": "Parce que c'est drôle.",
+   "vocab": [
+    {
+     "fr": "parce que",
+     "en": "because",
+     "uk": "тому що"
+    }
+   ]
+  },
+  {
+   "en": "Why are you (formal) learning French?",
+   "uk": "Чому ви вчите французьку?",
+   "fr": "Pourquoi est-ce que vous apprenez le français?",
+   "vocab": []
+  },
+  {
+   "en": "Because I live in Québec.",
+   "uk": "Тому що я живу в Квебеку.",
+   "fr": "Parce que j'habite au Québec.",
+   "vocab": [
+    {
+     "fr": "au Québec",
+     "en": "in Québec (the province); « à Québec » is the city",
+     "uk": "у Квебеку (провінція); « à Québec » — місто"
+    }
+   ]
+  },
+  {
+   "en": "Why isn't she coming?",
+   "uk": "Чому вона не приходить?",
+   "fr": "Pourquoi est-ce qu'elle ne vient pas?",
+   "vocab": []
+  },
+  {
+   "en": "Because she's sick.",
+   "uk": "Тому що вона хвора.",
+   "fr": "Parce qu'elle est malade.",
+   "vocab": [
+    {
+     "fr": "parce qu'",
+     "en": "parce que before a vowel",
+     "uk": "parce que перед голосним"
+    }
+   ]
+  },
+  {
+   "en": "Why are we waiting?",
+   "uk": "Чому ми чекаємо?",
+   "fr": "Pourquoi est-ce qu'on attend?",
+   "vocab": []
+  },
+  {
+   "en": "Why not?",
+   "uk": "Чому б ні?",
+   "fr": "Pourquoi pas?",
+   "vocab": []
+  },
+  {
+   "en": "Why are the stores closed?",
+   "uk": "Чому магазини зачинені?",
+   "fr": "Pourquoi est-ce que les magasins sont fermés?",
+   "vocab": []
+  },
+  {
+   "en": "Because it's a holiday.",
+   "uk": "Тому що свято.",
+   "fr": "Parce que c'est un jour férié.",
+   "vocab": [
+    {
+     "fr": "le jour férié",
+     "en": "public holiday",
+     "uk": "державне свято, вихідний"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "title": {
+  "en": "Question words — qui, quoi, quel, combien… (set 9: with prepositions — avec qui, à quoi, chez qui…)",
+  "uk": "Питальні слова — qui, quoi, quel, combien… (набір 9: із прийменниками — avec qui, à quoi, chez qui…)"
+ },
+ "exercises": [
+  {
+   "en": "Who do you live with?",
+   "uk": "З ким ти живеш?",
+   "fr": "Avec qui est-ce que tu habites?",
+   "vocab": [
+    {
+     "fr": "avec qui",
+     "en": "with whom — the preposition goes first in French",
+     "uk": "з ким — прийменник стоїть на початку"
+    }
+   ]
+  },
+  {
+   "en": "Who is this gift for?",
+   "uk": "Для кого цей подарунок?",
+   "fr": "Pour qui est ce cadeau?",
+   "vocab": [
+    {
+     "fr": "pour qui",
+     "en": "for whom",
+     "uk": "для кого"
+    }
+   ]
+  },
+  {
+   "en": "Whose is this bag?",
+   "uk": "Чия це сумка?",
+   "fr": "À qui est ce sac?",
+   "vocab": [
+    {
+     "fr": "À qui est…?",
+     "en": "Whose is…?",
+     "uk": "Чий…?"
+    }
+   ]
+  },
+  {
+   "en": "Who are you talking to?",
+   "uk": "З ким ти говориш?",
+   "fr": "À qui est-ce que tu parles?",
+   "vocab": [
+    {
+     "fr": "parler à",
+     "en": "to talk to",
+     "uk": "говорити з"
+    }
+   ]
+  },
+  {
+   "en": "Whose place are we going to?",
+   "uk": "До кого ми йдемо?",
+   "fr": "Chez qui est-ce qu'on va?",
+   "vocab": [
+    {
+     "fr": "chez",
+     "en": "at / to someone's place",
+     "uk": "у когось, до когось"
+    }
+   ]
+  },
+  {
+   "en": "What are you thinking about?",
+   "uk": "Про що ти думаєш?",
+   "fr": "À quoi est-ce que tu penses?",
+   "vocab": [
+    {
+     "fr": "penser à",
+     "en": "to think about",
+     "uk": "думати про"
+    }
+   ]
+  },
+  {
+   "en": "What's it about?",
+   "uk": "Про що це?",
+   "fr": "C'est à propos de quoi?",
+   "vocab": [
+    {
+     "fr": "à propos de",
+     "en": "about",
+     "uk": "про"
+    }
+   ]
+  },
+  {
+   "en": "What are you afraid of?",
+   "uk": "Чого ти боїшся?",
+   "fr": "De quoi est-ce que tu as peur?",
+   "vocab": [
+    {
+     "fr": "avoir peur de",
+     "en": "to be afraid of",
+     "uk": "боятися"
+    }
+   ]
+  },
+  {
+   "en": "In which neighbourhood do you live?",
+   "uk": "У якому районі ти живеш?",
+   "fr": "Dans quel quartier est-ce que tu habites?",
+   "vocab": [
+    {
+     "fr": "le quartier",
+     "en": "neighbourhood",
+     "uk": "район"
+    }
+   ]
+  },
+  {
+   "en": "Which floor is it on?",
+   "uk": "На якому це поверсі?",
+   "fr": "C'est à quel étage?",
+   "vocab": [
+    {
+     "fr": "l'étage (m.)",
+     "en": "floor, storey",
+     "uk": "поверх"
+    }
+   ]
+  }
+ ]
+}
