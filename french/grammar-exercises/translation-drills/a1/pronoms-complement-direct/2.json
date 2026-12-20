@@ -1,0 +1,116 @@
+{
+ "title": {
+  "en": "Direct object pronouns — le, la, les, me, te… (set 2: les — them (things))",
+  "uk": "Займенники прямого додатка — le, la, les, me, te… (набір 2: les — їх (речі))"
+ },
+ "exercises": [
+  {
+   "en": "The keys? I have them.",
+   "uk": "Ключі? Вони в мене.",
+   "fr": "Les clés? Je les ai.",
+   "vocab": [
+    {
+     "fr": "les",
+     "en": "them — people or things, masc. or fem.",
+     "uk": "їх — люди чи речі, будь-якого роду"
+    }
+   ]
+  },
+  {
+   "en": "My shoes? I'm putting them on.",
+   "uk": "Моє взуття? Я його вдягаю.",
+   "fr": "Mes souliers? Je les mets.",
+   "vocab": [
+    {
+     "fr": "les souliers (m.)",
+     "en": "shoes (Québec; France: les chaussures)",
+     "uk": "взуття (у Квебеку; у Франції: les chaussures)"
+    }
+   ]
+  },
+  {
+   "en": "The dishes? We're doing them.",
+   "uk": "Посуд? Ми його миємо.",
+   "fr": "La vaisselle? On la fait.",
+   "vocab": [
+    {
+     "fr": "faire la vaisselle",
+     "en": "to do the dishes (la vaisselle is singular)",
+     "uk": "мити посуд (la vaisselle — однина)"
+    }
+   ]
+  },
+  {
+   "en": "The tickets? He's buying them online.",
+   "uk": "Квитки? Він купує їх онлайн.",
+   "fr": "Les billets? Il les achète en ligne.",
+   "vocab": [
+    {
+     "fr": "en ligne",
+     "en": "online",
+     "uk": "онлайн"
+    }
+   ]
+  },
+  {
+   "en": "The apples? I'm washing them.",
+   "uk": "Яблука? Я їх мию.",
+   "fr": "Les pommes? Je les lave.",
+   "vocab": []
+  },
+  {
+   "en": "The groceries? They're putting them in the car.",
+   "uk": "Продукти? Вони кладуть їх у машину.",
+   "fr": "L'épicerie? Ils la mettent dans l'auto.",
+   "vocab": [
+    {
+     "fr": "l'épicerie (f.)",
+     "en": "groceries (Québec)",
+     "uk": "продукти (у Квебеку)"
+    }
+   ]
+  },
+  {
+   "en": "The documents? You (formal) sign them here.",
+   "uk": "Документи? Підпишіть їх тут.",
+   "fr": "Les documents? Vous les signez ici.",
+   "vocab": []
+  },
+  {
+   "en": "My glasses? I'm looking for them.",
+   "uk": "Мої окуляри? Я їх шукаю.",
+   "fr": "Mes lunettes? Je les cherche.",
+   "vocab": [
+    {
+     "fr": "chercher",
+     "en": "to look for — no « for » in French: je les cherche",
+     "uk": "шукати — без прийменника: je les cherche"
+    }
+   ]
+  },
+  {
+   "en": "The photos? She's looking at them.",
+   "uk": "Фото? Вона їх роздивляється.",
+   "fr": "Les photos? Elle les regarde.",
+   "vocab": [
+    {
+     "fr": "regarder",
+     "en": "to look at — no « at » in French",
+     "uk": "дивитися на — без прийменника"
+    }
+   ]
+  },
+  {
+   "en": "The plates? I'm leaving them there.",
+   "uk": "Тарілки? Я їх там залишаю.",
+   "fr": "Les assiettes? Je les laisse là.",
+   "vocab": [
+    {
+     "fr": "laisser",
+     "en": "to leave (something somewhere)",
+     "uk": "залишати"
+    }
+   ]
+  }
+ ]
+}

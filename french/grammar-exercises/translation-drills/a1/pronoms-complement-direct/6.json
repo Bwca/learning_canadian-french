@@ -1,0 +1,115 @@
+{
+ "title": {
+  "en": "Direct object pronouns — le, la, les, me, te… (set 6: with pouvoir, vouloir, devoir)",
+  "uk": "Займенники прямого додатка — le, la, les, me, te… (набір 6: з pouvoir, vouloir, devoir)"
+ },
+ "exercises": [
+  {
+   "en": "I can help you.",
+   "uk": "Я можу тобі допомогти.",
+   "fr": "Je peux t'aider.",
+   "vocab": [
+    {
+     "fr": "pronoun + infinitive",
+     "en": "with two verbs, the pronoun goes before the infinitive: « je veux le voir »",
+     "uk": "із двома дієсловами займенник стоїть перед інфінітивом: « je veux le voir »"
+    },
+    {
+     "fr": "aider quelqu'un",
+     "en": "to help someone — direct in French: « je t'aide » (Ukrainian uses the dative)",
+     "uk": "допомагати комусь — у французькій прямий додаток: « je t'aide »"
+    }
+   ]
+  },
+  {
+   "en": "Do you want to see it?",
+   "uk": "Хочеш його побачити?",
+   "fr": "Est-ce que tu veux le voir?",
+   "vocab": [
+    {
+     "fr": "pronoun + infinitive",
+     "en": "with two verbs, the pronoun goes before the infinitive: « je veux le voir »",
+     "uk": "із двома дієсловами займенник стоїть перед інфінітивом: « je veux le voir »"
+    }
+   ]
+  },
+  {
+   "en": "We have to call them.",
+   "uk": "Ми мусимо їм подзвонити.",
+   "fr": "Nous devons les appeler.",
+   "vocab": []
+  },
+  {
+   "en": "Can you (formal) repeat it?",
+   "uk": "Можете це повторити?",
+   "fr": "Est-ce que vous pouvez le répéter?",
+   "vocab": [
+    {
+     "fr": "le",
+     "en": "also « it » for a whole idea or sentence",
+     "uk": "також «це» про думку чи речення"
+    }
+   ]
+  },
+  {
+   "en": "She wants to invite us.",
+   "uk": "Вона хоче нас запросити.",
+   "fr": "Elle veut nous inviter.",
+   "vocab": []
+  },
+  {
+   "en": "I can't find them.",
+   "uk": "Я не можу їх знайти.",
+   "fr": "Je ne peux pas les trouver.",
+   "vocab": [
+    {
+     "fr": "ne … pas + pronoun",
+     "en": "ne … pas wraps the modal; the pronoun stays with the infinitive",
+     "uk": "ne … pas охоплює модальне дієслово; займенник лишається з інфінітивом"
+    }
+   ]
+  },
+  {
+   "en": "You have to try it.",
+   "uk": "Ти мусиш її спробувати.",
+   "fr": "Tu dois l'essayer.",
+   "vocab": [
+    {
+     "fr": "essayer",
+     "en": "to try (on)",
+     "uk": "пробувати, приміряти"
+    }
+   ]
+  },
+  {
+   "en": "Can you pick me up?",
+   "uk": "Можеш мене забрати?",
+   "fr": "Est-ce que tu peux venir me chercher?",
+   "vocab": [
+    {
+     "fr": "venir chercher",
+     "en": "to come and pick up",
+     "uk": "заїхати по когось"
+    }
+   ]
+  },
+  {
+   "en": "They don't want to sell it.",
+   "uk": "Вони не хочуть її продавати.",
+   "fr": "Ils ne veulent pas la vendre.",
+   "vocab": []
+  },
+  {
+   "en": "I'd like to meet you (formal).",
+   "uk": "Я хотів би з вами познайомитися.",
+   "fr": "Je voudrais vous rencontrer.",
+   "vocab": [
+    {
+     "fr": "rencontrer",
+     "en": "to meet",
+     "uk": "зустрічати, знайомитися"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "title": {
+  "en": "Direct object pronouns — le, la, les, me, te… (set 1: le, la — it)",
+  "uk": "Займенники прямого додатка — le, la, les, me, te… (набір 1: le, la — його, її (речі))"
+ },
+ "exercises": [
+  {
+   "en": "The book? I'm taking it.",
+   "uk": "Книжку? Я її беру.",
+   "fr": "Le livre? Je le prends.",
+   "vocab": [
+    {
+     "fr": "pronoun before the verb",
+     "en": "the object pronoun goes right before the verb: « je le prends »",
+     "uk": "займенник-додаток стоїть просто перед дієсловом: « je le prends »"
+    },
+    {
+     "fr": "le, la",
+     "en": "it, him / her — matches the noun's gender: le livre → le, la clé → la",
+     "uk": "його / її — за родом іменника: le livre → le, la clé → la"
+    }
+   ]
+  },
+  {
+   "en": "The key? I have it.",
+   "uk": "Ключ? Він у мене.",
+   "fr": "La clé? Je l'ai.",
+   "vocab": [
+    {
+     "fr": "l'",
+     "en": "le / la before a vowel or mute h: « je l'aime »",
+     "uk": "le / la перед голосним або німим h: « je l'aime »"
+    },
+    {
+     "fr": "la clé",
+     "en": "key (fem.) — so the pronoun is la → l'",
+     "uk": "ключ (жін. рід) — тож займенник la → l'"
+    }
+   ]
+  },
+  {
+   "en": "The soup? She's making it.",
+   "uk": "Суп? Вона його варить.",
+   "fr": "La soupe? Elle la fait.",
+   "vocab": [
+    {
+     "fr": "le, la",
+     "en": "it, him / her — matches the noun's gender: le livre → le, la clé → la",
+     "uk": "його / її — за родом іменника: le livre → le, la clé → la"
+    }
+   ]
+  },
+  {
+   "en": "The car? We're selling it.",
+   "uk": "Машину? Ми її продаємо.",
+   "fr": "L'auto? Nous la vendons.",
+   "vocab": [
+    {
+     "fr": "l'auto (f.)",
+     "en": "car (Québec; also la voiture)",
+     "uk": "машина (у Квебеку; також la voiture)"
+    }
+   ]
+  },
+  {
+   "en": "The cake? The children are eating it.",
+   "uk": "Торт? Діти його їдять.",
+   "fr": "Le gâteau? Les enfants le mangent.",
+   "vocab": []
+  },
+  {
+   "en": "The newspaper? He reads it every morning.",
+   "uk": "Газету? Він читає її щоранку.",
+   "fr": "Le journal? Il le lit chaque matin.",
+   "vocab": [
+    {
+     "fr": "le journal",
+     "en": "newspaper (masc.)",
+     "uk": "газета (чол. рід у французькій)"
+    }
+   ]
+  },
+  {
+   "en": "The door? I'm closing it.",
+   "uk": "Двері? Я їх зачиняю.",
+   "fr": "La porte? Je la ferme.",
+   "vocab": [
+    {
+     "fr": "la porte",
+     "en": "door — one door, so « la » (Ukrainian « двері » is plural)",
+     "uk": "двері — одні, тож « la »"
+    }
+   ]
+  },
+  {
+   "en": "The question? I understand it.",
+   "uk": "Запитання? Я його розумію.",
+   "fr": "La question? Je la comprends.",
+   "vocab": []
+  },
+  {
+   "en": "The coffee? You (formal) take it with milk?",
+   "uk": "Каву? Ви п'єте її з молоком?",
+   "fr": "Le café? Vous le prenez avec du lait?",
+   "vocab": []
+  },
+  {
+   "en": "This sweater? I'm buying it!",
+   "uk": "Цей светр? Я його купую!",
+   "fr": "Ce chandail? Je l'achète!",
+   "vocab": [
+    {
+     "fr": "l'",
+     "en": "le / la before a vowel or mute h: « je l'aime »",
+     "uk": "le / la перед голосним або німим h: « je l'aime »"
+    },
+    {
+     "fr": "le chandail",
+     "en": "sweater (Québec; France: le pull)",
+     "uk": "светр (у Квебеку; у Франції: le pull)"
+    }
+   ]
+  }
+ ]
+}

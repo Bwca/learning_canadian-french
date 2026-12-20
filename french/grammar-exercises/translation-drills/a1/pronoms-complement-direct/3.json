@@ -1,0 +1,120 @@
+{
+ "title": {
+  "en": "Direct object pronouns — le, la, les, me, te… (set 3: me, te, nous, vous)",
+  "uk": "Займенники прямого додатка — le, la, les, me, te… (набір 3: me, te, nous, vous — мене, тебе, нас, вас)"
+ },
+ "exercises": [
+  {
+   "en": "He loves me.",
+   "uk": "Він мене кохає.",
+   "fr": "Il m'aime.",
+   "vocab": [
+    {
+     "fr": "me, te",
+     "en": "me, you — m', t' before a vowel",
+     "uk": "мене, тебе — m', t' перед голосним"
+    }
+   ]
+  },
+  {
+   "en": "I love you.",
+   "uk": "Я тебе кохаю.",
+   "fr": "Je t'aime.",
+   "vocab": [
+    {
+     "fr": "me, te",
+     "en": "me, you — m', t' before a vowel",
+     "uk": "мене, тебе — m', t' перед голосним"
+    }
+   ]
+  },
+  {
+   "en": "She's calling me.",
+   "uk": "Вона мені дзвонить.",
+   "fr": "Elle m'appelle.",
+   "vocab": [
+    {
+     "fr": "appeler quelqu'un",
+     "en": "to call someone — direct in French (Ukrainian uses the dative)",
+     "uk": "дзвонити комусь — у французькій прямий додаток"
+    }
+   ]
+  },
+  {
+   "en": "I'm helping you.",
+   "uk": "Я тобі допомагаю.",
+   "fr": "Je t'aide.",
+   "vocab": [
+    {
+     "fr": "aider quelqu'un",
+     "en": "to help someone — direct in French: « je t'aide » (Ukrainian uses the dative)",
+     "uk": "допомагати комусь — у французькій прямий додаток: « je t'aide »"
+    }
+   ]
+  },
+  {
+   "en": "They're inviting us to supper.",
+   "uk": "Вони запрошують нас на вечерю.",
+   "fr": "Ils nous invitent à souper.",
+   "vocab": [
+    {
+     "fr": "nous, vous",
+     "en": "us, you — same as the subject forms",
+     "uk": "нас, вас — як і форми підмета"
+    },
+    {
+     "fr": "souper",
+     "en": "to have supper (Québec; France: dîner)",
+     "uk": "вечеряти (у Квебеку; у Франції: dîner)"
+    }
+   ]
+  },
+  {
+   "en": "I'm waiting for you (plural) at the door.",
+   "uk": "Я чекаю вас біля дверей.",
+   "fr": "Je vous attends à la porte.",
+   "vocab": [
+    {
+     "fr": "nous, vous",
+     "en": "us, you — same as the subject forms",
+     "uk": "нас, вас — як і форми підмета"
+    },
+    {
+     "fr": "attendre",
+     "en": "to wait for — no « for » in French",
+     "uk": "чекати на — без прийменника"
+    }
+   ]
+  },
+  {
+   "en": "Do you hear me?",
+   "uk": "Ти мене чуєш?",
+   "fr": "Est-ce que tu m'entends?",
+   "vocab": []
+  },
+  {
+   "en": "We understand you (formal).",
+   "uk": "Ми вас розуміємо.",
+   "fr": "Nous vous comprenons.",
+   "vocab": []
+  },
+  {
+   "en": "My mother is picking me up at six.",
+   "uk": "Мама забирає мене о шостій.",
+   "fr": "Ma mère vient me chercher à six heures.",
+   "vocab": [
+    {
+     "fr": "venir chercher quelqu'un",
+     "en": "to pick someone up",
+     "uk": "забирати когось, заїжджати по когось"
+    }
+   ]
+  },
+  {
+   "en": "Are you looking at me?",
+   "uk": "Ти на мене дивишся?",
+   "fr": "Est-ce que tu me regardes?",
+   "vocab": []
+  }
+ ]
+}

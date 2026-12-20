@@ -1,0 +1,119 @@
+{
+ "title": {
+  "en": "Direct object pronouns — le, la, les, me, te… (set 4: le, la, les — him, her, them (people))",
+  "uk": "Займенники прямого додатка — le, la, les, me, te… (набір 4: le, la, les — його, її, їх (люди))"
+ },
+ "exercises": [
+  {
+   "en": "Marc? I know him.",
+   "uk": "Марка? Я його знаю.",
+   "fr": "Marc? Je le connais.",
+   "vocab": [
+    {
+     "fr": "le, la",
+     "en": "it, him / her — matches the noun's gender: le livre → le, la clé → la",
+     "uk": "його / її — за родом іменника: le livre → le, la clé → la"
+    },
+    {
+     "fr": "connaître",
+     "en": "to know (a person)",
+     "uk": "знати (людину)"
+    }
+   ]
+  },
+  {
+   "en": "Julie? I see her every day.",
+   "uk": "Жулі? Я бачу її щодня.",
+   "fr": "Julie? Je la vois chaque jour.",
+   "vocab": []
+  },
+  {
+   "en": "My parents? I call them on Sunday.",
+   "uk": "Батьки? Я дзвоню їм у неділю.",
+   "fr": "Mes parents? Je les appelle le dimanche.",
+   "vocab": [
+    {
+     "fr": "les",
+     "en": "them — people or things, masc. or fem.",
+     "uk": "їх — люди чи речі, будь-якого роду"
+    },
+    {
+     "fr": "appeler",
+     "en": "direct in French: « je les appelle »",
+     "uk": "у французькій прямий додаток: « je les appelle »"
+    }
+   ]
+  },
+  {
+   "en": "The teacher? The students love her.",
+   "uk": "Учительку? Учні її люблять.",
+   "fr": "La prof? Les élèves l'aiment.",
+   "vocab": [
+    {
+     "fr": "l'",
+     "en": "le / la before a vowel or mute h: « je l'aime »",
+     "uk": "le / la перед голосним або німим h: « je l'aime »"
+    }
+   ]
+  },
+  {
+   "en": "My brother? I'm helping him.",
+   "uk": "Братові? Я йому допомагаю.",
+   "fr": "Mon frère? Je l'aide.",
+   "vocab": [
+    {
+     "fr": "aider quelqu'un",
+     "en": "to help someone — direct in French: « je t'aide » (Ukrainian uses the dative)",
+     "uk": "допомагати комусь — у французькій прямий додаток: « je t'aide »"
+    },
+    {
+     "fr": "l'",
+     "en": "le / la before a vowel or mute h: « je l'aime »",
+     "uk": "le / la перед голосним або німим h: « je l'aime »"
+    }
+   ]
+  },
+  {
+   "en": "The children? She's waking them up.",
+   "uk": "Дітей? Вона їх будить.",
+   "fr": "Les enfants? Elle les réveille.",
+   "vocab": [
+    {
+     "fr": "réveiller",
+     "en": "to wake (someone) up",
+     "uk": "будити"
+    }
+   ]
+  },
+  {
+   "en": "Your neighbours? We're inviting them.",
+   "uk": "Ваших сусідів? Ми їх запрошуємо.",
+   "fr": "Vos voisins? Nous les invitons.",
+   "vocab": []
+  },
+  {
+   "en": "Sophie? He's waiting for her outside.",
+   "uk": "Софі? Він чекає її надворі.",
+   "fr": "Sophie? Il l'attend dehors.",
+   "vocab": []
+  },
+  {
+   "en": "The baby? I'm putting him to bed.",
+   "uk": "Малюка? Я вкладаю його спати.",
+   "fr": "Le bébé? Je le couche.",
+   "vocab": [
+    {
+     "fr": "coucher",
+     "en": "to put (someone) to bed",
+     "uk": "вкладати спати"
+    }
+   ]
+  },
+  {
+   "en": "Your grandparents? You (plural) see them often?",
+   "uk": "Бабусю й дідуся? Ви часто їх бачите?",
+   "fr": "Vos grands-parents? Vous les voyez souvent?",
+   "vocab": []
+  }
+ ]
+}

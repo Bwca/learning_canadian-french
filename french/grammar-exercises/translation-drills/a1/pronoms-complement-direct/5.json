@@ -1,0 +1,80 @@
+{
+ "title": {
+  "en": "Direct object pronouns — le, la, les, me, te… (set 5: negation)",
+  "uk": "Займенники прямого додатка — le, la, les, me, te… (набір 5: заперечення)"
+ },
+ "exercises": [
+  {
+   "en": "I don't see it.",
+   "uk": "Я його не бачу.",
+   "fr": "Je ne le vois pas.",
+   "vocab": [
+    {
+     "fr": "ne … pas",
+     "en": "wraps the pronoun and the verb together: « je ne le vois pas »",
+     "uk": "охоплює займенник разом із дієсловом: « je ne le vois pas »"
+    }
+   ]
+  },
+  {
+   "en": "She doesn't know me.",
+   "uk": "Вона мене не знає.",
+   "fr": "Elle ne me connaît pas.",
+   "vocab": []
+  },
+  {
+   "en": "We're not buying them.",
+   "uk": "Ми їх не купуємо.",
+   "fr": "Nous ne les achetons pas.",
+   "vocab": []
+  },
+  {
+   "en": "I don't understand you.",
+   "uk": "Я тебе не розумію.",
+   "fr": "Je ne te comprends pas.",
+   "vocab": []
+  },
+  {
+   "en": "He doesn't hear us.",
+   "uk": "Він нас не чує.",
+   "fr": "Il ne nous entend pas.",
+   "vocab": []
+  },
+  {
+   "en": "The cake? They don't like it.",
+   "uk": "Торт? Він їм не подобається.",
+   "fr": "Le gâteau? Ils ne l'aiment pas.",
+   "vocab": [
+    {
+     "fr": "ne l'aime pas",
+     "en": "n' + l' + verb + pas",
+     "uk": "n' + l' + дієслово + pas"
+    }
+   ]
+  },
+  {
+   "en": "The keys? I don't have them.",
+   "uk": "Ключі? У мене їх нема.",
+   "fr": "Les clés? Je ne les ai pas.",
+   "vocab": []
+  },
+  {
+   "en": "Marie? I don't call her often.",
+   "uk": "Марі? Я не часто їй дзвоню.",
+   "fr": "Marie? Je ne l'appelle pas souvent.",
+   "vocab": []
+  },
+  {
+   "en": "I'm not waiting for you (formal).",
+   "uk": "Я вас не чекаю.",
+   "fr": "Je ne vous attends pas.",
+   "vocab": []
+  },
+  {
+   "en": "The movie? We don't watch it.",
+   "uk": "Фільм? Ми його не дивимося.",
+   "fr": "Le film? On ne le regarde pas.",
+   "vocab": []
+  }
+ ]
+}

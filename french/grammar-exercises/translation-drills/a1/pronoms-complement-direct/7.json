@@ -1,0 +1,85 @@
+{
+ "title": {
+  "en": "Direct object pronouns — le, la, les, me, te… (set 7: with the near future (aller + infinitive))",
+  "uk": "Займенники прямого додатка — le, la, les, me, te… (набір 7: із найближчим майбутнім (aller + інфінітив))"
+ },
+ "exercises": [
+  {
+   "en": "I'm going to buy it.",
+   "uk": "Я його куплю.",
+   "fr": "Je vais l'acheter.",
+   "vocab": [
+    {
+     "fr": "pronoun + infinitive",
+     "en": "with two verbs, the pronoun goes before the infinitive: « je veux le voir »",
+     "uk": "із двома дієсловами займенник стоїть перед інфінітивом: « je veux le voir »"
+    },
+    {
+     "fr": "aller + infinitive",
+     "en": "going to (near future)",
+     "uk": "збиратися (найближче майбутнє)"
+    }
+   ]
+  },
+  {
+   "en": "We're going to call you tonight.",
+   "uk": "Ми тобі подзвонимо сьогодні ввечері.",
+   "fr": "On va t'appeler ce soir.",
+   "vocab": []
+  },
+  {
+   "en": "She's going to invite them.",
+   "uk": "Вона їх запросить.",
+   "fr": "Elle va les inviter.",
+   "vocab": []
+  },
+  {
+   "en": "Are you going to watch it?",
+   "uk": "Ти його подивишся?",
+   "fr": "Est-ce que tu vas le regarder?",
+   "vocab": []
+  },
+  {
+   "en": "They're going to help us.",
+   "uk": "Вони нам допоможуть.",
+   "fr": "Ils vont nous aider.",
+   "vocab": []
+  },
+  {
+   "en": "I'm going to wait for you (formal) here.",
+   "uk": "Я чекатиму вас тут.",
+   "fr": "Je vais vous attendre ici.",
+   "vocab": []
+  },
+  {
+   "en": "He's not going to finish it.",
+   "uk": "Він її не закінчить.",
+   "fr": "Il ne va pas la finir.",
+   "vocab": [
+    {
+     "fr": "ne va pas + pronoun + infinitive",
+     "en": "negation around « va »",
+     "uk": "заперечення навколо « va »"
+    }
+   ]
+  },
+  {
+   "en": "The dishes? I'm going to do them.",
+   "uk": "Посуд? Я його помию.",
+   "fr": "La vaisselle? Je vais la faire.",
+   "vocab": []
+  },
+  {
+   "en": "My parents are going to pick me up.",
+   "uk": "Батьки по мене заїдуть.",
+   "fr": "Mes parents vont venir me chercher.",
+   "vocab": []
+  },
+  {
+   "en": "We're not going to forget you!",
+   "uk": "Ми тебе не забудемо!",
+   "fr": "On ne va pas t'oublier!",
+   "vocab": []
+  }
+ ]
+}

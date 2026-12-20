@@ -1,0 +1,86 @@
+{
+ "title": {
+  "en": "Direct object pronouns — le, la, les, me, te… (set 8: questions and review)",
+  "uk": "Займенники прямого додатка — le, la, les, me, te… (набір 8: питання й повторення)"
+ },
+ "exercises": [
+  {
+   "en": "Do you know her?",
+   "uk": "Ти її знаєш?",
+   "fr": "Est-ce que tu la connais?",
+   "vocab": []
+  },
+  {
+   "en": "Where are you putting them?",
+   "uk": "Куди ти їх кладеш?",
+   "fr": "Où est-ce que tu les mets?",
+   "vocab": []
+  },
+  {
+   "en": "Who is calling me?",
+   "uk": "Хто мені дзвонить?",
+   "fr": "Qui m'appelle?",
+   "vocab": []
+  },
+  {
+   "en": "Do you (formal) take them?",
+   "uk": "Ви їх берете?",
+   "fr": "Est-ce que vous les prenez?",
+   "vocab": []
+  },
+  {
+   "en": "Why are you looking at me?",
+   "uk": "Чому ти на мене дивишся?",
+   "fr": "Pourquoi est-ce que tu me regardes?",
+   "vocab": []
+  },
+  {
+   "en": "The bill? I'm paying it.",
+   "uk": "Рахунок? Я його оплачую.",
+   "fr": "La facture? Je la paie.",
+   "vocab": [
+    {
+     "fr": "la facture",
+     "en": "bill (Québec; France: l'addition at a restaurant)",
+     "uk": "рахунок (у Квебеку; у Франції в ресторані: l'addition)"
+    }
+   ]
+  },
+  {
+   "en": "Here it is!",
+   "uk": "Ось він!",
+   "fr": "Le voici!",
+   "vocab": [
+    {
+     "fr": "le voici, la voilà",
+     "en": "here it is, there she is — the pronoun goes before voici / voilà",
+     "uk": "ось він, ось вона — займенник стоїть перед voici / voilà"
+    }
+   ]
+  },
+  {
+   "en": "There they are!",
+   "uk": "Ось вони!",
+   "fr": "Les voilà!",
+   "vocab": []
+  },
+  {
+   "en": "Here I am!",
+   "uk": "Ось і я!",
+   "fr": "Me voici!",
+   "vocab": []
+  },
+  {
+   "en": "The snow? We clear it every morning.",
+   "uk": "Сніг? Ми прибираємо його щоранку.",
+   "fr": "La neige? On l'enlève chaque matin.",
+   "vocab": [
+    {
+     "fr": "enlever",
+     "en": "to remove, to clear away",
+     "uk": "прибирати, знімати"
+    }
+   ]
+  }
+ ]
+}
