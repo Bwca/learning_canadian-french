@@ -58,6 +58,10 @@
                 why: "What changes",
                 hear: "Hear it",
                 participle: "Past participle",
+                direct: "Direct (whom? what?)",
+                indirect: "Indirect (to whom?)",
+                exampleDirect: "Example: direct",
+                exampleIndirect: "Example: indirect",
             },
             uk: {
                 pageTitle: "Таблиці французької граматики",
@@ -70,6 +74,10 @@
                 why: "Що змінюється",
                 hear: "Прослухати",
                 participle: "Дієприкметник",
+                direct: "Прямий (кого? що?)",
+                indirect: "Непрямий (кому?)",
+                exampleDirect: "Приклад: прямий",
+                exampleIndirect: "Приклад: непрямий",
             },
         });
 
@@ -288,6 +296,35 @@
                       ipa: ["ʒə dwa", "ty dwa", "il dwa", "nu dəvɔ̃", "vu dəve", "il dwav"],
                       meaning: { en: ["I must", "you must", "he / she must; on: we must", "we must", "you must", "they must"],
                                  uk: ["я мушу", "ти мусиш", "він / вона мусить; on: ми мусимо", "ми мусимо", "ви мусите", "вони мусять"] } },
+                ],
+            },
+            {
+                id: "pronoms-complement",
+                title: { en: "Object pronouns: le, la, les and lui, leur", uk: "Займенники-додатки: le, la, les та lui, leur" },
+                rules: [
+                    { en: "A direct object pronoun replaces a noun with no preposition: « je vois Marc » → « je le vois » (I see him). An indirect one replaces « à + a person »: « je parle à Marc » → « je lui parle » (I talk to him).",
+                      uk: "Прямий додаток замінює іменник без прийменника: « je vois Marc » → « je le vois » (я його бачу). Непрямий замінює « à + особа »: « je parle à Marc » → « je lui parle » (я з ним говорю)." },
+                    { en: "Both go right before the verb: « il me dit », « je les prends ». With ne … pas, the pronoun stays glued to the verb: « je ne le vois pas ».",
+                      uk: "Обидва стоять просто перед дієсловом: « il me dit », « je les prends ». Із ne … pas займенник лишається біля дієслова: « je ne le vois pas »." },
+                    { en: "With two verbs (pouvoir, vouloir, devoir, aller + infinitive), the pronoun goes before the infinitive: « je peux t'aider », « je vais lui dire ».",
+                      uk: "Із двома дієсловами (pouvoir, vouloir, devoir, aller + інфінітив) займенник стоїть перед інфінітивом: « je peux t'aider », « je vais lui dire »." },
+                    { en: "me, te, nous, vous are the same for both. Only the third person differs: le / la / les (him, her, it, them) vs lui (to him AND to her) and leur (to them). le, la, me, te become l', m', t' before a vowel.",
+                      uk: "me, te, nous, vous однакові для обох. Різниця лише в третій особі: le / la / les (його, її, їх) і lui (йому І їй), leur (їм). le, la, me, te перед голосним стають l', m', t'." },
+                    { en: "French and Ukrainian don't always agree. Direct in French: aider (help), appeler (call), attendre (wait for), écouter (listen to), regarder (look at), chercher (look for) — « je t'aide », « je l'appelle ». Indirect: parler, dire, téléphoner, répondre, donner, écrire, envoyer, demander, prêter, montrer à quelqu'un — « je lui téléphone ».",
+                      uk: "Французька й українська не завжди збігаються. Прямий у французькій: aider (допомагати), appeler (дзвонити), attendre (чекати), écouter (слухати), regarder (дивитися на), chercher (шукати) — « je t'aide », « je l'appelle ». Непрямий: parler, dire, téléphoner, répondre, donner, écrire, envoyer, demander, prêter, montrer à quelqu'un — « je lui téléphone »." },
+                    { en: "« leur » (to them) never takes -s; « leurs » with -s is the possessive « their »: « je leur prête leurs livres ».",
+                      uk: "« leur » (їм) ніколи не має -s; « leurs » із -s — присвійне «їхні»: « je leur prête leurs livres »." },
+                    { en: "Watch the verbs that work backwards: « tu me manques » (I miss you), « ça me plaît » (I like it), « ça me tente » (I feel like it — Québec).",
+                      uk: "Увага до дієслів «навпаки»: « tu me manques » (я за тобою сумую), « ça me plaît » (мені подобається), « ça me tente » (мені хочеться — у Квебеку)." },
+                ],
+                pronouns: [
+                    [{ en: "me", uk: "я" }, "me (m')", "me (m')", "Il me voit.", "Il me parle."],
+                    [{ en: "you (tu)", uk: "ти" }, "te (t')", "te (t')", "Je t'aide.", "Je te téléphone."],
+                    [{ en: "him, it (masc.)", uk: "він, воно (чол. рід)" }, "le (l')", "lui", "Je le connais.", "Je lui dis bonjour."],
+                    [{ en: "her, it (fem.)", uk: "вона (жін. рід)" }, "la (l')", "lui", "Je la vois.", "Je lui écris."],
+                    [{ en: "us", uk: "ми" }, "nous", "nous", "Ils nous invitent.", "Ils nous répondent."],
+                    [{ en: "you (vous)", uk: "ви" }, "vous", "vous", "Je vous attends.", "Je vous envoie le formulaire."],
+                    [{ en: "them", uk: "вони" }, "les", "leur", "Je les appelle.", "Je leur téléphone."],
                 ],
             },
             {
@@ -581,12 +618,28 @@
                 <tbody>${rows}</tbody></table></div>`;
         }
 
+        // Person → direct and indirect object pronoun, each with an example to hear.
+        function pronounTable(rows) {
+            const body = rows.map(([person, direct, indirect, exDirect, exIndirect]) => `<tr>
+                <td>${content(person)}</td>
+                <td lang="fr"><strong>${esc(direct)}</strong></td>
+                <td lang="fr"><strong>${esc(indirect)}</strong></td>
+                <td>${sayable(exDirect)}</td>
+                <td>${sayable(exIndirect)}</td>
+            </tr>`).join("");
+            return `<div class="table-container verb-table"><table class="table is-striped is-fullwidth">
+                <thead><tr><th data-i18n="person"></th><th data-i18n="direct"></th><th data-i18n="indirect"></th>
+                    <th data-i18n="exampleDirect"></th><th data-i18n="exampleIndirect"></th></tr></thead>
+                <tbody>${body}</tbody></table></div>`;
+        }
+
         const sections = document.getElementById("sections");
         sections.innerHTML = SECTIONS.map(s => `<section class="section-block" id="${s.id}">
             <h2 class="title is-4">${content(s.title)}</h2>
             <ul class="rules">${s.rules.map(r => content(r, "li")).join("")}</ul>
             ${s.overview ? overviewTable() : ""}
             ${(s.tables || []).map(verbTable).join("")}
+            ${s.pronouns ? pronounTable(s.pronouns) : ""}
             ${s.changes ? changesTable(s.changes) : ""}
             ${(s.participles || []).map(participleTable).join("")}
         </section>`).join("");
