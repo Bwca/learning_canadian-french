@@ -1,0 +1,138 @@
+{
+ "title": {
+  "en": "Indirect object pronouns — me, te, lui, leur… (set 1: me, te — to me, to you)",
+  "uk": "Займенники непрямого додатка — me, te, lui, leur… (набір 1: me, te — мені, тобі)"
+ },
+ "exercises": [
+  {
+   "en": "He tells me the truth.",
+   "uk": "Він каже мені правду.",
+   "fr": "Il me dit la vérité.",
+   "vocab": [
+    {
+     "fr": "indirect object",
+     "en": "replaces « à + person »: je parle à Marc → je lui parle",
+     "uk": "замінює « à + особа »: je parle à Marc → je lui parle"
+    },
+    {
+     "fr": "me, te",
+     "en": "to me, to you — m', t' before a vowel",
+     "uk": "мені, тобі — m', t' перед голосним"
+    },
+    {
+     "fr": "dire quelque chose à quelqu'un",
+     "en": "to say / tell something to someone (je dis, tu dis, il dit, nous disons, vous dites, ils disent)",
+     "uk": "казати щось комусь (je dis, tu dis, il dit, nous disons, vous dites, ils disent)"
+    }
+   ]
+  },
+  {
+   "en": "I'm telling you a secret.",
+   "uk": "Я кажу тобі секрет.",
+   "fr": "Je te dis un secret.",
+   "vocab": [
+    {
+     "fr": "dire quelque chose à quelqu'un",
+     "en": "to say / tell something to someone (je dis, tu dis, il dit, nous disons, vous dites, ils disent)",
+     "uk": "казати щось комусь (je dis, tu dis, il dit, nous disons, vous dites, ils disent)"
+    }
+   ]
+  },
+  {
+   "en": "She talks to me in French.",
+   "uk": "Вона говорить зі мною французькою.",
+   "fr": "Elle me parle en français.",
+   "vocab": [
+    {
+     "fr": "parler à",
+     "en": "to talk to — so « me parle » (Ukrainian: «зі мною»)",
+     "uk": "говорити з — тож « me parle »"
+    }
+   ]
+  },
+  {
+   "en": "I'm phoning you tomorrow.",
+   "uk": "Я тобі зателефоную завтра.",
+   "fr": "Je te téléphone demain.",
+   "vocab": [
+    {
+     "fr": "téléphoner à",
+     "en": "to phone (someone) — indirect: « je lui téléphone »; but « appeler » is direct: « je l'appelle »",
+     "uk": "телефонувати (комусь) — непрямий: « je lui téléphone »; а « appeler » прямий: « je l'appelle »"
+    }
+   ]
+  },
+  {
+   "en": "My sister writes to me every week.",
+   "uk": "Сестра пише мені щотижня.",
+   "fr": "Ma sœur m'écrit chaque semaine.",
+   "vocab": [
+    {
+     "fr": "écrire à",
+     "en": "to write to (j'écris, il écrit, ils écrivent)",
+     "uk": "писати комусь (j'écris, il écrit, ils écrivent)"
+    }
+   ]
+  },
+  {
+   "en": "He gives me a gift.",
+   "uk": "Він дарує мені подарунок.",
+   "fr": "Il me donne un cadeau.",
+   "vocab": [
+    {
+     "fr": "donner à",
+     "en": "to give to",
+     "uk": "давати комусь"
+    }
+   ]
+  },
+  {
+   "en": "I'm sending you the photos.",
+   "uk": "Я надсилаю тобі фото.",
+   "fr": "Je t'envoie les photos.",
+   "vocab": [
+    {
+     "fr": "envoyer à",
+     "en": "to send to (j'envoie)",
+     "uk": "надсилати комусь (j'envoie)"
+    }
+   ]
+  },
+  {
+   "en": "Are you answering me?",
+   "uk": "Ти мені відповідаєш?",
+   "fr": "Est-ce que tu me réponds?",
+   "vocab": [
+    {
+     "fr": "répondre à",
+     "en": "to answer (someone)",
+     "uk": "відповідати комусь"
+    }
+   ]
+  },
+  {
+   "en": "She's asking me a question.",
+   "uk": "Вона ставить мені запитання.",
+   "fr": "Elle me pose une question.",
+   "vocab": [
+    {
+     "fr": "poser une question à",
+     "en": "to ask someone a question",
+     "uk": "ставити запитання комусь"
+    }
+   ]
+  },
+  {
+   "en": "I'll text you.",
+   "uk": "Я тобі напишу (повідомлення).",
+   "fr": "Je te texte.",
+   "vocab": [
+    {
+     "fr": "texter",
+     "en": "to text (Québec; France: envoyer un SMS / un texto)",
+     "uk": "писати повідомлення (у Квебеку; у Франції: envoyer un SMS / un texto)"
+    }
+   ]
+  }
+ ]
+}

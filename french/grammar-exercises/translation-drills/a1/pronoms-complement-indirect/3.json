@@ -1,0 +1,125 @@
+{
+ "title": {
+  "en": "Indirect object pronouns — me, te, lui, leur… (set 3: leur — to them)",
+  "uk": "Займенники непрямого додатка — me, te, lui, leur… (набір 3: leur — їм)"
+ },
+ "exercises": [
+  {
+   "en": "My parents? I phone them on Sunday.",
+   "uk": "Батьки? Я телефоную їм у неділю.",
+   "fr": "Mes parents? Je leur téléphone le dimanche.",
+   "vocab": [
+    {
+     "fr": "leur",
+     "en": "to them — no -s (don't confuse with « leurs » = their)",
+     "uk": "їм — без -s (не плутайте з « leurs » = їхні)"
+    },
+    {
+     "fr": "téléphoner à",
+     "en": "to phone (someone) — indirect: « je lui téléphone »; but « appeler » is direct: « je l'appelle »",
+     "uk": "телефонувати (комусь) — непрямий: « je lui téléphone »; а « appeler » прямий: « je l'appelle »"
+    }
+   ]
+  },
+  {
+   "en": "The children? She reads them a story.",
+   "uk": "Діти? Вона читає їм казку.",
+   "fr": "Les enfants? Elle leur lit une histoire.",
+   "vocab": [
+    {
+     "fr": "lire",
+     "en": "to read (je lis, il lit, ils lisent)",
+     "uk": "читати (je lis, il lit, ils lisent)"
+    }
+   ]
+  },
+  {
+   "en": "The neighbours? We say hello to them.",
+   "uk": "Сусіди? Ми з ними вітаємося.",
+   "fr": "Les voisins? Nous leur disons bonjour.",
+   "vocab": [
+    {
+     "fr": "dire bonjour à",
+     "en": "to say hello to",
+     "uk": "вітатися з"
+    }
+   ]
+  },
+  {
+   "en": "Your friends? You're sending them an invitation.",
+   "uk": "Твої друзі? Ти надсилаєш їм запрошення.",
+   "fr": "Tes amis? Tu leur envoies une invitation.",
+   "vocab": []
+  },
+  {
+   "en": "The students? The teacher gives them homework.",
+   "uk": "Учні? Учитель дає їм домашнє завдання.",
+   "fr": "Les élèves? Le prof leur donne des devoirs.",
+   "vocab": [
+    {
+     "fr": "les devoirs (m.)",
+     "en": "homework",
+     "uk": "домашнє завдання"
+    }
+   ]
+  },
+  {
+   "en": "The customers? He answers them quickly.",
+   "uk": "Клієнти? Він швидко їм відповідає.",
+   "fr": "Les clients? Il leur répond vite.",
+   "vocab": []
+  },
+  {
+   "en": "My cousins? I write to them in English.",
+   "uk": "Двоюрідні брати? Я пишу їм англійською.",
+   "fr": "Mes cousins? Je leur écris en anglais.",
+   "vocab": []
+  },
+  {
+   "en": "The tourists? She shows them the Old Port.",
+   "uk": "Туристи? Вона показує їм Старий порт.",
+   "fr": "Les touristes? Elle leur montre le Vieux-Port.",
+   "vocab": [
+    {
+     "fr": "le Vieux-Port",
+     "en": "the Old Port (Montréal, Québec City)",
+     "uk": "Старий порт (Монреаль, Квебек)"
+    }
+   ]
+  },
+  {
+   "en": "Their children? They're lending them the car.",
+   "uk": "Їхні діти? Вони позичають їм машину.",
+   "fr": "Leurs enfants? Ils leur prêtent l'auto.",
+   "vocab": [
+    {
+     "fr": "leur",
+     "en": "to them — no -s (don't confuse with « leurs » = their)",
+     "uk": "їм — без -s (не плутайте з « leurs » = їхні)"
+    },
+    {
+     "fr": "leurs (possessive)",
+     "en": "their — « leurs enfants » (their children) vs « leur prêtent » (lend to them)",
+     "uk": "їхні — « leurs enfants » vs « leur prêtent » (позичають їм)"
+    }
+   ]
+  },
+  {
+   "en": "The kids? I'm buying them ice cream.",
+   "uk": "Дітлахи? Я купую їм морозиво.",
+   "fr": "Les jeunes? Je leur achète de la crème glacée.",
+   "vocab": [
+    {
+     "fr": "acheter quelque chose à quelqu'un",
+     "en": "to buy something for someone",
+     "uk": "купувати щось комусь"
+    },
+    {
+     "fr": "la crème glacée",
+     "en": "ice cream (Québec; France: la glace)",
+     "uk": "морозиво (у Квебеку; у Франції: la glace)"
+    }
+   ]
+  }
+ ]
+}

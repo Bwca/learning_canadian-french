@@ -1,0 +1,97 @@
+{
+ "title": {
+  "en": "Indirect object pronouns — me, te, lui, leur… (set 4: nous, vous — to us, to you)",
+  "uk": "Займенники непрямого додатка — me, te, lui, leur… (набір 4: nous, vous — нам, вам)"
+ },
+ "exercises": [
+  {
+   "en": "Our grandmother tells us stories.",
+   "uk": "Бабуся розповідає нам історії.",
+   "fr": "Notre grand-mère nous raconte des histoires.",
+   "vocab": [
+    {
+     "fr": "nous, vous",
+     "en": "to us, to you",
+     "uk": "нам, вам"
+    },
+    {
+     "fr": "raconter",
+     "en": "to tell (a story)",
+     "uk": "розповідати"
+    }
+   ]
+  },
+  {
+   "en": "I'm writing to you (formal) about the apartment.",
+   "uk": "Я пишу вам щодо квартири.",
+   "fr": "Je vous écris pour l'appartement.",
+   "vocab": [
+    {
+     "fr": "nous, vous",
+     "en": "to us, to you",
+     "uk": "нам, вам"
+    }
+   ]
+  },
+  {
+   "en": "He's phoning us tonight.",
+   "uk": "Він телефонує нам сьогодні ввечері.",
+   "fr": "Il nous téléphone ce soir.",
+   "vocab": []
+  },
+  {
+   "en": "We're giving you (plural) the keys.",
+   "uk": "Ми даємо вам ключі.",
+   "fr": "Nous vous donnons les clés.",
+   "vocab": []
+  },
+  {
+   "en": "The teacher is asking us a question.",
+   "uk": "Учитель ставить нам запитання.",
+   "fr": "Le prof nous pose une question.",
+   "vocab": []
+  },
+  {
+   "en": "I'm sending you (formal) the form.",
+   "uk": "Я надсилаю вам бланк.",
+   "fr": "Je vous envoie le formulaire.",
+   "vocab": []
+  },
+  {
+   "en": "They're talking to us in English.",
+   "uk": "Вони говорять із нами англійською.",
+   "fr": "Ils nous parlent en anglais.",
+   "vocab": []
+  },
+  {
+   "en": "I'm saying thank you to you (plural)!",
+   "uk": "Я кажу вам дякую!",
+   "fr": "Je vous dis merci!",
+   "vocab": []
+  },
+  {
+   "en": "Our neighbours lend us their snowblower.",
+   "uk": "Сусіди позичають нам свій снігоприбирач.",
+   "fr": "Nos voisins nous prêtent leur souffleuse.",
+   "vocab": [
+    {
+     "fr": "la souffleuse",
+     "en": "snowblower (Québec; France: la fraiseuse à neige)",
+     "uk": "снігоприбирач (у Квебеку; у Франції: la fraiseuse à neige)"
+    }
+   ]
+  },
+  {
+   "en": "I'm asking you (formal) the price.",
+   "uk": "Я питаю у вас ціну.",
+   "fr": "Je vous demande le prix.",
+   "vocab": [
+    {
+     "fr": "demander à",
+     "en": "to ask (someone)",
+     "uk": "питати когось"
+    }
+   ]
+  }
+ ]
+}

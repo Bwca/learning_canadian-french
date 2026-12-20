@@ -1,0 +1,122 @@
+{
+ "title": {
+  "en": "Indirect object pronouns — me, te, lui, leur… (set 8: le or lui? direct vs indirect)",
+  "uk": "Займенники непрямого додатка — me, te, lui, leur… (набір 8: le чи lui? прямий чи непрямий)"
+ },
+ "exercises": [
+  {
+   "en": "Julie? I'm calling her.",
+   "uk": "Жулі? Я їй дзвоню.",
+   "fr": "Julie? Je l'appelle.",
+   "vocab": [
+    {
+     "fr": "appeler",
+     "en": "direct: « je l'appelle »",
+     "uk": "прямий: « je l'appelle »"
+    }
+   ]
+  },
+  {
+   "en": "Julie? I'm phoning her.",
+   "uk": "Жулі? Я їй телефоную.",
+   "fr": "Julie? Je lui téléphone.",
+   "vocab": [
+    {
+     "fr": "téléphoner à",
+     "en": "to phone (someone) — indirect: « je lui téléphone »; but « appeler » is direct: « je l'appelle »",
+     "uk": "телефонувати (комусь) — непрямий: « je lui téléphone »; а « appeler » прямий: « je l'appelle »"
+    }
+   ]
+  },
+  {
+   "en": "Marc? I see him.",
+   "uk": "Марк? Я його бачу.",
+   "fr": "Marc? Je le vois.",
+   "vocab": [
+    {
+     "fr": "voir",
+     "en": "direct: « je le vois »",
+     "uk": "прямий: « je le vois »"
+    }
+   ]
+  },
+  {
+   "en": "Marc? I'm talking to him.",
+   "uk": "Марк? Я з ним говорю.",
+   "fr": "Marc? Je lui parle.",
+   "vocab": [
+    {
+     "fr": "parler à",
+     "en": "indirect: « je lui parle »",
+     "uk": "непрямий: « je lui parle »"
+    }
+   ]
+  },
+  {
+   "en": "My parents? I'm helping them.",
+   "uk": "Батьки? Я їм допомагаю.",
+   "fr": "Mes parents? Je les aide.",
+   "vocab": [
+    {
+     "fr": "aider",
+     "en": "direct in French, even though Ukrainian says «їм»",
+     "uk": "у французькій прямий, хоч українською «їм»"
+    }
+   ]
+  },
+  {
+   "en": "My parents? I'm answering them.",
+   "uk": "Батьки? Я їм відповідаю.",
+   "fr": "Mes parents? Je leur réponds.",
+   "vocab": [
+    {
+     "fr": "répondre à",
+     "en": "indirect",
+     "uk": "непрямий"
+    }
+   ]
+  },
+  {
+   "en": "The children? I'm waiting for them.",
+   "uk": "Діти? Я на них чекаю.",
+   "fr": "Les enfants? Je les attends.",
+   "vocab": [
+    {
+     "fr": "attendre",
+     "en": "direct — no « for » in French",
+     "uk": "прямий — без прийменника"
+    }
+   ]
+  },
+  {
+   "en": "The children? I'm giving them a snack.",
+   "uk": "Діти? Я даю їм перекус.",
+   "fr": "Les enfants? Je leur donne une collation.",
+   "vocab": [
+    {
+     "fr": "la collation",
+     "en": "snack (Québec; France: le goûter)",
+     "uk": "перекус (у Квебеку; у Франції: le goûter)"
+    }
+   ]
+  },
+  {
+   "en": "My sister? I'm listening to her.",
+   "uk": "Сестра? Я її слухаю.",
+   "fr": "Ma sœur? Je l'écoute.",
+   "vocab": [
+    {
+     "fr": "écouter",
+     "en": "to listen to — direct, no « to » in French",
+     "uk": "слухати — прямий, без прийменника"
+    }
+   ]
+  },
+  {
+   "en": "My sister? I'm asking her a question.",
+   "uk": "Сестра? Я ставлю їй запитання.",
+   "fr": "Ma sœur? Je lui pose une question.",
+   "vocab": []
+  }
+ ]
+}

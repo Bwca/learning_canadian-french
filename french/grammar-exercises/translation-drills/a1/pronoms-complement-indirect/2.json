@@ -1,0 +1,121 @@
+{
+ "title": {
+  "en": "Indirect object pronouns — me, te, lui, leur… (set 2: lui — to him, to her)",
+  "uk": "Займенники непрямого додатка — me, te, lui, leur… (набір 2: lui — йому, їй)"
+ },
+ "exercises": [
+  {
+   "en": "Marc? I'm talking to him.",
+   "uk": "Марк? Я з ним говорю.",
+   "fr": "Marc? Je lui parle.",
+   "vocab": [
+    {
+     "fr": "lui",
+     "en": "to him AND to her — same word for both",
+     "uk": "йому І їй — те саме слово"
+    }
+   ]
+  },
+  {
+   "en": "Julie? I'm phoning her.",
+   "uk": "Жулі? Я їй телефоную.",
+   "fr": "Julie? Je lui téléphone.",
+   "vocab": [
+    {
+     "fr": "lui",
+     "en": "to him AND to her — same word for both",
+     "uk": "йому І їй — те саме слово"
+    },
+    {
+     "fr": "téléphoner à",
+     "en": "to phone (someone) — indirect: « je lui téléphone »; but « appeler » is direct: « je l'appelle »",
+     "uk": "телефонувати (комусь) — непрямий: « je lui téléphone »; а « appeler » прямий: « je l'appelle »"
+    }
+   ]
+  },
+  {
+   "en": "My mother? I'm giving her flowers.",
+   "uk": "Мама? Я дарую їй квіти.",
+   "fr": "Ma mère? Je lui donne des fleurs.",
+   "vocab": []
+  },
+  {
+   "en": "Your brother? You tell him everything.",
+   "uk": "Твій брат? Ти кажеш йому все.",
+   "fr": "Ton frère? Tu lui dis tout.",
+   "vocab": [
+    {
+     "fr": "dire quelque chose à quelqu'un",
+     "en": "to say / tell something to someone (je dis, tu dis, il dit, nous disons, vous dites, ils disent)",
+     "uk": "казати щось комусь (je dis, tu dis, il dit, nous disons, vous dites, ils disent)"
+    }
+   ]
+  },
+  {
+   "en": "The teacher? We write to her.",
+   "uk": "Учителька? Ми їй пишемо.",
+   "fr": "La prof? Nous lui écrivons.",
+   "vocab": []
+  },
+  {
+   "en": "My boss? I'm sending him the report.",
+   "uk": "Мій начальник? Я надсилаю йому звіт.",
+   "fr": "Mon patron? Je lui envoie le rapport.",
+   "vocab": [
+    {
+     "fr": "le patron, la patronne",
+     "en": "boss",
+     "uk": "начальник, начальниця"
+    }
+   ]
+  },
+  {
+   "en": "The waiter? She's asking him for the bill.",
+   "uk": "Офіціант? Вона просить у нього рахунок.",
+   "fr": "Le serveur? Elle lui demande la facture.",
+   "vocab": [
+    {
+     "fr": "demander quelque chose à quelqu'un",
+     "en": "to ask someone for something — Ukrainian says «у нього», French says « lui »",
+     "uk": "просити щось у когось — французькою « lui »"
+    }
+   ]
+  },
+  {
+   "en": "The baby? I'm showing him the cat.",
+   "uk": "Малюк? Я показую йому кота.",
+   "fr": "Le bébé? Je lui montre le chat.",
+   "vocab": [
+    {
+     "fr": "montrer à",
+     "en": "to show (to)",
+     "uk": "показувати комусь"
+    }
+   ]
+  },
+  {
+   "en": "My friend? I'm lending her my car.",
+   "uk": "Подруга? Я позичаю їй машину.",
+   "fr": "Mon amie? Je lui prête mon auto.",
+   "vocab": [
+    {
+     "fr": "prêter à",
+     "en": "to lend to",
+     "uk": "позичати комусь"
+    }
+   ]
+  },
+  {
+   "en": "Your grandfather? You answer him politely.",
+   "uk": "Дідусь? Ти відповідаєш йому ввічливо.",
+   "fr": "Ton grand-père? Tu lui réponds poliment.",
+   "vocab": [
+    {
+     "fr": "poliment",
+     "en": "politely",
+     "uk": "ввічливо"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "title": {
+  "en": "Indirect object pronouns — me, te, lui, leur… (set 5: negation)",
+  "uk": "Займенники непрямого додатка — me, te, lui, leur… (набір 5: заперечення)"
+ },
+ "exercises": [
+  {
+   "en": "I'm not talking to him.",
+   "uk": "Я з ним не говорю.",
+   "fr": "Je ne lui parle pas.",
+   "vocab": [
+    {
+     "fr": "ne … pas",
+     "en": "wraps the pronoun and the verb: « je ne lui parle pas »",
+     "uk": "охоплює займенник і дієслово: « je ne lui parle pas »"
+    }
+   ]
+  },
+  {
+   "en": "She doesn't tell me anything.",
+   "uk": "Вона мені нічого не каже.",
+   "fr": "Elle ne me dit rien.",
+   "vocab": [
+    {
+     "fr": "ne … rien",
+     "en": "nothing",
+     "uk": "нічого"
+    }
+   ]
+  },
+  {
+   "en": "We don't phone them often.",
+   "uk": "Ми не часто їм телефонуємо.",
+   "fr": "Nous ne leur téléphonons pas souvent.",
+   "vocab": []
+  },
+  {
+   "en": "He doesn't answer you?",
+   "uk": "Він тобі не відповідає?",
+   "fr": "Il ne te répond pas?",
+   "vocab": []
+  },
+  {
+   "en": "I'm not lending her my car.",
+   "uk": "Я не позичаю їй машину.",
+   "fr": "Je ne lui prête pas mon auto.",
+   "vocab": []
+  },
+  {
+   "en": "They don't write to us anymore.",
+   "uk": "Вони нам більше не пишуть.",
+   "fr": "Ils ne nous écrivent plus.",
+   "vocab": [
+    {
+     "fr": "ne … plus",
+     "en": "no longer, not anymore",
+     "uk": "більше не"
+    }
+   ]
+  },
+  {
+   "en": "I'm not giving them money.",
+   "uk": "Я не даю їм грошей.",
+   "fr": "Je ne leur donne pas d'argent.",
+   "vocab": [
+    {
+     "fr": "pas d'argent",
+     "en": "un / du / des become de after a negative",
+     "uk": "після заперечення un / du / des стають de"
+    }
+   ]
+  },
+  {
+   "en": "You're not saying hello to me?",
+   "uk": "Ти зі мною не вітаєшся?",
+   "fr": "Tu ne me dis pas bonjour?",
+   "vocab": []
+  },
+  {
+   "en": "We're not sending you (formal) the bill.",
+   "uk": "Ми не надсилаємо вам рахунок.",
+   "fr": "Nous ne vous envoyons pas la facture.",
+   "vocab": []
+  },
+  {
+   "en": "She never talks to them.",
+   "uk": "Вона ніколи з ними не говорить.",
+   "fr": "Elle ne leur parle jamais.",
+   "vocab": [
+    {
+     "fr": "ne … jamais",
+     "en": "never",
+     "uk": "ніколи"
+    }
+   ]
+  }
+ ]
+}
