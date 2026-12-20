@@ -1,0 +1,110 @@
+{
+ "title": {
+  "en": "À and de + the article — au, du, des… (set 5: the trap — du meaning « some » or « of / about the »)",
+  "uk": "À і de + артикль — au, du, des… (набір 5: пастка — du «трохи» чи «про / від»)"
+ },
+ "exercises": [
+  {
+   "en": "I'm eating cake.",
+   "uk": "Я їм торт.",
+   "fr": "Je mange du gâteau.",
+   "vocab": [
+    {
+     "fr": "du (partitive)",
+     "en": "some — an amount of something",
+     "uk": "трохи, якась кількість"
+    }
+   ]
+  },
+  {
+   "en": "I'm talking about the cake.",
+   "uk": "Я говорю про торт.",
+   "fr": "Je parle du gâteau.",
+   "vocab": [
+    {
+     "fr": "du = de + le",
+     "en": "here « about the »: parler de + le gâteau",
+     "uk": "тут «про»: parler de + le gâteau"
+    }
+   ]
+  },
+  {
+   "en": "She drinks milk.",
+   "uk": "Вона п'є молоко.",
+   "fr": "Elle boit du lait.",
+   "vocab": []
+  },
+  {
+   "en": "She needs the milk for the cake.",
+   "uk": "Їй потрібне молоко для торта.",
+   "fr": "Elle a besoin du lait pour le gâteau.",
+   "vocab": [
+    {
+     "fr": "avoir besoin du",
+     "en": "need the (specific) one: de + le",
+     "uk": "потрібен (конкретний): de + le"
+    }
+   ]
+  },
+  {
+   "en": "We buy bread.",
+   "uk": "Ми купуємо хліб.",
+   "fr": "Nous achetons du pain.",
+   "vocab": []
+  },
+  {
+   "en": "The price of the bread is high.",
+   "uk": "Ціна хліба висока.",
+   "fr": "Le prix du pain est élevé.",
+   "vocab": [
+    {
+     "fr": "élevé",
+     "en": "high (price)",
+     "uk": "високий (про ціну)"
+    }
+   ]
+  },
+  {
+   "en": "There is soup.",
+   "uk": "Є суп.",
+   "fr": "Il y a de la soupe.",
+   "vocab": []
+  },
+  {
+   "en": "The taste of the soup is good.",
+   "uk": "Смак супу добрий.",
+   "fr": "Le goût de la soupe est bon.",
+   "vocab": [
+    {
+     "fr": "le goût",
+     "en": "taste",
+     "uk": "смак"
+    }
+   ]
+  },
+  {
+   "en": "I don't eat cake.",
+   "uk": "Я не їм торта.",
+   "fr": "Je ne mange pas de gâteau.",
+   "vocab": [
+    {
+     "fr": "pas de",
+     "en": "the « some » du becomes de after a negative…",
+     "uk": "«трохи» du після заперечення стає de…"
+    }
+   ]
+  },
+  {
+   "en": "I'm not talking about the cake.",
+   "uk": "Я не говорю про торт.",
+   "fr": "Je ne parle pas du gâteau.",
+   "vocab": [
+    {
+     "fr": "pas du",
+     "en": "…but « about the » du stays: it's de + le, not « some »",
+     "uk": "…а du «про» лишається: це de + le, а не «трохи»"
+    }
+   ]
+  }
+ ]
+}

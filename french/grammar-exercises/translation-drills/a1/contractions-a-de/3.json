@@ -1,0 +1,125 @@
+{
+ "title": {
+  "en": "À and de + the article — au, du, des… (set 3: place words + de)",
+  "uk": "À і de + артикль — au, du, des… (набір 3: слова місця + de)"
+ },
+ "exercises": [
+  {
+   "en": "The pharmacy is next to the bank.",
+   "uk": "Аптека поруч із банком.",
+   "fr": "La pharmacie est à côté de la banque.",
+   "vocab": [
+    {
+     "fr": "à côté de",
+     "en": "next to",
+     "uk": "поруч із"
+    }
+   ]
+  },
+  {
+   "en": "I live near the park.",
+   "uk": "Я живу біля парку.",
+   "fr": "J'habite près du parc.",
+   "vocab": [
+    {
+     "fr": "de + le = du, de + les = des",
+     "en": "de + la and de + l' don't change",
+     "uk": "de + la і de + l' не змінюються"
+    },
+    {
+     "fr": "près de",
+     "en": "near",
+     "uk": "біля"
+    }
+   ]
+  },
+  {
+   "en": "The convenience store is across from the school.",
+   "uk": "Депанер навпроти школи.",
+   "fr": "Le dépanneur est en face de l'école.",
+   "vocab": [
+    {
+     "fr": "le dépanneur",
+     "en": "convenience store (Québec)",
+     "uk": "магазинчик біля дому (у Квебеку)"
+    },
+    {
+     "fr": "en face de",
+     "en": "across from",
+     "uk": "навпроти"
+    }
+   ]
+  },
+  {
+   "en": "We're far from the stores.",
+   "uk": "Ми далеко від магазинів.",
+   "fr": "Nous sommes loin des magasins.",
+   "vocab": [
+    {
+     "fr": "loin de",
+     "en": "far from",
+     "uk": "далеко від"
+    }
+   ]
+  },
+  {
+   "en": "The cat is next to the windows.",
+   "uk": "Кіт біля вікон.",
+   "fr": "Le chat est à côté des fenêtres.",
+   "vocab": []
+  },
+  {
+   "en": "The bus stop is on the corner of the street.",
+   "uk": "Зупинка на розі вулиці.",
+   "fr": "L'arrêt d'autobus est au coin de la rue.",
+   "vocab": [
+    {
+     "fr": "au coin de",
+     "en": "on the corner of",
+     "uk": "на розі"
+    },
+    {
+     "fr": "l'arrêt d'autobus (m.)",
+     "en": "bus stop",
+     "uk": "автобусна зупинка"
+    }
+   ]
+  },
+  {
+   "en": "The hotel is in the centre of the city.",
+   "uk": "Готель у центрі міста.",
+   "fr": "L'hôtel est au centre de la ville.",
+   "vocab": []
+  },
+  {
+   "en": "There's a garden to the left of the house.",
+   "uk": "Ліворуч від будинку є сад.",
+   "fr": "Il y a un jardin à gauche de la maison.",
+   "vocab": [
+    {
+     "fr": "à gauche de",
+     "en": "to the left of",
+     "uk": "ліворуч від"
+    }
+   ]
+  },
+  {
+   "en": "The parking lot is to the right of the hospital.",
+   "uk": "Стоянка праворуч від лікарні.",
+   "fr": "Le stationnement est à droite de l'hôpital.",
+   "vocab": [
+    {
+     "fr": "le stationnement",
+     "en": "parking lot (Québec; France: le parking)",
+     "uk": "стоянка (у Квебеку; у Франції: le parking)"
+    }
+   ]
+  },
+  {
+   "en": "The metro is near the stadium.",
+   "uk": "Метро біля стадіону.",
+   "fr": "Le métro est près du stade.",
+   "vocab": []
+  }
+ ]
+}

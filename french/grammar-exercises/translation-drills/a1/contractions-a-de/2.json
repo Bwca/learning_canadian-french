@@ -1,0 +1,97 @@
+{
+ "title": {
+  "en": "À and de + the article — au, du, des… (set 2: de — whose it is)",
+  "uk": "À і de + артикль — au, du, des… (набір 2: de — чиє це)"
+ },
+ "exercises": [
+  {
+   "en": "It's the neighbour's car.",
+   "uk": "Це машина сусіда.",
+   "fr": "C'est l'auto du voisin.",
+   "vocab": [
+    {
+     "fr": "de + le = du, de + les = des",
+     "en": "de + la and de + l' don't change",
+     "uk": "de + la і de + l' не змінюються"
+    },
+    {
+     "fr": "l'auto (f.)",
+     "en": "car (Québec; also la voiture)",
+     "uk": "машина (у Квебеку; також la voiture)"
+    }
+   ]
+  },
+  {
+   "en": "The house door is red.",
+   "uk": "Двері будинку червоні.",
+   "fr": "La porte de la maison est rouge.",
+   "vocab": []
+  },
+  {
+   "en": "These are the children's toys.",
+   "uk": "Це дитячі іграшки.",
+   "fr": "Ce sont les jouets des enfants.",
+   "vocab": [
+    {
+     "fr": "les jouets (m.)",
+     "en": "toys",
+     "uk": "іграшки"
+    }
+   ]
+  },
+  {
+   "en": "It's the teacher's book.",
+   "uk": "Це книжка вчителя.",
+   "fr": "C'est le livre du professeur.",
+   "vocab": []
+  },
+  {
+   "en": "What is the hotel's address?",
+   "uk": "Яка адреса готелю?",
+   "fr": "Quelle est l'adresse de l'hôtel?",
+   "vocab": [
+    {
+     "fr": "de l'",
+     "en": "before a vowel or mute h",
+     "uk": "перед голосним або німим h"
+    }
+   ]
+  },
+  {
+   "en": "The store's hours are on the door.",
+   "uk": "Години роботи магазину — на дверях.",
+   "fr": "Les heures du magasin sont sur la porte.",
+   "vocab": []
+  },
+  {
+   "en": "It's the girls' room.",
+   "uk": "Це кімната дівчат.",
+   "fr": "C'est la chambre des filles.",
+   "vocab": []
+  },
+  {
+   "en": "The dog's name is Max.",
+   "uk": "Собаку звати Макс.",
+   "fr": "Le nom du chien est Max.",
+   "vocab": []
+  },
+  {
+   "en": "It's the end of the movie.",
+   "uk": "Це кінець фільму.",
+   "fr": "C'est la fin du film.",
+   "vocab": [
+    {
+     "fr": "la fin",
+     "en": "the end",
+     "uk": "кінець"
+    }
+   ]
+  },
+  {
+   "en": "Here is the restaurant menu.",
+   "uk": "Ось меню ресторану.",
+   "fr": "Voici le menu du restaurant.",
+   "vocab": []
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "title": {
+  "en": "À and de + the article — au, du, des… (set 1: de — where you come from)",
+  "uk": "À і de + артикль — au, du, des… (набір 1: de — звідки ви)"
+ },
+ "exercises": [
+  {
+   "en": "I come from Québec.",
+   "uk": "Я з Квебеку.",
+   "fr": "Je viens du Québec.",
+   "vocab": [
+    {
+     "fr": "venir de",
+     "en": "to come from (je viens, tu viens, il vient, nous venons, vous venez, ils viennent)",
+     "uk": "бути родом з, приходити з (je viens, tu viens, il vient, nous venons, vous venez, ils viennent)"
+    },
+    {
+     "fr": "de + le = du, de + les = des",
+     "en": "de + la and de + l' don't change",
+     "uk": "de + la і de + l' не змінюються"
+    },
+    {
+     "fr": "le Québec",
+     "en": "Québec, the province (masc.)",
+     "uk": "Квебек, провінція (чол. рід)"
+    }
+   ]
+  },
+  {
+   "en": "She comes from Ontario.",
+   "uk": "Вона з Онтаріо.",
+   "fr": "Elle vient de l'Ontario.",
+   "vocab": [
+    {
+     "fr": "de l'",
+     "en": "de + le / la before a vowel",
+     "uk": "de + le / la перед голосним"
+    }
+   ]
+  },
+  {
+   "en": "We come from the United States.",
+   "uk": "Ми зі Сполучених Штатів.",
+   "fr": "Nous venons des États-Unis.",
+   "vocab": [
+    {
+     "fr": "les États-Unis",
+     "en": "the United States (masc. pl.)",
+     "uk": "Сполучені Штати (чол. рід, мн.)"
+    }
+   ]
+  },
+  {
+   "en": "He comes from the Gaspé Peninsula.",
+   "uk": "Він із Гаспезі.",
+   "fr": "Il vient de la Gaspésie.",
+   "vocab": [
+    {
+     "fr": "la Gaspésie",
+     "en": "the Gaspé Peninsula (Québec region)",
+     "uk": "півострів Гаспе (регіон Квебеку)"
+    }
+   ]
+  },
+  {
+   "en": "They come from Mexico.",
+   "uk": "Вони з Мексики.",
+   "fr": "Ils viennent du Mexique.",
+   "vocab": [
+    {
+     "fr": "le Mexique",
+     "en": "Mexico (masc.)",
+     "uk": "Мексика (чол. рід)"
+    }
+   ]
+  },
+  {
+   "en": "I come from Ukraine.",
+   "uk": "Я з України.",
+   "fr": "Je viens d'Ukraine.",
+   "vocab": [
+    {
+     "fr": "de + feminine country",
+     "en": "no article: « de France », « d'Ukraine »",
+     "uk": "без артикля: « de France », « d'Ukraine »"
+    }
+   ]
+  },
+  {
+   "en": "Are you coming back from the gym?",
+   "uk": "Ти повертаєшся зі спортзалу?",
+   "fr": "Est-ce que tu reviens du gym?",
+   "vocab": [
+    {
+     "fr": "revenir de",
+     "en": "to come back from (like venir)",
+     "uk": "повертатися звідкись (як venir)"
+    },
+    {
+     "fr": "le gym",
+     "en": "gym (Québec; France: la salle de sport)",
+     "uk": "спортзал (у Квебеку; у Франції: la salle de sport)"
+    }
+   ]
+  },
+  {
+   "en": "I'm leaving the office at five.",
+   "uk": "Я йду з офісу о п'ятій.",
+   "fr": "Je pars du bureau à cinq heures.",
+   "vocab": [
+    {
+     "fr": "partir de",
+     "en": "to leave (a place)",
+     "uk": "іти, їхати звідкись"
+    }
+   ]
+  },
+  {
+   "en": "The children are coming out of school.",
+   "uk": "Діти виходять зі школи.",
+   "fr": "Les enfants sortent de l'école.",
+   "vocab": [
+    {
+     "fr": "sortir de",
+     "en": "to go out of",
+     "uk": "виходити з"
+    }
+   ]
+  },
+  {
+   "en": "We're coming back from the Laurentians.",
+   "uk": "Ми повертаємося з Лорентид.",
+   "fr": "Nous revenons des Laurentides.",
+   "vocab": [
+    {
+     "fr": "les Laurentides (f.)",
+     "en": "the Laurentians (mountains north of Montréal)",
+     "uk": "Лорентиди (гори на північ від Монреаля)"
+    }
+   ]
+  }
+ ]
+}
