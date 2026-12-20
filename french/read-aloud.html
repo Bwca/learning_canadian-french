@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="pageTitle">Read Aloud</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bulma/0.9.4/css/bulma.min.css">
+    <style>
+        :root { --font-scale: 1; }
+        html { font-size: calc(16px * var(--font-scale)); }
+        body { line-height: 1.6; }
+        .container { max-width: 800px; margin: auto; text-align: center; }
+        textarea#sourceText { font-size: 1.1rem; min-height: 10rem; }
+        .reading-box { text-align: left; }
+        .passage p { font-size: 1.4rem; font-weight: 600; line-height: 1.8; margin-bottom: 0.8rem; }
+        .sentence { cursor: pointer; border-radius: 4px; padding: 0 2px; transition: background-color 0.15s; }
+        .sentence:hover { background-color: #fff3bf; }
+        .sentence.playing { background-color: #ffe066; }
+        .hidden { display: none; }
+        .font-size-toolbar { display: flex; justify-content: center; gap: 8px; align-items: center; margin-bottom: 1rem; }
+        .toggles { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: center; margin: 1rem 0; }
+        a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, .sentence:focus-visible {
+            outline: 3px solid #004080;
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav class="page-nav level is-mobile mb-4">
+            <a href="index.html">← <span data-i18n="allTools">All tools</span></a>
+        </nav>
+        <h1 class="title" data-i18n="pageTitle">Read Aloud</h1>
+        <p class="subtitle is-6" data-i18n="intro">
+            Paste any French text and listen to it. The sentence being read is highlighted; click any sentence to hear just that one.
+            Your text is kept in this browser, so it's still here next time.
+        </p>
+
+        <div class="font-size-toolbar" role="group" data-i18n-attr="aria-label:textSizeControls">
+            <span><span data-i18n="textSize">Text size:</span> <span id="fontSizeValue">100%</span></span>
+            <button type="button" class="button is-small" id="fontDecrease" data-i18n-attr="aria-label:textSmaller">A−</button>
+            <button type="button" class="button is-small" id="fontReset" data-i18n-attr="aria-label:textReset" data-i18n="textResetButton">Reset</button>
+            <button type="button" class="button is-small" id="fontIncrease" data-i18n-attr="aria-label:textBigger">A+</button>
+        </div>
+
+        <div class="field">
+            <label class="label" for="sourceText" data-i18n="textLabel">French text</label>
+            <div class="control">
+                <textarea class="textarea" id="sourceText" lang="fr" spellcheck="false"
+                    data-i18n-attr="placeholder:textPlaceholder" placeholder="Paste or type French text here…"></textarea>
+            </div>
+        </div>
+        <div class="field">
+            <label class="label" for="voiceSelect" data-i18n="frenchVoice">French voice</label>
+            <div class="control">
+                <div class="select">
+                    <select id="voiceSelect"></select>
+                </div>
+            </div>
+            <p id="voiceIndicator" class="help" aria-live="polite"></p>
+            <p id="speechError" class="help has-text-danger" aria-live="polite"></p>
+        </div>
+        <div class="field">
+            <label class="label" for="speechRate"><span data-i18n="speechSpeed">Speech speed:</span> <span id="speechRateValue">100%</span></label>
+            <div class="control">
+                <input type="range" id="speechRate" min="0.5" max="1.5" step="0.1" value="1">
+            </div>
+        </div>
+        <div class="toggles">
+            <label class="checkbox"><input type="checkbox" id="repeatGap"> <span data-i18n="repeatGap">Pause after each sentence so I can repeat it</span></label>
+        </div>
+        <div class="buttons is-centered">
+            <button class="button is-primary" id="playButton" data-i18n="readAll">▶ Read</button>
+            <button class="button" id="pauseButton" disabled data-i18n="pause">⏸ Pause</button>
+            <button class="button" id="stopButton" disabled data-i18n="stop">⏹ Stop</button>
+            <button class="button is-light" id="clearButton" data-i18n="clear">Clear text</button>
+        </div>
+
+        <div class="box reading-box hidden" id="readingView">
+            <div class="passage" id="passage" lang="fr"></div>
+        </div>
+    </div>
+    <script src="../i18n.js"></script>
+    <script>
+        defineStrings({
+            en: {
+                pageTitle: "Read Aloud",
+                intro: "Paste any French text and listen to it. The sentence being read is highlighted; click any sentence to hear just that one. Your text is kept in this browser, so it's still here next time.",
+                textLabel: "French text",
+                textPlaceholder: "Paste or type French text here…",
+                repeatGap: "Pause after each sentence so I can repeat it",
+                readAll: "▶ Read",
+                readFrom: "▶ Read from sentence {n}",
+                pause: "⏸ Pause",
+                stop: "⏹ Stop",
+                clear: "Clear text",
+                hearSentence: "Hear sentence {n}",
+            },
+            uk: {
+                pageTitle: "Читання вголос",
+                intro: "Вставте будь-який французький текст і слухайте. Речення, яке звучить, виділено; натисніть будь-яке речення, щоб почути лише його. Текст зберігається в цьому браузері, тож наступного разу він буде на місці.",
+                textLabel: "Французький текст",
+                textPlaceholder: "Вставте або введіть французький текст…",
+                repeatGap: "Пауза після кожного речення, щоб встигнути повторити",
+                readAll: "▶ Читати",
+                readFrom: "▶ Читати з речення {n}",
+                pause: "⏸ Пауза",
+                stop: "⏹ Стоп",
+                clear: "Очистити текст",
+                hearSentence: "Прослухати речення {n}",
+            },
+        });
+
+        const TEXT_KEY = "readAloudText";
+        const VOICE_STORAGE_KEY = "readAloudVoiceURI";
+        const FONT_SCALE_KEY = "readAloudFontScale";
+        const SPEECH_RATE_KEY = "readAloudSpeechRate";
+        const REPEAT_GAP_KEY = "readAloudRepeatGap";
+        const FONT_SCALE_MIN = 0.8;
+        const FONT_SCALE_MAX = 2;
+        const FONT_SCALE_STEP = 0.1;
+        // Some voices (network ones especially) cut off long utterances, so
+        // long sentences are spoken in pieces split at commas and the like.
+        const MAX_CHUNK_CHARS = 200;
+
+        let sentences = [];      // plain text of each sentence, in order
+        let frenchVoices = [];
+        let selectedVoice = null;
+
+        const sourceText = document.getElementById("sourceText");
+        const voiceSelect = document.getElementById("voiceSelect");
+        const voiceIndicator = document.getElementById("voiceIndicator");
+        const speechError = document.getElementById("speechError");
+        const playButton = document.getElementById("playButton");
+        const pauseButton = document.getElementById("pauseButton");
+        const stopButton = document.getElementById("stopButton");
+        const repeatGap = document.getElementById("repeatGap");
+
+        function escapeHtml(str) {
+            return String(str)
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;");
+        }
+
+        function reportSpeechFailure() {
+            if (selectedVoice && !selectedVoice.localService) setText(speechError, "speechFailedNetwork", { voice: selectedVoice.name });
+            else setText(speechError, "speechFailedGeneric");
+        }
+
+        // --- Text size ---
+        let fontScale = parseFloat(localStorage.getItem(FONT_SCALE_KEY)) || 1;
+        function applyFontScale() {
+            document.documentElement.style.setProperty("--font-scale", fontScale);
+            document.getElementById("fontSizeValue").textContent = `${Math.round(fontScale * 100)}%`;
+        }
+        function setFontScale(next) {
+            fontScale = Math.min(FONT_SCALE_MAX, Math.max(FONT_SCALE_MIN, next));
+            localStorage.setItem(FONT_SCALE_KEY, fontScale);
+            applyFontScale();
+        }
+        document.getElementById("fontIncrease").addEventListener("click", () => setFontScale(fontScale + FONT_SCALE_STEP));
+        document.getElementById("fontDecrease").addEventListener("click", () => setFontScale(fontScale - FONT_SCALE_STEP));
+        document.getElementById("fontReset").addEventListener("click", () => setFontScale(1));
+        applyFontScale();
+
+        // --- Voices: prefer a local fr-CA one ---
+        function populateVoices() {
+            frenchVoices = speechSynthesis.getVoices().filter(v => v.lang.toLowerCase().startsWith("fr"));
+            if (frenchVoices.length === 0) {
+                voiceSelect.innerHTML = `<option value="" data-i18n="noFrenchVoice">${t("noFrenchVoice")}</option>`;
+                setText(voiceIndicator, "noFrenchVoiceHint");
+                selectedVoice = null;
+                return;
+            }
+            voiceSelect.innerHTML = frenchVoices
+                .map(v => `<option value="${escapeHtml(v.voiceURI)}">${escapeHtml(v.name)} (${escapeHtml(v.lang)})</option>`)
+                .join("");
+            const savedURI = localStorage.getItem(VOICE_STORAGE_KEY);
+            selectedVoice = frenchVoices.find(v => v.voiceURI === savedURI)
+                || frenchVoices.find(v => v.lang.toLowerCase() === "fr-ca" && v.localService)
+                || frenchVoices.find(v => v.lang.toLowerCase() === "fr-ca")
+                || frenchVoices.find(v => v.localService)
+                || frenchVoices[0];
+            voiceSelect.value = selectedVoice.voiceURI;
+            describeSelectedVoice();
+        }
+        function describeSelectedVoice() {
+            if (!selectedVoice) return;
+            setText(voiceIndicator, selectedVoice.localService ? "usingVoice" : "usingNetworkVoice",
+                { voice: `${selectedVoice.name} (${selectedVoice.lang})` });
+        }
+        voiceSelect.addEventListener("change", () => {
+            selectedVoice = frenchVoices.find(v => v.voiceURI === voiceSelect.value) || null;
+            if (selectedVoice) {
+                localStorage.setItem(VOICE_STORAGE_KEY, selectedVoice.voiceURI);
+                describeSelectedVoice();
+            }
+        });
+        populateVoices();
+        if (speechSynthesis.onvoiceschanged !== undefined) speechSynthesis.onvoiceschanged = populateVoices;
+
+        // --- Speed ---
+        const speechRateInput = document.getElementById("speechRate");
+        const speechRateValue = document.getElementById("speechRateValue");
+        let speechRate = parseFloat(localStorage.getItem(SPEECH_RATE_KEY)) || 1;
+        function applySpeechRate() {
+            speechRateInput.value = speechRate;
+            speechRateValue.textContent = `${Math.round(speechRate * 100)}%`;
+        }
+        speechRateInput.addEventListener("input", () => {
+            speechRate = parseFloat(speechRateInput.value);
+            localStorage.setItem(SPEECH_RATE_KEY, speechRate);
+            applySpeechRate();
+        });
+        applySpeechRate();
+
+        repeatGap.checked = localStorage.getItem(REPEAT_GAP_KEY) === "true";
+        repeatGap.addEventListener("change", () => localStorage.setItem(REPEAT_GAP_KEY, repeatGap.checked));
+
+        // --- Speech (with the same keep-alive and stall retry as the other pages) ---
+        const pendingUtterances = [];
+        const STALL_TIMEOUT_MS = 1500;
+        const MAX_SPEAK_ATTEMPTS = 3;
+
+        function speak(text) {
+            return new Promise(resolve => {
+                if (!text || !text.trim()) { resolve(); return; }
+                let attempt = 0;
+                const attemptSpeak = () => {
+                    attempt++;
+                    const utterance = new SpeechSynthesisUtterance(text);
+                    utterance.lang = selectedVoice ? selectedVoice.lang : "fr-CA";
+                    utterance.rate = speechRate;
+                    if (selectedVoice) utterance.voice = selectedVoice;
+                    pendingUtterances.push(utterance);
+
+                    let settled = false;
+                    let started = false;
+                    let stallTimer = null;
+                    const forget = () => {
+                        const i = pendingUtterances.indexOf(utterance);
+                        if (i !== -1) pendingUtterances.splice(i, 1);
+                        clearTimeout(stallTimer);
+                    };
+                    const checkStall = () => {
+                        if (started || settled) return;
+                        if (speechSynthesis.speaking) { stallTimer = setTimeout(checkStall, STALL_TIMEOUT_MS); return; }
+                        settled = true;
+                        forget();
+                        speechSynthesis.cancel();
+                        if (attempt < MAX_SPEAK_ATTEMPTS) attemptSpeak();
+                        else { reportSpeechFailure(); resolve(); }
+                    };
+                    stallTimer = setTimeout(checkStall, STALL_TIMEOUT_MS);
+
+                    utterance.onstart = () => { started = true; };
+                    utterance.onend = () => {
+                        if (settled) return;
+                        settled = true;
+                        forget();
+                        clearText(speechError);
+                        resolve();
+                    };
+                    utterance.onerror = event => {
+                        if (settled) return;
+                        settled = true;
+                        forget();
+                        if (event.error === "interrupted" || event.error === "canceled") resolve();
+                        else if (!started && attempt < MAX_SPEAK_ATTEMPTS) attemptSpeak();
+                        else { reportSpeechFailure(); resolve(); }
+                    };
+                    speechSynthesis.speak(utterance);
+                };
+                attemptSpeak();
+            });
+        }
+
+        // --- Splitting the text into sentences ---
+        // A sentence "ending" in one of these is an abbreviation, not an end:
+        // « M. Roy », « Mme Tremblay », « J. Martin », « boul. Saint-Laurent ».
+        const ABBREVIATION_END = /(?:^|[\s(])(?:M|MM|Mme|Mmes|Mlle|Dr|Pr|Me|St|Ste|av|boul|app|tél|etc|p\. ?ex|[A-Z])\.$/;
+
+        function splitSentences(paragraph) {
+            let pieces;
+            if (typeof Intl !== "undefined" && Intl.Segmenter) {
+                const segmenter = new Intl.Segmenter("fr", { granularity: "sentence" });
+                pieces = [...segmenter.segment(paragraph)].map(s => s.segment.trim()).filter(Boolean);
+            } else {
+                pieces = (paragraph.match(/[^.!?…]+[.!?…»"]*\s*/g) || [paragraph]).map(s => s.trim()).filter(Boolean);
+            }
+            const merged = [];
+            for (const piece of pieces) {
+                if (merged.length && ABBREVIATION_END.test(merged[merged.length - 1])) merged[merged.length - 1] += " " + piece;
+                else merged.push(piece);
+            }
+            return merged;
+        }
+
+        // Long sentences are spoken in pieces, split after , ; : or a dash.
+        function speechChunks(sentence) {
+            if (sentence.length <= MAX_CHUNK_CHARS) return [sentence];
+            const pieces = sentence.split(/(?<=[,;:—–])\s+/);
+            const chunks = [];
+            let current = "";
+            for (const piece of pieces) {
+                if (current && (current + " " + piece).length > MAX_CHUNK_CHARS) {
+                    chunks.push(current);
+                    current = piece;
+                } else {
+                    current = current ? current + " " + piece : piece;
+                }
+            }
+            if (current) chunks.push(current);
+            return chunks;
+        }
+
+        function render() {
+            stopPlayback();
+            const paragraphs = sourceText.value.split(/\n\s*\n|\n/).map(p => p.trim()).filter(Boolean);
+            sentences = [];
+            const html = paragraphs.map(paragraph => {
+                const spans = splitSentences(paragraph).map(sentence => {
+                    const index = sentences.push(sentence) - 1;
+                    return `<span class="sentence" data-index="${index}" tabindex="0" role="button"
+                        data-i18n-attr="aria-label:hearSentence" data-i18n-vars='{"n":${index + 1}}'>${escapeHtml(sentence)}</span>`;
+                });
+                return `<p>${spans.join(" ")}</p>`;
+            }).join("");
+
+            const passage = document.getElementById("passage");
+            passage.innerHTML = html;
+            passage.querySelectorAll(".sentence").forEach(el => {
+                const index = Number(el.dataset.index);
+                el.addEventListener("click", () => play(index, index + 1));
+                el.addEventListener("keydown", event => {
+                    if (event.key === "Enter" || event.key === " ") { event.preventDefault(); play(index, index + 1); }
+                });
+            });
+            applyTranslations(passage);
+            document.getElementById("readingView").classList.toggle("hidden", sentences.length === 0);
+            playButton.disabled = sentences.length === 0;
+        }
+
+        // --- Playback ---
+        // Pause is stop-and-remember: speechSynthesis.pause() is unreliable in
+        // Chrome, so resuming restarts the sentence that was being read.
+        let playbackRun = 0;
+        let resumeIndex = 0;
+
+        function setPlaying(index) {
+            document.querySelectorAll(".sentence").forEach(el =>
+                el.classList.toggle("playing", Number(el.dataset.index) === index));
+        }
+
+        function updatePlayLabel() {
+            if (resumeIndex > 0 && resumeIndex < sentences.length) setText(playButton, "readFrom", { n: resumeIndex + 1 });
+            else setText(playButton, "readAll");
+        }
+
+        function stopPlayback(keepPosition = false) {
+            playbackRun++;
+            speechSynthesis.cancel();
+            if (!keepPosition) resumeIndex = 0;
+            setPlaying(keepPosition ? resumeIndex : -1);
+            stopButton.disabled = !keepPosition;
+            pauseButton.disabled = true;
+            updatePlayLabel();
+        }
+
+        const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
+
+        async function play(from, to) {
+            stopPlayback();
+            const run = playbackRun;
+            stopButton.disabled = false;
+            pauseButton.disabled = to - from <= 1;
+            for (let index = from; index < to; index++) {
+                if (run !== playbackRun) return;
+                resumeIndex = index;
+                setPlaying(index);
+                const started = Date.now();
+                for (const chunk of speechChunks(sentences[index])) {
+                    if (run !== playbackRun) return;
+                    await speak(chunk);
+                }
+                // Leave as long to repeat as the sentence took to say, plus a beat.
+                if (repeatGap.checked && run === playbackRun && to - from > 1) {
+                    await wait(Date.now() - started + 500);
+                }
+            }
+            if (run === playbackRun) stopPlayback();
+        }
+
+        playButton.addEventListener("click", () => play(resumeIndex, sentences.length));
+        pauseButton.addEventListener("click", () => stopPlayback(true));
+        stopButton.addEventListener("click", () => stopPlayback());
+
+        // --- Text box: re-split as you type, and keep the text ---
+        let renderTimer = null;
+        sourceText.addEventListener("input", () => {
+            localStorage.setItem(TEXT_KEY, sourceText.value);
+            clearTimeout(renderTimer);
+            renderTimer = setTimeout(render, 300);
+        });
+        document.getElementById("clearButton").addEventListener("click", () => {
+            sourceText.value = "";
+            localStorage.removeItem(TEXT_KEY);
+            render();
+            sourceText.focus();
+        });
+
+        sourceText.value = localStorage.getItem(TEXT_KEY) || "";
+        render();
+    </script>
+</body>
+</html>
