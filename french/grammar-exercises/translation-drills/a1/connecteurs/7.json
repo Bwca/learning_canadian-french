@@ -1,0 +1,127 @@
+{
+ "title": {
+  "en": "Linking words — parce que, donc, mais… (set 7: talk fillers — en fait, en tout cas, bref, par exemple)",
+  "uk": "Сполучні слова — parce que, donc, mais… (набір 7: розмовні зв'язки — en fait, en tout cas, bref, par exemple)"
+ },
+ "exercises": [
+  {
+   "en": "Actually, I'm not from here.",
+   "uk": "Насправді я не звідси.",
+   "fr": "En fait, je ne suis pas d'ici.",
+   "vocab": [
+    {
+     "fr": "en fait",
+     "en": "actually, in fact",
+     "uk": "насправді"
+    }
+   ]
+  },
+  {
+   "en": "Actually, it's not expensive.",
+   "uk": "Насправді це недорого.",
+   "fr": "En fait, ce n'est pas cher.",
+   "vocab": []
+  },
+  {
+   "en": "I like sports, for example hockey.",
+   "uk": "Я люблю спорт, наприклад хокей.",
+   "fr": "J'aime les sports, par exemple le hockey.",
+   "vocab": [
+    {
+     "fr": "par exemple",
+     "en": "for example",
+     "uk": "наприклад"
+    }
+   ]
+  },
+  {
+   "en": "Anyway, see you tomorrow!",
+   "uk": "У всякому разі, до завтра!",
+   "fr": "En tout cas, à demain!",
+   "vocab": [
+    {
+     "fr": "en tout cas",
+     "en": "anyway, in any case",
+     "uk": "у всякому разі"
+    }
+   ]
+  },
+  {
+   "en": "In short, it's a good job.",
+   "uk": "Коротше, це добра робота.",
+   "fr": "Bref, c'est une bonne job.",
+   "vocab": [
+    {
+     "fr": "bref",
+     "en": "in short, anyway (to wrap up)",
+     "uk": "коротше, словом"
+    },
+    {
+     "fr": "la job",
+     "en": "job (Québec: feminine; France: le job / le travail)",
+     "uk": "робота (у Квебеку жін. рід; у Франції: le job / le travail)"
+    }
+   ]
+  },
+  {
+   "en": "Besides, it's too far.",
+   "uk": "До того ж це задалеко.",
+   "fr": "D'ailleurs, c'est trop loin.",
+   "vocab": [
+    {
+     "fr": "d'ailleurs",
+     "en": "besides, moreover",
+     "uk": "до речі, до того ж"
+    }
+   ]
+  },
+  {
+   "en": "Well, I don't know.",
+   "uk": "Ну, не знаю.",
+   "fr": "Ben, je ne sais pas.",
+   "vocab": [
+    {
+     "fr": "ben",
+     "en": "well… (casual, very Québec; from « bien »)",
+     "uk": "ну… (розмовне, дуже квебекське; від « bien »)"
+    }
+   ]
+  },
+  {
+   "en": "That is to say, I work from home.",
+   "uk": "Тобто я працюю з дому.",
+   "fr": "C'est-à-dire que je travaille de la maison.",
+   "vocab": [
+    {
+     "fr": "c'est-à-dire",
+     "en": "that is to say, I mean",
+     "uk": "тобто"
+    }
+   ]
+  },
+  {
+   "en": "Honestly, I prefer summer.",
+   "uk": "Чесно кажучи, я віддаю перевагу літу.",
+   "fr": "Honnêtement, je préfère l'été.",
+   "vocab": [
+    {
+     "fr": "honnêtement",
+     "en": "honestly",
+     "uk": "чесно кажучи"
+    }
+   ]
+  },
+  {
+   "en": "Of course, you can come!",
+   "uk": "Звичайно, ти можеш прийти!",
+   "fr": "Bien sûr, tu peux venir!",
+   "vocab": [
+    {
+     "fr": "bien sûr",
+     "en": "of course",
+     "uk": "звичайно"
+    }
+   ]
+  }
+ ]
+}

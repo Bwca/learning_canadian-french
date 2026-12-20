@@ -1,0 +1,143 @@
+{
+ "title": {
+  "en": "Linking words — parce que, donc, mais… (set 2: so, that's why — donc, alors, c'est pourquoi)",
+  "uk": "Сполучні слова — parce que, donc, mais… (набір 2: тож, ось чому — donc, alors, c'est pourquoi)"
+ },
+ "exercises": [
+  {
+   "en": "I'm hungry, so I'm eating.",
+   "uk": "Я голодний, тож їм.",
+   "fr": "J'ai faim, donc je mange.",
+   "vocab": [
+    {
+     "fr": "donc",
+     "en": "so, therefore — a logical result",
+     "uk": "отже, тож — логічний наслідок"
+    }
+   ]
+  },
+  {
+   "en": "It's cold, so I'm putting on my toque.",
+   "uk": "Холодно, тож я вдягаю шапку.",
+   "fr": "Il fait froid, donc je mets ma tuque.",
+   "vocab": [
+    {
+     "fr": "donc",
+     "en": "so, therefore — a logical result",
+     "uk": "отже, тож — логічний наслідок"
+    },
+    {
+     "fr": "la tuque",
+     "en": "knitted winter hat (Québec; France: le bonnet)",
+     "uk": "в'язана шапка (у Квебеку; у Франції: le bonnet)"
+    }
+   ]
+  },
+  {
+   "en": "So, what are we doing tonight?",
+   "uk": "То що ми робимо ввечері?",
+   "fr": "Alors, qu'est-ce qu'on fait ce soir?",
+   "vocab": [
+    {
+     "fr": "alors",
+     "en": "so, then — very common in speech",
+     "uk": "тож, тоді — дуже поширене в розмові"
+    }
+   ]
+  },
+  {
+   "en": "The bus isn't coming, so we're walking.",
+   "uk": "Автобус не їде, тож ми йдемо пішки.",
+   "fr": "L'autobus ne vient pas, alors on marche.",
+   "vocab": [
+    {
+     "fr": "alors",
+     "en": "so, then — very common in speech",
+     "uk": "тож, тоді — дуже поширене в розмові"
+    }
+   ]
+  },
+  {
+   "en": "I want to work in Québec. That's why I'm learning French.",
+   "uk": "Я хочу працювати в Квебеку. Ось чому я вчу французьку.",
+   "fr": "Je veux travailler au Québec. C'est pourquoi j'apprends le français.",
+   "vocab": [
+    {
+     "fr": "c'est pourquoi",
+     "en": "that's why — a bit formal, good in writing",
+     "uk": "ось чому — трохи офіційно, добре на письмі"
+    }
+   ]
+  },
+  {
+   "en": "She loves children. That's why she's a teacher.",
+   "uk": "Вона любить дітей. Ось чому вона вчителька.",
+   "fr": "Elle aime les enfants. C'est pourquoi elle est enseignante.",
+   "vocab": [
+    {
+     "fr": "c'est pourquoi",
+     "en": "that's why — a bit formal, good in writing",
+     "uk": "ось чому — трохи офіційно, добре на письмі"
+    }
+   ]
+  },
+  {
+   "en": "I don't have a car. That's why I'm late. (casual)",
+   "uk": "У мене нема машини. Тому я й запізнююся. (розмовне)",
+   "fr": "Je n'ai pas d'auto. C'est pour ça que je suis en retard.",
+   "vocab": [
+    {
+     "fr": "c'est pour ça que",
+     "en": "that's why — everyday speech (Québec casual: « c'est pour ça que » or « fait que » / « faque » = so)",
+     "uk": "ось чому — розмовне (у Квебеку розмовне: « c'est pour ça que » або « fait que » / « faque » = тож)"
+    }
+   ]
+  },
+  {
+   "en": "That's why he's moving. (casual)",
+   "uk": "Ось чому він переїжджає. (розмовне)",
+   "fr": "C'est pour ça qu'il déménage.",
+   "vocab": [
+    {
+     "fr": "c'est pour ça que",
+     "en": "that's why — everyday speech (Québec casual: « c'est pour ça que » or « fait que » / « faque » = so)",
+     "uk": "ось чому — розмовне (у Квебеку розмовне: « c'est pour ça que » або « fait que » / « faque » = тож)"
+    },
+    {
+     "fr": "déménager",
+     "en": "to move (house)",
+     "uk": "переїжджати"
+    }
+   ]
+  },
+  {
+   "en": "I think, therefore I am.",
+   "uk": "Я мислю, отже, існую.",
+   "fr": "Je pense, donc je suis.",
+   "vocab": [
+    {
+     "fr": "donc",
+     "en": "so, therefore — a logical result",
+     "uk": "отже, тож — логічний наслідок"
+    }
+   ]
+  },
+  {
+   "en": "You're not coming? So I'm going alone.",
+   "uk": "Ти не йдеш? Тоді я піду сам.",
+   "fr": "Tu ne viens pas? Alors je vais seul.",
+   "vocab": [
+    {
+     "fr": "alors",
+     "en": "so, then — very common in speech",
+     "uk": "тож, тоді — дуже поширене в розмові"
+    },
+    {
+     "fr": "seul, seule",
+     "en": "alone",
+     "uk": "сам, сама"
+    }
+   ]
+  }
+ ]
+}

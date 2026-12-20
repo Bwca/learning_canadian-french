@@ -1,0 +1,120 @@
+{
+ "title": {
+  "en": "Linking words — parce que, donc, mais… (set 6: time — quand, pendant que, avant de, après)",
+  "uk": "Сполучні слова — parce que, donc, mais… (набір 6: час — quand, pendant que, avant de, après)"
+ },
+ "exercises": [
+  {
+   "en": "When it snows, I take the metro.",
+   "uk": "Коли йде сніг, я їжджу на метро.",
+   "fr": "Quand il neige, je prends le métro.",
+   "vocab": [
+    {
+     "fr": "quand",
+     "en": "when",
+     "uk": "коли"
+    }
+   ]
+  },
+  {
+   "en": "When I'm tired, I go to bed early.",
+   "uk": "Коли я втомлений, я лягаю рано.",
+   "fr": "Quand je suis fatigué, je me couche tôt.",
+   "vocab": []
+  },
+  {
+   "en": "I listen to music while I cook.",
+   "uk": "Я слухаю музику, поки готую.",
+   "fr": "J'écoute de la musique pendant que je cuisine.",
+   "vocab": [
+    {
+     "fr": "pendant que",
+     "en": "while (+ a verb)",
+     "uk": "поки, тоді як (+ дієслово)"
+    }
+   ]
+  },
+  {
+   "en": "While you shower, I make the coffee.",
+   "uk": "Поки ти в душі, я варю каву.",
+   "fr": "Pendant que tu prends ta douche, je fais le café.",
+   "vocab": []
+  },
+  {
+   "en": "During the movie, we eat popcorn.",
+   "uk": "Під час фільму ми їмо попкорн.",
+   "fr": "Pendant le film, on mange du maïs soufflé.",
+   "vocab": [
+    {
+     "fr": "pendant + noun",
+     "en": "during",
+     "uk": "під час"
+    },
+    {
+     "fr": "le maïs soufflé",
+     "en": "popcorn (Québec; France: le pop-corn)",
+     "uk": "попкорн (у Квебеку; у Франції: le pop-corn)"
+    }
+   ]
+  },
+  {
+   "en": "Wash your hands before eating.",
+   "uk": "Помий руки перед їжею.",
+   "fr": "Lave tes mains avant de manger.",
+   "vocab": [
+    {
+     "fr": "avant de + infinitive",
+     "en": "before doing",
+     "uk": "перед тим, як"
+    }
+   ]
+  },
+  {
+   "en": "I read before sleeping.",
+   "uk": "Я читаю перед сном.",
+   "fr": "Je lis avant de dormir.",
+   "vocab": []
+  },
+  {
+   "en": "Before the class, I review my words.",
+   "uk": "Перед уроком я повторюю слова.",
+   "fr": "Avant le cours, je révise mes mots.",
+   "vocab": [
+    {
+     "fr": "avant + noun",
+     "en": "before",
+     "uk": "перед"
+    },
+    {
+     "fr": "réviser",
+     "en": "to review, to revise",
+     "uk": "повторювати"
+    }
+   ]
+  },
+  {
+   "en": "After work, I go to the gym.",
+   "uk": "Після роботи я йду в спортзал.",
+   "fr": "Après le travail, je vais au gym.",
+   "vocab": [
+    {
+     "fr": "le gym",
+     "en": "gym (Québec; France: la salle de sport)",
+     "uk": "спортзал (у Квебеку; у Франції: la salle de sport)"
+    }
+   ]
+  },
+  {
+   "en": "Call me when you arrive.",
+   "uk": "Подзвони мені, коли приїдеш.",
+   "fr": "Appelle-moi quand tu arrives.",
+   "vocab": [
+    {
+     "fr": "quand tu arrives",
+     "en": "French often uses the present here (also: « quand tu arriveras »)",
+     "uk": "французькою тут часто теперішній час (також « quand tu arriveras »)"
+    }
+   ]
+  }
+ ]
+}

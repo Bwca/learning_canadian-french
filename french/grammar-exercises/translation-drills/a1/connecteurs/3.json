@@ -1,0 +1,138 @@
+{
+ "title": {
+  "en": "Linking words — parce que, donc, mais… (set 3: but, however — mais, pourtant, par contre, quand même)",
+  "uk": "Сполучні слова — parce que, donc, mais… (набір 3: але, проте — mais, pourtant, par contre, quand même)"
+ },
+ "exercises": [
+  {
+   "en": "I like winter, but it's long.",
+   "uk": "Я люблю зиму, але вона довга.",
+   "fr": "J'aime l'hiver, mais il est long.",
+   "vocab": [
+    {
+     "fr": "mais",
+     "en": "but",
+     "uk": "але"
+    }
+   ]
+  },
+  {
+   "en": "He's rich, but he's not happy.",
+   "uk": "Він багатий, але не щасливий.",
+   "fr": "Il est riche, mais il n'est pas heureux.",
+   "vocab": [
+    {
+     "fr": "mais",
+     "en": "but",
+     "uk": "але"
+    }
+   ]
+  },
+  {
+   "en": "She studies a lot, and yet she fails.",
+   "uk": "Вона багато вчиться, проте не складає іспит.",
+   "fr": "Elle étudie beaucoup, pourtant elle échoue.",
+   "vocab": [
+    {
+     "fr": "pourtant",
+     "en": "yet, and yet — something surprising",
+     "uk": "проте, однак — щось несподіване"
+    },
+    {
+     "fr": "échouer",
+     "en": "to fail (an exam)",
+     "uk": "провалити (іспит)"
+    }
+   ]
+  },
+  {
+   "en": "It's sunny, and yet it's cold.",
+   "uk": "Сонячно, проте холодно.",
+   "fr": "Il fait soleil, pourtant il fait froid.",
+   "vocab": [
+    {
+     "fr": "pourtant",
+     "en": "yet, and yet — something surprising",
+     "uk": "проте, однак — щось несподіване"
+    },
+    {
+     "fr": "il fait soleil",
+     "en": "it's sunny (Québec; France: il fait beau, il y a du soleil)",
+     "uk": "сонячно (у Квебеку; у Франції: il fait beau, il y a du soleil)"
+    }
+   ]
+  },
+  {
+   "en": "The apartment is small. On the other hand, it's cheap.",
+   "uk": "Квартира мала. Зате дешева.",
+   "fr": "L'appartement est petit. Par contre, il n'est pas cher.",
+   "vocab": [
+    {
+     "fr": "par contre",
+     "en": "on the other hand, however — very common in Québec",
+     "uk": "натомість, зате — дуже поширене в Квебеку"
+    }
+   ]
+  },
+  {
+   "en": "I don't eat meat. On the other hand, I eat fish.",
+   "uk": "Я не їм м'яса. Натомість їм рибу.",
+   "fr": "Je ne mange pas de viande. Par contre, je mange du poisson.",
+   "vocab": [
+    {
+     "fr": "par contre",
+     "en": "on the other hand, however — very common in Québec",
+     "uk": "натомість, зате — дуже поширене в Квебеку"
+    }
+   ]
+  },
+  {
+   "en": "It's raining, but we're going out anyway.",
+   "uk": "Іде дощ, але ми все одно виходимо.",
+   "fr": "Il pleut, mais on sort quand même.",
+   "vocab": [
+    {
+     "fr": "quand même",
+     "en": "anyway, still, all the same",
+     "uk": "все одно, усе ж таки"
+    }
+   ]
+  },
+  {
+   "en": "I'm tired, but I'm coming anyway.",
+   "uk": "Я втомився, але все одно прийду.",
+   "fr": "Je suis fatigué, mais je viens quand même.",
+   "vocab": [
+    {
+     "fr": "quand même",
+     "en": "anyway, still, all the same",
+     "uk": "все одно, усе ж таки"
+    }
+   ]
+  },
+  {
+   "en": "Thanks all the same!",
+   "uk": "Все одно дякую!",
+   "fr": "Merci quand même!",
+   "vocab": [
+    {
+     "fr": "quand même",
+     "en": "anyway, still, all the same",
+     "uk": "все одно, усе ж таки"
+    }
+   ]
+  },
+  {
+   "en": "It's expensive, but it's good.",
+   "uk": "Це дорого, але добре.",
+   "fr": "C'est cher, mais c'est bon.",
+   "vocab": [
+    {
+     "fr": "mais",
+     "en": "but",
+     "uk": "але"
+    }
+   ]
+  }
+ ]
+}

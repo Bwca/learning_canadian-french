@@ -1,0 +1,148 @@
+{
+ "title": {
+  "en": "Linking words — parce que, donc, mais… (set 1: because — parce que, car, comme, à cause de, grâce à)",
+  "uk": "Сполучні слова — parce que, donc, mais… (набір 1: тому що — parce que, car, comme, à cause de, grâce à)"
+ },
+ "exercises": [
+  {
+   "en": "I'm staying home because I'm sick.",
+   "uk": "Я лишаюся вдома, тому що хворію.",
+   "fr": "Je reste à la maison parce que je suis malade.",
+   "vocab": [
+    {
+     "fr": "parce que",
+     "en": "because — answers « pourquoi? »; parce qu' before a vowel",
+     "uk": "тому що — відповідь на « pourquoi? »; parce qu' перед голосним"
+    }
+   ]
+  },
+  {
+   "en": "Why are you learning French? Because I live in Montréal.",
+   "uk": "Чому ти вчиш французьку? Тому що я живу в Монреалі.",
+   "fr": "Pourquoi est-ce que tu apprends le français? Parce que j'habite à Montréal.",
+   "vocab": [
+    {
+     "fr": "parce que",
+     "en": "because — answers « pourquoi? »; parce qu' before a vowel",
+     "uk": "тому що — відповідь на « pourquoi? »; parce qu' перед голосним"
+    }
+   ]
+  },
+  {
+   "en": "She's tired because she works a lot.",
+   "uk": "Вона втомлена, бо багато працює.",
+   "fr": "Elle est fatiguée parce qu'elle travaille beaucoup.",
+   "vocab": [
+    {
+     "fr": "parce que",
+     "en": "because — answers « pourquoi? »; parce qu' before a vowel",
+     "uk": "тому що — відповідь на « pourquoi? »; parce qu' перед голосним"
+    }
+   ]
+  },
+  {
+   "en": "The store is closed, for it is a holiday. (formal)",
+   "uk": "Магазин зачинений, оскільки сьогодні свято. (офіційно)",
+   "fr": "Le magasin est fermé, car c'est un jour férié.",
+   "vocab": [
+    {
+     "fr": "car",
+     "en": "because, for — more formal, mostly written; never at the start",
+     "uk": "бо, оскільки — офіційніше, переважно на письмі; не на початку речення"
+    },
+    {
+     "fr": "le jour férié",
+     "en": "public holiday",
+     "uk": "державне свято"
+    }
+   ]
+  },
+  {
+   "en": "As it's raining, we're taking the car.",
+   "uk": "Оскільки йде дощ, ми їдемо машиною.",
+   "fr": "Comme il pleut, on prend l'auto.",
+   "vocab": [
+    {
+     "fr": "comme",
+     "en": "as, since — at the START of the sentence, giving the cause first",
+     "uk": "оскільки, через те що — на ПОЧАТКУ речення, причина йде першою"
+    }
+   ]
+  },
+  {
+   "en": "As I don't have a car, I take the bus.",
+   "uk": "Оскільки в мене нема машини, я їжджу автобусом.",
+   "fr": "Comme je n'ai pas d'auto, je prends l'autobus.",
+   "vocab": [
+    {
+     "fr": "comme",
+     "en": "as, since — at the START of the sentence, giving the cause first",
+     "uk": "оскільки, через те що — на ПОЧАТКУ речення, причина йде першою"
+    },
+    {
+     "fr": "l'autobus (m.)",
+     "en": "bus (Québec; France: le bus)",
+     "uk": "автобус (у Квебеку; у Франції: le bus)"
+    }
+   ]
+  },
+  {
+   "en": "The flight is late because of the snow.",
+   "uk": "Рейс затримується через сніг.",
+   "fr": "Le vol est en retard à cause de la neige.",
+   "vocab": [
+    {
+     "fr": "à cause de",
+     "en": "because of — something bad (+ noun: à cause du, de la, des)",
+     "uk": "через — щось погане (+ іменник: à cause du, de la, des)"
+    },
+    {
+     "fr": "en retard",
+     "en": "late",
+     "uk": "із запізненням"
+    }
+   ]
+  },
+  {
+   "en": "We're stuck because of the traffic.",
+   "uk": "Ми застрягли через затор.",
+   "fr": "Nous sommes bloqués à cause du trafic.",
+   "vocab": [
+    {
+     "fr": "à cause de",
+     "en": "because of — something bad (+ noun: à cause du, de la, des)",
+     "uk": "через — щось погане (+ іменник: à cause du, de la, des)"
+    },
+    {
+     "fr": "le trafic",
+     "en": "traffic (Québec; France: la circulation, les bouchons)",
+     "uk": "затор (у Квебеку; у Франції: la circulation, les bouchons)"
+    }
+   ]
+  },
+  {
+   "en": "I found an apartment thanks to my friend.",
+   "uk": "Я знайшов квартиру завдяки другові.",
+   "fr": "J'ai trouvé un appartement grâce à mon ami.",
+   "vocab": [
+    {
+     "fr": "grâce à",
+     "en": "thanks to — something good (+ noun: grâce au, à la, aux)",
+     "uk": "завдяки — щось добре (+ іменник: grâce au, à la, aux)"
+    }
+   ]
+  },
+  {
+   "en": "Thanks to the course, I understand better.",
+   "uk": "Завдяки курсу я краще розумію.",
+   "fr": "Grâce au cours, je comprends mieux.",
+   "vocab": [
+    {
+     "fr": "grâce à",
+     "en": "thanks to — something good (+ noun: grâce au, à la, aux)",
+     "uk": "завдяки — щось добре (+ іменник: grâce au, à la, aux)"
+    }
+   ]
+  }
+ ]
+}

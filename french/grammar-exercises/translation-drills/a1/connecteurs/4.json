@@ -1,0 +1,127 @@
+{
+ "title": {
+  "en": "Linking words — parce que, donc, mais… (set 4: order of events — d'abord, puis, ensuite, enfin)",
+  "uk": "Сполучні слова — parce que, donc, mais… (набір 4: послідовність — d'abord, puis, ensuite, enfin)"
+ },
+ "exercises": [
+  {
+   "en": "First, I get up.",
+   "uk": "Спершу я встаю.",
+   "fr": "D'abord, je me lève.",
+   "vocab": [
+    {
+     "fr": "d'abord",
+     "en": "first, first of all",
+     "uk": "спершу"
+    }
+   ]
+  },
+  {
+   "en": "Then I take a shower.",
+   "uk": "Потім я приймаю душ.",
+   "fr": "Ensuite, je prends une douche.",
+   "vocab": [
+    {
+     "fr": "ensuite",
+     "en": "then, next",
+     "uk": "потім, далі"
+    }
+   ]
+  },
+  {
+   "en": "Then I eat my breakfast.",
+   "uk": "Потім я снідаю.",
+   "fr": "Puis je mange mon déjeuner.",
+   "vocab": [
+    {
+     "fr": "puis",
+     "en": "then — usually no comma after it",
+     "uk": "потім — зазвичай без коми після"
+    },
+    {
+     "fr": "le déjeuner",
+     "en": "breakfast (Québec; France: le petit-déjeuner)",
+     "uk": "сніданок (у Квебеку; у Франції: le petit-déjeuner)"
+    }
+   ]
+  },
+  {
+   "en": "After that, I take the metro.",
+   "uk": "Після цього я сідаю на метро.",
+   "fr": "Après ça, je prends le métro.",
+   "vocab": [
+    {
+     "fr": "après ça",
+     "en": "after that",
+     "uk": "після цього"
+    }
+   ]
+  },
+  {
+   "en": "Finally, I arrive at work.",
+   "uk": "Нарешті я приїжджаю на роботу.",
+   "fr": "Enfin, j'arrive au travail.",
+   "vocab": [
+    {
+     "fr": "enfin",
+     "en": "finally, at last",
+     "uk": "нарешті"
+    }
+   ]
+  },
+  {
+   "en": "First, we go to the market, then to the bakery.",
+   "uk": "Спершу ми йдемо на ринок, потім у пекарню.",
+   "fr": "D'abord, on va au marché, puis à la boulangerie.",
+   "vocab": []
+  },
+  {
+   "en": "First you mix, then you cook.",
+   "uk": "Спочатку змішуєш, потім готуєш.",
+   "fr": "D'abord, tu mélanges, ensuite tu fais cuire.",
+   "vocab": [
+    {
+     "fr": "faire cuire",
+     "en": "to cook (food)",
+     "uk": "готувати, варити"
+    }
+   ]
+  },
+  {
+   "en": "In the end, we stay at home.",
+   "uk": "Зрештою ми лишаємося вдома.",
+   "fr": "Finalement, on reste à la maison.",
+   "vocab": [
+    {
+     "fr": "finalement",
+     "en": "in the end — often a change of plan",
+     "uk": "зрештою — часто про зміну планів"
+    }
+   ]
+  },
+  {
+   "en": "After the movie, we're going to the restaurant.",
+   "uk": "Після фільму ми йдемо в ресторан.",
+   "fr": "Après le film, on va au restaurant.",
+   "vocab": [
+    {
+     "fr": "après + noun",
+     "en": "after",
+     "uk": "після"
+    }
+   ]
+  },
+  {
+   "en": "Lastly, I'd like to thank you.",
+   "uk": "Наостанок я хотів би вам подякувати.",
+   "fr": "Enfin, je voudrais vous remercier.",
+   "vocab": [
+    {
+     "fr": "remercier",
+     "en": "to thank",
+     "uk": "дякувати"
+    }
+   ]
+  }
+ ]
+}

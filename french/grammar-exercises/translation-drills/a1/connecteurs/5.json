@@ -1,0 +1,122 @@
+{
+ "title": {
+  "en": "Linking words — parce que, donc, mais… (set 5: adding and alternatives — aussi, en plus, ou, sinon, non plus)",
+  "uk": "Сполучні слова — parce que, donc, mais… (набір 5: додавання й вибір — aussi, en plus, ou, sinon, non plus)"
+ },
+ "exercises": [
+  {
+   "en": "I speak English and also French.",
+   "uk": "Я розмовляю англійською, а також французькою.",
+   "fr": "Je parle anglais et aussi français.",
+   "vocab": [
+    {
+     "fr": "aussi",
+     "en": "also, too",
+     "uk": "також"
+    }
+   ]
+  },
+  {
+   "en": "Me too!",
+   "uk": "Я теж!",
+   "fr": "Moi aussi!",
+   "vocab": [
+    {
+     "fr": "moi aussi",
+     "en": "me too (agreeing with a positive)",
+     "uk": "я теж (згода з ствердженням)"
+    }
+   ]
+  },
+  {
+   "en": "I don't like coffee. Me neither.",
+   "uk": "Я не люблю кави. Я теж.",
+   "fr": "Je n'aime pas le café. Moi non plus.",
+   "vocab": [
+    {
+     "fr": "moi non plus",
+     "en": "me neither (agreeing with a negative)",
+     "uk": "я теж ні (згода з запереченням)"
+    }
+   ]
+  },
+  {
+   "en": "The apartment is big. Plus, it's near the metro.",
+   "uk": "Квартира велика. До того ж біля метро.",
+   "fr": "L'appartement est grand. En plus, il est près du métro.",
+   "vocab": [
+    {
+     "fr": "en plus",
+     "en": "plus, what's more, on top of that",
+     "uk": "до того ж, крім того"
+    }
+   ]
+  },
+  {
+   "en": "Coffee or tea?",
+   "uk": "Кава чи чай?",
+   "fr": "Un café ou un thé?",
+   "vocab": [
+    {
+     "fr": "ou",
+     "en": "or (no accent; « où » with an accent = where)",
+     "uk": "чи, або (без наголосу; « où » з наголосом = де)"
+    }
+   ]
+  },
+  {
+   "en": "Hurry up, otherwise we'll be late.",
+   "uk": "Поспішай, інакше ми запізнимося.",
+   "fr": "Dépêche-toi, sinon on va être en retard.",
+   "vocab": [
+    {
+     "fr": "sinon",
+     "en": "otherwise, or else",
+     "uk": "інакше"
+    }
+   ]
+  },
+  {
+   "en": "Take your coat, otherwise you'll be cold.",
+   "uk": "Візьми пальто, інакше змерзнеш.",
+   "fr": "Prends ton manteau, sinon tu vas avoir froid.",
+   "vocab": []
+  },
+  {
+   "en": "He doesn't eat meat, and neither does she.",
+   "uk": "Він не їсть м'яса, і вона теж.",
+   "fr": "Il ne mange pas de viande, elle non plus.",
+   "vocab": [
+    {
+     "fr": "non plus",
+     "en": "neither, either (after a negative)",
+     "uk": "теж ні"
+    }
+   ]
+  },
+  {
+   "en": "It's cheap and, on top of that, it's good!",
+   "uk": "Це дешево, і до того ж смачно!",
+   "fr": "C'est pas cher et, en plus, c'est bon!",
+   "vocab": [
+    {
+     "fr": "c'est pas cher",
+     "en": "casual speech drops « ne » — very common in Québec",
+     "uk": "у розмові « ne » випадає — дуже поширено в Квебеку"
+    }
+   ]
+  },
+  {
+   "en": "Either we go out or we stay here.",
+   "uk": "Або ми виходимо, або лишаємося тут.",
+   "fr": "Ou on sort, ou on reste ici.",
+   "vocab": [
+    {
+     "fr": "ou … ou",
+     "en": "either … or",
+     "uk": "або … або"
+    }
+   ]
+  }
+ ]
+}
