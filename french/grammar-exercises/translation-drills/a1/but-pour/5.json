@@ -1,0 +1,121 @@
+{
+ "title": {
+  "en": "Purpose and « so » — pour, afin de, tellement (set 5: pour + noun — for)",
+  "uk": "Мета й « так » — pour, afin de, tellement (набір 5: pour + іменник — для, на)"
+ },
+ "exercises": [
+  {
+   "en": "This gift is for you. (informal)",
+   "uk": "Цей подарунок для тебе.",
+   "fr": "Ce cadeau est pour toi.",
+   "vocab": [
+    {
+     "fr": "pour toi",
+     "en": "after pour: moi, toi, lui, elle, nous, vous, eux, elles",
+     "uk": "після pour: moi, toi, lui, elle, nous, vous, eux, elles"
+    }
+   ]
+  },
+  {
+   "en": "It's for my mother.",
+   "uk": "Це для моєї мами.",
+   "fr": "C'est pour ma mère.",
+   "vocab": []
+  },
+  {
+   "en": "A table for two, please.",
+   "uk": "Столик на двох, будь ласка.",
+   "fr": "Une table pour deux, s'il vous plaît.",
+   "vocab": []
+  },
+  {
+   "en": "I'm leaving for Toronto tomorrow.",
+   "uk": "Я завтра їду до Торонто.",
+   "fr": "Je pars pour Toronto demain.",
+   "vocab": [
+    {
+     "fr": "partir pour",
+     "en": "to leave for (a place)",
+     "uk": "їхати до, вирушати до"
+    }
+   ]
+  },
+  {
+   "en": "For how long?",
+   "uk": "На скільки часу?",
+   "fr": "Pour combien de temps?",
+   "vocab": [
+    {
+     "fr": "pour + time",
+     "en": "for — a planned length of time",
+     "uk": "на — запланований час"
+    }
+   ]
+  },
+  {
+   "en": "I'm renting the apartment for a year.",
+   "uk": "Я винаймаю квартиру на рік.",
+   "fr": "Je loue l'appartement pour un an.",
+   "vocab": [
+    {
+     "fr": "louer",
+     "en": "to rent",
+     "uk": "винаймати"
+    }
+   ]
+  },
+  {
+   "en": "Thanks for everything!",
+   "uk": "Дякую за все!",
+   "fr": "Merci pour tout!",
+   "vocab": [
+    {
+     "fr": "merci pour",
+     "en": "thanks for (also: merci de)",
+     "uk": "дякую за (також: merci de)"
+    }
+   ]
+  },
+  {
+   "en": "What's for supper?",
+   "uk": "Що на вечерю?",
+   "fr": "Qu'est-ce qu'il y a pour souper?",
+   "vocab": [
+    {
+     "fr": "le souper",
+     "en": "supper, dinner (Québec; France: le dîner)",
+     "uk": "вечеря (у Квебеку; у Франції: le dîner)"
+    }
+   ]
+  },
+  {
+   "en": "I need money for the rent and to eat.",
+   "uk": "Мені потрібні гроші на оренду і щоб їсти.",
+   "fr": "J'ai besoin d'argent pour le loyer et pour manger.",
+   "vocab": [
+    {
+     "fr": "le loyer",
+     "en": "rent",
+     "uk": "оренда, квартплата"
+    },
+    {
+     "fr": "pour … et pour",
+     "en": "« pour » is repeated before each part",
+     "uk": "« pour » повторюється перед кожною частиною"
+    }
+   ]
+  },
+  {
+   "en": "For me, it's too expensive.",
+   "uk": "Як на мене, це задорого.",
+   "fr": "Pour moi, c'est trop cher.",
+   "vocab": [
+    {
+     "fr": "pour moi",
+     "en": "for me, in my opinion",
+     "uk": "для мене, як на мене"
+    }
+   ]
+  }
+ ]
+}

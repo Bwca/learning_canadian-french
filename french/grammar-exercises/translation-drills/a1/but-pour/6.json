@@ -1,0 +1,133 @@
+{
+ "title": {
+  "en": "Purpose and « so » — pour, afin de, tellement (set 6: so very — tellement, tellement de, pas si)",
+  "uk": "Мета й « так » — pour, afin de, tellement (набір 6: так, такий — tellement, tellement de, pas si)"
+ },
+ "exercises": [
+  {
+   "en": "It's so cold!",
+   "uk": "Так холодно!",
+   "fr": "Il fait tellement froid!",
+   "vocab": [
+    {
+     "fr": "tellement",
+     "en": "so (very) — in Québec far more common than « si » in speech",
+     "uk": "так, такий — у Квебеку в розмові значно частіше, ніж « si »"
+    }
+   ]
+  },
+  {
+   "en": "She's so nice.",
+   "uk": "Вона така мила.",
+   "fr": "Elle est tellement gentille.",
+   "vocab": [
+    {
+     "fr": "tellement",
+     "en": "so (very) — in Québec far more common than « si » in speech",
+     "uk": "так, такий — у Квебеку в розмові значно частіше, ніж « si »"
+    }
+   ]
+  },
+  {
+   "en": "There's so much snow!",
+   "uk": "Стільки снігу!",
+   "fr": "Il y a tellement de neige!",
+   "vocab": [
+    {
+     "fr": "tellement de + noun",
+     "en": "so much, so many (no article: tellement de neige)",
+     "uk": "стільки, так багато (без артикля: tellement de neige)"
+    }
+   ]
+  },
+  {
+   "en": "I have so much work.",
+   "uk": "У мене стільки роботи.",
+   "fr": "J'ai tellement de travail.",
+   "vocab": [
+    {
+     "fr": "tellement de + noun",
+     "en": "so much, so many (no article: tellement de neige)",
+     "uk": "стільки, так багато (без артикля: tellement de neige)"
+    }
+   ]
+  },
+  {
+   "en": "You speak so fast! (informal)",
+   "uk": "Ти говориш так швидко!",
+   "fr": "Tu parles tellement vite!",
+   "vocab": [
+    {
+     "fr": "tellement",
+     "en": "so (very) — in Québec far more common than « si » in speech",
+     "uk": "так, такий — у Квебеку в розмові значно частіше, ніж « si »"
+    }
+   ]
+  },
+  {
+   "en": "He's so tired that he's sleeping on the couch.",
+   "uk": "Він такий втомлений, що спить на дивані.",
+   "fr": "Il est tellement fatigué qu'il dort sur le divan.",
+   "vocab": [
+    {
+     "fr": "tellement … que",
+     "en": "so … that",
+     "uk": "такий … що"
+    },
+    {
+     "fr": "le divan",
+     "en": "couch (Québec; France: le canapé)",
+     "uk": "диван (у Квебеку; у Франції: le canapé)"
+    }
+   ]
+  },
+  {
+   "en": "The apartment isn't so big.",
+   "uk": "Квартира не така вже й велика.",
+   "fr": "L'appartement n'est pas si grand.",
+   "vocab": [
+    {
+     "fr": "pas si",
+     "en": "not so, not that — « si » is the usual word after a negative",
+     "uk": "не такий уже — після заперечення зазвичай « si »"
+    }
+   ]
+  },
+  {
+   "en": "It's not so bad.",
+   "uk": "Не так уже й погано.",
+   "fr": "Ce n'est pas si mal.",
+   "vocab": [
+    {
+     "fr": "pas si mal",
+     "en": "not so bad",
+     "uk": "не так уже й погано"
+    }
+   ]
+  },
+  {
+   "en": "There are so many people!",
+   "uk": "Тут стільки людей!",
+   "fr": "Il y a tellement de monde!",
+   "vocab": [
+    {
+     "fr": "du monde",
+     "en": "people, a crowd (always singular)",
+     "uk": "люди, натовп (завжди однина)"
+    }
+   ]
+  },
+  {
+   "en": "I'm so happy to see you! (informal, masc.)",
+   "uk": "Я такий радий тебе бачити!",
+   "fr": "Je suis tellement content de te voir!",
+   "vocab": [
+    {
+     "fr": "content de + infinitive",
+     "en": "happy to",
+     "uk": "радий (щось робити)"
+    }
+   ]
+  }
+ ]
+}

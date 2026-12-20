@@ -1,0 +1,137 @@
+{
+ "title": {
+  "en": "Purpose and « so » — pour, afin de, tellement (set 1: pour + verb — to, so as to)",
+  "uk": "Мета й « так » — pour, afin de, tellement (набір 1: pour + дієслово — щоб)"
+ },
+ "exercises": [
+  {
+   "en": "I'm saving money to buy a car.",
+   "uk": "Я відкладаю гроші, щоб купити машину.",
+   "fr": "J'économise pour acheter une auto.",
+   "vocab": [
+    {
+     "fr": "pour + infinitive",
+     "en": "to, so as to (purpose)",
+     "uk": "щоб (мета)"
+    },
+    {
+     "fr": "économiser",
+     "en": "to save (money)",
+     "uk": "заощаджувати"
+    },
+    {
+     "fr": "l'auto (f.)",
+     "en": "car (Québec; France: la voiture)",
+     "uk": "машина (у Квебеку; у Франції: la voiture)"
+    }
+   ]
+  },
+  {
+   "en": "I'm learning French to work in Québec.",
+   "uk": "Я вчу французьку, щоб працювати в Квебеку.",
+   "fr": "J'apprends le français pour travailler au Québec.",
+   "vocab": [
+    {
+     "fr": "pour + infinitive",
+     "en": "to, so as to (purpose)",
+     "uk": "щоб (мета)"
+    }
+   ]
+  },
+  {
+   "en": "She's calling to reserve a table.",
+   "uk": "Вона телефонує, щоб забронювати столик.",
+   "fr": "Elle appelle pour réserver une table.",
+   "vocab": [
+    {
+     "fr": "réserver",
+     "en": "to reserve, to book",
+     "uk": "бронювати"
+    }
+   ]
+  },
+  {
+   "en": "I'm taking the metro to save time.",
+   "uk": "Я їду на метро, щоб зекономити час.",
+   "fr": "Je prends le métro pour gagner du temps.",
+   "vocab": [
+    {
+     "fr": "gagner du temps",
+     "en": "to save time",
+     "uk": "зекономити час"
+    }
+   ]
+  },
+  {
+   "en": "You need a passport to travel.",
+   "uk": "Щоб подорожувати, потрібен паспорт.",
+   "fr": "Il faut un passeport pour voyager.",
+   "vocab": [
+    {
+     "fr": "il faut",
+     "en": "you need, it takes",
+     "uk": "потрібно"
+    }
+   ]
+  },
+  {
+   "en": "I get up early to go running.",
+   "uk": "Я встаю рано, щоб піти на пробіжку.",
+   "fr": "Je me lève tôt pour aller courir.",
+   "vocab": []
+  },
+  {
+   "en": "He works at night to pay for his studies.",
+   "uk": "Він працює вночі, щоб платити за навчання.",
+   "fr": "Il travaille la nuit pour payer ses études.",
+   "vocab": [
+    {
+     "fr": "payer",
+     "en": "to pay for — no « pour » before the thing paid",
+     "uk": "платити за — без « pour » перед тим, за що платять"
+    }
+   ]
+  },
+  {
+   "en": "What do you need to make a cake?",
+   "uk": "Що тобі потрібно, щоб спекти торт?",
+   "fr": "De quoi est-ce que tu as besoin pour faire un gâteau?",
+   "vocab": [
+    {
+     "fr": "avoir besoin de",
+     "en": "to need — so the question starts with « de quoi »",
+     "uk": "потребувати — тому питання починається з « de quoi »"
+    }
+   ]
+  },
+  {
+   "en": "I'm writing an email to ask for information.",
+   "uk": "Я пишу електронного листа, щоб попросити інформацію.",
+   "fr": "J'écris un courriel pour demander des informations.",
+   "vocab": [
+    {
+     "fr": "le courriel",
+     "en": "email (Québec; France: l'e-mail, le mail)",
+     "uk": "електронний лист (у Квебеку; у Франції: l'e-mail, le mail)"
+    },
+    {
+     "fr": "demander",
+     "en": "to ask for — no « pour » before the thing",
+     "uk": "просити — без « pour » перед тим, що просять"
+    }
+   ]
+  },
+  {
+   "en": "To get to the station, take the first street on the left. (formal)",
+   "uk": "Щоб дістатися до вокзалу, ідіть першою вулицею ліворуч.",
+   "fr": "Pour aller à la gare, prenez la première rue à gauche.",
+   "vocab": [
+    {
+     "fr": "pour + infinitive",
+     "en": "to, so as to (purpose)",
+     "uk": "щоб (мета)"
+    }
+   ]
+  }
+ ]
+}

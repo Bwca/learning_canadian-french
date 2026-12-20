@@ -1,0 +1,143 @@
+{
+ "title": {
+  "en": "Purpose and « so » — pour, afin de, tellement (set 2: pour ne pas — so as not to)",
+  "uk": "Мета й « так » — pour, afin de, tellement (набір 2: pour ne pas — щоб не)"
+ },
+ "exercises": [
+  {
+   "en": "I'm leaving early so as not to be late.",
+   "uk": "Я виходжу рано, щоб не запізнитися.",
+   "fr": "Je pars tôt pour ne pas être en retard.",
+   "vocab": [
+    {
+     "fr": "pour ne pas + infinitive",
+     "en": "so as not to — both « ne pas » go BEFORE the verb",
+     "uk": "щоб не — обидва « ne pas » стоять ПЕРЕД дієсловом"
+    }
+   ]
+  },
+  {
+   "en": "I take notes so as not to forget.",
+   "uk": "Я записую, щоб не забути.",
+   "fr": "Je prends des notes pour ne pas oublier.",
+   "vocab": [
+    {
+     "fr": "pour ne pas + infinitive",
+     "en": "so as not to — both « ne pas » go BEFORE the verb",
+     "uk": "щоб не — обидва « ne pas » стоять ПЕРЕД дієсловом"
+    }
+   ]
+  },
+  {
+   "en": "Speak quietly so as not to wake the baby. (formal)",
+   "uk": "Говоріть тихо, щоб не розбудити дитину.",
+   "fr": "Parlez doucement pour ne pas réveiller le bébé.",
+   "vocab": [
+    {
+     "fr": "doucement",
+     "en": "quietly, gently",
+     "uk": "тихо, обережно"
+    }
+   ]
+  },
+  {
+   "en": "She's taking her umbrella so as not to get wet.",
+   "uk": "Вона бере парасольку, щоб не змокнути.",
+   "fr": "Elle prend son parapluie pour ne pas se mouiller.",
+   "vocab": [
+    {
+     "fr": "se mouiller",
+     "en": "to get wet",
+     "uk": "змокнути"
+    }
+   ]
+  },
+  {
+   "en": "I'm putting on my toque so as not to be cold.",
+   "uk": "Я вдягаю шапку, щоб не мерзнути.",
+   "fr": "Je mets ma tuque pour ne pas avoir froid.",
+   "vocab": [
+    {
+     "fr": "la tuque",
+     "en": "knitted winter hat (Québec; France: le bonnet)",
+     "uk": "в'язана шапка (у Квебеку; у Франції: le bonnet)"
+    }
+   ]
+  },
+  {
+   "en": "He's eating now so as not to be hungry later.",
+   "uk": "Він їсть зараз, щоб потім не бути голодним.",
+   "fr": "Il mange maintenant pour ne pas avoir faim plus tard.",
+   "vocab": [
+    {
+     "fr": "plus tard",
+     "en": "later",
+     "uk": "пізніше, потім"
+    }
+   ]
+  },
+  {
+   "en": "I'm taking a taxi so as not to miss my plane.",
+   "uk": "Я беру таксі, щоб не пропустити літак.",
+   "fr": "Je prends un taxi pour ne pas manquer mon avion.",
+   "vocab": [
+    {
+     "fr": "manquer",
+     "en": "to miss (a bus, a plane)",
+     "uk": "пропустити, не встигнути на"
+    }
+   ]
+  },
+  {
+   "en": "Write down the address so you don't get lost. (informal)",
+   "uk": "Запиши адресу, щоб не загубитися.",
+   "fr": "Écris l'adresse pour ne pas te perdre.",
+   "vocab": [
+    {
+     "fr": "se perdre",
+     "en": "to get lost — the pronoun matches the person: pour ne pas te perdre",
+     "uk": "загубитися — займенник відповідає особі: pour ne pas te perdre"
+    }
+   ]
+  },
+  {
+   "en": "I'm turning off my cell so I don't get calls.",
+   "uk": "Я вимикаю мобільний, щоб не отримувати дзвінків.",
+   "fr": "Je ferme mon cellulaire pour ne pas recevoir d'appels.",
+   "vocab": [
+    {
+     "fr": "fermer",
+     "en": "to turn off (Québec; France: éteindre)",
+     "uk": "вимикати (у Квебеку; у Франції: éteindre)"
+    },
+    {
+     "fr": "le cellulaire",
+     "en": "cell phone (Québec; France: le portable)",
+     "uk": "мобільний (у Квебеку; у Франції: le portable)"
+    },
+    {
+     "fr": "pas d'appels",
+     "en": "after a negative, des → de",
+     "uk": "після заперечення des → de"
+    }
+   ]
+  },
+  {
+   "en": "The children whisper so as not to bother the neighbours.",
+   "uk": "Діти шепочуться, щоб не турбувати сусідів.",
+   "fr": "Les enfants chuchotent pour ne pas déranger les voisins.",
+   "vocab": [
+    {
+     "fr": "chuchoter",
+     "en": "to whisper",
+     "uk": "шепотіти"
+    },
+    {
+     "fr": "déranger",
+     "en": "to bother, to disturb",
+     "uk": "турбувати"
+    }
+   ]
+  }
+ ]
+}

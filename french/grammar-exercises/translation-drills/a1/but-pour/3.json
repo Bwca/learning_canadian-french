@@ -1,0 +1,158 @@
+{
+ "title": {
+  "en": "Purpose and « so » — pour, afin de, tellement (set 3: afin de — « in order to » = afin de, « to » = pour)",
+  "uk": "Мета й « так » — pour, afin de, tellement (набір 3: afin de — « для того, щоб » = afin de, « щоб » = pour)"
+ },
+ "exercises": [
+  {
+   "en": "Please arrive a few minutes early in order to fill out the form.",
+   "uk": "Просимо прибути на кілька хвилин раніше, для того щоб заповнити анкету.",
+   "fr": "Veuillez arriver quelques minutes à l'avance afin de remplir le formulaire.",
+   "vocab": [
+    {
+     "fr": "afin de + infinitive",
+     "en": "in order to — formal, letters and announcements (afin d' before a vowel)",
+     "uk": "для того, щоб — офіційно, у листах та оголошеннях (afin d' перед голосним)"
+    },
+    {
+     "fr": "veuillez",
+     "en": "please (formal, in instructions)",
+     "uk": "просимо, будь ласка (офіційно, в інструкціях)"
+    },
+    {
+     "fr": "à l'avance",
+     "en": "in advance, early",
+     "uk": "заздалегідь"
+    }
+   ]
+  },
+  {
+   "en": "I am writing to you in order to apply for the position.",
+   "uk": "Я пишу вам для того, щоб подати кандидатуру на посаду.",
+   "fr": "Je vous écris afin de poser ma candidature pour le poste.",
+   "vocab": [
+    {
+     "fr": "afin de + infinitive",
+     "en": "in order to — formal, letters and announcements (afin d' before a vowel)",
+     "uk": "для того, щоб — офіційно, у листах та оголошеннях (afin d' перед голосним)"
+    },
+    {
+     "fr": "poser sa candidature",
+     "en": "to apply (for a job)",
+     "uk": "подавати кандидатуру"
+    }
+   ]
+  },
+  {
+   "en": "The city is closing the street in order to clear the snow.",
+   "uk": "Місто закриває вулицю для того, щоб прибрати сніг.",
+   "fr": "La Ville ferme la rue afin de déneiger.",
+   "vocab": [
+    {
+     "fr": "déneiger",
+     "en": "to clear the snow (Québec word)",
+     "uk": "прибирати сніг (квебекське слово)"
+    }
+   ]
+  },
+  {
+   "en": "In order to register, you must present a piece of ID.",
+   "uk": "Для того щоб зареєструватися, ви повинні пред'явити посвідчення особи.",
+   "fr": "Afin de vous inscrire, vous devez présenter une pièce d'identité.",
+   "vocab": [
+    {
+     "fr": "s'inscrire",
+     "en": "to register — afin de vous inscrire (the pronoun matches vous)",
+     "uk": "зареєструватися — afin de vous inscrire (займенник відповідає vous)"
+    },
+    {
+     "fr": "une pièce d'identité",
+     "en": "a piece of ID",
+     "uk": "посвідчення особи"
+    }
+   ]
+  },
+  {
+   "en": "We are contacting you in order to confirm your appointment.",
+   "uk": "Ми зв'язуємося з вами для того, щоб підтвердити ваш запис.",
+   "fr": "Nous vous contactons afin de confirmer votre rendez-vous.",
+   "vocab": [
+    {
+     "fr": "afin de + infinitive",
+     "en": "in order to — formal, letters and announcements (afin d' before a vowel)",
+     "uk": "для того, щоб — офіційно, у листах та оголошеннях (afin d' перед голосним)"
+    }
+   ]
+  },
+  {
+   "en": "She's studying to become a nurse.",
+   "uk": "Вона вчиться, щоб стати медсестрою.",
+   "fr": "Elle étudie pour devenir infirmière.",
+   "vocab": [
+    {
+     "fr": "pour + infinitive",
+     "en": "to, so as to (purpose)",
+     "uk": "щоб (мета)"
+    },
+    {
+     "fr": "devenir",
+     "en": "to become",
+     "uk": "ставати"
+    }
+   ]
+  },
+  {
+   "en": "In order to save energy, turn off the lights.",
+   "uk": "Для того щоб заощадити енергію, вимикайте світло.",
+   "fr": "Afin d'économiser l'énergie, fermez les lumières.",
+   "vocab": [
+    {
+     "fr": "fermer les lumières",
+     "en": "to turn off the lights (Québec; France: éteindre la lumière)",
+     "uk": "вимикати світло (у Квебеку; у Франції: éteindre la lumière)"
+    }
+   ]
+  },
+  {
+   "en": "I'm calling to find out the opening hours.",
+   "uk": "Я телефоную, щоб дізнатися години роботи.",
+   "fr": "J'appelle pour connaître les heures d'ouverture.",
+   "vocab": [
+    {
+     "fr": "les heures d'ouverture",
+     "en": "opening hours",
+     "uk": "години роботи"
+    }
+   ]
+  },
+  {
+   "en": "In order not to wait, book online.",
+   "uk": "Для того щоб не чекати, бронюйте онлайн.",
+   "fr": "Afin de ne pas attendre, réservez en ligne.",
+   "vocab": [
+    {
+     "fr": "afin de ne pas",
+     "en": "in order not to",
+     "uk": "для того, щоб не"
+    },
+    {
+     "fr": "en ligne",
+     "en": "online",
+     "uk": "онлайн"
+    }
+   ]
+  },
+  {
+   "en": "He goes to bed early to be in good shape.",
+   "uk": "Він рано лягає, щоб бути у формі.",
+   "fr": "Il se couche tôt pour être en forme.",
+   "vocab": [
+    {
+     "fr": "être en forme",
+     "en": "to be in good shape",
+     "uk": "бути у формі"
+    }
+   ]
+  }
+ ]
+}

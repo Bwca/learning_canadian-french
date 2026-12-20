@@ -1,0 +1,138 @@
+{
+ "title": {
+  "en": "Purpose and « so » — pour, afin de, tellement (set 4: going and coming + verb, no pour)",
+  "uk": "Мета й « так » — pour, afin de, tellement (набір 4: рух + дієслово, без pour)"
+ },
+ "exercises": [
+  {
+   "en": "I'm going to the dépanneur to buy milk.",
+   "uk": "Я йду в магазинчик купити молока.",
+   "fr": "Je vais au dépanneur acheter du lait.",
+   "vocab": [
+    {
+     "fr": "aller / venir / sortir… + infinitive",
+     "en": "after going and coming verbs, no « pour »: the verb follows directly",
+     "uk": "після дієслів руху « pour » не потрібне: дієслово йде одразу"
+    },
+    {
+     "fr": "le dépanneur",
+     "en": "corner store (Québec; France: l'épicerie)",
+     "uk": "магазинчик біля дому (у Квебеку; у Франції: l'épicerie)"
+    }
+   ]
+  },
+  {
+   "en": "Come eat! (informal)",
+   "uk": "Іди їсти!",
+   "fr": "Viens manger!",
+   "vocab": [
+    {
+     "fr": "aller / venir / sortir… + infinitive",
+     "en": "after going and coming verbs, no « pour »: the verb follows directly",
+     "uk": "після дієслів руху « pour » не потрібне: дієслово йде одразу"
+    }
+   ]
+  },
+  {
+   "en": "She's coming to see us on Saturday.",
+   "uk": "Вона приходить до нас у суботу.",
+   "fr": "Elle vient nous voir samedi.",
+   "vocab": [
+    {
+     "fr": "venir voir",
+     "en": "to come and see, to visit (a person)",
+     "uk": "приходити в гості, провідати"
+    }
+   ]
+  },
+  {
+   "en": "We're going out to have a drink.",
+   "uk": "Ми йдемо випити по келиху.",
+   "fr": "On sort prendre un verre.",
+   "vocab": [
+    {
+     "fr": "prendre un verre",
+     "en": "to have a drink",
+     "uk": "випити по келиху"
+    }
+   ]
+  },
+  {
+   "en": "I'm going upstairs to sleep.",
+   "uk": "Я йду нагору спати.",
+   "fr": "Je monte dormir.",
+   "vocab": [
+    {
+     "fr": "monter",
+     "en": "to go up, to go upstairs",
+     "uk": "підніматися нагору"
+    }
+   ]
+  },
+  {
+   "en": "Go get your boots! (informal)",
+   "uk": "Сходи по чоботи!",
+   "fr": "Va chercher tes bottes!",
+   "vocab": [
+    {
+     "fr": "aller chercher",
+     "en": "to go get, to fetch",
+     "uk": "сходити по, піти забрати"
+    }
+   ]
+  },
+  {
+   "en": "I'm coming back to get my keys.",
+   "uk": "Я повертаюся по ключі.",
+   "fr": "Je reviens chercher mes clés.",
+   "vocab": [
+    {
+     "fr": "revenir",
+     "en": "to come back",
+     "uk": "повертатися"
+    }
+   ]
+  },
+  {
+   "en": "My friends are coming to help me move.",
+   "uk": "Мої друзі приходять допомогти мені з переїздом.",
+   "fr": "Mes amis viennent m'aider à déménager.",
+   "vocab": [
+    {
+     "fr": "aider à + infinitive",
+     "en": "to help (to) do",
+     "uk": "допомагати (робити)"
+    },
+    {
+     "fr": "déménager",
+     "en": "to move (house)",
+     "uk": "переїжджати"
+    }
+   ]
+  },
+  {
+   "en": "I work to live.",
+   "uk": "Я працюю, щоб жити.",
+   "fr": "Je travaille pour vivre.",
+   "vocab": [
+    {
+     "fr": "pour",
+     "en": "not a going/coming verb, so « pour » is needed",
+     "uk": "це не дієслово руху, тому « pour » потрібне"
+    }
+   ]
+  },
+  {
+   "en": "I'm calling to cancel my appointment.",
+   "uk": "Я телефоную, щоб скасувати запис.",
+   "fr": "J'appelle pour annuler mon rendez-vous.",
+   "vocab": [
+    {
+     "fr": "annuler",
+     "en": "to cancel",
+     "uk": "скасовувати"
+    }
+   ]
+  }
+ ]
+}
