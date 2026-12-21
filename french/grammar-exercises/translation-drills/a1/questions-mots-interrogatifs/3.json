@@ -13,6 +13,11 @@
      "fr": "quel, quelle, quels, quelles",
      "en": "which, what — agrees with the noun; all four sound the same [kɛl]",
      "uk": "який, яка, які — узгоджується з іменником; усі чотири звучать однаково [kɛl]"
+    },
+    {
+     "fr": "le nom",
+     "en": "name",
+     "uk": "ім'я, назва"
     }
    ]
   },
@@ -32,7 +37,18 @@
    "en": "What is your phone number?",
    "uk": "Який твій номер телефону?",
    "fr": "Quel est ton numéro de téléphone?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le numéro",
+     "en": "number",
+     "uk": "номер"
+    },
+    {
+     "fr": "le téléphone",
+     "en": "phone",
+     "uk": "телефон"
+    }
+   ]
   },
   {
    "en": "What time is it?",
@@ -55,6 +71,11 @@
      "fr": "l'autobus (m.)",
      "en": "bus (Québec; France: le bus)",
      "uk": "автобус (у Квебеку; у Франції: le bus)"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
     }
    ]
   },
@@ -67,6 +88,11 @@
      "fr": "de quelle couleur",
      "en": "what colour",
      "uk": "якого кольору"
+    },
+    {
+     "fr": "l'auto (f.)",
+     "en": "car (Québec; France: la voiture)",
+     "uk": "машина (у Квебеку; у Франції: la voiture)"
     }
    ]
   },
@@ -79,6 +105,16 @@
      "fr": "quel, quelle, quels, quelles",
      "en": "which, what — agrees with the noun; all four sound the same [kɛl]",
      "uk": "який, яка, які — узгоджується з іменником; усі чотири звучать однаково [kɛl]"
+    },
+    {
+     "fr": "la langue",
+     "en": "language, tongue",
+     "uk": "мова, язик"
+    },
+    {
+     "fr": "parler",
+     "en": "to speak, to talk",
+     "uk": "говорити"
     }
    ]
   },
@@ -91,6 +127,11 @@
      "fr": "les souliers (m.)",
      "en": "shoes (Québec; France: les chaussures)",
      "uk": "взуття (у Квебеку; у Франції: les chaussures)"
+    },
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
     }
    ]
   },
@@ -98,7 +139,18 @@
    "en": "What day is it today?",
    "uk": "Який сьогодні день?",
    "fr": "Quel jour est-ce qu'on est aujourd'hui?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le jour",
+     "en": "day",
+     "uk": "день"
+    },
+    {
+     "fr": "aujourd'hui",
+     "en": "today",
+     "uk": "сьогодні"
+    }
+   ]
   },
   {
    "en": "How old are you?",

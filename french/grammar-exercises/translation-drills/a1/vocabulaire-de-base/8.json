@@ -12,7 +12,9 @@
         { "fr": "chercher", "en": "to look for", "uk": "шукати" },
         { "fr": "sous", "en": "under", "uk": "під" },
         { "fr": "la nuit", "en": "the night", "uk": "ніч" },
-        { "fr": "le lit", "en": "the bed", "uk": "ліжко" }
+        { "fr": "le lit", "en": "the bed", "uk": "ліжко" },
+        { "fr": "le chat", "en": "cat", "uk": "кіт" },
+        { "fr": "dormir", "en": "to sleep", "uk": "спати" }
       ]
     },
     {
@@ -21,7 +23,8 @@
       "fr": "Arrête la voiture maintenant!",
       "vocab": [
         { "fr": "arrêter", "en": "to stop", "uk": "зупиняти, припиняти" },
-        { "fr": "maintenant", "en": "now", "uk": "зараз" }
+        { "fr": "maintenant", "en": "now", "uk": "зараз" },
+        { "fr": "la voiture", "en": "car", "uk": "машина" }
       ]
     },
     {
@@ -31,7 +34,8 @@
       "vocab": [
         { "fr": "mourir", "en": "to die", "uk": "помирати" },
         { "fr": "le besoin", "en": "the need (avoir besoin de = to need)", "uk": "потреба (avoir besoin de = потребувати)" },
-        { "fr": "la fleur", "en": "the flower", "uk": "квітка" }
+        { "fr": "la fleur", "en": "the flower", "uk": "квітка" },
+        { "fr": "l'eau (f.)", "en": "water", "uk": "вода" }
       ]
     },
     {
@@ -51,7 +55,10 @@
       "vocab": [
         { "fr": "sentir", "en": "to feel / to smell", "uk": "відчувати / пахнути, нюхати" },
         { "fr": "vraiment", "en": "really", "uk": "справді" },
-        { "fr": "cela", "en": "that (formal)", "uk": "це, те (книжн.)" }
+        { "fr": "cela", "en": "that (formal)", "uk": "це, те (книжн.)" },
+        { "fr": "la soupe", "en": "soup", "uk": "суп" },
+        { "fr": "bon, bonne", "en": "good", "uk": "добрий, смачний" },
+        { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     },
     {
@@ -60,7 +67,9 @@
       "fr": "Tiens ma main entre les deux voitures.",
       "vocab": [
         { "fr": "tenir", "en": "to hold", "uk": "тримати" },
-        { "fr": "entre", "en": "between", "uk": "між" }
+        { "fr": "entre", "en": "between", "uk": "між" },
+        { "fr": "la main", "en": "hand", "uk": "рука (кисть)" },
+        { "fr": "la voiture", "en": "car", "uk": "машина" }
       ]
     },
     {
@@ -70,7 +79,8 @@
       "vocab": [
         { "fr": "moins", "en": "less", "uk": "менше" },
         { "fr": "mieux", "en": "better", "uk": "краще" },
-        { "fr": "dormir", "en": "to sleep", "uk": "спати" }
+        { "fr": "dormir", "en": "to sleep", "uk": "спати" },
+        { "fr": "manger", "en": "to eat", "uk": "їсти" }
       ]
     },
     {
@@ -80,7 +90,9 @@
       "vocab": [
         { "fr": "revenir", "en": "to come back", "uk": "повертатися" },
         { "fr": "vers", "en": "towards", "uk": "до, в бік" },
-        { "fr": "avant", "en": "before / beforehand", "uk": "до, перед / раніше" }
+        { "fr": "avant", "en": "before / beforehand", "uk": "до, перед / раніше" },
+        { "fr": "l'heure (f.)", "en": "hour, time, o'clock", "uk": "година" },
+        { "fr": "la nuit", "en": "night", "uk": "ніч" }
       ]
     },
     {
@@ -102,7 +114,10 @@
         { "fr": "le moment", "en": "the moment", "uk": "мить, момент" },
         { "fr": "ni", "en": "neither / nor", "uk": "ні… ні" },
         { "fr": "beaucoup", "en": "a lot / much", "uk": "багато" },
-        { "fr": "en ce moment", "en": "at the moment", "uk": "зараз, тепер" }
+        { "fr": "en ce moment", "en": "at the moment", "uk": "зараз, тепер" },
+        { "fr": "le café", "en": "coffee, café", "uk": "кава, кав'ярня" },
+        { "fr": "le thé", "en": "tea", "uk": "чай" },
+        { "fr": "l'eau (f.)", "en": "water", "uk": "вода" }
       ]
     }
   ]

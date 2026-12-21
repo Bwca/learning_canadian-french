@@ -12,7 +12,8 @@
         { "fr": "vivre", "en": "to live", "uk": "жити" },
         { "fr": "depuis", "en": "since / for (time)", "uk": "з (якогось часу) / протягом" },
         { "fr": "les gens", "en": "people", "uk": "люди" },
-        { "fr": "gentil / gentille", "en": "nice, kind", "uk": "добрий, приязний" }
+        { "fr": "gentil / gentille", "en": "nice, kind", "uk": "добрий, приязний" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -21,7 +22,8 @@
       "fr": "N'oublie pas de rendre le livre!",
       "vocab": [
         { "fr": "oublier", "en": "to forget", "uk": "забувати" },
-        { "fr": "rendre", "en": "to give back / to make (rendre heureux)", "uk": "повертати, віддавати / робити (rendre heureux = робити щасливим)" }
+        { "fr": "rendre", "en": "to give back / to make (rendre heureux)", "uk": "повертати, віддавати / робити (rendre heureux = робити щасливим)" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {
@@ -32,7 +34,8 @@
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
         { "fr": "pendant", "en": "during", "uk": "під час" },
         { "fr": "rentrer", "en": "to come home / to go back in", "uk": "повертатися додому / заходити назад" },
-        { "fr": "la pause", "en": "the break", "uk": "перерва" }
+        { "fr": "la pause", "en": "the break", "uk": "перерва" },
+        { "fr": "l'heure (f.)", "en": "hour, time, o'clock", "uk": "година" }
       ]
     },
     {
@@ -42,7 +45,8 @@
       "vocab": [
         { "fr": "jeune", "en": "young", "uk": "молодий" },
         { "fr": "devenir", "en": "to become", "uk": "ставати" },
-        { "fr": "le médecin", "en": "the doctor", "uk": "лікар" }
+        { "fr": "le médecin", "en": "the doctor", "uk": "лікар" },
+        { "fr": "vouloir", "en": "to want", "uk": "хотіти" }
       ]
     },
     {
@@ -52,7 +56,8 @@
       "vocab": [
         { "fr": "essayer", "en": "to try", "uk": "пробувати, намагатися" },
         { "fr": "le nom", "en": "the name", "uk": "ім'я, назва" },
-        { "fr": "essayer de", "en": "to try to", "uk": "намагатися" }
+        { "fr": "essayer de", "en": "to try to", "uk": "намагатися" },
+        { "fr": "dire", "en": "to say, to tell", "uk": "казати" }
       ]
     },
     {
@@ -62,7 +67,8 @@
       "vocab": [
         { "fr": "ouvrir", "en": "to open", "uk": "відчиняти" },
         { "fr": "la porte", "en": "the door", "uk": "двері" },
-        { "fr": "la voix", "en": "the voice", "uk": "голос" }
+        { "fr": "la voix", "en": "the voice", "uk": "голос" },
+        { "fr": "entendre", "en": "to hear", "uk": "чути" }
       ]
     },
     {
@@ -71,7 +77,9 @@
       "fr": "Quelqu'un perd toujours les clés.",
       "vocab": [
         { "fr": "quelqu'un", "en": "someone", "uk": "хтось" },
-        { "fr": "perdre", "en": "to lose", "uk": "губити, втрачати" }
+        { "fr": "perdre", "en": "to lose", "uk": "губити, втрачати" },
+        { "fr": "toujours", "en": "always, still", "uk": "завжди, досі" },
+        { "fr": "la clé", "en": "key", "uk": "ключ" }
       ]
     },
     {
@@ -80,7 +88,9 @@
       "fr": "Les enfants jouent devant la maison.",
       "vocab": [
         { "fr": "jouer", "en": "to play", "uk": "грати" },
-        { "fr": "devant", "en": "in front of", "uk": "перед" }
+        { "fr": "devant", "en": "in front of", "uk": "перед" },
+        { "fr": "l'enfant", "en": "child", "uk": "дитина" },
+        { "fr": "la maison", "en": "house, home", "uk": "будинок, дім" }
       ]
     },
     {
@@ -101,7 +111,8 @@
       "vocab": [
         { "fr": "plaire", "en": "to please (ça me plaît = I like it)", "uk": "подобатися (ça me plaît = мені це подобається)" },
         { "fr": "l'amour (m.)", "en": "the love", "uk": "кохання, любов" },
-        { "fr": "la chanson", "en": "the song", "uk": "пісня" }
+        { "fr": "la chanson", "en": "the song", "uk": "пісня" },
+        { "fr": "s'il vous plaît, s'il te plaît", "en": "please", "uk": "будь ласка" }
       ]
     }
   ]

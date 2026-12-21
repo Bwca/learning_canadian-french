@@ -8,20 +8,27 @@
       "en": "Hi, what's new?",
       "uk": "Привіт, що нового?",
       "fr": "Salut, quoi de neuf?",
-      "vocab": []
+      "vocab": [
+        { "fr": "salut", "en": "hi, bye", "uk": "привіт, бувай" }
+      ]
     },
     {
       "en": "Hello, how are you? (formal)",
       "uk": "Добрий день, як ви поживаєте?",
       "fr": "Bonjour, comment allez-vous?",
-      "vocab": []
+      "vocab": [
+        { "fr": "bonjour", "en": "hello", "uk": "добрий день" },
+        { "fr": "aller", "en": "to go", "uk": "іти, їхати" }
+      ]
     },
     {
       "en": "Hi Marie, how's your day going?",
       "uk": "Привіт, Марі, як минає твій день?",
       "fr": "Salut Marie, comment se passe ta journée?",
       "vocab": [
-        { "fr": "se passer", "en": "to go (how something goes)", "uk": "минати, відбуватися (про те, як щось іде)" }
+        { "fr": "se passer", "en": "to go (how something goes)", "uk": "минати, відбуватися (про те, як щось іде)" },
+        { "fr": "salut", "en": "hi, bye", "uk": "привіт, бувай" },
+        { "fr": "la journée", "en": "day (all day long)", "uk": "день" }
       ]
     },
     {
@@ -45,34 +52,45 @@
       "uk": "Радий вас бачити.",
       "fr": "Ravi de vous voir.",
       "vocab": [
-        { "fr": "voir", "en": "to see", "uk": "бачити" }
+        { "fr": "voir", "en": "to see", "uk": "бачити" },
+        { "fr": "ravi", "en": "delighted", "uk": "дуже радий" }
       ]
     },
     {
       "en": "My name is Luc, and you? (informal)",
       "uk": "Мене звати Люк, а тебе?",
       "fr": "Je m'appelle Luc, et toi?",
-      "vocab": []
+      "vocab": [
+        { "fr": "appeler", "en": "to call", "uk": "дзвонити, кликати" }
+      ]
     },
     {
       "en": "Thanks, see you soon!",
       "uk": "Дякую, до скорої зустрічі!",
       "fr": "Merci, à bientôt!",
-      "vocab": []
+      "vocab": [
+        { "fr": "merci", "en": "thank you", "uk": "дякую" },
+        { "fr": "bientôt", "en": "soon", "uk": "скоро" }
+      ]
     },
     {
       "en": "See you again soon! (with on)",
       "uk": "Скоро побачимося знову! (з on)",
       "fr": "On se revoit bientôt!",
       "vocab": [
-        { "fr": "se revoir", "en": "to see each other again", "uk": "знову бачитися" }
+        { "fr": "se revoir", "en": "to see each other again", "uk": "знову бачитися" },
+        { "fr": "bientôt", "en": "soon", "uk": "скоро" }
       ]
     },
     {
       "en": "Excuse me, do you speak English? (formal)",
       "uk": "Вибачте, ви розмовляєте англійською?",
       "fr": "Excusez-moi, est-ce que vous parlez anglais?",
-      "vocab": []
+      "vocab": [
+        { "fr": "excusez-moi", "en": "excuse me", "uk": "перепрошую" },
+        { "fr": "parler", "en": "to speak, to talk", "uk": "говорити" },
+        { "fr": "l'anglais (m.)", "en": "English (language)", "uk": "англійська мова" }
+      ]
     }
   ]
 }

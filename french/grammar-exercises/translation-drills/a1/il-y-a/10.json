@@ -28,7 +28,8 @@
       "fr": "Il y a une banque près de l'école.",
       "vocab": [
         { "fr": "banque", "en": "bank", "uk": "банк" },
-        { "fr": "école", "en": "school", "uk": "школа" }
+        { "fr": "école", "en": "school", "uk": "школа" },
+        { "fr": "près de", "en": "near", "uk": "біля, поблизу" }
       ]
     },
     {
@@ -54,7 +55,9 @@
       "uk": "Сьогодні багато сонця.",
       "fr": "Il y a beaucoup de soleil aujourd'hui.",
       "vocab": [
-        { "fr": "soleil", "en": "sun", "uk": "сонце" }
+        { "fr": "soleil", "en": "sun", "uk": "сонце" },
+        { "fr": "beaucoup", "en": "a lot, much", "uk": "багато" },
+        { "fr": "aujourd'hui", "en": "today", "uk": "сьогодні" }
       ]
     },
     {
@@ -62,7 +65,9 @@
       "uk": "На ринку багато людей.",
       "fr": "Il y a beaucoup de monde au marché.",
       "vocab": [
-        { "fr": "monde", "en": "people / crowd", "uk": "люди, натовп" }
+        { "fr": "monde", "en": "people / crowd", "uk": "люди, натовп" },
+        { "fr": "beaucoup", "en": "a lot, much", "uk": "багато" },
+        { "fr": "le marché", "en": "market", "uk": "ринок" }
       ]
     },
     {
@@ -71,7 +76,8 @@
       "fr": "Il y a un parc près du musée.",
       "vocab": [
         { "fr": "parc", "en": "park", "uk": "парк" },
-        { "fr": "musée", "en": "museum", "uk": "музей" }
+        { "fr": "musée", "en": "museum", "uk": "музей" },
+        { "fr": "près de", "en": "near", "uk": "біля, поблизу" }
       ]
     },
     {

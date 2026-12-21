@@ -13,6 +13,11 @@
      "fr": "aller",
      "en": "to go (je vais, tu vas, il va, nous allons, vous allez, ils vont)",
      "uk": "іти, їхати (je vais, tu vas, il va, nous allons, vous allez, ils vont)"
+    },
+    {
+     "fr": "l'école (f.)",
+     "en": "school",
+     "uk": "школа"
     }
    ]
   },
@@ -25,6 +30,16 @@
      "fr": "au, à la, à l', aux",
      "en": "à + le = au, à + les = aux; à la and à l' don't change",
      "uk": "à + le = au, à + les = aux; à la і à l' не змінюються"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le travail",
+     "en": "work, job",
+     "uk": "робота"
     }
    ]
   },
@@ -37,6 +52,11 @@
      "fr": "à + city",
      "en": "to a city",
      "uk": "до міста"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -49,6 +69,11 @@
      "fr": "nous allons",
      "en": "liaison: [nu z‿alɔ̃]",
      "uk": "зв'язування: [nu z‿alɔ̃]"
+    },
+    {
+     "fr": "le parc",
+     "en": "park",
+     "uk": "парк"
     }
    ]
   },
@@ -73,6 +98,11 @@
      "fr": "ils vont, elles vont",
      "en": "they go — no liaison here",
      "uk": "вони йдуть — тут без зв'язування"
+    },
+    {
+     "fr": "le cinéma",
+     "en": "cinema, movie theatre",
+     "uk": "кінотеатр"
     }
    ]
   },
@@ -80,7 +110,18 @@
    "en": "We're going to the restaurant.",
    "uk": "Ми йдемо в ресторан.",
    "fr": "On va au restaurant.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le restaurant",
+     "en": "restaurant",
+     "uk": "ресторан"
+    }
+   ]
   },
   {
    "en": "I'm going to the doctor's.",
@@ -91,6 +132,16 @@
      "fr": "chez",
      "en": "to someone's place or office",
      "uk": "до когось"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le médecin",
+     "en": "doctor",
+     "uk": "лікар"
     }
    ]
   },
@@ -103,6 +154,16 @@
      "fr": "en + fem. country",
      "en": "to a feminine country",
      "uk": "до країни жіночого роду"
+    },
+    {
+     "fr": "les parents (m.)",
+     "en": "parents",
+     "uk": "батьки"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -110,7 +171,13 @@
    "en": "Where are you going?",
    "uk": "Куди ти йдеш?",
    "fr": "Où est-ce que tu vas?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    }
+   ]
   }
  ]
 }

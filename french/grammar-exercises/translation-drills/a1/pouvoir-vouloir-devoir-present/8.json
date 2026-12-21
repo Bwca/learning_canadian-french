@@ -8,61 +8,186 @@
    "en": "Can you come on Saturday?",
    "uk": "Ти можеш прийти в суботу?",
    "fr": "Est-ce que tu peux venir samedi?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
+    }
+   ]
   },
   {
    "en": "What do you (plural) want to eat?",
    "uk": "Що ви хочете їсти?",
    "fr": "Qu'est-ce que vous voulez manger?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "manger",
+     "en": "to eat",
+     "uk": "їсти"
+    }
+   ]
   },
   {
    "en": "Do I have to pay now?",
    "uk": "Мені треба платити зараз?",
    "fr": "Est-ce que je dois payer maintenant?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "payer",
+     "en": "to pay (for)",
+     "uk": "платити"
+    },
+    {
+     "fr": "maintenant",
+     "en": "now",
+     "uk": "зараз"
+    }
+   ]
   },
   {
    "en": "Where do you want to go?",
    "uk": "Куди ти хочеш піти?",
    "fr": "Où est-ce que tu veux aller?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    }
+   ]
   },
   {
    "en": "Why does he have to leave?",
    "uk": "Чому він мусить іти?",
    "fr": "Pourquoi est-ce qu'il doit partir?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "partir",
+     "en": "to leave",
+     "uk": "їхати, йти, вирушати"
+    }
+   ]
   },
   {
    "en": "When can you (formal) start?",
    "uk": "Коли ви можете почати?",
    "fr": "Quand est-ce que vous pouvez commencer?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "commencer",
+     "en": "to start, to begin",
+     "uk": "починати"
+    }
+   ]
   },
   {
    "en": "Does she want some tea?",
    "uk": "Вона хоче чаю?",
    "fr": "Est-ce qu'elle veut du thé?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "le thé",
+     "en": "tea",
+     "uk": "чай"
+    }
+   ]
   },
   {
    "en": "Do we have to book?",
    "uk": "Треба бронювати?",
    "fr": "Est-ce qu'on doit réserver?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "réserver",
+     "en": "to reserve, to book",
+     "uk": "бронювати"
+    }
+   ]
   },
   {
    "en": "Who wants coffee?",
    "uk": "Хто хоче кави?",
    "fr": "Qui veut du café?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "le café",
+     "en": "coffee, café",
+     "uk": "кава, кав'ярня"
+    }
+   ]
   },
   {
    "en": "Can the children play outside?",
    "uk": "Діти можуть гратися надворі?",
    "fr": "Est-ce que les enfants peuvent jouer dehors?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "jouer",
+     "en": "to play",
+     "uk": "грати"
+    },
+    {
+     "fr": "dehors",
+     "en": "outside",
+     "uk": "надворі"
+    }
+   ]
   }
  ]
 }

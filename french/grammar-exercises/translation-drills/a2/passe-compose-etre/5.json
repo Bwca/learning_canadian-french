@@ -13,6 +13,11 @@
      "fr": "la plage",
      "en": "beach",
      "uk": "пляж"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -25,6 +30,16 @@
      "fr": "l'aéroport (m.)",
      "en": "airport",
      "uk": "аеропорт"
+    },
+    {
+     "fr": "arriver",
+     "en": "to arrive",
+     "uk": "приходити, приїжджати"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
     }
    ]
   },
@@ -37,6 +52,11 @@
      "fr": "sans dire au revoir",
      "en": "without saying goodbye",
      "uk": "не попрощавшись"
+    },
+    {
+     "fr": "partir",
+     "en": "to leave",
+     "uk": "їхати, йти, вирушати"
     }
    ]
   },
@@ -49,6 +69,11 @@
      "fr": "la fête",
      "en": "party",
      "uk": "вечірка, свято"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
     }
    ]
   },
@@ -56,13 +81,40 @@
    "en": "My parents came home at ten o'clock.",
    "uk": "Мої батьки повернулися додому о десятій.",
    "fr": "Mes parents sont rentrés à dix heures.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "les parents (m.)",
+     "en": "parents",
+     "uk": "батьки"
+    },
+    {
+     "fr": "rentrer",
+     "en": "to go home, to come back",
+     "uk": "повертатися додому"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
+    }
+   ]
   },
   {
    "en": "You (plural, fem.) stayed at the hotel.",
    "uk": "Ви (жін.) залишилися в готелі.",
    "fr": "Vous êtes restées à l'hôtel.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "rester",
+     "en": "to stay",
+     "uk": "залишатися"
+    },
+    {
+     "fr": "l'hôtel (m.)",
+     "en": "hotel",
+     "uk": "готель"
+    }
+   ]
   },
   {
    "en": "You (formal) arrived early, sir.",
@@ -73,6 +125,16 @@
      "fr": "tôt",
      "en": "early",
      "uk": "рано"
+    },
+    {
+     "fr": "arriver",
+     "en": "to arrive",
+     "uk": "приходити, приїжджати"
+    },
+    {
+     "fr": "monsieur",
+     "en": "sir, Mr.",
+     "uk": "пан"
     }
    ]
   },
@@ -85,6 +147,11 @@
      "fr": "ensemble",
      "en": "together",
      "uk": "разом"
+    },
+    {
+     "fr": "sortir",
+     "en": "to go out",
+     "uk": "виходити"
     }
    ]
   },
@@ -97,6 +164,16 @@
      "fr": "le lac",
      "en": "lake",
      "uk": "озеро"
+    },
+    {
+     "fr": "la fille",
+     "en": "girl, daughter",
+     "uk": "дівчина, донька"
+    },
+    {
+     "fr": "descendre",
+     "en": "to go down, to get off",
+     "uk": "спускатися, виходити"
     }
    ]
   },
@@ -109,6 +186,16 @@
      "fr": "au Québec",
      "en": "in Québec (the province)",
      "uk": "у Квебеку (провінція)"
+    },
+    {
+     "fr": "l'ami, l'amie",
+     "en": "friend",
+     "uk": "друг, подруга"
+    },
+    {
+     "fr": "naître (né, née)",
+     "en": "to be born",
+     "uk": "народитися"
     }
    ]
   }

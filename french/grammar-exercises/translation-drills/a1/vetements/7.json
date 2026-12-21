@@ -18,6 +18,16 @@
      "fr": "des mitaines (f.)",
      "en": "mittens (Québec; France: des moufles)",
      "uk": "рукавиці-однопалки (у Квебеку; у Франції: des moufles)"
+    },
+    {
+     "fr": "l'hiver (m.)",
+     "en": "winter",
+     "uk": "зима"
+    },
+    {
+     "fr": "porter",
+     "en": "to wear, to carry",
+     "uk": "носити"
     }
    ]
   },
@@ -35,6 +45,11 @@
      "fr": "il fait moins vingt",
      "en": "it's minus twenty",
      "uk": "мінус двадцять"
+    },
+    {
+     "fr": "mettre (je mets)",
+     "en": "to put, to put on",
+     "uk": "класти, вдягати"
     }
    ]
   },
@@ -47,6 +62,21 @@
      "fr": "un habit de neige",
      "en": "a snowsuit (Québec)",
      "uk": "зимовий комбінезон (у Квебеку)"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "porter",
+     "en": "to wear, to carry",
+     "uk": "носити"
+    },
+    {
+     "fr": "les habits (m.)",
+     "en": "clothes",
+     "uk": "одяг"
     }
    ]
   },
@@ -64,6 +94,11 @@
      "fr": "la laine",
      "en": "wool",
      "uk": "вовна"
+    },
+    {
+     "fr": "avoir besoin de",
+     "en": "to need",
+     "uk": "потребувати"
     }
    ]
   },
@@ -76,6 +111,16 @@
      "fr": "un chandail",
      "en": "a sweater, a top (Québec; France: un pull)",
      "uk": "светр, кофта (у Квебеку; у Франції: un pull)"
+    },
+    {
+     "fr": "trop",
+     "en": "too, too much",
+     "uk": "занадто"
+    },
+    {
+     "fr": "grand",
+     "en": "big, tall",
+     "uk": "великий, високий"
     }
    ]
   },
@@ -105,6 +150,16 @@
      "fr": "des pantoufles (f.)",
      "en": "slippers",
      "uk": "капці"
+    },
+    {
+     "fr": "la maison",
+     "en": "house, home",
+     "uk": "будинок, дім"
+    },
+    {
+     "fr": "mettre (je mets)",
+     "en": "to put, to put on",
+     "uk": "класти, вдягати"
     }
    ]
   },
@@ -117,6 +172,16 @@
      "fr": "un kangourou",
      "en": "a hoodie (Québec)",
      "uk": "худі (у Квебеку)"
+    },
+    {
+     "fr": "porter",
+     "en": "to wear, to carry",
+     "uk": "носити"
+    },
+    {
+     "fr": "le jean",
+     "en": "jeans",
+     "uk": "джинси"
     }
    ]
   },
@@ -146,6 +211,16 @@
      "fr": "magasiner",
      "en": "to go shopping (Québec)",
      "uk": "ходити по магазинах (у Квебеку)"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "la sœur",
+     "en": "sister",
+     "uk": "сестра"
     }
    ]
   }

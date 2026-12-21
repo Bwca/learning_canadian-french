@@ -8,7 +8,18 @@
    "en": "I haven't seen this movie.",
    "uk": "Я не бачив цього фільму.",
    "fr": "Je n'ai pas vu ce film.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "voir",
+     "en": "to see",
+     "uk": "бачити"
+    },
+    {
+     "fr": "le film",
+     "en": "movie",
+     "uk": "фільм"
+    }
+   ]
   },
   {
    "en": "She hasn't read the book yet.",
@@ -19,6 +30,16 @@
      "fr": "pas encore",
      "en": "not yet",
      "uk": "ще не"
+    },
+    {
+     "fr": "lire",
+     "en": "to read",
+     "uk": "читати"
+    },
+    {
+     "fr": "le livre",
+     "en": "book",
+     "uk": "книжка"
     }
    ]
   },
@@ -31,6 +52,16 @@
      "fr": "ne… jamais",
      "en": "never",
      "uk": "ніколи не"
+    },
+    {
+     "fr": "boire",
+     "en": "to drink",
+     "uk": "пити"
+    },
+    {
+     "fr": "le vin",
+     "en": "wine",
+     "uk": "вино"
     }
    ]
   },
@@ -38,19 +69,47 @@
    "en": "Did you (informal) do your homework?",
    "uk": "Ти зробив домашнє завдання?",
    "fr": "Est-ce que tu as fait tes devoirs?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "les devoirs (m.)",
+     "en": "homework",
+     "uk": "домашнє завдання"
+    }
+   ]
   },
   {
    "en": "What did you (informal) take?",
    "uk": "Що ти взяв?",
    "fr": "Qu'est-ce que tu as pris?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    }
+   ]
   },
   {
    "en": "Where did she put the keys?",
    "uk": "Куди вона поклала ключі?",
    "fr": "Où est-ce qu'elle a mis les clés?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "mettre",
+     "en": "to put, to put on",
+     "uk": "класти, вдягати"
+    },
+    {
+     "fr": "la clé",
+     "en": "key",
+     "uk": "ключ"
+    }
+   ]
   },
   {
    "en": "We didn't have time.",
@@ -61,6 +120,11 @@
      "fr": "avoir le temps",
      "en": "to have time",
      "uk": "мати час"
+    },
+    {
+     "fr": "avoir (j'ai eu)",
+     "en": "had",
+     "uk": "мав"
     }
    ]
   },
@@ -73,6 +137,11 @@
      "fr": "ne… rien",
      "en": "nothing, not anything",
      "uk": "нічого не"
+    },
+    {
+     "fr": "dire",
+     "en": "to say, to tell",
+     "uk": "казати"
     }
    ]
   },
@@ -80,7 +149,18 @@
    "en": "I couldn't sleep.",
    "uk": "Я не міг заснути.",
    "fr": "Je n'ai pas pu dormir.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "dormir",
+     "en": "to sleep",
+     "uk": "спати"
+    }
+   ]
   },
   {
    "en": "Have you (informal) ever seen a whale?",
@@ -96,6 +176,11 @@
      "fr": "la baleine",
      "en": "whale",
      "uk": "кит"
+    },
+    {
+     "fr": "voir",
+     "en": "to see",
+     "uk": "бачити"
     }
    ]
   }

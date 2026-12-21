@@ -10,21 +10,27 @@
       "fr": "Il y aura du vent demain.",
       "vocab": [
         { "fr": "il y aura", "en": "there will be", "uk": "il y aura = буде" },
-        { "fr": "vent", "en": "wind", "uk": "вітер" }
+        { "fr": "vent", "en": "wind", "uk": "вітер" },
+        { "fr": "demain", "en": "tomorrow", "uk": "завтра" }
       ]
     },
     {
       "en": "It won't be windy tomorrow.",
       "uk": "Завтра не буде вітру.",
       "fr": "Il n'y aura pas de vent demain.",
-      "vocab": []
+      "vocab": [
+        { "fr": "avoir (futur: il aura)", "en": "will have", "uk": "матиме" },
+        { "fr": "le vent", "en": "wind", "uk": "вітер" },
+        { "fr": "demain", "en": "tomorrow", "uk": "завтра" }
+      ]
     },
     {
       "en": "There will be a party on Saturday.",
       "uk": "У суботу буде вечірка.",
       "fr": "Il y aura une fête samedi.",
       "vocab": [
-        { "fr": "fête", "en": "party", "uk": "вечірка, свято" }
+        { "fr": "fête", "en": "party", "uk": "вечірка, свято" },
+        { "fr": "avoir (futur: il aura)", "en": "will have", "uk": "матиме" }
       ]
     },
     {
@@ -33,7 +39,8 @@
       "fr": "Il y aura du soleil en fin de semaine.",
       "vocab": [
         { "fr": "soleil", "en": "sun", "uk": "сонце" },
-        { "fr": "en fin de semaine", "en": "this weekend (Québec)", "uk": "на вихідних (у Квебеку)" }
+        { "fr": "en fin de semaine", "en": "this weekend (Québec)", "uk": "на вихідних (у Квебеку)" },
+        { "fr": "avoir (futur: il aura)", "en": "will have", "uk": "матиме" }
       ]
     },
     {
@@ -41,7 +48,9 @@
       "uk": "На концерті буде багато людей.",
       "fr": "Il y aura beaucoup de monde au concert.",
       "vocab": [
-        { "fr": "beaucoup de monde", "en": "a lot of people", "uk": "багато людей" }
+        { "fr": "beaucoup de monde", "en": "a lot of people", "uk": "багато людей" },
+        { "fr": "avoir (futur: il aura)", "en": "will have", "uk": "матиме" },
+        { "fr": "le concert", "en": "concert", "uk": "концерт" }
       ]
     },
     {
@@ -49,21 +58,28 @@
       "uk": "На Різдво буде сніг? (з est-ce que)",
       "fr": "Est-ce qu'il y aura de la neige à Noël?",
       "vocab": [
-        { "fr": "Noël", "en": "Christmas", "uk": "Різдво" }
+        { "fr": "Noël", "en": "Christmas", "uk": "Різдво" },
+        { "fr": "avoir (futur: il aura)", "en": "will have", "uk": "матиме" },
+        { "fr": "la neige, neiger", "en": "snow, to snow", "uk": "сніг, іде сніг" }
       ]
     },
     {
       "en": "There will be no school tomorrow.",
       "uk": "Завтра не буде уроків у школі.",
       "fr": "Il n'y aura pas d'école demain.",
-      "vocab": []
+      "vocab": [
+        { "fr": "avoir (futur: il aura)", "en": "will have", "uk": "матиме" },
+        { "fr": "l'école (f.)", "en": "school", "uk": "школа" },
+        { "fr": "demain", "en": "tomorrow", "uk": "завтра" }
+      ]
     },
     {
       "en": "There will be a test on Friday.",
       "uk": "У п'ятницю буде контрольна.",
       "fr": "Il y aura un examen vendredi.",
       "vocab": [
-        { "fr": "examen", "en": "test, exam", "uk": "контрольна, іспит" }
+        { "fr": "examen", "en": "test, exam", "uk": "контрольна, іспит" },
+        { "fr": "avoir (futur: il aura)", "en": "will have", "uk": "матиме" }
       ]
     },
     {
@@ -71,7 +87,9 @@
       "uk": "Сьогодні ввечері буде туман.",
       "fr": "Il y aura du brouillard ce soir.",
       "vocab": [
-        { "fr": "brouillard", "en": "fog", "uk": "туман" }
+        { "fr": "brouillard", "en": "fog", "uk": "туман" },
+        { "fr": "avoir (futur: il aura)", "en": "will have", "uk": "матиме" },
+        { "fr": "le soir", "en": "evening", "uk": "вечір" }
       ]
     },
     {
@@ -81,7 +99,8 @@
       "vocab": [
         { "fr": "assez de", "en": "enough", "uk": "досить" },
         { "fr": "nourriture", "en": "food", "uk": "їжа" },
-        { "fr": "tout le monde", "en": "everyone", "uk": "усі" }
+        { "fr": "tout le monde", "en": "everyone", "uk": "усі" },
+        { "fr": "avoir (futur: il aura)", "en": "will have", "uk": "матиме" }
       ]
     }
   ]

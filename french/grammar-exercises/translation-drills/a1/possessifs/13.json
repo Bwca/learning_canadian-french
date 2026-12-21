@@ -13,6 +13,11 @@
      "fr": "ma blonde",
      "en": "my girlfriend (Québec; any hair colour!)",
      "uk": "моя дівчина (у Квебеку; колір волосся неважливий!)"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
     }
    ]
   },
@@ -25,6 +30,16 @@
      "fr": "le chum",
      "en": "boyfriend; also buddy (Québec)",
      "uk": "хлопець (коханий); також друзяка (у Квебеку)"
+    },
+    {
+     "fr": "travailler",
+     "en": "to work",
+     "uk": "працювати"
+    },
+    {
+     "fr": "le centre-ville",
+     "en": "downtown",
+     "uk": "центр міста"
     }
    ]
   },
@@ -37,6 +52,11 @@
      "fr": "les mitaines (f.)",
      "en": "mittens (Québec; France: les moufles)",
      "uk": "рукавиці (у Квебеку; у Франції: les moufles)"
+    },
+    {
+     "fr": "le sac",
+     "en": "bag",
+     "uk": "сумка"
     }
    ]
   },
@@ -44,7 +64,13 @@
    "en": "Where's my tuque?",
    "uk": "Де моя шапка?",
    "fr": "Où est ma tuque?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la tuque",
+     "en": "knitted winter hat (Québec; France: le bonnet)",
+     "uk": "в'язана шапка (у Квебеку; у Франції: le bonnet)"
+    }
+   ]
   },
   {
    "en": "Your socks are under the bed.",
@@ -55,6 +81,11 @@
      "fr": "les bas (m.)",
      "en": "socks (Québec; France: les chaussettes)",
      "uk": "шкарпетки (у Квебеку; у Франції: les chaussettes)"
+    },
+    {
+     "fr": "le lit",
+     "en": "bed",
+     "uk": "ліжко"
     }
    ]
   },
@@ -62,7 +93,23 @@
    "en": "Our apartment is near the metro.",
    "uk": "Наша квартира біля метро.",
    "fr": "Notre appartement est près du métro.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "l'appartement (m.)",
+     "en": "apartment",
+     "uk": "квартира"
+    },
+    {
+     "fr": "près de",
+     "en": "near",
+     "uk": "біля, поблизу"
+    },
+    {
+     "fr": "le métro",
+     "en": "subway",
+     "uk": "метро"
+    }
+   ]
   },
   {
    "en": "Their cottage is in the Laurentians.",
@@ -85,6 +132,11 @@
      "fr": "le cellulaire",
      "en": "cell phone (Québec; France: le portable)",
      "uk": "мобільний (у Квебеку; у Франції: le portable)"
+    },
+    {
+     "fr": "la table",
+     "en": "table",
+     "uk": "стіл"
     }
    ]
   },
@@ -92,7 +144,18 @@
    "en": "His winter coat is new.",
    "uk": "Його зимове пальто нове.",
    "fr": "Son manteau d'hiver est neuf.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le manteau",
+     "en": "coat",
+     "uk": "пальто"
+    },
+    {
+     "fr": "l'hiver (m.)",
+     "en": "winter",
+     "uk": "зима"
+    }
+   ]
   },
   {
    "en": "Their kids play hockey.",
@@ -103,6 +166,21 @@
      "fr": "leur, leurs",
      "en": "their — leurs for several things owned",
      "uk": "їхній — leurs, коли власності кілька"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "jouer",
+     "en": "to play",
+     "uk": "грати"
+    },
+    {
+     "fr": "le hockey",
+     "en": "hockey",
+     "uk": "хокей"
     }
    ]
   }

@@ -10,7 +10,8 @@
       "fr": "Le livre est sur la table.",
       "vocab": [
         { "fr": "sur", "en": "on", "uk": "на" },
-        { "fr": "table", "en": "table", "uk": "стіл" }
+        { "fr": "table", "en": "table", "uk": "стіл" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {

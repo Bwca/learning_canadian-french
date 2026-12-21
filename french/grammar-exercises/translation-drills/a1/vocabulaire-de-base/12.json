@@ -10,7 +10,9 @@
       "fr": "Il porte un gros sac dans ses bras.",
       "vocab": [
         { "fr": "gros / grosse", "en": "big / fat", "uk": "великий / товстий, товста" },
-        { "fr": "le bras", "en": "the arm", "uk": "рука (від плеча)" }
+        { "fr": "le bras", "en": "the arm", "uk": "рука (від плеча)" },
+        { "fr": "porter", "en": "to wear, to carry", "uk": "носити" },
+        { "fr": "le sac", "en": "bag", "uk": "сумка" }
       ]
     },
     {
@@ -20,7 +22,8 @@
       "vocab": [
         { "fr": "long / longue", "en": "long", "uk": "довгий / довга" },
         { "fr": "presque", "en": "almost", "uk": "майже" },
-        { "fr": "midi", "en": "noon", "uk": "полудень" }
+        { "fr": "midi", "en": "noon", "uk": "полудень" },
+        { "fr": "l'histoire (f.)", "en": "story, history", "uk": "історія" }
       ]
     },
     {
@@ -29,7 +32,9 @@
       "fr": "Je connais la chanson par cœur.",
       "vocab": [
         { "fr": "le cœur", "en": "the heart", "uk": "серце" },
-        { "fr": "par cœur", "en": "by heart", "uk": "напам'ять" }
+        { "fr": "par cœur", "en": "by heart", "uk": "напам'ять" },
+        { "fr": "connaître", "en": "to know (a person, a place)", "uk": "знати (людину, місце)" },
+        { "fr": "la chanson", "en": "song", "uk": "пісня" }
       ]
     },
     {
@@ -47,7 +52,8 @@
       "fr": "Elle lève la main parce qu'elle a une idée.",
       "vocab": [
         { "fr": "lever", "en": "to raise / to lift (se lever = to get up)", "uk": "піднімати (se lever = вставати)" },
-        { "fr": "l'idée (f.)", "en": "the idea", "uk": "ідея, думка" }
+        { "fr": "l'idée (f.)", "en": "the idea", "uk": "ідея, думка" },
+        { "fr": "la main", "en": "hand", "uk": "рука (кисть)" }
       ]
     },
     {
@@ -56,7 +62,8 @@
       "fr": "La photo montre son visage.",
       "vocab": [
         { "fr": "montrer", "en": "to show", "uk": "показувати" },
-        { "fr": "le visage", "en": "the face", "uk": "обличчя" }
+        { "fr": "le visage", "en": "the face", "uk": "обличчя" },
+        { "fr": "la photo", "en": "photo", "uk": "фото" }
       ]
     },
     {
@@ -66,7 +73,9 @@
       "vocab": [
         { "fr": "servir", "en": "to serve / to be used for", "uk": "служити, подавати / слугувати для" },
         { "fr": "boire", "en": "to drink", "uk": "пити" },
-        { "fr": "servir à", "en": "to be used for", "uk": "слугувати для" }
+        { "fr": "servir à", "en": "to be used for", "uk": "слугувати для" },
+        { "fr": "le verre", "en": "glass", "uk": "склянка, келих" },
+        { "fr": "l'eau (f.)", "en": "water", "uk": "вода" }
       ]
     },
     {
@@ -75,7 +84,9 @@
       "fr": "Bonjour de la part de ma mère!",
       "vocab": [
         { "fr": "la part", "en": "the share / the part (de la part de = from)", "uk": "частка, частина (de la part de = від)" },
-        { "fr": "de la part de", "en": "from, on behalf of", "uk": "від, від імені" }
+        { "fr": "de la part de", "en": "from, on behalf of", "uk": "від, від імені" },
+        { "fr": "bonjour", "en": "hello", "uk": "добрий день" },
+        { "fr": "la mère", "en": "mother", "uk": "мати" }
       ]
     },
     {
@@ -83,7 +94,10 @@
       "uk": "Бери свої речі — ми йдемо.",
       "fr": "Prends tes affaires, nous partons.",
       "vocab": [
-        { "fr": "l'affaire (f.)", "en": "the matter / the business (les affaires = belongings, business)", "uk": "справа / бізнес (les affaires = речі, справи)" }
+        { "fr": "l'affaire (f.)", "en": "the matter / the business (les affaires = belongings, business)", "uk": "справа / бізнес (les affaires = речі, справи)" },
+        { "fr": "prendre", "en": "to take", "uk": "брати" },
+        { "fr": "les affaires (f.)", "en": "things, belongings", "uk": "речі" },
+        { "fr": "partir", "en": "to leave", "uk": "їхати, йти, вирушати" }
       ]
     },
     {
@@ -91,7 +105,8 @@
       "uk": "Ось так я працюю.",
       "fr": "C'est ainsi que je travaille.",
       "vocab": [
-        { "fr": "ainsi", "en": "thus / so", "uk": "так, таким чином" }
+        { "fr": "ainsi", "en": "thus / so", "uk": "так, таким чином" },
+        { "fr": "travailler", "en": "to work", "uk": "працювати" }
       ]
     }
   ]

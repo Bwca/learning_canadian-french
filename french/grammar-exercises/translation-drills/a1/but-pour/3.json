@@ -23,6 +23,31 @@
      "fr": "à l'avance",
      "en": "in advance, early",
      "uk": "заздалегідь"
+    },
+    {
+     "fr": "arriver",
+     "en": "to arrive",
+     "uk": "приходити, приїжджати"
+    },
+    {
+     "fr": "quelques",
+     "en": "a few",
+     "uk": "кілька"
+    },
+    {
+     "fr": "la minute",
+     "en": "minute",
+     "uk": "хвилина"
+    },
+    {
+     "fr": "remplir",
+     "en": "to fill (in)",
+     "uk": "заповнювати"
+    },
+    {
+     "fr": "le formulaire",
+     "en": "form",
+     "uk": "бланк, анкета"
     }
    ]
   },
@@ -40,6 +65,16 @@
      "fr": "poser sa candidature",
      "en": "to apply (for a job)",
      "uk": "подавати кандидатуру"
+    },
+    {
+     "fr": "écrire",
+     "en": "to write",
+     "uk": "писати"
+    },
+    {
+     "fr": "la poste, le poste",
+     "en": "post office, position",
+     "uk": "пошта, посада"
     }
    ]
   },
@@ -52,6 +87,26 @@
      "fr": "déneiger",
      "en": "to clear the snow (Québec word)",
      "uk": "прибирати сніг (квебекське слово)"
+    },
+    {
+     "fr": "la ville",
+     "en": "city, town",
+     "uk": "місто"
+    },
+    {
+     "fr": "fermer",
+     "en": "to close",
+     "uk": "зачиняти"
+    },
+    {
+     "fr": "la rue",
+     "en": "street",
+     "uk": "вулиця"
+    },
+    {
+     "fr": "afin de",
+     "en": "in order to",
+     "uk": "для того, щоб"
     }
    ]
   },
@@ -69,6 +124,21 @@
      "fr": "une pièce d'identité",
      "en": "a piece of ID",
      "uk": "посвідчення особи"
+    },
+    {
+     "fr": "afin de",
+     "en": "in order to",
+     "uk": "для того, щоб"
+    },
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "présenter",
+     "en": "to introduce, to present",
+     "uk": "представляти, знайомити"
     }
    ]
   },
@@ -81,6 +151,21 @@
      "fr": "afin de + infinitive",
      "en": "in order to — formal, letters and announcements (afin d' before a vowel)",
      "uk": "для того, щоб — офіційно, у листах та оголошеннях (afin d' перед голосним)"
+    },
+    {
+     "fr": "contacter",
+     "en": "to contact",
+     "uk": "зв'язуватися"
+    },
+    {
+     "fr": "confirmer",
+     "en": "to confirm",
+     "uk": "підтверджувати"
+    },
+    {
+     "fr": "le rendez-vous",
+     "en": "appointment",
+     "uk": "зустріч, запис"
     }
    ]
   },
@@ -98,6 +183,16 @@
      "fr": "devenir",
      "en": "to become",
      "uk": "ставати"
+    },
+    {
+     "fr": "étudier",
+     "en": "to study",
+     "uk": "вчитися"
+    },
+    {
+     "fr": "l'infirmière (f.), l'infirmier (m.)",
+     "en": "nurse",
+     "uk": "медсестра, медбрат"
     }
    ]
   },
@@ -110,6 +205,21 @@
      "fr": "fermer les lumières",
      "en": "to turn off the lights (Québec; France: éteindre la lumière)",
      "uk": "вимикати світло (у Квебеку; у Франції: éteindre la lumière)"
+    },
+    {
+     "fr": "afin de",
+     "en": "in order to",
+     "uk": "для того, щоб"
+    },
+    {
+     "fr": "économiser",
+     "en": "to save (money)",
+     "uk": "заощаджувати"
+    },
+    {
+     "fr": "l'énergie (f.)",
+     "en": "energy",
+     "uk": "енергія"
     }
    ]
   },
@@ -122,6 +232,16 @@
      "fr": "les heures d'ouverture",
      "en": "opening hours",
      "uk": "години роботи"
+    },
+    {
+     "fr": "appeler",
+     "en": "to call",
+     "uk": "дзвонити, кликати"
+    },
+    {
+     "fr": "connaître",
+     "en": "to know (a person, a place)",
+     "uk": "знати (людину, місце)"
     }
    ]
   },
@@ -139,6 +259,16 @@
      "fr": "en ligne",
      "en": "online",
      "uk": "онлайн"
+    },
+    {
+     "fr": "attendre",
+     "en": "to wait (for)",
+     "uk": "чекати"
+    },
+    {
+     "fr": "réserver",
+     "en": "to reserve, to book",
+     "uk": "бронювати"
     }
    ]
   },
@@ -151,6 +281,16 @@
      "fr": "être en forme",
      "en": "to be in good shape",
      "uk": "бути у формі"
+    },
+    {
+     "fr": "se coucher, coucher",
+     "en": "to go to bed, to put to bed",
+     "uk": "лягати спати, вкладати спати"
+    },
+    {
+     "fr": "tôt",
+     "en": "early",
+     "uk": "рано"
     }
    ]
   }

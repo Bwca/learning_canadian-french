@@ -37,7 +37,8 @@
       "fr": "Comment est le temps aujourd'hui?",
       "vocab": [
         { "fr": "comment", "en": "how", "uk": "як, який" },
-        { "fr": "temps", "en": "weather", "uk": "погода" }
+        { "fr": "temps", "en": "weather", "uk": "погода" },
+        { "fr": "aujourd'hui", "en": "today", "uk": "сьогодні" }
       ]
     },
     {

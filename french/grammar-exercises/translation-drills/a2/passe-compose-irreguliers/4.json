@@ -20,7 +20,13 @@
    "en": "She said yes.",
    "uk": "Вона сказала «так».",
    "fr": "Elle a dit oui.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "dire",
+     "en": "to say, to tell",
+     "uk": "казати"
+    }
+   ]
   },
   {
    "en": "I wrote a letter to my grandmother.",
@@ -31,6 +37,16 @@
      "fr": "écrit",
      "en": "written (past participle of écrire)",
      "uk": "написав (дієприкметник від écrire)"
+    },
+    {
+     "fr": "la lettre",
+     "en": "letter",
+     "uk": "лист, літера"
+    },
+    {
+     "fr": "la grand-mère",
+     "en": "grandmother",
+     "uk": "бабуся"
     }
    ]
   },
@@ -43,6 +59,11 @@
      "fr": "la chanson",
      "en": "song",
      "uk": "пісня"
+    },
+    {
+     "fr": "écrire",
+     "en": "to write",
+     "uk": "писати"
     }
    ]
   },
@@ -55,6 +76,16 @@
      "fr": "conduit",
      "en": "driven (past participle of conduire)",
      "uk": "їхав за кермом (дієприкметник від conduire)"
+    },
+    {
+     "fr": "tout, toute, tous",
+     "en": "all, every",
+     "uk": "весь, усі"
+    },
+    {
+     "fr": "la nuit",
+     "en": "night",
+     "uk": "ніч"
     }
    ]
   },
@@ -67,6 +98,11 @@
      "fr": "jusqu'à",
      "en": "all the way to, as far as",
      "uk": "аж до"
+    },
+    {
+     "fr": "conduire",
+     "en": "to drive",
+     "uk": "водити (машину)"
     }
    ]
   },
@@ -79,6 +115,16 @@
      "fr": "traduit",
      "en": "translated (past participle of traduire)",
      "uk": "переклав (дієприкметник від traduire)"
+    },
+    {
+     "fr": "le texte",
+     "en": "text",
+     "uk": "текст"
+    },
+    {
+     "fr": "ukrainien, ukrainienne",
+     "en": "Ukrainian",
+     "uk": "український"
     }
    ]
   },
@@ -86,7 +132,18 @@
    "en": "You (formal) didn't say your name.",
    "uk": "Ви не сказали свого імені.",
    "fr": "Vous n'avez pas dit votre nom.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "dire",
+     "en": "to say, to tell",
+     "uk": "казати"
+    },
+    {
+     "fr": "le nom",
+     "en": "name",
+     "uk": "ім'я, назва"
+    }
+   ]
   },
   {
    "en": "She wrote me an email.",
@@ -97,6 +154,11 @@
      "fr": "le courriel",
      "en": "email (Québec)",
      "uk": "електронний лист (у Квебеку)"
+    },
+    {
+     "fr": "écrire",
+     "en": "to write",
+     "uk": "писати"
     }
    ]
   },

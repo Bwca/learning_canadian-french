@@ -10,7 +10,8 @@
       "fr": "Ton chien est gentil.",
       "vocab": [
         { "fr": "ton", "en": "your (masc. singular, informal)", "uk": "твій (чол. р., одн.)" },
-        { "fr": "chien", "en": "dog", "uk": "собака" }
+        { "fr": "chien", "en": "dog", "uk": "собака" },
+        { "fr": "gentil, gentille", "en": "kind, nice", "uk": "милий, добрий" }
       ]
     },
     {
@@ -19,7 +20,8 @@
       "fr": "Ta voiture est rouge.",
       "vocab": [
         { "fr": "ta", "en": "your (fem. singular, informal)", "uk": "твоя (жін. р., одн.)" },
-        { "fr": "voiture", "en": "car", "uk": "машина" }
+        { "fr": "voiture", "en": "car", "uk": "машина" },
+        { "fr": "rouge", "en": "red", "uk": "червоний" }
       ]
     },
     {
@@ -38,7 +40,8 @@
       "fr": "Ton frère est grand.",
       "vocab": [
         { "fr": "ton", "en": "your (masc. singular, informal)", "uk": "твій (чол. р., одн.)" },
-        { "fr": "frère", "en": "brother", "uk": "брат" }
+        { "fr": "frère", "en": "brother", "uk": "брат" },
+        { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
     {
@@ -47,7 +50,8 @@
       "fr": "Ton idée est bonne.",
       "vocab": [
         { "fr": "ton", "en": "your (masc. singular, informal)", "uk": "твій (чол. р., одн.)" },
-        { "fr": "idée", "en": "idea", "uk": "ідея" }
+        { "fr": "idée", "en": "idea", "uk": "ідея" },
+        { "fr": "bon, bonne", "en": "good", "uk": "добрий, смачний" }
       ]
     },
     {
@@ -56,7 +60,8 @@
       "fr": "Tes chaussures sont noires.",
       "vocab": [
         { "fr": "tes", "en": "your (plural, informal)", "uk": "твої (мн.)" },
-        { "fr": "chaussure", "en": "shoe", "uk": "черевик, взуття" }
+        { "fr": "chaussure", "en": "shoe", "uk": "черевик, взуття" },
+        { "fr": "noir", "en": "black", "uk": "чорний" }
       ]
     },
     {
@@ -65,7 +70,8 @@
       "fr": "Ta sœur est gentille.",
       "vocab": [
         { "fr": "ta", "en": "your (fem. singular, informal)", "uk": "твоя (жін. р., одн.)" },
-        { "fr": "sœur", "en": "sister", "uk": "сестра" }
+        { "fr": "sœur", "en": "sister", "uk": "сестра" },
+        { "fr": "gentil, gentille", "en": "kind, nice", "uk": "милий, добрий" }
       ]
     },
     {
@@ -74,7 +80,8 @@
       "fr": "Tes parents sont gentils.",
       "vocab": [
         { "fr": "tes", "en": "your (plural, informal)", "uk": "твої (мн.)" },
-        { "fr": "parents", "en": "parents", "uk": "батьки" }
+        { "fr": "parents", "en": "parents", "uk": "батьки" },
+        { "fr": "gentil, gentille", "en": "kind, nice", "uk": "милий, добрий" }
       ]
     },
     {
@@ -83,7 +90,8 @@
       "fr": "Ta maison est grande.",
       "vocab": [
         { "fr": "ta", "en": "your (fem. singular, informal)", "uk": "твоя (жін. р., одн.)" },
-        { "fr": "maison", "en": "house", "uk": "будинок" }
+        { "fr": "maison", "en": "house", "uk": "будинок" },
+        { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
     {
@@ -91,7 +99,8 @@
       "uk": "Твоя подруга задоволена.",
       "fr": "Ton amie est contente.",
       "vocab": [
-        { "fr": "ton amie", "en": "your friend (fem.) — ton, not ta, before a vowel sound", "uk": "ton amie = твоя подруга — ton, а не ta, перед голосним звуком" }
+        { "fr": "ton amie", "en": "your friend (fem.) — ton, not ta, before a vowel sound", "uk": "ton amie = твоя подруга — ton, а не ta, перед голосним звуком" },
+        { "fr": "content", "en": "happy, glad", "uk": "задоволений, радий" }
       ]
     }
   ]

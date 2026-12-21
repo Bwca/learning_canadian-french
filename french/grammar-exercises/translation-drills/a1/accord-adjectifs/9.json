@@ -9,7 +9,8 @@
       "uk": "У мене нові книжки.",
       "fr": "J'ai de nouveaux livres.",
       "vocab": [
-        { "fr": "nouveaux", "en": "new (masc. plural)", "uk": "нові (чол. р. мн.)" }
+        { "fr": "nouveaux", "en": "new (masc. plural)", "uk": "нові (чол. р. мн.)" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {
@@ -17,7 +18,8 @@
       "uk": "У нас гарні квіти.",
       "fr": "Nous avons de belles fleurs.",
       "vocab": [
-        { "fr": "belles", "en": "beautiful (fem. plural)", "uk": "гарні (жін. р. мн.)" }
+        { "fr": "belles", "en": "beautiful (fem. plural)", "uk": "гарні (жін. р. мн.)" },
+        { "fr": "la fleur", "en": "flower", "uk": "квітка" }
       ]
     },
     {
@@ -34,7 +36,8 @@
       "uk": "У мене звичайний день.",
       "fr": "J'ai un jour normal.",
       "vocab": [
-        { "fr": "normal", "en": "normal", "uk": "звичайний, нормальний" }
+        { "fr": "normal", "en": "normal", "uk": "звичайний, нормальний" },
+        { "fr": "le jour", "en": "day", "uk": "день" }
       ]
     },
     {
@@ -42,7 +45,8 @@
       "uk": "У нас звичайні дні.",
       "fr": "Nous avons des jours normaux.",
       "vocab": [
-        { "fr": "normaux", "en": "normal (masc. plural)", "uk": "звичайні (чол. р. мн.)" }
+        { "fr": "normaux", "en": "normal (masc. plural)", "uk": "звичайні (чол. р. мн.)" },
+        { "fr": "le jour", "en": "day", "uk": "день" }
       ]
     },
     {
@@ -59,7 +63,8 @@
       "uk": "Це чудові фільми.",
       "fr": "Ce sont des films géniaux.",
       "vocab": [
-        { "fr": "géniaux", "en": "awesome / great (masc. plural)", "uk": "чудові, класні (чол. р. мн.)" }
+        { "fr": "géniaux", "en": "awesome / great (masc. plural)", "uk": "чудові, класні (чол. р. мн.)" },
+        { "fr": "le film", "en": "movie", "uk": "фільм" }
       ]
     },
     {
@@ -67,7 +72,8 @@
       "uk": "У мене особливий день.",
       "fr": "J'ai un jour spécial.",
       "vocab": [
-        { "fr": "spécial", "en": "special", "uk": "особливий" }
+        { "fr": "spécial", "en": "special", "uk": "особливий" },
+        { "fr": "le jour", "en": "day", "uk": "день" }
       ]
     },
     {
@@ -75,7 +81,8 @@
       "uk": "У нас особливі дні.",
       "fr": "Nous avons des jours spéciaux.",
       "vocab": [
-        { "fr": "spéciaux", "en": "special (masc. plural)", "uk": "особливі (чол. р. мн.)" }
+        { "fr": "spéciaux", "en": "special (masc. plural)", "uk": "особливі (чол. р. мн.)" },
+        { "fr": "le jour", "en": "day", "uk": "день" }
       ]
     },
     {

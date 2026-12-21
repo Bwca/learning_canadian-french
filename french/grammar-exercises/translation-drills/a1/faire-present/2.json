@@ -30,6 +30,11 @@
      "fr": "vous faites",
      "en": "irregular: not « faisez »",
      "uk": "неправильна форма: не « faisez »"
+    },
+    {
+     "fr": "le soir",
+     "en": "evening",
+     "uk": "вечір"
     }
    ]
   },
@@ -95,6 +100,11 @@
      "fr": "faire du / de la / des",
      "en": "to do a sport or activity (faire du ski, de la natation)",
      "uk": "займатися спортом чи заняттям (faire du ski, de la natation)"
+    },
+    {
+     "fr": "le ski, skier",
+     "en": "skiing, to ski",
+     "uk": "лижі, кататися на лижах"
     }
    ]
   },
@@ -102,7 +112,23 @@
    "en": "The children are doing their homework.",
    "uk": "Діти роблять домашнє завдання.",
    "fr": "Les enfants font leurs devoirs.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "les devoirs (m.)",
+     "en": "homework",
+     "uk": "домашнє завдання"
+    }
+   ]
   },
   {
    "en": "We're making pancakes.",
@@ -113,6 +139,11 @@
      "fr": "les crêpes (f.)",
      "en": "pancakes, crêpes",
      "uk": "млинці"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
     }
    ]
   },
@@ -125,6 +156,16 @@
      "fr": "un party",
      "en": "a party (Québec, masculine; France: une fête, une soirée)",
      "uk": "вечірка (у Квебеку, чол. рід; у Франції: une fête, une soirée)"
+    },
+    {
+     "fr": "le voisin, la voisine",
+     "en": "neighbour",
+     "uk": "сусід"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
     }
    ]
   }

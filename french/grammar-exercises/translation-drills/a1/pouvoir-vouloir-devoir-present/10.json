@@ -8,13 +8,50 @@
    "en": "I would like a large coffee, please.",
    "uk": "Мені велику каву, будь ласка.",
    "fr": "Je voudrais un grand café, s'il vous plaît.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "grand",
+     "en": "big, tall",
+     "uk": "великий, високий"
+    },
+    {
+     "fr": "le café",
+     "en": "coffee, café",
+     "uk": "кава, кав'ярня"
+    },
+    {
+     "fr": "s'il vous plaît, s'il te plaît",
+     "en": "please",
+     "uk": "будь ласка"
+    }
+   ]
   },
   {
    "en": "Can I pay by debit?",
    "uk": "Можна заплатити дебетовою карткою?",
    "fr": "Est-ce que je peux payer par débit?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "payer",
+     "en": "to pay (for)",
+     "uk": "платити"
+    },
+    {
+     "fr": "le débit",
+     "en": "debit",
+     "uk": "дебет"
+    }
+   ]
   },
   {
    "en": "We have to clear the snow before work.",
@@ -25,6 +62,16 @@
      "fr": "déneiger",
      "en": "to clear the snow (Québec)",
      "uk": "прибирати сніг (у Квебеку)"
+    },
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "le travail",
+     "en": "work, job",
+     "uk": "робота"
     }
    ]
   },
@@ -32,7 +79,23 @@
    "en": "You can't park here in winter.",
    "uk": "Тут не можна паркуватися взимку.",
    "fr": "On ne peut pas stationner ici l'hiver.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "stationner",
+     "en": "to park",
+     "uk": "паркуватися"
+    },
+    {
+     "fr": "l'hiver (m.)",
+     "en": "winter",
+     "uk": "зима"
+    }
+   ]
   },
   {
    "en": "Do you want to go shopping on Saturday?",
@@ -43,6 +106,11 @@
      "fr": "magasiner",
      "en": "to go shopping (Québec; France: faire du shopping)",
      "uk": "ходити по магазинах (у Квебеку; у Франції: faire du shopping)"
+    },
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
     }
    ]
   },
@@ -50,7 +118,28 @@
    "en": "The children want to play hockey.",
    "uk": "Діти хочуть грати в хокей.",
    "fr": "Les enfants veulent jouer au hockey.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "jouer",
+     "en": "to play",
+     "uk": "грати"
+    },
+    {
+     "fr": "le hockey",
+     "en": "hockey",
+     "uk": "хокей"
+    }
+   ]
   },
   {
    "en": "I have to renew my health card.",
@@ -61,6 +150,16 @@
      "fr": "la carte d'assurance maladie",
      "en": "health card (Québec: RAMQ card)",
      "uk": "медична картка (у Квебеку: картка RAMQ)"
+    },
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "renouveler",
+     "en": "to renew",
+     "uk": "поновлювати"
     }
    ]
   },
@@ -73,6 +172,16 @@
      "fr": "ne pas être obligé de",
      "en": "not to have to — « tu ne dois pas » means « you mustn't »",
      "uk": "не бути зобов'язаним — « tu ne dois pas » означає « тобі не можна »"
+    },
+    {
+     "fr": "parler",
+     "en": "to speak, to talk",
+     "uk": "говорити"
+    },
+    {
+     "fr": "l'anglais (m.)",
+     "en": "English (language)",
+     "uk": "англійська мова"
     }
    ]
   },
@@ -80,7 +189,23 @@
    "en": "They can't come, they're sick.",
    "uk": "Вони не можуть прийти, вони хворі.",
    "fr": "Ils ne peuvent pas venir, ils sont malades.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
+    },
+    {
+     "fr": "malade",
+     "en": "sick",
+     "uk": "хворий"
+    }
+   ]
   },
   {
    "en": "It must be cold in Chicoutimi!",

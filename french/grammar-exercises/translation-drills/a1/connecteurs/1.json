@@ -13,6 +13,21 @@
      "fr": "parce que",
      "en": "because — answers « pourquoi? »; parce qu' before a vowel",
      "uk": "тому що — відповідь на « pourquoi? »; parce qu' перед голосним"
+    },
+    {
+     "fr": "rester",
+     "en": "to stay",
+     "uk": "залишатися"
+    },
+    {
+     "fr": "la maison",
+     "en": "house, home",
+     "uk": "будинок, дім"
+    },
+    {
+     "fr": "malade",
+     "en": "sick",
+     "uk": "хворий"
     }
    ]
   },
@@ -25,6 +40,21 @@
      "fr": "parce que",
      "en": "because — answers « pourquoi? »; parce qu' before a vowel",
      "uk": "тому що — відповідь на « pourquoi? »; parce qu' перед голосним"
+    },
+    {
+     "fr": "apprendre",
+     "en": "to learn",
+     "uk": "вчити, вивчати"
+    },
+    {
+     "fr": "le français",
+     "en": "French (language)",
+     "uk": "французька мова"
+    },
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)",
+     "uk": "жити, мешкати"
     }
    ]
   },
@@ -37,6 +67,21 @@
      "fr": "parce que",
      "en": "because — answers « pourquoi? »; parce qu' before a vowel",
      "uk": "тому що — відповідь на « pourquoi? »; parce qu' перед голосним"
+    },
+    {
+     "fr": "fatigué",
+     "en": "tired",
+     "uk": "втомлений"
+    },
+    {
+     "fr": "travailler",
+     "en": "to work",
+     "uk": "працювати"
+    },
+    {
+     "fr": "beaucoup",
+     "en": "a lot, much",
+     "uk": "багато"
     }
    ]
   },
@@ -54,6 +99,16 @@
      "fr": "le jour férié",
      "en": "public holiday",
      "uk": "державне свято"
+    },
+    {
+     "fr": "le magasin",
+     "en": "store",
+     "uk": "магазин"
+    },
+    {
+     "fr": "fermer",
+     "en": "to close",
+     "uk": "зачиняти"
     }
    ]
   },
@@ -66,6 +121,21 @@
      "fr": "comme",
      "en": "as, since — at the START of the sentence, giving the cause first",
      "uk": "оскільки, через те що — на ПОЧАТКУ речення, причина йде першою"
+    },
+    {
+     "fr": "il pleut",
+     "en": "it's raining",
+     "uk": "іде дощ"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "l'auto (f.)",
+     "en": "car (Québec; France: la voiture)",
+     "uk": "машина (у Квебеку; у Франції: la voiture)"
     }
    ]
   },
@@ -83,6 +153,16 @@
      "fr": "l'autobus (m.)",
      "en": "bus (Québec; France: le bus)",
      "uk": "автобус (у Квебеку; у Франції: le bus)"
+    },
+    {
+     "fr": "l'auto (f.)",
+     "en": "car (Québec; France: la voiture)",
+     "uk": "машина (у Квебеку; у Франції: la voiture)"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
     }
    ]
   },
@@ -100,6 +180,16 @@
      "fr": "en retard",
      "en": "late",
      "uk": "із запізненням"
+    },
+    {
+     "fr": "le vol",
+     "en": "flight",
+     "uk": "рейс"
+    },
+    {
+     "fr": "la neige, neiger",
+     "en": "snow, to snow",
+     "uk": "сніг, іде сніг"
     }
    ]
   },
@@ -117,6 +207,11 @@
      "fr": "le trafic",
      "en": "traffic (Québec; France: la circulation, les bouchons)",
      "uk": "затор (у Квебеку; у Франції: la circulation, les bouchons)"
+    },
+    {
+     "fr": "bloqué",
+     "en": "stuck",
+     "uk": "застряглий"
     }
    ]
   },
@@ -129,6 +224,21 @@
      "fr": "grâce à",
      "en": "thanks to — something good (+ noun: grâce au, à la, aux)",
      "uk": "завдяки — щось добре (+ іменник: grâce au, à la, aux)"
+    },
+    {
+     "fr": "trouver",
+     "en": "to find",
+     "uk": "знаходити"
+    },
+    {
+     "fr": "l'appartement (m.)",
+     "en": "apartment",
+     "uk": "квартира"
+    },
+    {
+     "fr": "l'ami, l'amie",
+     "en": "friend",
+     "uk": "друг, подруга"
     }
    ]
   },
@@ -141,6 +251,21 @@
      "fr": "grâce à",
      "en": "thanks to — something good (+ noun: grâce au, à la, aux)",
      "uk": "завдяки — щось добре (+ іменник: grâce au, à la, aux)"
+    },
+    {
+     "fr": "le cours",
+     "en": "class, course",
+     "uk": "урок, курс"
+    },
+    {
+     "fr": "comprendre",
+     "en": "to understand",
+     "uk": "розуміти"
+    },
+    {
+     "fr": "mieux",
+     "en": "better",
+     "uk": "краще"
     }
    ]
   }

@@ -13,6 +13,16 @@
      "fr": "à Québec",
      "en": "in Québec City",
      "uk": "у місті Квебек"
+    },
+    {
+     "fr": "aujourd'hui",
+     "en": "today",
+     "uk": "сьогодні"
+    },
+    {
+     "fr": "dîner",
+     "en": "to have lunch (Québec; France: to have dinner)",
+     "uk": "обідати (у Квебеку; у Франції: вечеряти)"
     }
    ]
   },
@@ -25,6 +35,16 @@
      "fr": "la spécialité",
      "en": "the specialty",
      "uk": "фірмова страва"
+    },
+    {
+     "fr": "l'omelette (f.)",
+     "en": "omelette",
+     "uk": "омлет"
+    },
+    {
+     "fr": "le restaurant",
+     "en": "restaurant",
+     "uk": "ресторан"
     }
    ]
   },
@@ -37,6 +57,11 @@
      "fr": "une omelette espagnole",
      "en": "a Spanish omelette",
      "uk": "іспанський омлет"
+    },
+    {
+     "fr": "le dollar",
+     "en": "dollar",
+     "uk": "долар"
     }
    ]
   },
@@ -54,6 +79,16 @@
      "fr": "un oignon",
      "en": "an onion",
      "uk": "цибулина"
+    },
+    {
+     "fr": "l'omelette (f.)",
+     "en": "omelette",
+     "uk": "омлет"
+    },
+    {
+     "fr": "le jambon",
+     "en": "ham",
+     "uk": "шинка"
     }
    ]
   },
@@ -66,6 +101,16 @@
      "fr": "un hambourgeois",
      "en": "a hamburger (Québec)",
      "uk": "гамбургер (у Квебеку)"
+    },
+    {
+     "fr": "dire",
+     "en": "to say, to tell",
+     "uk": "казати"
+    },
+    {
+     "fr": "le menu",
+     "en": "menu",
+     "uk": "меню"
     }
    ]
   },
@@ -78,6 +123,16 @@
      "fr": "je vais prendre",
      "en": "I'm going to have",
      "uk": "я візьму"
+    },
+    {
+     "fr": "avoir faim",
+     "en": "to be hungry",
+     "uk": "бути голодним"
+    },
+    {
+     "fr": "la salade",
+     "en": "salad",
+     "uk": "салат"
     }
    ]
   },
@@ -90,6 +145,26 @@
      "fr": "la crème glacée",
      "en": "ice cream (Québec)",
      "uk": "морозиво (у Квебеку)"
+    },
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "la crêpe",
+     "en": "crepe, pancake",
+     "uk": "млинець"
+    },
+    {
+     "fr": "la fraise",
+     "en": "strawberry",
+     "uk": "полуниця"
+    },
+    {
+     "fr": "s'il vous plaît, s'il te plaît",
+     "en": "please",
+     "uk": "будь ласка"
     }
    ]
   },
@@ -107,6 +182,16 @@
      "fr": "principal",
      "en": "main",
      "uk": "головний"
+    },
+    {
+     "fr": "la tarte",
+     "en": "pie",
+     "uk": "пиріг"
+    },
+    {
+     "fr": "le sucre",
+     "en": "sugar",
+     "uk": "цукор"
     }
    ]
   },
@@ -119,6 +204,11 @@
      "fr": "une liqueur douce",
      "en": "a soft drink (Québec)",
      "uk": "газований напій (у Квебеку)"
+    },
+    {
+     "fr": "le soda",
+     "en": "soft drink",
+     "uk": "газований напій"
     }
    ]
   },
@@ -136,6 +226,16 @@
      "fr": "le pamplemousse",
      "en": "grapefruit",
      "uk": "грейпфрут"
+    },
+    {
+     "fr": "la boisson",
+     "en": "drink",
+     "uk": "напій"
+    },
+    {
+     "fr": "le jus",
+     "en": "juice",
+     "uk": "сік"
     }
    ]
   }

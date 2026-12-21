@@ -13,6 +13,16 @@
      "fr": "ne + pronoun + verb + pas",
      "en": "the reflexive pronoun stays glued to the verb, inside ne … pas",
      "uk": "зворотний займенник стоїть біля дієслова, всередині ne … pas"
+    },
+    {
+     "fr": "se lever",
+     "en": "to get up",
+     "uk": "вставати"
+    },
+    {
+     "fr": "tôt",
+     "en": "early",
+     "uk": "рано"
     }
    ]
   },
@@ -25,6 +35,16 @@
      "fr": "ne + pronoun + verb + pas",
      "en": "the reflexive pronoun stays glued to the verb, inside ne … pas",
      "uk": "зворотний займенник стоїть біля дієслова, всередині ne … pas"
+    },
+    {
+     "fr": "se coucher, coucher",
+     "en": "to go to bed, to put to bed",
+     "uk": "лягати спати, вкладати спати"
+    },
+    {
+     "fr": "tard",
+     "en": "late",
+     "uk": "пізно"
     }
    ]
   },
@@ -68,7 +88,13 @@
    "en": "Her name isn't Sophie.",
    "uk": "Її звуть не Софі.",
    "fr": "Elle ne s'appelle pas Sophie.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "appeler",
+     "en": "to call",
+     "uk": "дзвонити, кликати"
+    }
+   ]
   },
   {
    "en": "They don't argue.",
@@ -91,6 +117,11 @@
      "fr": "se reposer",
      "en": "to rest",
      "uk": "відпочивати"
+    },
+    {
+     "fr": "assez",
+     "en": "enough, quite",
+     "uk": "досить"
     }
    ]
   },
@@ -103,6 +134,16 @@
      "fr": "ne … jamais",
      "en": "never",
      "uk": "ніколи"
+    },
+    {
+     "fr": "se lever",
+     "en": "to get up",
+     "uk": "вставати"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
     }
    ]
   },
@@ -115,6 +156,16 @@
      "fr": "seul, seuls",
      "en": "alone, on one's own",
      "uk": "сам, самі"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "s'habiller",
+     "en": "to get dressed",
+     "uk": "одягатися"
     }
    ]
   }

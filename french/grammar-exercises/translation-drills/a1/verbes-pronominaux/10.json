@@ -8,7 +8,23 @@
    "en": "I wake up at half past six.",
    "uk": "Я прокидаюся о пів на сьому.",
    "fr": "Je me réveille à six heures et demie.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "réveiller",
+     "en": "to wake up",
+     "uk": "будити, прокидатися"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
+    },
+    {
+     "fr": "demi, et demie",
+     "en": "half",
+     "uk": "пів, половина"
+    }
+   ]
   },
   {
    "en": "I get up right away.",
@@ -19,6 +35,11 @@
      "fr": "tout de suite",
      "en": "right away",
      "uk": "одразу"
+    },
+    {
+     "fr": "se lever",
+     "en": "to get up",
+     "uk": "вставати"
     }
    ]
   },
@@ -43,6 +64,16 @@
      "fr": "se brosser les dents",
      "en": "to brush one's teeth — the reflexive shows whose, so « les », not « mes »",
      "uk": "чистити зуби — зворотний займенник показує чиї, тому « les », а не « mes »"
+    },
+    {
+     "fr": "le mari",
+     "en": "husband",
+     "uk": "чоловік"
+    },
+    {
+     "fr": "se raser",
+     "en": "to shave",
+     "uk": "голитися"
     }
    ]
   },
@@ -50,7 +81,23 @@
    "en": "The children don't want to get up.",
    "uk": "Діти не хочуть вставати.",
    "fr": "Les enfants ne veulent pas se lever.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "se lever",
+     "en": "to get up",
+     "uk": "вставати"
+    }
+   ]
   },
   {
    "en": "We hurry because the bus comes at eight.",
@@ -61,6 +108,21 @@
      "fr": "l'autobus (m.)",
      "en": "bus (Québec; France: le bus)",
      "uk": "автобус (у Квебеку; у Франції: le bus)"
+    },
+    {
+     "fr": "se dépêcher",
+     "en": "to hurry",
+     "uk": "поспішати"
+    },
+    {
+     "fr": "passer",
+     "en": "to spend (time), to pass",
+     "uk": "проводити (час), проходити"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
     }
    ]
   },
@@ -73,6 +135,16 @@
      "fr": "chaudement",
      "en": "warmly",
      "uk": "тепло"
+    },
+    {
+     "fr": "l'hiver (m.)",
+     "en": "winter",
+     "uk": "зима"
+    },
+    {
+     "fr": "s'habiller",
+     "en": "to get dressed",
+     "uk": "одягатися"
     }
    ]
   },
@@ -80,7 +152,18 @@
    "en": "In the evening, we rest.",
    "uk": "Увечері ми відпочиваємо.",
    "fr": "Le soir, on se repose.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le soir",
+     "en": "evening",
+     "uk": "вечір"
+    },
+    {
+     "fr": "se reposer",
+     "en": "to rest",
+     "uk": "відпочивати"
+    }
+   ]
   },
   {
    "en": "I miss my family in Ukraine.",
@@ -91,6 +174,11 @@
      "fr": "s'ennuyer de",
      "en": "to miss someone (Québec; France: … me manque)",
      "uk": "сумувати за кимось (у Квебеку; у Франції: … me manque)"
+    },
+    {
+     "fr": "la famille",
+     "en": "family",
+     "uk": "родина"
     }
    ]
   },
@@ -98,7 +186,18 @@
    "en": "We go to bed at eleven.",
    "uk": "Ми лягаємо спати об одинадцятій.",
    "fr": "Nous nous couchons à onze heures.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "se coucher, coucher",
+     "en": "to go to bed, to put to bed",
+     "uk": "лягати спати, вкладати спати"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
+    }
+   ]
   }
  ]
 }

@@ -25,6 +25,11 @@
      "fr": "qui",
      "en": "who; as the subject it takes the verb directly: « Qui parle? »",
      "uk": "хто; як підмет — одразу з дієсловом: « Qui parle? »"
+    },
+    {
+     "fr": "parler",
+     "en": "to speak, to talk",
+     "uk": "говорити"
     }
    ]
   },
@@ -37,6 +42,16 @@
      "fr": "qui",
      "en": "who; as the subject it takes the verb directly: « Qui parle? »",
      "uk": "хто; як підмет — одразу з дієсловом: « Qui parle? »"
+    },
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "le café",
+     "en": "coffee, café",
+     "uk": "кава, кав'ярня"
     }
    ]
   },
@@ -44,7 +59,13 @@
    "en": "Who is your teacher?",
    "uk": "Хто твій учитель?",
    "fr": "Qui est ton professeur?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le, la prof",
+     "en": "teacher",
+     "uk": "викладач"
+    }
+   ]
   },
   {
    "en": "Who are you calling?",
@@ -55,6 +76,11 @@
      "fr": "qui est-ce que",
      "en": "who(m) — as the object: « Qui est-ce que tu appelles? »",
      "uk": "кого — як додаток: « Qui est-ce que tu appelles? »"
+    },
+    {
+     "fr": "appeler",
+     "en": "to call",
+     "uk": "дзвонити, кликати"
     }
    ]
   },
@@ -74,19 +100,42 @@
    "en": "Who has the keys?",
    "uk": "У кого ключі?",
    "fr": "Qui a les clés?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la clé",
+     "en": "key",
+     "uk": "ключ"
+    }
+   ]
   },
   {
    "en": "Who's coming tonight?",
    "uk": "Хто прийде сьогодні ввечері?",
    "fr": "Qui vient ce soir?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
+    },
+    {
+     "fr": "le soir",
+     "en": "evening",
+     "uk": "вечір"
+    }
+   ]
   },
   {
    "en": "Who lives here?",
    "uk": "Хто тут живе?",
    "fr": "Qui habite ici?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)",
+     "uk": "жити, мешкати"
+    }
+   ]
   },
   {
    "en": "Who are these people?",

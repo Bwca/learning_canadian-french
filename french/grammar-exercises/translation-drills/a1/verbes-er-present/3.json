@@ -18,7 +18,8 @@
       "uk": "Ти говориш англійською? (з est-ce que)",
       "fr": "Est-ce que tu parles anglais?",
       "vocab": [
-        { "fr": "parler", "en": "to speak", "uk": "говорити" }
+        { "fr": "parler", "en": "to speak", "uk": "говорити" },
+        { "fr": "l'anglais (m.)", "en": "English (language)", "uk": "англійська мова" }
       ]
     },
     {

@@ -22,7 +22,8 @@
       "vocab": [
         { "fr": "sans", "en": "without", "uk": "без" },
         { "fr": "boire", "en": "to drink", "uk": "пити" },
-        { "fr": "le sucre", "en": "the sugar", "uk": "цукор" }
+        { "fr": "le sucre", "en": "the sugar", "uk": "цукор" },
+        { "fr": "le café", "en": "coffee, café", "uk": "кава, кав'ярня" }
       ]
     },
     {
@@ -43,7 +44,10 @@
       "vocab": [
         { "fr": "si", "en": "if / so (si grand = so big)", "uk": "якщо / такий, так (si grand = такий великий)" },
         { "fr": "parler", "en": "to speak / to talk", "uk": "говорити, розмовляти" },
-        { "fr": "on", "en": "we (casual)", "uk": "ми (розм.)" }
+        { "fr": "on", "en": "we (casual)", "uk": "ми (розм.)" },
+        { "fr": "vouloir", "en": "to want", "uk": "хотіти" },
+        { "fr": "pouvoir", "en": "can, to be able to", "uk": "могти" },
+        { "fr": "le soir", "en": "evening", "uk": "вечір" }
       ]
     },
     {
@@ -54,7 +58,9 @@
         { "fr": "falloir", "en": "to be necessary (il faut)", "uk": "бути потрібно (il faut)" },
         { "fr": "suivre", "en": "to follow", "uk": "слідувати, іти за" },
         { "fr": "l'homme (m.)", "en": "the man", "uk": "чоловік, людина" },
-        { "fr": "petit / petite", "en": "small / little", "uk": "маленький / маленька" }
+        { "fr": "petit / petite", "en": "small / little", "uk": "маленький / маленька" },
+        { "fr": "il faut", "en": "you need, you have to", "uk": "треба, потрібно" },
+        { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     },
     {
@@ -86,7 +92,9 @@
         { "fr": "jamais", "en": "never", "uk": "ніколи" },
         { "fr": "regarder", "en": "to look at / to watch", "uk": "дивитися" },
         { "fr": "alors", "en": "so / then", "uk": "отже, тоді" },
-        { "fr": "lire", "en": "to read", "uk": "читати" }
+        { "fr": "lire", "en": "to read", "uk": "читати" },
+        { "fr": "la télé", "en": "TV", "uk": "телевізор" },
+        { "fr": "beaucoup", "en": "a lot, much", "uk": "багато" }
       ]
     },
     {
@@ -108,7 +116,9 @@
         { "fr": "attendre", "en": "to wait (for)", "uk": "чекати (на)" },
         { "fr": "le jour", "en": "the day", "uk": "день" },
         { "fr": "même", "en": "even / same", "uk": "навіть / той самий" },
-        { "fr": "l'heure (f.)", "en": "the hour / the time (o'clock)", "uk": "година / час (котра година)" }
+        { "fr": "l'heure (f.)", "en": "the hour / the time (o'clock)", "uk": "година / час (котра година)" },
+        { "fr": "l'autobus (m.)", "en": "bus (Québec; France: le bus)", "uk": "автобус (у Квебеку; у Франції: le bus)" },
+        { "fr": "chaque", "en": "each, every", "uk": "кожен" }
       ]
     }
   ]

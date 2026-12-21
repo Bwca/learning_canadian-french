@@ -13,6 +13,21 @@
      "fr": "mais",
      "en": "but",
      "uk": "але"
+    },
+    {
+     "fr": "aimer",
+     "en": "to like, to love",
+     "uk": "любити, подобатися"
+    },
+    {
+     "fr": "l'hiver (m.)",
+     "en": "winter",
+     "uk": "зима"
+    },
+    {
+     "fr": "long, longue",
+     "en": "long",
+     "uk": "довгий"
     }
    ]
   },
@@ -25,6 +40,16 @@
      "fr": "mais",
      "en": "but",
      "uk": "але"
+    },
+    {
+     "fr": "riche",
+     "en": "rich",
+     "uk": "багатий"
+    },
+    {
+     "fr": "heureux, heureuse",
+     "en": "happy",
+     "uk": "щасливий"
     }
    ]
   },
@@ -42,6 +67,16 @@
      "fr": "échouer",
      "en": "to fail (an exam)",
      "uk": "провалити (іспит)"
+    },
+    {
+     "fr": "étudier",
+     "en": "to study",
+     "uk": "вчитися"
+    },
+    {
+     "fr": "beaucoup",
+     "en": "a lot, much",
+     "uk": "багато"
     }
    ]
   },
@@ -71,6 +106,21 @@
      "fr": "par contre",
      "en": "on the other hand, however — very common in Québec",
      "uk": "натомість, зате — дуже поширене в Квебеку"
+    },
+    {
+     "fr": "l'appartement (m.)",
+     "en": "apartment",
+     "uk": "квартира"
+    },
+    {
+     "fr": "petit",
+     "en": "small, little",
+     "uk": "малий, маленький"
+    },
+    {
+     "fr": "cher, chère",
+     "en": "expensive, dear",
+     "uk": "дорогий"
     }
    ]
   },
@@ -83,6 +133,21 @@
      "fr": "par contre",
      "en": "on the other hand, however — very common in Québec",
      "uk": "натомість, зате — дуже поширене в Квебеку"
+    },
+    {
+     "fr": "manger",
+     "en": "to eat",
+     "uk": "їсти"
+    },
+    {
+     "fr": "la viande",
+     "en": "meat",
+     "uk": "м'ясо"
+    },
+    {
+     "fr": "le poisson",
+     "en": "fish",
+     "uk": "риба"
     }
    ]
   },
@@ -95,6 +160,16 @@
      "fr": "quand même",
      "en": "anyway, still, all the same",
      "uk": "все одно, усе ж таки"
+    },
+    {
+     "fr": "il pleut",
+     "en": "it's raining",
+     "uk": "іде дощ"
+    },
+    {
+     "fr": "sortir",
+     "en": "to go out",
+     "uk": "виходити"
     }
    ]
   },
@@ -107,6 +182,16 @@
      "fr": "quand même",
      "en": "anyway, still, all the same",
      "uk": "все одно, усе ж таки"
+    },
+    {
+     "fr": "fatigué",
+     "en": "tired",
+     "uk": "втомлений"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
     }
    ]
   },
@@ -119,6 +204,11 @@
      "fr": "quand même",
      "en": "anyway, still, all the same",
      "uk": "все одно, усе ж таки"
+    },
+    {
+     "fr": "merci",
+     "en": "thank you",
+     "uk": "дякую"
     }
    ]
   },
@@ -131,6 +221,16 @@
      "fr": "mais",
      "en": "but",
      "uk": "але"
+    },
+    {
+     "fr": "cher, chère",
+     "en": "expensive, dear",
+     "uk": "дорогий"
+    },
+    {
+     "fr": "bon, bonne",
+     "en": "good",
+     "uk": "добрий, смачний"
     }
    ]
   }

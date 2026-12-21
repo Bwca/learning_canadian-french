@@ -13,6 +13,16 @@
      "fr": "du (partitive)",
      "en": "some — an amount of something",
      "uk": "трохи, якась кількість"
+    },
+    {
+     "fr": "manger",
+     "en": "to eat",
+     "uk": "їсти"
+    },
+    {
+     "fr": "le gâteau",
+     "en": "cake",
+     "uk": "торт"
     }
    ]
   },
@@ -25,6 +35,16 @@
      "fr": "du = de + le",
      "en": "here « about the »: parler de + le gâteau",
      "uk": "тут «про»: parler de + le gâteau"
+    },
+    {
+     "fr": "parler",
+     "en": "to speak, to talk",
+     "uk": "говорити"
+    },
+    {
+     "fr": "le gâteau",
+     "en": "cake",
+     "uk": "торт"
     }
    ]
   },
@@ -32,7 +52,18 @@
    "en": "She drinks milk.",
    "uk": "Вона п'є молоко.",
    "fr": "Elle boit du lait.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "boire",
+     "en": "to drink",
+     "uk": "пити"
+    },
+    {
+     "fr": "le lait",
+     "en": "milk",
+     "uk": "молоко"
+    }
+   ]
   },
   {
    "en": "She needs the milk for the cake.",
@@ -43,6 +74,16 @@
      "fr": "avoir besoin du",
      "en": "need the (specific) one: de + le",
      "uk": "потрібен (конкретний): de + le"
+    },
+    {
+     "fr": "le lait",
+     "en": "milk",
+     "uk": "молоко"
+    },
+    {
+     "fr": "le gâteau",
+     "en": "cake",
+     "uk": "торт"
     }
    ]
   },
@@ -50,7 +91,18 @@
    "en": "We buy bread.",
    "uk": "Ми купуємо хліб.",
    "fr": "Nous achetons du pain.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "acheter",
+     "en": "to buy",
+     "uk": "купувати"
+    },
+    {
+     "fr": "le pain",
+     "en": "bread",
+     "uk": "хліб"
+    }
+   ]
   },
   {
    "en": "The price of the bread is high.",
@@ -61,6 +113,16 @@
      "fr": "élevé",
      "en": "high (price)",
      "uk": "високий (про ціну)"
+    },
+    {
+     "fr": "le prix",
+     "en": "price, prize",
+     "uk": "ціна, приз"
+    },
+    {
+     "fr": "le pain",
+     "en": "bread",
+     "uk": "хліб"
     }
    ]
   },
@@ -68,7 +130,13 @@
    "en": "There is soup.",
    "uk": "Є суп.",
    "fr": "Il y a de la soupe.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la soupe",
+     "en": "soup",
+     "uk": "суп"
+    }
+   ]
   },
   {
    "en": "The taste of the soup is good.",
@@ -79,6 +147,16 @@
      "fr": "le goût",
      "en": "taste",
      "uk": "смак"
+    },
+    {
+     "fr": "la soupe",
+     "en": "soup",
+     "uk": "суп"
+    },
+    {
+     "fr": "bon, bonne",
+     "en": "good",
+     "uk": "добрий, смачний"
     }
    ]
   },
@@ -91,6 +169,16 @@
      "fr": "pas de",
      "en": "the « some » du becomes de after a negative…",
      "uk": "«трохи» du після заперечення стає de…"
+    },
+    {
+     "fr": "manger",
+     "en": "to eat",
+     "uk": "їсти"
+    },
+    {
+     "fr": "le gâteau",
+     "en": "cake",
+     "uk": "торт"
     }
    ]
   },
@@ -103,6 +191,16 @@
      "fr": "pas du",
      "en": "…but « about the » du stays: it's de + le, not « some »",
      "uk": "…а du «про» лишається: це de + le, а не «трохи»"
+    },
+    {
+     "fr": "parler",
+     "en": "to speak, to talk",
+     "uk": "говорити"
+    },
+    {
+     "fr": "le gâteau",
+     "en": "cake",
+     "uk": "торт"
     }
    ]
   }

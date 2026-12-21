@@ -12,7 +12,9 @@
         { "fr": "mon", "en": "my (masc. singular)", "uk": "мій (чол. р., одн.)" },
         { "fr": "frère", "en": "brother", "uk": "брат" },
         { "fr": "ma", "en": "my (fem. singular)", "uk": "моя (жін. р., одн.)" },
-        { "fr": "sœur", "en": "sister", "uk": "сестра" }
+        { "fr": "sœur", "en": "sister", "uk": "сестра" },
+        { "fr": "grand", "en": "big, tall", "uk": "великий, високий" },
+        { "fr": "petit", "en": "small, little", "uk": "малий, маленький" }
       ]
     },
     {
@@ -21,7 +23,8 @@
       "fr": "Ton chien est gentil.",
       "vocab": [
         { "fr": "ton", "en": "your (masc. singular, informal)", "uk": "твій (чол. р., одн.)" },
-        { "fr": "chien", "en": "dog", "uk": "собака" }
+        { "fr": "chien", "en": "dog", "uk": "собака" },
+        { "fr": "gentil, gentille", "en": "kind, nice", "uk": "милий, добрий" }
       ]
     },
     {
@@ -30,7 +33,8 @@
       "fr": "Sa voiture est rouge.",
       "vocab": [
         { "fr": "sa", "en": "his/her (fem. singular)", "uk": "його / її (жін. р., одн.)" },
-        { "fr": "voiture", "en": "car", "uk": "машина" }
+        { "fr": "voiture", "en": "car", "uk": "машина" },
+        { "fr": "rouge", "en": "red", "uk": "червоний" }
       ]
     },
     {
@@ -39,7 +43,8 @@
       "fr": "Notre maison est grande.",
       "vocab": [
         { "fr": "notre", "en": "our (singular)", "uk": "наш (одн.)" },
-        { "fr": "maison", "en": "house", "uk": "будинок" }
+        { "fr": "maison", "en": "house", "uk": "будинок" },
+        { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
     {
@@ -48,7 +53,8 @@
       "fr": "Vos enfants sont contents.",
       "vocab": [
         { "fr": "vos", "en": "your (formal/plural)", "uk": "ваші (мн.)" },
-        { "fr": "enfant", "en": "child", "uk": "дитина" }
+        { "fr": "enfant", "en": "child", "uk": "дитина" },
+        { "fr": "content", "en": "happy, glad", "uk": "задоволений, радий" }
       ]
     },
     {
@@ -57,7 +63,8 @@
       "fr": "Leur chat est noir.",
       "vocab": [
         { "fr": "leur", "en": "their", "uk": "їхній" },
-        { "fr": "chat", "en": "cat", "uk": "кіт" }
+        { "fr": "chat", "en": "cat", "uk": "кіт" },
+        { "fr": "noir", "en": "black", "uk": "чорний" }
       ]
     },
     {
@@ -66,7 +73,8 @@
       "fr": "Son idée est bonne.",
       "vocab": [
         { "fr": "son", "en": "his/her (masc. singular)", "uk": "його / її (чол. р., одн.)" },
-        { "fr": "idée", "en": "idea", "uk": "ідея" }
+        { "fr": "idée", "en": "idea", "uk": "ідея" },
+        { "fr": "bon, bonne", "en": "good", "uk": "добрий, смачний" }
       ]
     },
     {
@@ -75,7 +83,8 @@
       "fr": "Mes parents sont gentils.",
       "vocab": [
         { "fr": "mes", "en": "my (plural)", "uk": "мої (мн.)" },
-        { "fr": "parents", "en": "parents", "uk": "батьки" }
+        { "fr": "parents", "en": "parents", "uk": "батьки" },
+        { "fr": "gentil, gentille", "en": "kind, nice", "uk": "милий, добрий" }
       ]
     },
     {
@@ -84,7 +93,8 @@
       "fr": "Nos amies sont gentilles.",
       "vocab": [
         { "fr": "nos", "en": "our (plural)", "uk": "наші (мн.)" },
-        { "fr": "ami", "en": "friend", "uk": "друг" }
+        { "fr": "ami", "en": "friend", "uk": "друг" },
+        { "fr": "gentil, gentille", "en": "kind, nice", "uk": "милий, добрий" }
       ]
     },
     {
@@ -93,7 +103,8 @@
       "fr": "Leur jardin est beau.",
       "vocab": [
         { "fr": "leur", "en": "their", "uk": "їхній" },
-        { "fr": "jardin", "en": "garden", "uk": "сад" }
+        { "fr": "jardin", "en": "garden", "uk": "сад" },
+        { "fr": "beau, belle", "en": "beautiful, nice", "uk": "гарний, гарна" }
       ]
     }
   ]

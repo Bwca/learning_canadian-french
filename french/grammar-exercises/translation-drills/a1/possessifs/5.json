@@ -10,7 +10,8 @@
       "fr": "Notre maison est grande.",
       "vocab": [
         { "fr": "notre", "en": "our (singular)", "uk": "наш (одн.)" },
-        { "fr": "maison", "en": "house", "uk": "будинок" }
+        { "fr": "maison", "en": "house", "uk": "будинок" },
+        { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
     {
@@ -19,7 +20,8 @@
       "fr": "Notre voiture est neuve.",
       "vocab": [
         { "fr": "notre", "en": "our (singular)", "uk": "наш (одн.)" },
-        { "fr": "voiture", "en": "car", "uk": "машина" }
+        { "fr": "voiture", "en": "car", "uk": "машина" },
+        { "fr": "neuf, neuve", "en": "new (brand new)", "uk": "новий" }
       ]
     },
     {
@@ -28,7 +30,8 @@
       "fr": "Nos amis sont gentils.",
       "vocab": [
         { "fr": "nos", "en": "our (plural)", "uk": "наші (мн.)" },
-        { "fr": "ami", "en": "friend", "uk": "друг" }
+        { "fr": "ami", "en": "friend", "uk": "друг" },
+        { "fr": "gentil, gentille", "en": "kind, nice", "uk": "милий, добрий" }
       ]
     },
     {
@@ -47,7 +50,8 @@
       "fr": "Notre chien est petit.",
       "vocab": [
         { "fr": "notre", "en": "our (singular)", "uk": "наш (одн.)" },
-        { "fr": "chien", "en": "dog", "uk": "собака" }
+        { "fr": "chien", "en": "dog", "uk": "собака" },
+        { "fr": "petit", "en": "small, little", "uk": "малий, маленький" }
       ]
     },
     {
@@ -66,7 +70,8 @@
       "fr": "Notre professeur est gentil.",
       "vocab": [
         { "fr": "notre", "en": "our (singular)", "uk": "наш (одн.)" },
-        { "fr": "professeur", "en": "teacher", "uk": "вчитель" }
+        { "fr": "professeur", "en": "teacher", "uk": "вчитель" },
+        { "fr": "gentil, gentille", "en": "kind, nice", "uk": "милий, добрий" }
       ]
     },
     {
@@ -85,7 +90,8 @@
       "fr": "Notre jardin est beau.",
       "vocab": [
         { "fr": "notre", "en": "our (singular)", "uk": "наш (одн.)" },
-        { "fr": "jardin", "en": "garden", "uk": "сад" }
+        { "fr": "jardin", "en": "garden", "uk": "сад" },
+        { "fr": "beau, belle", "en": "beautiful, nice", "uk": "гарний, гарна" }
       ]
     },
     {
@@ -94,7 +100,8 @@
       "fr": "Nos enfants sont contents.",
       "vocab": [
         { "fr": "nos", "en": "our (plural)", "uk": "наші (мн.)" },
-        { "fr": "enfant", "en": "child", "uk": "дитина" }
+        { "fr": "enfant", "en": "child", "uk": "дитина" },
+        { "fr": "content", "en": "happy, glad", "uk": "задоволений, радий" }
       ]
     }
   ]

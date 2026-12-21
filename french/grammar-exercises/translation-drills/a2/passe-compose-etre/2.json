@@ -13,6 +13,16 @@
      "fr": "entrer dans",
      "en": "to go into",
      "uk": "заходити в"
+    },
+    {
+     "fr": "l'entrée (f.)",
+     "en": "entrance, starter",
+     "uk": "вхід, закуска"
+    },
+    {
+     "fr": "le magasin",
+     "en": "store",
+     "uk": "магазин"
     }
    ]
   },
@@ -25,6 +35,11 @@
      "fr": "sortir",
      "en": "to go out",
      "uk": "виходити; ходити розважатися"
+    },
+    {
+     "fr": "le soir",
+     "en": "evening",
+     "uk": "вечір"
     }
    ]
   },
@@ -37,6 +52,16 @@
      "fr": "sortir de",
      "en": "to go out of",
      "uk": "виходити з"
+    },
+    {
+     "fr": "le chat",
+     "en": "cat",
+     "uk": "кіт"
+    },
+    {
+     "fr": "la maison",
+     "en": "house, home",
+     "uk": "будинок, дім"
     }
    ]
   },
@@ -54,6 +79,11 @@
      "fr": "toute la journée",
      "en": "all day",
      "uk": "цілий день"
+    },
+    {
+     "fr": "la maison",
+     "en": "house, home",
+     "uk": "будинок, дім"
     }
    ]
   },
@@ -61,7 +91,23 @@
    "en": "My grandmother stayed a week in Gaspé.",
    "uk": "Моя бабуся пробула тиждень у Гаспе.",
    "fr": "Ma grand-mère est restée une semaine à Gaspé.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la grand-mère",
+     "en": "grandmother",
+     "uk": "бабуся"
+    },
+    {
+     "fr": "rester",
+     "en": "to stay",
+     "uk": "залишатися"
+    },
+    {
+     "fr": "la semaine",
+     "en": "week",
+     "uk": "тиждень"
+    }
+   ]
   },
   {
    "en": "He came home late.",
@@ -89,6 +135,11 @@
      "fr": "minuit",
      "en": "midnight",
      "uk": "північ"
+    },
+    {
+     "fr": "rentrer",
+     "en": "to go home, to come back",
+     "uk": "повертатися додому"
     }
    ]
   },
@@ -106,6 +157,11 @@
      "fr": "la classe",
      "en": "classroom",
      "uk": "клас (кімната)"
+    },
+    {
+     "fr": "l'entrée (f.)",
+     "en": "entrance, starter",
+     "uk": "вхід, закуска"
     }
    ]
   },
@@ -118,6 +174,11 @@
      "fr": "au lit",
      "en": "in bed",
      "uk": "у ліжку"
+    },
+    {
+     "fr": "rester",
+     "en": "to stay",
+     "uk": "залишатися"
     }
    ]
   },
@@ -130,6 +191,16 @@
      "fr": "sans",
      "en": "without",
      "uk": "без"
+    },
+    {
+     "fr": "sortir",
+     "en": "to go out",
+     "uk": "виходити"
+    },
+    {
+     "fr": "le manteau",
+     "en": "coat",
+     "uk": "пальто"
     }
    ]
   }

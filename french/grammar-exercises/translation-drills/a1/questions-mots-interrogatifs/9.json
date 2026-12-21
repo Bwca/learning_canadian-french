@@ -13,6 +13,11 @@
      "fr": "avec qui",
      "en": "with whom — the preposition goes first in French",
      "uk": "з ким — прийменник стоїть на початку"
+    },
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)",
+     "uk": "жити, мешкати"
     }
    ]
   },
@@ -25,6 +30,11 @@
      "fr": "pour qui",
      "en": "for whom",
      "uk": "для кого"
+    },
+    {
+     "fr": "le cadeau",
+     "en": "gift, present",
+     "uk": "подарунок"
     }
    ]
   },
@@ -37,6 +47,11 @@
      "fr": "À qui est…?",
      "en": "Whose is…?",
      "uk": "Чий…?"
+    },
+    {
+     "fr": "le sac",
+     "en": "bag",
+     "uk": "сумка"
     }
    ]
   },
@@ -61,6 +76,11 @@
      "fr": "chez",
      "en": "at / to someone's place",
      "uk": "у когось, до когось"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -109,6 +129,11 @@
      "fr": "le quartier",
      "en": "neighbourhood",
      "uk": "район"
+    },
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)",
+     "uk": "жити, мешкати"
     }
    ]
   },

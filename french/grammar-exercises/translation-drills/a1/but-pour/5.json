@@ -13,6 +13,11 @@
      "fr": "pour toi",
      "en": "after pour: moi, toi, lui, elle, nous, vous, eux, elles",
      "uk": "після pour: moi, toi, lui, elle, nous, vous, eux, elles"
+    },
+    {
+     "fr": "le cadeau",
+     "en": "gift, present",
+     "uk": "подарунок"
     }
    ]
   },
@@ -20,13 +25,30 @@
    "en": "It's for my mother.",
    "uk": "Це для моєї мами.",
    "fr": "C'est pour ma mère.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la mère",
+     "en": "mother",
+     "uk": "мати"
+    }
+   ]
   },
   {
    "en": "A table for two, please.",
    "uk": "Столик на двох, будь ласка.",
    "fr": "Une table pour deux, s'il vous plaît.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la table",
+     "en": "table",
+     "uk": "стіл"
+    },
+    {
+     "fr": "s'il vous plaît, s'il te plaît",
+     "en": "please",
+     "uk": "будь ласка"
+    }
+   ]
   },
   {
    "en": "I'm leaving for Toronto tomorrow.",
@@ -37,6 +59,11 @@
      "fr": "partir pour",
      "en": "to leave for (a place)",
      "uk": "їхати до, вирушати до"
+    },
+    {
+     "fr": "demain",
+     "en": "tomorrow",
+     "uk": "завтра"
     }
    ]
   },
@@ -49,6 +76,11 @@
      "fr": "pour + time",
      "en": "for — a planned length of time",
      "uk": "на — запланований час"
+    },
+    {
+     "fr": "le temps",
+     "en": "time",
+     "uk": "час"
     }
    ]
   },
@@ -61,6 +93,16 @@
      "fr": "louer",
      "en": "to rent",
      "uk": "винаймати"
+    },
+    {
+     "fr": "l'appartement (m.)",
+     "en": "apartment",
+     "uk": "квартира"
+    },
+    {
+     "fr": "l'an (m.)",
+     "en": "year",
+     "uk": "рік"
     }
    ]
   },
@@ -73,6 +115,11 @@
      "fr": "merci pour",
      "en": "thanks for (also: merci de)",
      "uk": "дякую за (також: merci de)"
+    },
+    {
+     "fr": "tout, toute, tous",
+     "en": "all, every",
+     "uk": "весь, усі"
     }
    ]
   },
@@ -102,6 +149,21 @@
      "fr": "pour … et pour",
      "en": "« pour » is repeated before each part",
      "uk": "« pour » повторюється перед кожною частиною"
+    },
+    {
+     "fr": "avoir besoin de",
+     "en": "to need",
+     "uk": "потребувати"
+    },
+    {
+     "fr": "l'argent (m.)",
+     "en": "money",
+     "uk": "гроші"
+    },
+    {
+     "fr": "manger",
+     "en": "to eat",
+     "uk": "їсти"
     }
    ]
   },
@@ -114,6 +176,16 @@
      "fr": "pour moi",
      "en": "for me, in my opinion",
      "uk": "для мене, як на мене"
+    },
+    {
+     "fr": "trop",
+     "en": "too, too much",
+     "uk": "занадто"
+    },
+    {
+     "fr": "cher, chère",
+     "en": "expensive, dear",
+     "uk": "дорогий"
     }
    ]
   }

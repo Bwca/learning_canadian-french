@@ -19,7 +19,8 @@
       "fr": "Elle a vingt ans.",
       "vocab": [
         { "fr": "vingt", "en": "twenty", "uk": "двадцять" },
-        { "fr": "an", "en": "year", "uk": "рік" }
+        { "fr": "an", "en": "year", "uk": "рік" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -80,7 +81,8 @@
       "fr": "Nous avons trente ans.",
       "vocab": [
         { "fr": "trente", "en": "thirty", "uk": "тридцять" },
-        { "fr": "an", "en": "year", "uk": "рік" }
+        { "fr": "an", "en": "year", "uk": "рік" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {

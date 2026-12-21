@@ -25,6 +25,11 @@
      "fr": "parce que",
      "en": "because",
      "uk": "тому що"
+    },
+    {
+     "fr": "drôle",
+     "en": "funny",
+     "uk": "смішний"
     }
    ]
   },
@@ -32,7 +37,18 @@
    "en": "Why are you (formal) learning French?",
    "uk": "Чому ви вчите французьку?",
    "fr": "Pourquoi est-ce que vous apprenez le français?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "apprendre",
+     "en": "to learn",
+     "uk": "вчити, вивчати"
+    },
+    {
+     "fr": "le français",
+     "en": "French (language)",
+     "uk": "французька мова"
+    }
+   ]
   },
   {
    "en": "Because I live in Québec.",
@@ -43,6 +59,11 @@
      "fr": "au Québec",
      "en": "in Québec (the province); « à Québec » is the city",
      "uk": "у Квебеку (провінція); « à Québec » — місто"
+    },
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)",
+     "uk": "жити, мешкати"
     }
    ]
   },
@@ -50,7 +71,13 @@
    "en": "Why isn't she coming?",
    "uk": "Чому вона не приходить?",
    "fr": "Pourquoi est-ce qu'elle ne vient pas?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
+    }
+   ]
   },
   {
    "en": "Because she's sick.",
@@ -61,6 +88,11 @@
      "fr": "parce qu'",
      "en": "parce que before a vowel",
      "uk": "parce que перед голосним"
+    },
+    {
+     "fr": "malade",
+     "en": "sick",
+     "uk": "хворий"
     }
    ]
   },
@@ -68,7 +100,13 @@
    "en": "Why are we waiting?",
    "uk": "Чому ми чекаємо?",
    "fr": "Pourquoi est-ce qu'on attend?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "attendre",
+     "en": "to wait (for)",
+     "uk": "чекати"
+    }
+   ]
   },
   {
    "en": "Why not?",
@@ -80,7 +118,18 @@
    "en": "Why are the stores closed?",
    "uk": "Чому магазини зачинені?",
    "fr": "Pourquoi est-ce que les magasins sont fermés?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le magasin",
+     "en": "store",
+     "uk": "магазин"
+    },
+    {
+     "fr": "fermer",
+     "en": "to close",
+     "uk": "зачиняти"
+    }
+   ]
   },
   {
    "en": "Because it's a holiday.",

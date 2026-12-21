@@ -11,7 +11,9 @@
       "vocab": [
         { "fr": "la route", "en": "the road", "uk": "дорога" },
         { "fr": "derrière", "en": "behind / at the back", "uk": "позаду / ззаду" },
-        { "fr": "le bois", "en": "the wood / the woods", "uk": "деревина / ліс" }
+        { "fr": "le bois", "en": "the wood / the woods", "uk": "деревина / ліс" },
+        { "fr": "la maison", "en": "house, home", "uk": "будинок, дім" },
+        { "fr": "aller", "en": "to go", "uk": "іти, їхати" }
       ]
     },
     {
@@ -53,7 +55,8 @@
       "fr": "Est-ce que tu es prêt? On part ensemble.",
       "vocab": [
         { "fr": "prêt / prête", "en": "ready", "uk": "готовий / готова" },
-        { "fr": "ensemble", "en": "together", "uk": "разом" }
+        { "fr": "ensemble", "en": "together", "uk": "разом" },
+        { "fr": "partir", "en": "to leave", "uk": "їхати, йти, вирушати" }
       ]
     },
     {
@@ -64,7 +67,8 @@
         { "fr": "fermer", "en": "to close", "uk": "зачиняти" },
         { "fr": "puis", "en": "then", "uk": "потім" },
         { "fr": "la lumière", "en": "the light", "uk": "світло" },
-        { "fr": "éteindre", "en": "to turn off", "uk": "вимикати" }
+        { "fr": "éteindre", "en": "to turn off", "uk": "вимикати" },
+        { "fr": "la porte", "en": "door", "uk": "двері" }
       ]
     },
     {
@@ -74,7 +78,8 @@
       "vocab": [
         { "fr": "le chien / la chienne", "en": "the dog", "uk": "собака / сука" },
         { "fr": "courir", "en": "to run", "uk": "бігти" },
-        { "fr": "autour", "en": "around", "uk": "навколо" }
+        { "fr": "autour", "en": "around", "uk": "навколо" },
+        { "fr": "la maison", "en": "house, home", "uk": "будинок, дім" }
       ]
     },
     {
@@ -84,7 +89,8 @@
       "vocab": [
         { "fr": "le ciel", "en": "the sky", "uk": "небо" },
         { "fr": "le silence", "en": "the silence", "uk": "тиша" },
-        { "fr": "partout", "en": "everywhere", "uk": "скрізь" }
+        { "fr": "partout", "en": "everywhere", "uk": "скрізь" },
+        { "fr": "bleu", "en": "blue", "uk": "синій, блакитний" }
       ]
     },
     {

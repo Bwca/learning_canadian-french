@@ -39,7 +39,8 @@
       "fr": "Son parapluie est rouge.",
       "vocab": [
         { "fr": "son", "en": "his/her (masc. singular)", "uk": "його / її (чол. р., одн.)" },
-        { "fr": "parapluie", "en": "umbrella", "uk": "парасолька" }
+        { "fr": "parapluie", "en": "umbrella", "uk": "парасолька" },
+        { "fr": "rouge", "en": "red", "uk": "червоний" }
       ]
     },
     {
@@ -69,7 +70,8 @@
       "vocab": [
         { "fr": "leurs", "en": "their (plural)", "uk": "їхні (мн.)" },
         { "fr": "clé", "en": "key", "uk": "ключ" },
-        { "fr": "perdue", "en": "lost", "uk": "загублений" }
+        { "fr": "perdue", "en": "lost", "uk": "загублений" },
+        { "fr": "perdre", "en": "to lose", "uk": "губити, втрачати" }
       ]
     },
     {
@@ -78,7 +80,8 @@
       "fr": "Mes chaussures sont neuves.",
       "vocab": [
         { "fr": "mes", "en": "my (plural)", "uk": "мої (мн.)" },
-        { "fr": "chaussure", "en": "shoe", "uk": "черевик, взуття" }
+        { "fr": "chaussure", "en": "shoe", "uk": "черевик, взуття" },
+        { "fr": "neuf, neuve", "en": "new (brand new)", "uk": "новий" }
       ]
     },
     {
@@ -87,7 +90,8 @@
       "fr": "Ta montre est belle.",
       "vocab": [
         { "fr": "ta", "en": "your (fem. singular, informal)", "uk": "твоя (жін. р., одн.)" },
-        { "fr": "montre", "en": "watch", "uk": "наручний годинник" }
+        { "fr": "montre", "en": "watch", "uk": "наручний годинник" },
+        { "fr": "beau, belle", "en": "beautiful, nice", "uk": "гарний, гарна" }
       ]
     },
     {

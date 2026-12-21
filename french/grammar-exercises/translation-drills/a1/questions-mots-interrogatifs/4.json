@@ -25,6 +25,11 @@
      "fr": "le chandail",
      "en": "sweater (Québec; France: le pull)",
      "uk": "светр (у Квебеку; у Франції: le pull)"
+    },
+    {
+     "fr": "coûter",
+     "en": "to cost",
+     "uk": "коштувати"
     }
    ]
   },
@@ -37,6 +42,11 @@
      "fr": "combien de",
      "en": "how many, how much + noun: « combien de frères »",
      "uk": "скільки + іменник: « combien de frères »"
+    },
+    {
+     "fr": "le frère",
+     "en": "brother",
+     "uk": "брат"
     }
    ]
   },
@@ -49,6 +59,11 @@
      "fr": "combien de",
      "en": "how many, how much + noun: « combien de frères »",
      "uk": "скільки + іменник: « combien de frères »"
+    },
+    {
+     "fr": "la personne",
+     "en": "person",
+     "uk": "людина, особа"
     }
    ]
   },
@@ -61,6 +76,11 @@
      "fr": "avoir besoin de",
      "en": "to need — the « de » moves to the front: « De combien… »",
      "uk": "потребувати — « de » переходить на початок: « De combien… »"
+    },
+    {
+     "fr": "l'argent (m.)",
+     "en": "money",
+     "uk": "гроші"
     }
    ]
   },
@@ -68,19 +88,42 @@
    "en": "How much do I owe you?",
    "uk": "Скільки я вам винен?",
    "fr": "Combien est-ce que je vous dois?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    }
+   ]
   },
   {
    "en": "How many children do they have?",
    "uk": "Скільки в них дітей?",
    "fr": "Combien d'enfants est-ce qu'ils ont?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    }
+   ]
   },
   {
    "en": "How many hours do you work?",
    "uk": "Скільки годин ти працюєш?",
    "fr": "Combien d'heures est-ce que tu travailles?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
+    },
+    {
+     "fr": "travailler",
+     "en": "to work",
+     "uk": "працювати"
+    }
+   ]
   },
   {
    "en": "How much is the rent?",
@@ -103,6 +146,11 @@
      "fr": "une fois",
      "en": "once, a time",
      "uk": "раз"
+    },
+    {
+     "fr": "la semaine",
+     "en": "week",
+     "uk": "тиждень"
     }
    ]
   }

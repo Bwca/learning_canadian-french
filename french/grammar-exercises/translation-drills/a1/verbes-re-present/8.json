@@ -25,7 +25,8 @@
       "uk": "Він чує про фестиваль.",
       "fr": "Il entend parler du festival.",
       "vocab": [
-        { "fr": "entendre parler de", "en": "to hear about", "uk": "чути про" }
+        { "fr": "entendre parler de", "en": "to hear about", "uk": "чути про" },
+        { "fr": "le festival", "en": "festival", "uk": "фестиваль" }
       ]
     },
     {

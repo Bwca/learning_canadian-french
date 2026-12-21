@@ -9,7 +9,8 @@
       "uk": "Я не продаю будинок.",
       "fr": "Je ne vends pas la maison.",
       "vocab": [
-        { "fr": "vendre", "en": "to sell", "uk": "продавати" }
+        { "fr": "vendre", "en": "to sell", "uk": "продавати" },
+        { "fr": "la maison", "en": "house, home", "uk": "будинок, дім" }
       ]
     },
     {
@@ -87,7 +88,8 @@
       "uk": "Собаки кусаються? (з est-ce que)",
       "fr": "Est-ce que les chiens mordent?",
       "vocab": [
-        { "fr": "mordre", "en": "to bite", "uk": "кусати" }
+        { "fr": "mordre", "en": "to bite", "uk": "кусати" },
+        { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     }
   ]

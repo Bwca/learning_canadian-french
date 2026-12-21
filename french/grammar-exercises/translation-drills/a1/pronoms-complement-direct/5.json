@@ -13,6 +13,11 @@
      "fr": "ne … pas",
      "en": "wraps the pronoun and the verb together: « je ne le vois pas »",
      "uk": "охоплює займенник разом із дієсловом: « je ne le vois pas »"
+    },
+    {
+     "fr": "voir",
+     "en": "to see",
+     "uk": "бачити"
     }
    ]
   },
@@ -20,25 +25,49 @@
    "en": "She doesn't know me.",
    "uk": "Вона мене не знає.",
    "fr": "Elle ne me connaît pas.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "connaître",
+     "en": "to know (a person, a place)",
+     "uk": "знати (людину, місце)"
+    }
+   ]
   },
   {
    "en": "We're not buying them.",
    "uk": "Ми їх не купуємо.",
    "fr": "Nous ne les achetons pas.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "acheter",
+     "en": "to buy",
+     "uk": "купувати"
+    }
+   ]
   },
   {
    "en": "I don't understand you.",
    "uk": "Я тебе не розумію.",
    "fr": "Je ne te comprends pas.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "comprendre",
+     "en": "to understand",
+     "uk": "розуміти"
+    }
+   ]
   },
   {
    "en": "He doesn't hear us.",
    "uk": "Він нас не чує.",
    "fr": "Il ne nous entend pas.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "entendre",
+     "en": "to hear",
+     "uk": "чути"
+    }
+   ]
   },
   {
    "en": "The cake? They don't like it.",
@@ -49,6 +78,16 @@
      "fr": "ne l'aime pas",
      "en": "n' + l' + verb + pas",
      "uk": "n' + l' + дієслово + pas"
+    },
+    {
+     "fr": "le gâteau",
+     "en": "cake",
+     "uk": "торт"
+    },
+    {
+     "fr": "aimer",
+     "en": "to like, to love",
+     "uk": "любити, подобатися"
     }
    ]
   },
@@ -56,25 +95,59 @@
    "en": "The keys? I don't have them.",
    "uk": "Ключі? У мене їх нема.",
    "fr": "Les clés? Je ne les ai pas.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la clé",
+     "en": "key",
+     "uk": "ключ"
+    }
+   ]
   },
   {
    "en": "Marie? I don't call her often.",
    "uk": "Марі? Я не часто їй дзвоню.",
    "fr": "Marie? Je ne l'appelle pas souvent.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "appeler",
+     "en": "to call",
+     "uk": "дзвонити, кликати"
+    },
+    {
+     "fr": "souvent",
+     "en": "often",
+     "uk": "часто"
+    }
+   ]
   },
   {
    "en": "I'm not waiting for you (formal).",
    "uk": "Я вас не чекаю.",
    "fr": "Je ne vous attends pas.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "attendre",
+     "en": "to wait (for)",
+     "uk": "чекати"
+    }
+   ]
   },
   {
    "en": "The movie? We don't watch it.",
    "uk": "Фільм? Ми його не дивимося.",
    "fr": "Le film? On ne le regarde pas.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le film",
+     "en": "movie",
+     "uk": "фільм"
+    },
+    {
+     "fr": "regarder",
+     "en": "to watch, to look at",
+     "uk": "дивитися"
+    }
+   ]
   }
  ]
 }

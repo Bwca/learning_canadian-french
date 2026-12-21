@@ -37,6 +37,16 @@
      "fr": "faire peur à",
      "en": "to scare",
      "uk": "лякати"
+    },
+    {
+     "fr": "le chien",
+     "en": "dog",
+     "uk": "собака"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
     }
    ]
   },
@@ -73,6 +83,11 @@
      "fr": "faire la fête",
      "en": "to party",
      "uk": "гуляти, святкувати"
+    },
+    {
+     "fr": "l'étudiant, l'étudiante",
+     "en": "student",
+     "uk": "студент"
     }
    ]
   },
@@ -85,6 +100,11 @@
      "fr": "faire connaissance",
      "en": "to get to know each other",
      "uk": "знайомитися"
+    },
+    {
+     "fr": "enchanté",
+     "en": "nice to meet you",
+     "uk": "приємно познайомитися"
     }
    ]
   },
@@ -97,6 +117,11 @@
      "fr": "ça fait",
      "en": "that comes to, that makes (a total)",
      "uk": "разом, це становить (сума)"
+    },
+    {
+     "fr": "le dollar",
+     "en": "dollar",
+     "uk": "долар"
     }
    ]
   },
@@ -109,6 +134,11 @@
      "fr": "faire dodo",
      "en": "to sleep (baby talk)",
      "uk": "спати (дитяче)"
+    },
+    {
+     "fr": "le bébé",
+     "en": "baby",
+     "uk": "немовля"
     }
    ]
   },
@@ -121,6 +151,16 @@
      "fr": "sortir",
      "en": "to go out (je sors)",
      "uk": "виходити (je sors)"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "moins",
+     "en": "less, minus",
+     "uk": "менше, без"
     }
    ]
   }

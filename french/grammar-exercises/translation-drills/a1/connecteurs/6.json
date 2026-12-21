@@ -13,6 +13,21 @@
      "fr": "quand",
      "en": "when",
      "uk": "коли"
+    },
+    {
+     "fr": "la neige, neiger",
+     "en": "snow, to snow",
+     "uk": "сніг, іде сніг"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "le métro",
+     "en": "subway",
+     "uk": "метро"
     }
    ]
   },
@@ -20,7 +35,23 @@
    "en": "When I'm tired, I go to bed early.",
    "uk": "Коли я втомлений, я лягаю рано.",
    "fr": "Quand je suis fatigué, je me couche tôt.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "fatigué",
+     "en": "tired",
+     "uk": "втомлений"
+    },
+    {
+     "fr": "se coucher, coucher",
+     "en": "to go to bed, to put to bed",
+     "uk": "лягати спати, вкладати спати"
+    },
+    {
+     "fr": "tôt",
+     "en": "early",
+     "uk": "рано"
+    }
+   ]
   },
   {
    "en": "I listen to music while I cook.",
@@ -31,6 +62,21 @@
      "fr": "pendant que",
      "en": "while (+ a verb)",
      "uk": "поки, тоді як (+ дієслово)"
+    },
+    {
+     "fr": "écouter",
+     "en": "to listen to",
+     "uk": "слухати"
+    },
+    {
+     "fr": "la musique",
+     "en": "music",
+     "uk": "музика"
+    },
+    {
+     "fr": "la cuisine",
+     "en": "kitchen, cooking",
+     "uk": "кухня"
     }
    ]
   },
@@ -38,7 +84,28 @@
    "en": "While you shower, I make the coffee.",
    "uk": "Поки ти в душі, я варю каву.",
    "fr": "Pendant que tu prends ta douche, je fais le café.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "la douche",
+     "en": "shower",
+     "uk": "душ"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "le café",
+     "en": "coffee, café",
+     "uk": "кава, кав'ярня"
+    }
+   ]
   },
   {
    "en": "During the movie, we eat popcorn.",
@@ -54,6 +121,16 @@
      "fr": "le maïs soufflé",
      "en": "popcorn (Québec; France: le pop-corn)",
      "uk": "попкорн (у Квебеку; у Франції: le pop-corn)"
+    },
+    {
+     "fr": "le film",
+     "en": "movie",
+     "uk": "фільм"
+    },
+    {
+     "fr": "manger",
+     "en": "to eat",
+     "uk": "їсти"
     }
    ]
   },
@@ -66,6 +143,21 @@
      "fr": "avant de + infinitive",
      "en": "before doing",
      "uk": "перед тим, як"
+    },
+    {
+     "fr": "laver",
+     "en": "to wash",
+     "uk": "мити"
+    },
+    {
+     "fr": "la main",
+     "en": "hand",
+     "uk": "рука (кисть)"
+    },
+    {
+     "fr": "manger",
+     "en": "to eat",
+     "uk": "їсти"
     }
    ]
   },
@@ -73,7 +165,18 @@
    "en": "I read before sleeping.",
    "uk": "Я читаю перед сном.",
    "fr": "Je lis avant de dormir.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "lire",
+     "en": "to read",
+     "uk": "читати"
+    },
+    {
+     "fr": "dormir",
+     "en": "to sleep",
+     "uk": "спати"
+    }
+   ]
   },
   {
    "en": "Before the class, I review my words.",
@@ -89,6 +192,16 @@
      "fr": "réviser",
      "en": "to review, to revise",
      "uk": "повторювати"
+    },
+    {
+     "fr": "le cours",
+     "en": "class, course",
+     "uk": "урок, курс"
+    },
+    {
+     "fr": "le mot",
+     "en": "word",
+     "uk": "слово"
     }
    ]
   },
@@ -101,6 +214,16 @@
      "fr": "le gym",
      "en": "gym (Québec; France: la salle de sport)",
      "uk": "спортзал (у Квебеку; у Франції: la salle de sport)"
+    },
+    {
+     "fr": "le travail",
+     "en": "work, job",
+     "uk": "робота"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -113,6 +236,11 @@
      "fr": "quand tu arrives",
      "en": "French often uses the present here (also: « quand tu arriveras »)",
      "uk": "французькою тут часто теперішній час (також « quand tu arriveras »)"
+    },
+    {
+     "fr": "appeler",
+     "en": "to call",
+     "uk": "дзвонити, кликати"
     }
    ]
   }

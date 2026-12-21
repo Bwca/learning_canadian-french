@@ -10,7 +10,8 @@
       "fr": "Le professeur explique la leçon.",
       "vocab": [
         { "fr": "expliquer", "en": "to explain", "uk": "пояснювати" },
-        { "fr": "leçon", "en": "lesson", "uk": "урок" }
+        { "fr": "leçon", "en": "lesson", "uk": "урок" },
+        { "fr": "le, la prof", "en": "teacher", "uk": "викладач" }
       ]
     },
     {
@@ -44,7 +45,8 @@
       "uk": "Ми телефонуємо клієнтові.",
       "fr": "Nous téléphonons au client.",
       "vocab": [
-        { "fr": "téléphoner à", "en": "to call (on the phone)", "uk": "телефонувати (комусь)" }
+        { "fr": "téléphoner à", "en": "to call (on the phone)", "uk": "телефонувати (комусь)" },
+        { "fr": "le client, la cliente", "en": "customer", "uk": "клієнт" }
       ]
     },
     {
@@ -61,7 +63,8 @@
       "uk": "Вони (чол.) приносять сендвічі.",
       "fr": "Ils apportent des sandwichs.",
       "vocab": [
-        { "fr": "apporter", "en": "to bring", "uk": "приносити" }
+        { "fr": "apporter", "en": "to bring", "uk": "приносити" },
+        { "fr": "le sandwich", "en": "sandwich", "uk": "сендвіч" }
       ]
     },
     {
@@ -88,7 +91,8 @@
       "fr": "Les étudiants étudient le vocabulaire.",
       "vocab": [
         { "fr": "étudier", "en": "to study", "uk": "навчатися, вивчати" },
-        { "fr": "vocabulaire", "en": "vocabulary", "uk": "лексика, словниковий запас" }
+        { "fr": "vocabulaire", "en": "vocabulary", "uk": "лексика, словниковий запас" },
+        { "fr": "l'étudiant, l'étudiante", "en": "student", "uk": "студент" }
       ]
     }
   ]

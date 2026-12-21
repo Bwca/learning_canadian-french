@@ -25,7 +25,8 @@
       "uk": "Ви говорите французькою? (з est-ce que)",
       "fr": "Est-ce que vous parlez français?",
       "vocab": [
-        { "fr": "parler", "en": "to speak", "uk": "говорити" }
+        { "fr": "parler", "en": "to speak", "uk": "говорити" },
+        { "fr": "le français", "en": "French (language)", "uk": "французька мова" }
       ]
     },
     {
@@ -41,7 +42,8 @@
       "uk": "Вона любить готувати? (з est-ce que)",
       "fr": "Est-ce qu'elle aime cuisiner?",
       "vocab": [
-        { "fr": "cuisiner", "en": "to cook", "uk": "готувати (їжу)" }
+        { "fr": "cuisiner", "en": "to cook", "uk": "готувати (їжу)" },
+        { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     },
     {
@@ -57,7 +59,8 @@
       "uk": "Вони (жін.) грають у хокей? (з est-ce que)",
       "fr": "Est-ce qu'elles jouent au hockey?",
       "vocab": [
-        { "fr": "jouer à", "en": "to play (a sport or game)", "uk": "грати в (спорт чи гру)" }
+        { "fr": "jouer à", "en": "to play (a sport or game)", "uk": "грати в (спорт чи гру)" },
+        { "fr": "le hockey", "en": "hockey", "uk": "хокей" }
       ]
     },
     {

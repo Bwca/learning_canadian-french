@@ -9,7 +9,8 @@
       "uk": "У мене великий будинок.",
       "fr": "J'ai une grande maison.",
       "vocab": [
-        { "fr": "grande", "en": "big / tall (fem.)", "uk": "велика / висока (жін. р.)" }
+        { "fr": "grande", "en": "big / tall (fem.)", "uk": "велика / висока (жін. р.)" },
+        { "fr": "la maison", "en": "house, home", "uk": "будинок, дім" }
       ]
     },
     {
@@ -26,7 +27,8 @@
       "uk": "У неї гарна квітка.",
       "fr": "Elle a une belle fleur.",
       "vocab": [
-        { "fr": "belle", "en": "beautiful (fem.)", "uk": "гарна (жін. р.)" }
+        { "fr": "belle", "en": "beautiful (fem.)", "uk": "гарна (жін. р.)" },
+        { "fr": "la fleur", "en": "flower", "uk": "квітка" }
       ]
     },
     {
@@ -34,7 +36,8 @@
       "uk": "У мене старий будинок.",
       "fr": "J'ai une vieille maison.",
       "vocab": [
-        { "fr": "vieille", "en": "old (fem.)", "uk": "стара (жін. р.)" }
+        { "fr": "vieille", "en": "old (fem.)", "uk": "стара (жін. р.)" },
+        { "fr": "la maison", "en": "house, home", "uk": "будинок, дім" }
       ]
     },
     {
@@ -42,7 +45,8 @@
       "uk": "У нас нова машина.",
       "fr": "Nous avons une nouvelle voiture.",
       "vocab": [
-        { "fr": "nouvelle", "en": "new (fem.)", "uk": "нова (жін. р.)" }
+        { "fr": "nouvelle", "en": "new (fem.)", "uk": "нова (жін. р.)" },
+        { "fr": "la voiture", "en": "car", "uk": "машина" }
       ]
     },
     {
@@ -50,7 +54,8 @@
       "uk": "У тебе молодша сестра.",
       "fr": "Tu as une jeune sœur.",
       "vocab": [
-        { "fr": "jeune", "en": "young", "uk": "молодий, молода" }
+        { "fr": "jeune", "en": "young", "uk": "молодий, молода" },
+        { "fr": "la sœur", "en": "sister", "uk": "сестра" }
       ]
     },
     {
@@ -58,7 +63,8 @@
       "uk": "У неї погана ідея.",
       "fr": "Elle a une mauvaise idée.",
       "vocab": [
-        { "fr": "mauvaise", "en": "bad (fem.)", "uk": "погана (жін. р.)" }
+        { "fr": "mauvaise", "en": "bad (fem.)", "uk": "погана (жін. р.)" },
+        { "fr": "l'idée (f.)", "en": "idea", "uk": "ідея" }
       ]
     },
     {
@@ -66,7 +72,8 @@
       "uk": "У мене маленький стіл.",
       "fr": "J'ai une petite table.",
       "vocab": [
-        { "fr": "petite", "en": "small (fem.)", "uk": "маленька (жін. р.)" }
+        { "fr": "petite", "en": "small (fem.)", "uk": "маленька (жін. р.)" },
+        { "fr": "la table", "en": "table", "uk": "стіл" }
       ]
     },
     {
@@ -74,7 +81,8 @@
       "uk": "У нас важка машина.",
       "fr": "Nous avons une grosse voiture.",
       "vocab": [
-        { "fr": "grosse", "en": "fat / big (fem.)", "uk": "товста / велика (жін. р.)" }
+        { "fr": "grosse", "en": "fat / big (fem.)", "uk": "товста / велика (жін. р.)" },
+        { "fr": "la voiture", "en": "car", "uk": "машина" }
       ]
     },
     {
@@ -82,7 +90,8 @@
       "uk": "У них (жін.) гарна квітка.",
       "fr": "Elles ont une jolie fleur.",
       "vocab": [
-        { "fr": "jolie", "en": "pretty (fem.)", "uk": "гарна (жін. р.)" }
+        { "fr": "jolie", "en": "pretty (fem.)", "uk": "гарна (жін. р.)" },
+        { "fr": "la fleur", "en": "flower", "uk": "квітка" }
       ]
     }
   ]

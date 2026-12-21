@@ -9,7 +9,8 @@
       "uk": "Чоловік щасливий.",
       "fr": "L'homme est heureux.",
       "vocab": [
-        { "fr": "heureux", "en": "happy", "uk": "щасливий" }
+        { "fr": "heureux", "en": "happy", "uk": "щасливий" },
+        { "fr": "l'homme (m.)", "en": "man", "uk": "чоловік" }
       ]
     },
     {
@@ -17,7 +18,8 @@
       "uk": "Жінка щаслива.",
       "fr": "La femme est heureuse.",
       "vocab": [
-        { "fr": "heureuse", "en": "happy (fem.)", "uk": "щаслива (жін. р.)" }
+        { "fr": "heureuse", "en": "happy (fem.)", "uk": "щаслива (жін. р.)" },
+        { "fr": "la femme", "en": "woman, wife", "uk": "жінка, дружина" }
       ]
     },
     {
@@ -25,7 +27,8 @@
       "uk": "Тварина небезпечна.",
       "fr": "L'animal est dangereux.",
       "vocab": [
-        { "fr": "dangereux", "en": "dangerous", "uk": "небезпечний" }
+        { "fr": "dangereux", "en": "dangerous", "uk": "небезпечний" },
+        { "fr": "l'animal (m.), les animaux", "en": "animal", "uk": "тварина" }
       ]
     },
     {
@@ -33,7 +36,8 @@
       "uk": "Буря небезпечна.",
       "fr": "La tempête est dangereuse.",
       "vocab": [
-        { "fr": "dangereuse", "en": "dangerous (fem.)", "uk": "небезпечна (жін. р.)" }
+        { "fr": "dangereuse", "en": "dangerous (fem.)", "uk": "небезпечна (жін. р.)" },
+        { "fr": "la tempête", "en": "storm", "uk": "буря" }
       ]
     },
     {
@@ -41,7 +45,8 @@
       "uk": "Хлопчик лінивий.",
       "fr": "Le garçon est paresseux.",
       "vocab": [
-        { "fr": "paresseux", "en": "lazy", "uk": "лінивий" }
+        { "fr": "paresseux", "en": "lazy", "uk": "лінивий" },
+        { "fr": "le garçon", "en": "boy", "uk": "хлопчик" }
       ]
     },
     {
@@ -49,7 +54,8 @@
       "uk": "Дівчинка лінива.",
       "fr": "La fille est paresseuse.",
       "vocab": [
-        { "fr": "paresseuse", "en": "lazy (fem.)", "uk": "лінива (жін. р.)" }
+        { "fr": "paresseuse", "en": "lazy (fem.)", "uk": "лінива (жін. р.)" },
+        { "fr": "la fille", "en": "girl, daughter", "uk": "дівчина, донька" }
       ]
     },
     {
@@ -57,7 +63,8 @@
       "uk": "Студент допитливий.",
       "fr": "L'étudiant est curieux.",
       "vocab": [
-        { "fr": "curieux", "en": "curious", "uk": "допитливий" }
+        { "fr": "curieux", "en": "curious", "uk": "допитливий" },
+        { "fr": "l'étudiant, l'étudiante", "en": "student", "uk": "студент" }
       ]
     },
     {
@@ -65,7 +72,8 @@
       "uk": "Студентка допитлива.",
       "fr": "L'étudiante est curieuse.",
       "vocab": [
-        { "fr": "curieuse", "en": "curious (fem.)", "uk": "допитлива (жін. р.)" }
+        { "fr": "curieuse", "en": "curious (fem.)", "uk": "допитлива (жін. р.)" },
+        { "fr": "l'étudiant, l'étudiante", "en": "student", "uk": "студент" }
       ]
     },
     {
@@ -73,7 +81,8 @@
       "uk": "Хлопчик насмішкуватий.",
       "fr": "Le garçon est moqueur.",
       "vocab": [
-        { "fr": "moqueur", "en": "mocking", "uk": "насмішкуватий" }
+        { "fr": "moqueur", "en": "mocking", "uk": "насмішкуватий" },
+        { "fr": "le garçon", "en": "boy", "uk": "хлопчик" }
       ]
     },
     {
@@ -81,7 +90,8 @@
       "uk": "Дівчинка насмішкувата.",
       "fr": "La fille est moqueuse.",
       "vocab": [
-        { "fr": "moqueuse", "en": "mocking (fem.)", "uk": "насмішкувата (жін. р.)" }
+        { "fr": "moqueuse", "en": "mocking (fem.)", "uk": "насмішкувата (жін. р.)" },
+        { "fr": "la fille", "en": "girl, daughter", "uk": "дівчина, донька" }
       ]
     }
   ]

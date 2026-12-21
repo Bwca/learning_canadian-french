@@ -13,6 +13,11 @@
      "fr": "est-ce que",
      "en": "after a question word: « Où est-ce que tu vas? »",
      "uk": "після питального слова: « Où est-ce que tu vas? »"
+    },
+    {
+     "fr": "partir",
+     "en": "to leave",
+     "uk": "їхати, йти, вирушати"
     }
    ]
   },
@@ -37,6 +42,16 @@
      "fr": "à quelle heure",
      "en": "at what time",
      "uk": "о котрій годині"
+    },
+    {
+     "fr": "le magasin",
+     "en": "store",
+     "uk": "магазин"
+    },
+    {
+     "fr": "ouvrir",
+     "en": "to open",
+     "uk": "відчиняти"
     }
    ]
   },
@@ -44,19 +59,52 @@
    "en": "What time do you get up?",
    "uk": "О котрій ти встаєш?",
    "fr": "À quelle heure est-ce que tu te lèves?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
+    },
+    {
+     "fr": "se lever",
+     "en": "to get up",
+     "uk": "вставати"
+    }
+   ]
   },
   {
    "en": "When does the movie start?",
    "uk": "Коли починається фільм?",
    "fr": "Quand est-ce que le film commence?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le film",
+     "en": "movie",
+     "uk": "фільм"
+    },
+    {
+     "fr": "commencer",
+     "en": "to start, to begin",
+     "uk": "починати"
+    }
+   ]
   },
   {
    "en": "When are your parents arriving?",
    "uk": "Коли приїжджають твої батьки?",
    "fr": "Quand est-ce que tes parents arrivent?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "les parents (m.)",
+     "en": "parents",
+     "uk": "батьки"
+    },
+    {
+     "fr": "arriver",
+     "en": "to arrive",
+     "uk": "приходити, приїжджати"
+    }
+   ]
   },
   {
    "en": "What time is supper?",
@@ -67,6 +115,11 @@
      "fr": "le souper",
      "en": "supper, evening meal (Québec; France: le dîner)",
      "uk": "вечеря (у Квебеку; у Франції: le dîner)"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
     }
    ]
   },
@@ -79,6 +132,11 @@
      "fr": "depuis quand",
      "en": "since when — French uses the present: « tu habites »",
      "uk": "відколи — французькою теперішній час: « tu habites »"
+    },
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)",
+     "uk": "жити, мешкати"
     }
    ]
   },
@@ -98,7 +156,13 @@
    "en": "When do we eat?",
    "uk": "Коли ми їмо?",
    "fr": "Quand est-ce qu'on mange?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "manger",
+     "en": "to eat",
+     "uk": "їсти"
+    }
+   ]
   }
  ]
 }

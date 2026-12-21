@@ -9,7 +9,8 @@
       "uk": "Собака добрий.",
       "fr": "Le chien est bon.",
       "vocab": [
-        { "fr": "bon", "en": "good", "uk": "добрий, хороший" }
+        { "fr": "bon", "en": "good", "uk": "добрий, хороший" },
+        { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     },
     {
@@ -17,7 +18,8 @@
       "uk": "Суп смачний.",
       "fr": "La soupe est bonne.",
       "vocab": [
-        { "fr": "bonne", "en": "good (fem.)", "uk": "добра, хороша (жін. р.)" }
+        { "fr": "bonne", "en": "good (fem.)", "uk": "добра, хороша (жін. р.)" },
+        { "fr": "la soupe", "en": "soup", "uk": "суп" }
       ]
     },
     {
@@ -25,7 +27,8 @@
       "uk": "Кіт товстий.",
       "fr": "Le chat est gros.",
       "vocab": [
-        { "fr": "gros", "en": "fat / big", "uk": "товстий / великий" }
+        { "fr": "gros", "en": "fat / big", "uk": "товстий / великий" },
+        { "fr": "le chat", "en": "cat", "uk": "кіт" }
       ]
     },
     {
@@ -33,7 +36,8 @@
       "uk": "Машина важка.",
       "fr": "La voiture est grosse.",
       "vocab": [
-        { "fr": "grosse", "en": "fat / big (fem.)", "uk": "товста / велика (жін. р.)" }
+        { "fr": "grosse", "en": "fat / big (fem.)", "uk": "товста / велика (жін. р.)" },
+        { "fr": "la voiture", "en": "car", "uk": "машина" }
       ]
     },
     {
@@ -41,7 +45,8 @@
       "uk": "Чоловік жорстокий.",
       "fr": "L'homme est cruel.",
       "vocab": [
-        { "fr": "cruel", "en": "cruel", "uk": "жорстокий" }
+        { "fr": "cruel", "en": "cruel", "uk": "жорстокий" },
+        { "fr": "l'homme (m.)", "en": "man", "uk": "чоловік" }
       ]
     },
     {
@@ -49,7 +54,8 @@
       "uk": "Жінка жорстока.",
       "fr": "La femme est cruelle.",
       "vocab": [
-        { "fr": "cruelle", "en": "cruel (fem.)", "uk": "жорстока (жін. р.)" }
+        { "fr": "cruelle", "en": "cruel (fem.)", "uk": "жорстока (жін. р.)" },
+        { "fr": "la femme", "en": "woman, wife", "uk": "жінка, дружина" }
       ]
     },
     {
@@ -57,7 +63,8 @@
       "uk": "Хлопчик милий.",
       "fr": "Le garçon est gentil.",
       "vocab": [
-        { "fr": "gentil", "en": "nice / kind", "uk": "милий / добрий" }
+        { "fr": "gentil", "en": "nice / kind", "uk": "милий / добрий" },
+        { "fr": "le garçon", "en": "boy", "uk": "хлопчик" }
       ]
     },
     {
@@ -65,7 +72,8 @@
       "uk": "Дівчинка мила.",
       "fr": "La fille est gentille.",
       "vocab": [
-        { "fr": "gentille", "en": "nice / kind (fem.)", "uk": "мила / добра (жін. р.)" }
+        { "fr": "gentille", "en": "nice / kind (fem.)", "uk": "мила / добра (жін. р.)" },
+        { "fr": "la fille", "en": "girl, daughter", "uk": "дівчина, донька" }
       ]
     },
     {
@@ -73,7 +81,8 @@
       "uk": "Книжка старовинна.",
       "fr": "Le livre est ancien.",
       "vocab": [
-        { "fr": "ancien", "en": "old / former", "uk": "старовинний / колишній" }
+        { "fr": "ancien", "en": "old / former", "uk": "старовинний / колишній" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {

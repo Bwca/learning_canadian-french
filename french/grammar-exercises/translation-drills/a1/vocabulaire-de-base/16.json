@@ -12,7 +12,8 @@
         { "fr": "acheter", "en": "to buy", "uk": "купувати" },
         { "fr": "nouveau / nouvelle", "en": "new", "uk": "новий / нова" },
         { "fr": "le verre", "en": "the glass", "uk": "склянка / скло" },
-        { "fr": "cassé / cassée", "en": "broken", "uk": "розбитий / розбита" }
+        { "fr": "cassé / cassée", "en": "broken", "uk": "розбитий / розбита" },
+        { "fr": "vieux, vieille", "en": "old", "uk": "старий" }
       ]
     },
     {
@@ -21,7 +22,8 @@
       "fr": "Est-ce que vous pouvez m'expliquer le reste?",
       "vocab": [
         { "fr": "expliquer", "en": "to explain", "uk": "пояснювати" },
-        { "fr": "le reste", "en": "the rest", "uk": "решта" }
+        { "fr": "le reste", "en": "the rest", "uk": "решта" },
+        { "fr": "pouvoir", "en": "can, to be able to", "uk": "могти" }
       ]
     },
     {
@@ -31,7 +33,9 @@
       "vocab": [
         { "fr": "l'ordre (m.)", "en": "the order", "uk": "порядок / наказ" },
         { "fr": "compter", "en": "to count", "uk": "рахувати" },
-        { "fr": "le professeur", "en": "the teacher", "uk": "учитель" }
+        { "fr": "le professeur", "en": "the teacher", "uk": "учитель" },
+        { "fr": "donner", "en": "to give", "uk": "давати" },
+        { "fr": "l'enfant", "en": "child", "uk": "дитина" }
       ]
     },
     {
@@ -40,7 +44,9 @@
       "fr": "Cette pièce est un bon lieu pour travailler.",
       "vocab": [
         { "fr": "la pièce", "en": "the room / the coin / the play (theatre)", "uk": "кімната / монета / п'єса" },
-        { "fr": "le lieu", "en": "the place / the spot", "uk": "місце" }
+        { "fr": "le lieu", "en": "the place / the spot", "uk": "місце" },
+        { "fr": "bon, bonne", "en": "good", "uk": "добрий, смачний" },
+        { "fr": "travailler", "en": "to work", "uk": "працювати" }
       ]
     },
     {
@@ -50,7 +56,8 @@
       "vocab": [
         { "fr": "offrir", "en": "to offer / to give (a gift)", "uk": "пропонувати / дарувати" },
         { "fr": "le plaisir", "en": "the pleasure (avec plaisir = with pleasure)", "uk": "задоволення (avec plaisir = із задоволенням)" },
-        { "fr": "la fleur", "en": "the flower", "uk": "квітка" }
+        { "fr": "la fleur", "en": "the flower", "uk": "квітка" },
+        { "fr": "la mère", "en": "mother", "uk": "мати" }
       ]
     },
     {
@@ -58,7 +65,9 @@
       "uk": "Дякую! — Прошу.",
       "fr": "Merci! — Je vous en prie.",
       "vocab": [
-        { "fr": "prier", "en": "to pray / to beg (je vous en prie = you're welcome)", "uk": "молитися / просити (je vous en prie = прошу, будь ласка)" }
+        { "fr": "prier", "en": "to pray / to beg (je vous en prie = you're welcome)", "uk": "молитися / просити (je vous en prie = прошу, будь ласка)" },
+        { "fr": "merci", "en": "thank you", "uk": "дякую" },
+        { "fr": "je vous en prie", "en": "you're welcome (formal)", "uk": "прошу, нема за що" }
       ]
     },
     {
@@ -68,7 +77,9 @@
       "vocab": [
         { "fr": "la cause", "en": "the cause (à cause de = because of)", "uk": "причина (à cause de = через)" },
         { "fr": "mauvais / mauvaise", "en": "bad / wrong", "uk": "поганий / погана, неправильний" },
-        { "fr": "le temps", "en": "the weather / the time", "uk": "погода / час" }
+        { "fr": "le temps", "en": "the weather / the time", "uk": "погода / час" },
+        { "fr": "rester", "en": "to stay", "uk": "залишатися" },
+        { "fr": "la maison", "en": "house, home", "uk": "будинок, дім" }
       ]
     },
     {
@@ -79,7 +90,8 @@
         { "fr": "le mec", "en": "the guy (slang)", "uk": "хлопець, тип (сленг)" },
         { "fr": "cacher", "en": "to hide", "uk": "ховати" },
         { "fr": "le mur", "en": "the wall", "uk": "стіна" },
-        { "fr": "battre", "en": "to beat (se battre = to fight)", "uk": "бити (se battre = битися)" }
+        { "fr": "battre", "en": "to beat (se battre = to fight)", "uk": "бити (se battre = битися)" },
+        { "fr": "vouloir", "en": "to want", "uk": "хотіти" }
       ]
     },
     {
@@ -88,7 +100,9 @@
       "fr": "Imagine: on décide de partir demain!",
       "vocab": [
         { "fr": "imaginer", "en": "to imagine", "uk": "уявляти" },
-        { "fr": "décider", "en": "to decide", "uk": "вирішувати" }
+        { "fr": "décider", "en": "to decide", "uk": "вирішувати" },
+        { "fr": "partir", "en": "to leave", "uk": "їхати, йти, вирушати" },
+        { "fr": "demain", "en": "tomorrow", "uk": "завтра" }
       ]
     },
     {
@@ -98,7 +112,10 @@
       "vocab": [
         { "fr": "les cheveux", "en": "the hair", "uk": "волосся" },
         { "fr": "la partie", "en": "the part / the game (match)", "uk": "частина / гра, матч" },
-        { "fr": "perdre", "en": "to lose", "uk": "програвати" }
+        { "fr": "perdre", "en": "to lose", "uk": "програвати" },
+        { "fr": "le frère", "en": "brother", "uk": "брат" },
+        { "fr": "long, longue", "en": "long", "uk": "довгий" },
+        { "fr": "ne… jamais", "en": "never", "uk": "ніколи" }
       ]
     }
   ]

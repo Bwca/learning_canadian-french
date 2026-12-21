@@ -13,6 +13,11 @@
      "fr": "lui",
      "en": "to him AND to her — same word for both",
      "uk": "йому І їй — те саме слово"
+    },
+    {
+     "fr": "parler",
+     "en": "to speak, to talk",
+     "uk": "говорити"
     }
    ]
   },
@@ -30,6 +35,11 @@
      "fr": "téléphoner à",
      "en": "to phone (someone) — indirect: « je lui téléphone »; but « appeler » is direct: « je l'appelle »",
      "uk": "телефонувати (комусь) — непрямий: « je lui téléphone »; а « appeler » прямий: « je l'appelle »"
+    },
+    {
+     "fr": "le téléphone",
+     "en": "phone",
+     "uk": "телефон"
     }
    ]
   },
@@ -37,7 +47,23 @@
    "en": "My mother? I'm giving her flowers.",
    "uk": "Мама? Я дарую їй квіти.",
    "fr": "Ma mère? Je lui donne des fleurs.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la mère",
+     "en": "mother",
+     "uk": "мати"
+    },
+    {
+     "fr": "donner",
+     "en": "to give",
+     "uk": "давати"
+    },
+    {
+     "fr": "la fleur",
+     "en": "flower",
+     "uk": "квітка"
+    }
+   ]
   },
   {
    "en": "Your brother? You tell him everything.",
@@ -48,6 +74,16 @@
      "fr": "dire quelque chose à quelqu'un",
      "en": "to say / tell something to someone (je dis, tu dis, il dit, nous disons, vous dites, ils disent)",
      "uk": "казати щось комусь (je dis, tu dis, il dit, nous disons, vous dites, ils disent)"
+    },
+    {
+     "fr": "le frère",
+     "en": "brother",
+     "uk": "брат"
+    },
+    {
+     "fr": "tout, toute, tous",
+     "en": "all, every",
+     "uk": "весь, усі"
     }
    ]
   },
@@ -55,7 +91,18 @@
    "en": "The teacher? We write to her.",
    "uk": "Учителька? Ми їй пишемо.",
    "fr": "La prof? Nous lui écrivons.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le, la prof",
+     "en": "teacher",
+     "uk": "викладач"
+    },
+    {
+     "fr": "écrire",
+     "en": "to write",
+     "uk": "писати"
+    }
+   ]
   },
   {
    "en": "My boss? I'm sending him the report.",
@@ -66,6 +113,16 @@
      "fr": "le patron, la patronne",
      "en": "boss",
      "uk": "начальник, начальниця"
+    },
+    {
+     "fr": "envoyer",
+     "en": "to send",
+     "uk": "надсилати"
+    },
+    {
+     "fr": "le rapport",
+     "en": "report",
+     "uk": "звіт"
     }
    ]
   },
@@ -78,6 +135,16 @@
      "fr": "demander quelque chose à quelqu'un",
      "en": "to ask someone for something — Ukrainian says «у нього», French says « lui »",
      "uk": "просити щось у когось — французькою « lui »"
+    },
+    {
+     "fr": "le serveur, la serveuse",
+     "en": "waiter",
+     "uk": "офіціант"
+    },
+    {
+     "fr": "la facture",
+     "en": "bill, invoice",
+     "uk": "рахунок"
     }
    ]
   },
@@ -90,6 +157,16 @@
      "fr": "montrer à",
      "en": "to show (to)",
      "uk": "показувати комусь"
+    },
+    {
+     "fr": "le bébé",
+     "en": "baby",
+     "uk": "немовля"
+    },
+    {
+     "fr": "le chat",
+     "en": "cat",
+     "uk": "кіт"
     }
    ]
   },
@@ -102,6 +179,16 @@
      "fr": "prêter à",
      "en": "to lend to",
      "uk": "позичати комусь"
+    },
+    {
+     "fr": "l'ami, l'amie",
+     "en": "friend",
+     "uk": "друг, подруга"
+    },
+    {
+     "fr": "l'auto (f.)",
+     "en": "car (Québec; France: la voiture)",
+     "uk": "машина (у Квебеку; у Франції: la voiture)"
     }
    ]
   },
@@ -114,6 +201,16 @@
      "fr": "poliment",
      "en": "politely",
      "uk": "ввічливо"
+    },
+    {
+     "fr": "le grand-père",
+     "en": "grandfather",
+     "uk": "дідусь"
+    },
+    {
+     "fr": "répondre",
+     "en": "to answer",
+     "uk": "відповідати"
     }
    ]
   }

@@ -25,7 +25,18 @@
    "en": "Did you (informal) get my message?",
    "uk": "Ти отримав моє повідомлення?",
    "fr": "Est-ce que tu as reçu mon message?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "recevoir",
+     "en": "to receive",
+     "uk": "отримувати"
+    },
+    {
+     "fr": "le message",
+     "en": "message",
+     "uk": "повідомлення"
+    }
+   ]
   },
   {
    "en": "She met her husband in Montréal.",
@@ -36,6 +47,11 @@
      "fr": "connu",
      "en": "known; met (past participle of connaître)",
      "uk": "знав; познайомився (дієприкметник від connaître)"
+    },
+    {
+     "fr": "le mari",
+     "en": "husband",
+     "uk": "чоловік"
     }
    ]
   },
@@ -48,6 +64,11 @@
      "fr": "vécu",
      "en": "lived (past participle of vivre)",
      "uk": "прожив (дієприкметник від vivre)"
+    },
+    {
+     "fr": "l'an (m.)",
+     "en": "year",
+     "uk": "рік"
     }
    ]
   },
@@ -55,7 +76,18 @@
    "en": "We lived in Lviv for two years.",
    "uk": "Ми прожили у Львові два роки.",
    "fr": "Nous avons vécu à Lviv pendant deux ans.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "vivre",
+     "en": "to live",
+     "uk": "жити"
+    },
+    {
+     "fr": "l'an (m.)",
+     "en": "year",
+     "uk": "рік"
+    }
+   ]
   },
   {
    "en": "She followed the instructions.",
@@ -66,6 +98,11 @@
      "fr": "suivi",
      "en": "followed (past participle of suivre)",
      "uk": "дотримався (дієприкметник від suivre)"
+    },
+    {
+     "fr": "les instructions (f.)",
+     "en": "instructions",
+     "uk": "інструкції"
     }
    ]
   },
@@ -78,6 +115,11 @@
      "fr": "suivre un cours",
      "en": "to take a course",
      "uk": "проходити курс"
+    },
+    {
+     "fr": "le français",
+     "en": "French (language)",
+     "uk": "французька мова"
     }
    ]
   },
@@ -129,6 +171,11 @@
      "fr": "l'année passée",
      "en": "last year (Québec; also l'année dernière)",
      "uk": "торік (у Квебеку; також l'année dernière)"
+    },
+    {
+     "fr": "obtenir",
+     "en": "to get, to obtain",
+     "uk": "отримувати"
     }
    ]
   }

@@ -61,7 +61,8 @@
       "fr": "Les enfants grandissent vite.",
       "vocab": [
         { "fr": "grandir", "en": "to grow (up)", "uk": "рости, дорослішати" },
-        { "fr": "vite", "en": "fast", "uk": "швидко" }
+        { "fr": "vite", "en": "fast", "uk": "швидко" },
+        { "fr": "l'enfant", "en": "child", "uk": "дитина" }
       ]
     },
     {
@@ -78,7 +79,8 @@
       "fr": "Le médecin guérit le patient.",
       "vocab": [
         { "fr": "guérir", "en": "to heal / to cure", "uk": "лікувати, виліковувати" },
-        { "fr": "médecin", "en": "doctor", "uk": "лікар" }
+        { "fr": "médecin", "en": "doctor", "uk": "лікар" },
+        { "fr": "patient", "en": "patient", "uk": "терплячий" }
       ]
     },
     {

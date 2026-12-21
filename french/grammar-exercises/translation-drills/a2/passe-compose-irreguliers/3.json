@@ -25,7 +25,18 @@
    "en": "Did you (informal) see the movie?",
    "uk": "Ти дивився цей фільм?",
    "fr": "Est-ce que tu as vu le film?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "voir",
+     "en": "to see",
+     "uk": "бачити"
+    },
+    {
+     "fr": "le film",
+     "en": "movie",
+     "uk": "фільм"
+    }
+   ]
   },
   {
    "en": "We saw the fireworks.",
@@ -36,6 +47,11 @@
      "fr": "les feux d'artifice (m.)",
      "en": "fireworks",
      "uk": "феєрверк"
+    },
+    {
+     "fr": "voir",
+     "en": "to see",
+     "uk": "бачити"
     }
    ]
   },
@@ -65,6 +81,16 @@
      "fr": "l'année passée",
      "en": "last year (Québec; also l'année dernière)",
      "uk": "торік (у Квебеку; також l'année dernière)"
+    },
+    {
+     "fr": "lire",
+     "en": "to read",
+     "uk": "читати"
+    },
+    {
+     "fr": "le livre",
+     "en": "book",
+     "uk": "книжка"
     }
    ]
   },
@@ -82,6 +108,11 @@
      "fr": "le verre",
      "en": "glass",
      "uk": "склянка"
+    },
+    {
+     "fr": "l'eau (f.)",
+     "en": "water",
+     "uk": "вода"
     }
    ]
   },
@@ -94,6 +125,16 @@
      "fr": "trop de",
      "en": "too much",
      "uk": "забагато"
+    },
+    {
+     "fr": "boire",
+     "en": "to drink",
+     "uk": "пити"
+    },
+    {
+     "fr": "le café",
+     "en": "coffee, café",
+     "uk": "кава, кав'ярня"
     }
    ]
   },
@@ -111,6 +152,11 @@
      "fr": "personne ne…",
      "en": "nobody",
      "uk": "ніхто не…"
+    },
+    {
+     "fr": "l'histoire (f.)",
+     "en": "story, history",
+     "uk": "історія"
     }
    ]
   },
@@ -123,6 +169,11 @@
      "fr": "le courriel",
      "en": "email (Québec)",
      "uk": "електронний лист (у Квебеку)"
+    },
+    {
+     "fr": "lire",
+     "en": "to read",
+     "uk": "читати"
     }
    ]
   },
@@ -135,6 +186,11 @@
      "fr": "le panneau",
      "en": "sign (road, notice)",
      "uk": "знак, табличка"
+    },
+    {
+     "fr": "voir",
+     "en": "to see",
+     "uk": "бачити"
     }
    ]
   }

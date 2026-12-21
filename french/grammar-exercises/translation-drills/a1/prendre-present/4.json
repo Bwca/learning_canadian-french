@@ -20,19 +20,47 @@
    "en": "Do you (formal) understand?",
    "uk": "Ви розумієте?",
    "fr": "Est-ce que vous comprenez?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "comprendre",
+     "en": "to understand",
+     "uk": "розуміти"
+    }
+   ]
   },
   {
    "en": "She understands English.",
    "uk": "Вона розуміє англійську.",
    "fr": "Elle comprend l'anglais.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "comprendre",
+     "en": "to understand",
+     "uk": "розуміти"
+    },
+    {
+     "fr": "l'anglais (m.)",
+     "en": "English (language)",
+     "uk": "англійська мова"
+    }
+   ]
   },
   {
    "en": "We understand the problem.",
    "uk": "Ми розуміємо проблему.",
    "fr": "Nous comprenons le problème.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "comprendre",
+     "en": "to understand",
+     "uk": "розуміти"
+    },
+    {
+     "fr": "le problème",
+     "en": "problem",
+     "uk": "проблема"
+    }
+   ]
   },
   {
    "en": "They don't understand the Québec accent.",
@@ -43,6 +71,21 @@
      "fr": "ils prennent",
      "en": "double n, and you hear it: [pʁɛn]",
      "uk": "подвійне n, і його чути: [pʁɛn]"
+    },
+    {
+     "fr": "comprendre",
+     "en": "to understand",
+     "uk": "розуміти"
+    },
+    {
+     "fr": "l'accent (m.)",
+     "en": "accent",
+     "uk": "акцент"
+    },
+    {
+     "fr": "québécois",
+     "en": "Québécois",
+     "uk": "квебекський"
     }
    ]
   },
@@ -55,6 +98,16 @@
      "fr": "un peu",
      "en": "a little",
      "uk": "трохи"
+    },
+    {
+     "fr": "comprendre",
+     "en": "to understand",
+     "uk": "розуміти"
+    },
+    {
+     "fr": "le français",
+     "en": "French (language)",
+     "uk": "французька мова"
     }
    ]
   },
@@ -62,13 +115,35 @@
    "en": "Do you understand?",
    "uk": "Ти розумієш?",
    "fr": "Est-ce que tu comprends?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "comprendre",
+     "en": "to understand",
+     "uk": "розуміти"
+    }
+   ]
   },
   {
    "en": "My parents understand French.",
    "uk": "Мої батьки розуміють французьку.",
    "fr": "Mes parents comprennent le français.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "les parents (m.)",
+     "en": "parents",
+     "uk": "батьки"
+    },
+    {
+     "fr": "comprendre",
+     "en": "to understand",
+     "uk": "розуміти"
+    },
+    {
+     "fr": "le français",
+     "en": "French (language)",
+     "uk": "французька мова"
+    }
+   ]
   },
   {
    "en": "Sorry, I don't understand the question.",
@@ -79,6 +154,16 @@
      "fr": "désolé(e)",
      "en": "sorry",
      "uk": "перепрошую, вибачте"
+    },
+    {
+     "fr": "comprendre",
+     "en": "to understand",
+     "uk": "розуміти"
+    },
+    {
+     "fr": "la question",
+     "en": "question",
+     "uk": "питання"
     }
    ]
   },
@@ -91,6 +176,16 @@
      "fr": "tout",
      "en": "everything",
      "uk": "усе"
+    },
+    {
+     "fr": "comprendre",
+     "en": "to understand",
+     "uk": "розуміти"
+    },
+    {
+     "fr": "maintenant",
+     "en": "now",
+     "uk": "зараз"
     }
    ]
   }

@@ -18,6 +18,21 @@
      "fr": "du, des",
      "en": "de + le = du, de + les = des (à côté du parc, en face des magasins)",
      "uk": "de + le = du, de + les = des (à côté du parc, en face des magasins)"
+    },
+    {
+     "fr": "la banque",
+     "en": "bank",
+     "uk": "банк"
+    },
+    {
+     "fr": "le bureau",
+     "en": "office, desk",
+     "uk": "офіс, письмовий стіл"
+    },
+    {
+     "fr": "la poste, le poste",
+     "en": "post office, position",
+     "uk": "пошта, посада"
     }
    ]
   },
@@ -30,6 +45,16 @@
      "fr": "à droite de",
      "en": "to the right of",
      "uk": "праворуч від"
+    },
+    {
+     "fr": "la pharmacie",
+     "en": "pharmacy",
+     "uk": "аптека"
+    },
+    {
+     "fr": "la banque",
+     "en": "bank",
+     "uk": "банк"
     }
    ]
   },
@@ -47,6 +72,16 @@
      "fr": "du, des",
      "en": "de + le = du, de + les = des (à côté du parc, en face des magasins)",
      "uk": "de + le = du, de + les = des (à côté du parc, en face des magasins)"
+    },
+    {
+     "fr": "l'école (f.)",
+     "en": "school",
+     "uk": "школа"
+    },
+    {
+     "fr": "le parc",
+     "en": "park",
+     "uk": "парк"
     }
    ]
   },
@@ -59,6 +94,16 @@
      "fr": "en face de",
      "en": "across from, opposite",
      "uk": "навпроти"
+    },
+    {
+     "fr": "le café",
+     "en": "coffee, café",
+     "uk": "кава, кав'ярня"
+    },
+    {
+     "fr": "l'hôtel (m.)",
+     "en": "hotel",
+     "uk": "готель"
     }
    ]
   },
@@ -71,6 +116,16 @@
      "fr": "le dépanneur",
      "en": "convenience store (Québec)",
      "uk": "магазин біля дому (у Квебеку)"
+    },
+    {
+     "fr": "à côté de",
+     "en": "next to",
+     "uk": "поруч із"
+    },
+    {
+     "fr": "la maison",
+     "en": "house, home",
+     "uk": "будинок, дім"
     }
    ]
   },
@@ -78,7 +133,23 @@
    "en": "I live across from the church.",
    "uk": "Я живу навпроти церкви.",
    "fr": "J'habite en face de l'église.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)",
+     "uk": "жити, мешкати"
+    },
+    {
+     "fr": "en face de",
+     "en": "opposite",
+     "uk": "навпроти"
+    },
+    {
+     "fr": "l'église (f.)",
+     "en": "church",
+     "uk": "церква"
+    }
+   ]
   },
   {
    "en": "The bathroom is on the left.",
@@ -89,6 +160,16 @@
      "fr": "à gauche, à droite",
      "en": "on the left, on the right — no « de » when nothing follows",
      "uk": "ліворуч, праворуч — без « de », коли далі нічого немає"
+    },
+    {
+     "fr": "la salle",
+     "en": "room, hall",
+     "uk": "зала, кімната"
+    },
+    {
+     "fr": "le bain",
+     "en": "bath",
+     "uk": "ванна"
     }
    ]
   },
@@ -96,7 +177,18 @@
    "en": "The kitchen is on the right.",
    "uk": "Кухня праворуч.",
    "fr": "La cuisine est à droite.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la cuisine",
+     "en": "kitchen, cooking",
+     "uk": "кухня"
+    },
+    {
+     "fr": "à droite",
+     "en": "on the right",
+     "uk": "праворуч"
+    }
+   ]
   },
   {
    "en": "My daughter is sitting next to her friends.",
@@ -107,6 +199,21 @@
      "fr": "assise",
      "en": "sitting — feminine agreement",
      "uk": "сидить — узгодження в жіночому роді"
+    },
+    {
+     "fr": "la fille",
+     "en": "girl, daughter",
+     "uk": "дівчина, донька"
+    },
+    {
+     "fr": "à côté de",
+     "en": "next to",
+     "uk": "поруч із"
+    },
+    {
+     "fr": "l'ami, l'amie",
+     "en": "friend",
+     "uk": "друг, подруга"
     }
    ]
   },
@@ -119,6 +226,21 @@
      "fr": "du, des",
      "en": "de + le = du, de + les = des (à côté du parc, en face des magasins)",
      "uk": "de + le = du, de + les = des (à côté du parc, en face des magasins)"
+    },
+    {
+     "fr": "le restaurant",
+     "en": "restaurant",
+     "uk": "ресторан"
+    },
+    {
+     "fr": "en face de",
+     "en": "opposite",
+     "uk": "навпроти"
+    },
+    {
+     "fr": "le magasin",
+     "en": "store",
+     "uk": "магазин"
     }
    ]
   }

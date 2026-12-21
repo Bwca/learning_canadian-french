@@ -25,6 +25,16 @@
      "fr": "je vais me coucher",
      "en": "before an infinitive the pronoun still matches the subject (tu vas te coucher)",
      "uk": "перед інфінітивом займенник теж відповідає підмету (tu vas te coucher)"
+    },
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "se reposer",
+     "en": "to rest",
+     "uk": "відпочивати"
     }
    ]
   },
@@ -32,7 +42,18 @@
    "en": "We're going to have fun!",
    "uk": "Буде весело!",
    "fr": "On va s'amuser!",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "s'amuser",
+     "en": "to have fun",
+     "uk": "розважатися, веселитися"
+    }
+   ]
   },
   {
    "en": "I want to sit down.",
@@ -43,6 +64,11 @@
      "fr": "s'asseoir",
      "en": "to sit down",
      "uk": "сідати"
+    },
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
     }
    ]
   },
@@ -55,6 +81,11 @@
      "fr": "se dépêcher",
      "en": "to hurry",
      "uk": "поспішати"
+    },
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
     }
    ]
   },
@@ -62,13 +93,35 @@
    "en": "We're going to get married.",
    "uk": "Ми збираємося одружитися.",
    "fr": "Nous allons nous marier.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "se marier",
+     "en": "to get married",
+     "uk": "одружуватися"
+    }
+   ]
   },
   {
    "en": "You (plural) can sit down.",
    "uk": "Можете сідати.",
    "fr": "Vous pouvez vous asseoir.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "s'asseoir",
+     "en": "to sit down",
+     "uk": "сідати"
+    }
+   ]
   },
   {
    "en": "I don't want to get up!",
@@ -79,6 +132,16 @@
      "fr": "ne … pas + infinitive",
      "en": "ne … pas goes around the conjugated verb",
      "uk": "ne … pas стоїть навколо відмінюваного дієслова"
+    },
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "se lever",
+     "en": "to get up",
+     "uk": "вставати"
     }
    ]
   },
@@ -86,13 +149,45 @@
    "en": "They're going to see each other tomorrow.",
    "uk": "Вони побачаться завтра.",
    "fr": "Ils vont se voir demain.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "voir",
+     "en": "to see",
+     "uk": "бачити"
+    },
+    {
+     "fr": "demain",
+     "en": "tomorrow",
+     "uk": "завтра"
+    }
+   ]
   },
   {
    "en": "I like going for walks in the park.",
    "uk": "Я люблю гуляти в парку.",
    "fr": "J'aime me promener dans le parc.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aimer",
+     "en": "to like, to love",
+     "uk": "любити, подобатися"
+    },
+    {
+     "fr": "se promener",
+     "en": "to go for a walk",
+     "uk": "гуляти"
+    },
+    {
+     "fr": "le parc",
+     "en": "park",
+     "uk": "парк"
+    }
+   ]
   }
  ]
 }

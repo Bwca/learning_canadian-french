@@ -37,7 +37,8 @@
       "fr": "Les fenêtres sont ouvertes.",
       "vocab": [
         { "fr": "fenêtre", "en": "window", "uk": "вікно" },
-        { "fr": "ouverte", "en": "open (fem.)", "uk": "відчинений (жін. р.)" }
+        { "fr": "ouverte", "en": "open (fem.)", "uk": "відчинений (жін. р.)" },
+        { "fr": "ouvert", "en": "open", "uk": "відчинений, відкритий" }
       ]
     },
     {
@@ -64,7 +65,8 @@
       "fr": "Les chaises sont petites.",
       "vocab": [
         { "fr": "chaise", "en": "chair", "uk": "стілець" },
-        { "fr": "petite", "en": "small (fem.)", "uk": "маленький (жін. р.)" }
+        { "fr": "petite", "en": "small (fem.)", "uk": "маленький (жін. р.)" },
+        { "fr": "petit", "en": "small, little", "uk": "малий, маленький" }
       ]
     },
     {
@@ -91,7 +93,8 @@
       "fr": "Les tables sont rondes.",
       "vocab": [
         { "fr": "table", "en": "table", "uk": "стіл" },
-        { "fr": "ronde", "en": "round (fem.)", "uk": "круглий (жін. р.)" }
+        { "fr": "ronde", "en": "round (fem.)", "uk": "круглий (жін. р.)" },
+        { "fr": "rond", "en": "round", "uk": "круглий" }
       ]
     }
   ]

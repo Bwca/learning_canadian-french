@@ -13,6 +13,11 @@
      "fr": "se lever",
      "en": "to get up (je me lève, nous nous levons)",
      "uk": "вставати (je me lève, nous nous levons)"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
     }
    ]
   },
@@ -42,6 +47,11 @@
      "fr": "nous nous",
      "en": "the first « nous » is the subject, the second the reflexive pronoun",
      "uk": "перше « nous » — підмет, друге — зворотний займенник"
+    },
+    {
+     "fr": "tôt",
+     "en": "early",
+     "uk": "рано"
     }
    ]
   },
@@ -54,6 +64,11 @@
      "fr": "se lever",
      "en": "to get up (je me lève, nous nous levons)",
      "uk": "вставати (je me lève, nous nous levons)"
+    },
+    {
+     "fr": "tôt",
+     "en": "early",
+     "uk": "рано"
     }
    ]
   },
@@ -66,6 +81,11 @@
      "fr": "se coucher",
      "en": "to go to bed",
      "uk": "лягати спати"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
     }
    ]
   },
@@ -95,6 +115,11 @@
      "fr": "s'amuser",
      "en": "to have fun",
      "uk": "розважатися, веселитися"
+    },
+    {
+     "fr": "la fête",
+     "en": "party, holiday",
+     "uk": "свято, вечірка"
     }
    ]
   },
@@ -112,6 +137,11 @@
      "fr": "on se",
      "en": "on = nous in everyday speech, with the « se » form",
      "uk": "on = nous у розмові, з формою « se »"
+    },
+    {
+     "fr": "bien",
+     "en": "well",
+     "uk": "добре"
     }
    ]
   },
@@ -136,6 +166,11 @@
      "fr": "s'appeler",
      "en": "to be called (je m'appelle, nous nous appelons)",
      "uk": "звуватися (je m'appelle, nous nous appelons)"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
     }
    ]
   }

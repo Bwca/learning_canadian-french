@@ -11,7 +11,8 @@
       "vocab": [
         { "fr": "bien", "en": "well", "uk": "добре" },
         { "fr": "comme", "en": "like / as", "uk": "як, наче / як (у ролі)" },
-        { "fr": "parler", "en": "to speak", "uk": "говорити" }
+        { "fr": "parler", "en": "to speak", "uk": "говорити" },
+        { "fr": "le père", "en": "father", "uk": "батько" }
       ]
     },
     {
@@ -20,7 +21,8 @@
       "fr": "Je le vois, mais il ne me voit pas.",
       "vocab": [
         { "fr": "le / la / les (pronom)", "en": "him / her / it / them (object)", "uk": "його / її / їх (додаток)" },
-        { "fr": "me", "en": "me / myself", "uk": "мене, мені / себе" }
+        { "fr": "me", "en": "me / myself", "uk": "мене, мені / себе" },
+        { "fr": "voir", "en": "to see", "uk": "бачити" }
       ]
     },
     {
@@ -48,7 +50,8 @@
       "fr": "Est-ce que tu veux du café? Oui, j'en veux.",
       "vocab": [
         { "fr": "en (pronom)", "en": "some / of it (pronoun)", "uk": "його, цього, з цього (займенник)" },
-        { "fr": "du café", "en": "some coffee", "uk": "кави (трохи)" }
+        { "fr": "du café", "en": "some coffee", "uk": "кави (трохи)" },
+        { "fr": "vouloir", "en": "to want", "uk": "хотіти" }
       ]
     },
     {
@@ -67,7 +70,8 @@
       "fr": "Il se lève à sept heures.",
       "vocab": [
         { "fr": "se", "en": "oneself / himself / herself (reflexive)", "uk": "себе, -ся (зворотне)" },
-        { "fr": "se lever", "en": "to get up", "uk": "вставати" }
+        { "fr": "se lever", "en": "to get up", "uk": "вставати" },
+        { "fr": "l'heure (f.)", "en": "hour, time, o'clock", "uk": "година" }
       ]
     },
     {
@@ -77,7 +81,8 @@
       "vocab": [
         { "fr": "te", "en": "you / yourself (informal object)", "uk": "тебе, тобі / себе (неформально)" },
         { "fr": "téléphoner à", "en": "to call (on the phone)", "uk": "телефонувати комусь" },
-        { "fr": "demain", "en": "tomorrow", "uk": "завтра" }
+        { "fr": "demain", "en": "tomorrow", "uk": "завтра" },
+        { "fr": "le téléphone", "en": "phone", "uk": "телефон" }
       ]
     },
     {
@@ -98,7 +103,8 @@
         { "fr": "et", "en": "and", "uk": "і, та" },
         { "fr": "moi", "en": "me (stressed)", "uk": "я, мене (наголошене)" },
         { "fr": "la sœur", "en": "the sister", "uk": "сестра" },
-        { "fr": "le cinéma", "en": "the movies", "uk": "кіно" }
+        { "fr": "le cinéma", "en": "the movies", "uk": "кіно" },
+        { "fr": "aller", "en": "to go", "uk": "іти, їхати" }
       ]
     }
   ]

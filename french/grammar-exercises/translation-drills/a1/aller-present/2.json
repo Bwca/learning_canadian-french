@@ -18,6 +18,11 @@
      "fr": "le dépanneur",
      "en": "convenience store (Québec)",
      "uk": "магазин біля дому (у Квебеку)"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -30,6 +35,16 @@
      "fr": "au, à la, à l', aux",
      "en": "à + le = au, à + les = aux; à la and à l' don't change",
      "uk": "à + le = au, à + les = aux; à la і à l' не змінюються"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "la pharmacie",
+     "en": "pharmacy",
+     "uk": "аптека"
     }
    ]
   },
@@ -42,6 +57,16 @@
      "fr": "au, à la, à l', aux",
      "en": "à + le = au, à + les = aux; à la and à l' don't change",
      "uk": "à + le = au, à + les = aux; à la і à l' не змінюються"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "l'hôpital (m.)",
+     "en": "hospital",
+     "uk": "лікарня"
     }
    ]
   },
@@ -59,6 +84,16 @@
      "fr": "les toilettes (f. pl.)",
      "en": "restroom — always plural",
      "uk": "туалет — завжди множина"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -66,7 +101,18 @@
    "en": "Are you going to the beach?",
    "uk": "Ти йдеш на пляж?",
    "fr": "Est-ce que tu vas à la plage?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "la plage",
+     "en": "beach",
+     "uk": "пляж"
+    }
+   ]
   },
   {
    "en": "We're going to the mall.",
@@ -77,6 +123,11 @@
      "fr": "le centre commercial",
      "en": "mall",
      "uk": "торговий центр"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -84,7 +135,18 @@
    "en": "I'm going to the grocery store.",
    "uk": "Я йду в продуктовий.",
    "fr": "Je vais à l'épicerie.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "l'épicerie (f.)",
+     "en": "grocery store",
+     "uk": "продуктовий магазин"
+    }
+   ]
   },
   {
    "en": "They're going to the United States.",
@@ -95,6 +157,11 @@
      "fr": "aux États-Unis",
      "en": "to the US (plural country)",
      "uk": "у США (країна в множині)"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -107,6 +174,21 @@
      "fr": "le gym",
      "en": "gym (Québec)",
      "uk": "спортзал (у Квебеку)"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "tout, toute, tous",
+     "en": "all, every",
+     "uk": "весь, усі"
+    },
+    {
+     "fr": "le matin",
+     "en": "morning",
+     "uk": "ранок"
     }
    ]
   },
@@ -114,7 +196,18 @@
    "en": "You (formal) are going to the bank on Monday.",
    "uk": "Ви йдете в банк у понеділок.",
    "fr": "Vous allez à la banque lundi.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "la banque",
+     "en": "bank",
+     "uk": "банк"
+    }
+   ]
   }
  ]
 }

@@ -25,6 +25,11 @@
      "fr": "téléphoner à",
      "en": "to phone (someone) — indirect: « je lui téléphone »; but « appeler » is direct: « je l'appelle »",
      "uk": "телефонувати (комусь) — непрямий: « je lui téléphone »; а « appeler » прямий: « je l'appelle »"
+    },
+    {
+     "fr": "le téléphone",
+     "en": "phone",
+     "uk": "телефон"
     }
    ]
   },
@@ -61,6 +66,11 @@
      "fr": "aider",
      "en": "direct in French, even though Ukrainian says «їм»",
      "uk": "у французькій прямий, хоч українською «їм»"
+    },
+    {
+     "fr": "les parents (m.)",
+     "en": "parents",
+     "uk": "батьки"
     }
    ]
   },
@@ -73,6 +83,11 @@
      "fr": "répondre à",
      "en": "indirect",
      "uk": "непрямий"
+    },
+    {
+     "fr": "les parents (m.)",
+     "en": "parents",
+     "uk": "батьки"
     }
    ]
   },
@@ -85,6 +100,11 @@
      "fr": "attendre",
      "en": "direct — no « for » in French",
      "uk": "прямий — без прийменника"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
     }
    ]
   },
@@ -97,6 +117,16 @@
      "fr": "la collation",
      "en": "snack (Québec; France: le goûter)",
      "uk": "перекус (у Квебеку; у Франції: le goûter)"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "donner",
+     "en": "to give",
+     "uk": "давати"
     }
    ]
   },
@@ -109,6 +139,11 @@
      "fr": "écouter",
      "en": "to listen to — direct, no « to » in French",
      "uk": "слухати — прямий, без прийменника"
+    },
+    {
+     "fr": "la sœur",
+     "en": "sister",
+     "uk": "сестра"
     }
    ]
   },
@@ -116,7 +151,23 @@
    "en": "My sister? I'm asking her a question.",
    "uk": "Сестра? Я ставлю їй запитання.",
    "fr": "Ma sœur? Je lui pose une question.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la sœur",
+     "en": "sister",
+     "uk": "сестра"
+    },
+    {
+     "fr": "poser",
+     "en": "to put, to ask (a question)",
+     "uk": "класти, ставити (запитання)"
+    },
+    {
+     "fr": "la question",
+     "en": "question",
+     "uk": "питання"
+    }
+   ]
   }
  ]
 }

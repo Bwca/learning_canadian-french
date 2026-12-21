@@ -58,7 +58,8 @@
       "uk": "Сови в лісі.",
       "fr": "Les hiboux sont dans la forêt.",
       "vocab": [
-        { "fr": "hiboux", "en": "owls (irregular plural)", "uk": "сови (неправильна множина)" }
+        { "fr": "hiboux", "en": "owls (irregular plural)", "uk": "сови (неправильна множина)" },
+        { "fr": "la forêt", "en": "forest", "uk": "ліс" }
       ]
     },
     {

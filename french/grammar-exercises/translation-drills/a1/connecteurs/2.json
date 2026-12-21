@@ -13,6 +13,16 @@
      "fr": "donc",
      "en": "so, therefore — a logical result",
      "uk": "отже, тож — логічний наслідок"
+    },
+    {
+     "fr": "avoir faim",
+     "en": "to be hungry",
+     "uk": "бути голодним"
+    },
+    {
+     "fr": "manger",
+     "en": "to eat",
+     "uk": "їсти"
     }
    ]
   },
@@ -30,6 +40,21 @@
      "fr": "la tuque",
      "en": "knitted winter hat (Québec; France: le bonnet)",
      "uk": "в'язана шапка (у Квебеку; у Франції: le bonnet)"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "avoir froid, il fait froid",
+     "en": "cold",
+     "uk": "холодно"
+    },
+    {
+     "fr": "mettre (je mets)",
+     "en": "to put, to put on",
+     "uk": "класти, вдягати"
     }
    ]
   },
@@ -42,6 +67,16 @@
      "fr": "alors",
      "en": "so, then — very common in speech",
      "uk": "тож, тоді — дуже поширене в розмові"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "le soir",
+     "en": "evening",
+     "uk": "вечір"
     }
    ]
   },
@@ -54,6 +89,21 @@
      "fr": "alors",
      "en": "so, then — very common in speech",
      "uk": "тож, тоді — дуже поширене в розмові"
+    },
+    {
+     "fr": "l'autobus (m.)",
+     "en": "bus (Québec; France: le bus)",
+     "uk": "автобус (у Квебеку; у Франції: le bus)"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
+    },
+    {
+     "fr": "marcher",
+     "en": "to walk",
+     "uk": "ходити пішки"
     }
    ]
   },
@@ -66,6 +116,26 @@
      "fr": "c'est pourquoi",
      "en": "that's why — a bit formal, good in writing",
      "uk": "ось чому — трохи офіційно, добре на письмі"
+    },
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "travailler",
+     "en": "to work",
+     "uk": "працювати"
+    },
+    {
+     "fr": "apprendre",
+     "en": "to learn",
+     "uk": "вчити, вивчати"
+    },
+    {
+     "fr": "le français",
+     "en": "French (language)",
+     "uk": "французька мова"
     }
    ]
   },
@@ -78,6 +148,21 @@
      "fr": "c'est pourquoi",
      "en": "that's why — a bit formal, good in writing",
      "uk": "ось чому — трохи офіційно, добре на письмі"
+    },
+    {
+     "fr": "aimer",
+     "en": "to like, to love",
+     "uk": "любити, подобатися"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "l'enseignant, l'enseignante",
+     "en": "teacher",
+     "uk": "вчитель, вчителька"
     }
    ]
   },
@@ -90,6 +175,16 @@
      "fr": "c'est pour ça que",
      "en": "that's why — everyday speech (Québec casual: « c'est pour ça que » or « fait que » / « faque » = so)",
      "uk": "ось чому — розмовне (у Квебеку розмовне: « c'est pour ça que » або « fait que » / « faque » = тож)"
+    },
+    {
+     "fr": "l'auto (f.)",
+     "en": "car (Québec; France: la voiture)",
+     "uk": "машина (у Квебеку; у Франції: la voiture)"
+    },
+    {
+     "fr": "en retard",
+     "en": "late",
+     "uk": "із запізненням"
     }
    ]
   },
@@ -119,6 +214,11 @@
      "fr": "donc",
      "en": "so, therefore — a logical result",
      "uk": "отже, тож — логічний наслідок"
+    },
+    {
+     "fr": "penser",
+     "en": "to think",
+     "uk": "думати"
     }
    ]
   },
@@ -136,6 +236,16 @@
      "fr": "seul, seule",
      "en": "alone",
      "uk": "сам, сама"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   }

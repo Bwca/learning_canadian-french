@@ -8,31 +8,61 @@
    "en": "Do you know her?",
    "uk": "Ти її знаєш?",
    "fr": "Est-ce que tu la connais?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "connaître",
+     "en": "to know (a person, a place)",
+     "uk": "знати (людину, місце)"
+    }
+   ]
   },
   {
    "en": "Where are you putting them?",
    "uk": "Куди ти їх кладеш?",
    "fr": "Où est-ce que tu les mets?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "mettre (je mets)",
+     "en": "to put, to put on",
+     "uk": "класти, вдягати"
+    }
+   ]
   },
   {
    "en": "Who is calling me?",
    "uk": "Хто мені дзвонить?",
    "fr": "Qui m'appelle?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "appeler",
+     "en": "to call",
+     "uk": "дзвонити, кликати"
+    }
+   ]
   },
   {
    "en": "Do you (formal) take them?",
    "uk": "Ви їх берете?",
    "fr": "Est-ce que vous les prenez?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    }
+   ]
   },
   {
    "en": "Why are you looking at me?",
    "uk": "Чому ти на мене дивишся?",
    "fr": "Pourquoi est-ce que tu me regardes?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "regarder",
+     "en": "to watch, to look at",
+     "uk": "дивитися"
+    }
+   ]
   },
   {
    "en": "The bill? I'm paying it.",
@@ -43,6 +73,11 @@
      "fr": "la facture",
      "en": "bill (Québec; France: l'addition at a restaurant)",
      "uk": "рахунок (у Квебеку; у Франції в ресторані: l'addition)"
+    },
+    {
+     "fr": "payer",
+     "en": "to pay",
+     "uk": "платити"
     }
    ]
   },
@@ -62,13 +97,25 @@
    "en": "There they are!",
    "uk": "Ось вони!",
    "fr": "Les voilà!",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "voilà",
+     "en": "there is, there you go",
+     "uk": "ось, ось і все"
+    }
+   ]
   },
   {
    "en": "Here I am!",
    "uk": "Ось і я!",
    "fr": "Me voici!",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "voici",
+     "en": "here is",
+     "uk": "ось"
+    }
+   ]
   },
   {
    "en": "The snow? We clear it every morning.",
@@ -79,6 +126,21 @@
      "fr": "enlever",
      "en": "to remove, to clear away",
      "uk": "прибирати, знімати"
+    },
+    {
+     "fr": "la neige, neiger",
+     "en": "snow, to snow",
+     "uk": "сніг, іде сніг"
+    },
+    {
+     "fr": "chaque",
+     "en": "each, every",
+     "uk": "кожен"
+    },
+    {
+     "fr": "le matin",
+     "en": "morning",
+     "uk": "ранок"
     }
    ]
   }

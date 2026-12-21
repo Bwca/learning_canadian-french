@@ -9,7 +9,8 @@
       "uk": "У кімнаті три стільці.",
       "fr": "Il y a trois chaises dans la chambre.",
       "vocab": [
-        { "fr": "chambre", "en": "room/bedroom", "uk": "кімната / спальня" }
+        { "fr": "chambre", "en": "room/bedroom", "uk": "кімната / спальня" },
+        { "fr": "la chaise", "en": "chair", "uk": "стілець" }
       ]
     },
     {
@@ -27,7 +28,8 @@
       "fr": "Il y a beaucoup de monde au marché.",
       "vocab": [
         { "fr": "monde", "en": "people/crowd", "uk": "люди, натовп" },
-        { "fr": "beaucoup de", "en": "a lot of", "uk": "багато" }
+        { "fr": "beaucoup de", "en": "a lot of", "uk": "багато" },
+        { "fr": "le marché", "en": "market", "uk": "ринок" }
       ]
     },
     {
@@ -44,7 +46,8 @@
       "uk": "На полиці п'ять книжок.",
       "fr": "Il y a cinq livres sur l'étagère.",
       "vocab": [
-        { "fr": "étagère", "en": "shelf", "uk": "полиця" }
+        { "fr": "étagère", "en": "shelf", "uk": "полиця" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {

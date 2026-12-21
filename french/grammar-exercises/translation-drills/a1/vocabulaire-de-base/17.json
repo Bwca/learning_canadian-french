@@ -21,7 +21,9 @@
       "fr": "Papa couche les enfants, puis il se couche.",
       "vocab": [
         { "fr": "le papa", "en": "dad", "uk": "тато" },
-        { "fr": "coucher", "en": "to put to bed (se coucher = to go to bed)", "uk": "вкладати спати (se coucher = лягати спати)" }
+        { "fr": "coucher", "en": "to put to bed (se coucher = to go to bed)", "uk": "вкладати спати (se coucher = лягати спати)" },
+        { "fr": "l'enfant", "en": "child", "uk": "дитина" },
+        { "fr": "puis", "en": "then", "uk": "потім" }
       ]
     },
     {
@@ -32,7 +34,8 @@
         { "fr": "la fenêtre", "en": "the window", "uk": "вікно" },
         { "fr": "le bruit", "en": "the noise", "uk": "шум" },
         { "fr": "la salle", "en": "the room / the hall", "uk": "зала, кімната" },
-        { "fr": "ouvrir", "en": "to open", "uk": "відчиняти" }
+        { "fr": "ouvrir", "en": "to open", "uk": "відчиняти" },
+        { "fr": "trop", "en": "too, too much", "uk": "занадто" }
       ]
     },
     {
@@ -42,7 +45,8 @@
       "vocab": [
         { "fr": "bientôt", "en": "soon", "uk": "незабаром" },
         { "fr": "la mer", "en": "the sea", "uk": "море" },
-        { "fr": "la journée", "en": "the day (daytime)", "uk": "день (світла частина доби)" }
+        { "fr": "la journée", "en": "the day (daytime)", "uk": "день (світла частина доби)" },
+        { "fr": "aller", "en": "to go", "uk": "іти, їхати" }
       ]
     },
     {
@@ -93,7 +97,8 @@
       "vocab": [
         { "fr": "le vieux / la vieille", "en": "the old man / the old woman", "uk": "старий / стара (людина)" },
         { "fr": "sourire", "en": "to smile", "uk": "усміхатися" },
-        { "fr": "le parc", "en": "the park", "uk": "парк" }
+        { "fr": "le parc", "en": "the park", "uk": "парк" },
+        { "fr": "l'enfant", "en": "child", "uk": "дитина" }
       ]
     },
     {
@@ -102,7 +107,8 @@
       "fr": "Je suis le premier à arriver au bureau.",
       "vocab": [
         { "fr": "le premier / la première", "en": "the first (one)", "uk": "перший / перша" },
-        { "fr": "le bureau", "en": "the office / the desk", "uk": "офіс, кабінет / письмовий стіл" }
+        { "fr": "le bureau", "en": "the office / the desk", "uk": "офіс, кабінет / письмовий стіл" },
+        { "fr": "arriver", "en": "to arrive", "uk": "приходити, приїжджати" }
       ]
     }
   ]

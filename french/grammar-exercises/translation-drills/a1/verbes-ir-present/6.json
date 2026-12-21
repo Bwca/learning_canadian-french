@@ -37,7 +37,8 @@
       "uk": "Вона має успіхи у французькій.",
       "fr": "Elle réussit en français.",
       "vocab": [
-        { "fr": "réussir en", "en": "to do well in (a subject)", "uk": "мати успіхи в (предметі)" }
+        { "fr": "réussir en", "en": "to do well in (a subject)", "uk": "мати успіхи в (предметі)" },
+        { "fr": "le français", "en": "French (language)", "uk": "французька мова" }
       ]
     },
     {
@@ -54,7 +55,8 @@
       "uk": "Ви надаєте документи.",
       "fr": "Vous fournissez les documents.",
       "vocab": [
-        { "fr": "fournir", "en": "to provide", "uk": "надавати, постачати" }
+        { "fr": "fournir", "en": "to provide", "uk": "надавати, постачати" },
+        { "fr": "le document", "en": "document", "uk": "документ" }
       ]
     },
     {
@@ -81,7 +83,8 @@
       "fr": "L'entreprise bâtit une école.",
       "vocab": [
         { "fr": "bâtir", "en": "to build", "uk": "будувати" },
-        { "fr": "entreprise", "en": "company", "uk": "компанія, підприємство" }
+        { "fr": "entreprise", "en": "company", "uk": "компанія, підприємство" },
+        { "fr": "l'école (f.)", "en": "school", "uk": "школа" }
       ]
     },
     {

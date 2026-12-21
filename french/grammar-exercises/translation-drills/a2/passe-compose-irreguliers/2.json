@@ -18,6 +18,11 @@
      "fr": "l'autobus (m.)",
      "en": "bus (Québec; France: le bus)",
      "uk": "автобус (у Квебеку; у Франції: le bus)"
+    },
+    {
+     "fr": "le matin",
+     "en": "morning",
+     "uk": "ранок"
     }
    ]
   },
@@ -42,6 +47,11 @@
      "fr": "appris",
      "en": "learned (past participle of apprendre)",
      "uk": "вивчив (дієприкметник від apprendre)"
+    },
+    {
+     "fr": "le français",
+     "en": "French (language)",
+     "uk": "французька мова"
     }
    ]
   },
@@ -54,6 +64,11 @@
      "fr": "compris",
      "en": "understood (past participle of comprendre)",
      "uk": "зрозумів (дієприкметник від comprendre)"
+    },
+    {
+     "fr": "la question",
+     "en": "question",
+     "uk": "питання"
     }
    ]
   },
@@ -61,7 +76,13 @@
    "en": "I didn't understand.",
    "uk": "Я не зрозуміла.",
    "fr": "Je n'ai pas compris.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "comprendre",
+     "en": "to understand",
+     "uk": "розуміти"
+    }
+   ]
   },
   {
    "en": "He put his keys on the table.",
@@ -72,6 +93,16 @@
      "fr": "mis",
      "en": "put (past participle of mettre)",
      "uk": "поклав (дієприкметник від mettre)"
+    },
+    {
+     "fr": "la clé",
+     "en": "key",
+     "uk": "ключ"
+    },
+    {
+     "fr": "la table",
+     "en": "table",
+     "uk": "стіл"
     }
    ]
   },
@@ -84,6 +115,11 @@
      "fr": "mettre (un vêtement)",
      "en": "to put on (clothes)",
      "uk": "вдягати (одяг)"
+    },
+    {
+     "fr": "le manteau",
+     "en": "coat",
+     "uk": "пальто"
     }
    ]
   },
@@ -91,7 +127,18 @@
    "en": "They (masc.) took the metro.",
    "uk": "Вони (чол.) поїхали на метро.",
    "fr": "Ils ont pris le métro.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "le métro",
+     "en": "subway",
+     "uk": "метро"
+    }
+   ]
   },
   {
    "en": "It took two hours.",
@@ -102,6 +149,11 @@
      "fr": "ça a pris…",
      "en": "it took… (time)",
      "uk": "це забрало… (час)"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
     }
    ]
   },
@@ -114,6 +166,16 @@
      "fr": "le frigo",
      "en": "fridge",
      "uk": "холодильник"
+    },
+    {
+     "fr": "mettre",
+     "en": "to put, to put on",
+     "uk": "класти, вдягати"
+    },
+    {
+     "fr": "le lait",
+     "en": "milk",
+     "uk": "молоко"
     }
    ]
   }

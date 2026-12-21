@@ -8,7 +8,23 @@
    "en": "In the morning, my boss writes to me.",
    "uk": "Уранці мені пише начальник.",
    "fr": "Le matin, mon patron m'écrit.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le matin",
+     "en": "morning",
+     "uk": "ранок"
+    },
+    {
+     "fr": "le patron, la patronne",
+     "en": "boss",
+     "uk": "начальник"
+    },
+    {
+     "fr": "écrire",
+     "en": "to write",
+     "uk": "писати"
+    }
+   ]
   },
   {
    "en": "I answer him right away.",
@@ -19,6 +35,11 @@
      "fr": "tout de suite",
      "en": "right away",
      "uk": "одразу"
+    },
+    {
+     "fr": "répondre",
+     "en": "to answer",
+     "uk": "відповідати"
     }
    ]
   },
@@ -31,6 +52,16 @@
      "fr": "appeler",
      "en": "direct: m'appelle",
      "uk": "прямий: m'appelle"
+    },
+    {
+     "fr": "la mère",
+     "en": "mother",
+     "uk": "мати"
+    },
+    {
+     "fr": "midi",
+     "en": "noon",
+     "uk": "полудень"
     }
    ]
   },
@@ -43,6 +74,16 @@
      "fr": "les nouvelles (f.)",
      "en": "news",
      "uk": "новини"
+    },
+    {
+     "fr": "demander",
+     "en": "to ask (for)",
+     "uk": "просити, питати"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
     }
    ]
   },
@@ -55,6 +96,16 @@
      "fr": "d'eux",
      "en": "of them (after a preposition: eux)",
      "uk": "їх (після прийменника: eux)"
+    },
+    {
+     "fr": "envoyer",
+     "en": "to send",
+     "uk": "надсилати"
+    },
+    {
+     "fr": "la photo",
+     "en": "photo",
+     "uk": "фото"
     }
    ]
   },
@@ -67,6 +118,21 @@
      "fr": "texter",
      "en": "to text (Québec)",
      "uk": "писати повідомлення (у Квебеку)"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "le texte",
+     "en": "text",
+     "uk": "текст"
+    },
+    {
+     "fr": "l'école (f.)",
+     "en": "school",
+     "uk": "школа"
     }
    ]
   },
@@ -74,13 +140,35 @@
    "en": "They don't answer me!",
    "uk": "Вони мені не відповідають!",
    "fr": "Ils ne me répondent pas!",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "répondre",
+     "en": "to answer",
+     "uk": "відповідати"
+    }
+   ]
   },
   {
    "en": "I'm going to phone them tonight.",
    "uk": "Я зателефоную їм увечері.",
    "fr": "Je vais leur téléphoner ce soir.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "téléphoner",
+     "en": "to phone",
+     "uk": "телефонувати"
+    },
+    {
+     "fr": "le soir",
+     "en": "evening",
+     "uk": "вечір"
+    }
+   ]
   },
   {
    "en": "My friend? I'm going to tell her everything tomorrow.",
@@ -91,6 +179,21 @@
      "fr": "tout lui dire",
      "en": "« tout » goes before the pronoun + infinitive",
      "uk": "« tout » стоїть перед займенником з інфінітивом"
+    },
+    {
+     "fr": "l'ami, l'amie",
+     "en": "friend",
+     "uk": "друг, подруга"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "demain",
+     "en": "tomorrow",
+     "uk": "завтра"
     }
    ]
   },
@@ -103,6 +206,11 @@
      "fr": "tu me manques",
      "en": "I miss you",
      "uk": "я за тобою сумую"
+    },
+    {
+     "fr": "l'amour (m.)",
+     "en": "love",
+     "uk": "кохання, любов"
     }
    ]
   }

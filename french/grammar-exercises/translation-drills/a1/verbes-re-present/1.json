@@ -27,7 +27,8 @@
       "uk": "Він відповідає на запитання.",
       "fr": "Il répond à la question.",
       "vocab": [
-        { "fr": "répondre à", "en": "to answer", "uk": "відповідати (на щось)" }
+        { "fr": "répondre à", "en": "to answer", "uk": "відповідати (на щось)" },
+        { "fr": "la question", "en": "question", "uk": "питання" }
       ]
     },
     {
@@ -35,7 +36,8 @@
       "uk": "Вона чує музику.",
       "fr": "Elle entend la musique.",
       "vocab": [
-        { "fr": "entendre", "en": "to hear", "uk": "чути" }
+        { "fr": "entendre", "en": "to hear", "uk": "чути" },
+        { "fr": "la musique", "en": "music", "uk": "музика" }
       ]
     },
     {
@@ -52,7 +54,8 @@
       "uk": "Ти повертаєш книжку.",
       "fr": "Tu rends le livre.",
       "vocab": [
-        { "fr": "rendre", "en": "to give back", "uk": "повертати, віддавати" }
+        { "fr": "rendre", "en": "to give back", "uk": "повертати, віддавати" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {

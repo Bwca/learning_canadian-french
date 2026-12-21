@@ -13,7 +13,8 @@
         { "fr": "le vent", "en": "the wind", "uk": "вітер" },
         { "fr": "important / importante", "en": "important", "uk": "важливий / важлива" },
         { "fr": "l'attention (f.)", "en": "the attention (faire attention = to be careful)", "uk": "увага (faire attention = бути обережним)" },
-        { "fr": "fort / forte", "en": "strong", "uk": "сильний / сильна" }
+        { "fr": "fort / forte", "en": "strong", "uk": "сильний / сильна" },
+        { "fr": "faire", "en": "to do, to make", "uk": "робити" }
       ]
     },
     {
@@ -22,7 +23,10 @@
       "fr": "Réveille-moi à sept heures, s'il te plaît, ensuite on part.",
       "vocab": [
         { "fr": "réveiller", "en": "to wake (someone) up (se réveiller = to wake up)", "uk": "будити (se réveiller = прокидатися)" },
-        { "fr": "ensuite", "en": "then / next", "uk": "потім, далі" }
+        { "fr": "ensuite", "en": "then / next", "uk": "потім, далі" },
+        { "fr": "l'heure (f.)", "en": "hour, time, o'clock", "uk": "година" },
+        { "fr": "s'il vous plaît, s'il te plaît", "en": "please", "uk": "будь ласка" },
+        { "fr": "partir", "en": "to leave", "uk": "їхати, йти, вирушати" }
       ]
     },
     {
@@ -31,7 +35,9 @@
       "fr": "Je présente mon meilleur ami à mes parents.",
       "vocab": [
         { "fr": "présenter", "en": "to present / to introduce", "uk": "представляти / знайомити" },
-        { "fr": "meilleur / meilleure", "en": "better / best", "uk": "кращий / краща, найкращий" }
+        { "fr": "meilleur / meilleure", "en": "better / best", "uk": "кращий / краща, найкращий" },
+        { "fr": "l'ami, l'amie", "en": "friend", "uk": "друг, подруга" },
+        { "fr": "les parents (m.)", "en": "parents", "uk": "батьки" }
       ]
     },
     {
@@ -49,7 +55,8 @@
       "fr": "Je promets, ne t'inquiète pas!",
       "vocab": [
         { "fr": "promettre", "en": "to promise", "uk": "обіцяти" },
-        { "fr": "s'inquiéter", "en": "to worry (s'inquiéter)", "uk": "хвилюватися, турбуватися" }
+        { "fr": "s'inquiéter", "en": "to worry (s'inquiéter)", "uk": "хвилюватися, турбуватися" },
+        { "fr": "inquiet, inquiète", "en": "worried", "uk": "стурбований" }
       ]
     },
     {
@@ -103,7 +110,8 @@
         { "fr": "approcher", "en": "to bring closer (s'approcher = to come closer)", "uk": "наближати (s'approcher = наближатися)" },
         { "fr": "couper", "en": "to cut", "uk": "різати" },
         { "fr": "le dos", "en": "the back", "uk": "спина" },
-        { "fr": "le pain", "en": "the bread", "uk": "хліб" }
+        { "fr": "le pain", "en": "the bread", "uk": "хліб" },
+        { "fr": "avoir mal à", "en": "to have a pain in, to hurt", "uk": "боліти" }
       ]
     }
   ]

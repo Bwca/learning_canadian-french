@@ -27,7 +27,8 @@
       "uk": "Моя подруга живе в Шербруку.",
       "fr": "Mon amie habite à Sherbrooke.",
       "vocab": [
-        { "fr": "amie", "en": "friend (fem.)", "uk": "подруга (жін. р.)" }
+        { "fr": "amie", "en": "friend (fem.)", "uk": "подруга (жін. р.)" },
+        { "fr": "habiter", "en": "to live (somewhere)", "uk": "жити, мешкати" }
       ]
     },
     {
@@ -35,7 +36,8 @@
       "uk": "Твоя школа велика.",
       "fr": "Ton école est grande.",
       "vocab": [
-        { "fr": "école", "en": "school (fem.)", "uk": "школа (жін. р.)" }
+        { "fr": "école", "en": "school (fem.)", "uk": "школа (жін. р.)" },
+        { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
     {
@@ -61,7 +63,8 @@
       "uk": "Наша сусідка має собаку.",
       "fr": "Notre voisine a un chien.",
       "vocab": [
-        { "fr": "voisine", "en": "neighbour (fem.)", "uk": "сусідка (жін. р.)" }
+        { "fr": "voisine", "en": "neighbour (fem.)", "uk": "сусідка (жін. р.)" },
+        { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     },
     {
@@ -69,7 +72,8 @@
       "uk": "Ваші зошити на столі.",
       "fr": "Vos cahiers sont sur la table.",
       "vocab": [
-        { "fr": "cahier", "en": "notebook (masc.)", "uk": "зошит (чол. р.)" }
+        { "fr": "cahier", "en": "notebook (masc.)", "uk": "зошит (чол. р.)" },
+        { "fr": "la table", "en": "table", "uk": "стіл" }
       ]
     },
     {
@@ -87,7 +91,8 @@
       "fr": "Leurs enfants jouent au hockey.",
       "vocab": [
         { "fr": "enfant", "en": "child", "uk": "дитина" },
-        { "fr": "jouer à", "en": "to play (a sport or game)", "uk": "грати в (спорт чи гру)" }
+        { "fr": "jouer à", "en": "to play (a sport or game)", "uk": "грати в (спорт чи гру)" },
+        { "fr": "le hockey", "en": "hockey", "uk": "хокей" }
       ]
     }
   ]

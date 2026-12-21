@@ -18,6 +18,16 @@
      "fr": "raconter",
      "en": "to tell (a story)",
      "uk": "розповідати"
+    },
+    {
+     "fr": "la grand-mère",
+     "en": "grandmother",
+     "uk": "бабуся"
+    },
+    {
+     "fr": "l'histoire (f.)",
+     "en": "story, history",
+     "uk": "історія"
     }
    ]
   },
@@ -30,6 +40,16 @@
      "fr": "nous, vous",
      "en": "to us, to you",
      "uk": "нам, вам"
+    },
+    {
+     "fr": "écrire",
+     "en": "to write",
+     "uk": "писати"
+    },
+    {
+     "fr": "l'appartement (m.)",
+     "en": "apartment",
+     "uk": "квартира"
     }
    ]
   },
@@ -37,37 +57,108 @@
    "en": "He's phoning us tonight.",
    "uk": "Він телефонує нам сьогодні ввечері.",
    "fr": "Il nous téléphone ce soir.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le téléphone",
+     "en": "phone",
+     "uk": "телефон"
+    },
+    {
+     "fr": "le soir",
+     "en": "evening",
+     "uk": "вечір"
+    }
+   ]
   },
   {
    "en": "We're giving you (plural) the keys.",
    "uk": "Ми даємо вам ключі.",
    "fr": "Nous vous donnons les clés.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "donner",
+     "en": "to give",
+     "uk": "давати"
+    },
+    {
+     "fr": "la clé",
+     "en": "key",
+     "uk": "ключ"
+    }
+   ]
   },
   {
    "en": "The teacher is asking us a question.",
    "uk": "Учитель ставить нам запитання.",
    "fr": "Le prof nous pose une question.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le, la prof",
+     "en": "teacher",
+     "uk": "викладач"
+    },
+    {
+     "fr": "poser",
+     "en": "to put, to ask (a question)",
+     "uk": "класти, ставити (запитання)"
+    },
+    {
+     "fr": "la question",
+     "en": "question",
+     "uk": "питання"
+    }
+   ]
   },
   {
    "en": "I'm sending you (formal) the form.",
    "uk": "Я надсилаю вам бланк.",
    "fr": "Je vous envoie le formulaire.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "envoyer",
+     "en": "to send",
+     "uk": "надсилати"
+    },
+    {
+     "fr": "le formulaire",
+     "en": "form",
+     "uk": "бланк, анкета"
+    }
+   ]
   },
   {
    "en": "They're talking to us in English.",
    "uk": "Вони говорять із нами англійською.",
    "fr": "Ils nous parlent en anglais.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "parler",
+     "en": "to speak, to talk",
+     "uk": "говорити"
+    },
+    {
+     "fr": "l'anglais (m.)",
+     "en": "English (language)",
+     "uk": "англійська мова"
+    }
+   ]
   },
   {
    "en": "I'm saying thank you to you (plural)!",
    "uk": "Я кажу вам дякую!",
    "fr": "Je vous dis merci!",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "dire",
+     "en": "to say, to tell",
+     "uk": "казати"
+    },
+    {
+     "fr": "merci",
+     "en": "thank you",
+     "uk": "дякую"
+    }
+   ]
   },
   {
    "en": "Our neighbours lend us their snowblower.",
@@ -78,6 +169,16 @@
      "fr": "la souffleuse",
      "en": "snowblower (Québec; France: la fraiseuse à neige)",
      "uk": "снігоприбирач (у Квебеку; у Франції: la fraiseuse à neige)"
+    },
+    {
+     "fr": "le voisin, la voisine",
+     "en": "neighbour",
+     "uk": "сусід"
+    },
+    {
+     "fr": "prêter",
+     "en": "to lend",
+     "uk": "позичати"
     }
    ]
   },
@@ -90,6 +191,11 @@
      "fr": "demander à",
      "en": "to ask (someone)",
      "uk": "питати когось"
+    },
+    {
+     "fr": "le prix",
+     "en": "price, prize",
+     "uk": "ціна, приз"
     }
    ]
   }

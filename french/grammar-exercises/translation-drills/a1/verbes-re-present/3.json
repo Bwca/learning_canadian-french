@@ -9,7 +9,8 @@
       "uk": "Я не чую телефону.",
       "fr": "Je n'entends pas le téléphone.",
       "vocab": [
-        { "fr": "entendre", "en": "to hear", "uk": "чути" }
+        { "fr": "entendre", "en": "to hear", "uk": "чути" },
+        { "fr": "le téléphone", "en": "phone", "uk": "телефон" }
       ]
     },
     {
@@ -34,7 +35,8 @@
       "uk": "Ви чекаєте на таксі? (з est-ce que)",
       "fr": "Est-ce que vous attendez le taxi?",
       "vocab": [
-        { "fr": "attendre", "en": "to wait for", "uk": "чекати (на когось/щось)" }
+        { "fr": "attendre", "en": "to wait for", "uk": "чекати (на когось/щось)" },
+        { "fr": "le taxi", "en": "taxi", "uk": "таксі" }
       ]
     },
     {
@@ -69,7 +71,8 @@
       "uk": "Собака кусається? (з est-ce que)",
       "fr": "Est-ce que le chien mord?",
       "vocab": [
-        { "fr": "mordre", "en": "to bite", "uk": "кусати" }
+        { "fr": "mordre", "en": "to bite", "uk": "кусати" },
+        { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     },
     {
@@ -86,7 +89,8 @@
       "uk": "Вони (чол.) повертають книжки? (з est-ce que)",
       "fr": "Est-ce qu'ils rendent les livres?",
       "vocab": [
-        { "fr": "rendre", "en": "to give back", "uk": "повертати, віддавати" }
+        { "fr": "rendre", "en": "to give back", "uk": "повертати, віддавати" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     }
   ]

@@ -41,7 +41,8 @@
       "uk": "Діти хочуть спати.",
       "fr": "Les enfants ont sommeil.",
       "vocab": [
-        { "fr": "avoir sommeil", "en": "to be sleepy", "uk": "хотіти спати" }
+        { "fr": "avoir sommeil", "en": "to be sleepy", "uk": "хотіти спати" },
+        { "fr": "l'enfant", "en": "child", "uk": "дитина" }
       ]
     },
     {
@@ -49,32 +50,41 @@
       "uk": "Він боїться собак.",
       "fr": "Il a peur des chiens.",
       "vocab": [
-        { "fr": "avoir peur de", "en": "to be scared of", "uk": "боятися (когось, чогось)" }
+        { "fr": "avoir peur de", "en": "to be scared of", "uk": "боятися (когось, чогось)" },
+        { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     },
     {
       "en": "I'm not hungry.",
       "uk": "Я не голодний.",
       "fr": "Je n'ai pas faim.",
-      "vocab": []
+      "vocab": [
+        { "fr": "avoir faim", "en": "to be hungry", "uk": "бути голодним" }
+      ]
     },
     {
       "en": "Are you cold? (formal)",
       "uk": "Вам холодно?",
       "fr": "Est-ce que vous avez froid?",
-      "vocab": []
+      "vocab": [
+        { "fr": "avoir froid, il fait froid", "en": "cold", "uk": "холодно" }
+      ]
     },
     {
       "en": "They (fem.) are thirsty.",
       "uk": "Вони (жін.) хочуть пити.",
       "fr": "Elles ont soif.",
-      "vocab": []
+      "vocab": [
+        { "fr": "avoir soif", "en": "to be thirsty", "uk": "хотіти пити" }
+      ]
     },
     {
       "en": "I'm not scared.",
       "uk": "Я не боюся.",
       "fr": "Je n'ai pas peur.",
-      "vocab": []
+      "vocab": [
+        { "fr": "avoir peur", "en": "to be afraid", "uk": "боятися" }
+      ]
     }
   ]
 }

@@ -37,7 +37,8 @@
       "vocab": [
         { "fr": "couleur", "en": "color", "uk": "колір" },
         { "fr": "du", "en": "of the (de + le)", "uk": "du = (de + le)" },
-        { "fr": "ciel", "en": "sky", "uk": "небо" }
+        { "fr": "ciel", "en": "sky", "uk": "небо" },
+        { "fr": "bleu", "en": "blue", "uk": "синій, блакитний" }
       ]
     },
     {

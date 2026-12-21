@@ -25,7 +25,8 @@
       "uk": "Ми не любимо холод.",
       "fr": "Nous n'aimons pas le froid.",
       "vocab": [
-        { "fr": "froid", "en": "cold (noun)", "uk": "холод" }
+        { "fr": "froid", "en": "cold (noun)", "uk": "холод" },
+        { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     },
     {
@@ -65,7 +66,8 @@
       "uk": "Ми не говоримо італійською.",
       "fr": "Nous ne parlons pas italien.",
       "vocab": [
-        { "fr": "italien", "en": "Italian", "uk": "італійська (мова)" }
+        { "fr": "italien", "en": "Italian", "uk": "італійська (мова)" },
+        { "fr": "parler", "en": "to speak, to talk", "uk": "говорити" }
       ]
     },
     {

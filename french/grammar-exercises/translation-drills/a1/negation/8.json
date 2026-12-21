@@ -72,7 +72,9 @@
       "en": "She is not twenty years old.",
       "uk": "Їй не двадцять років.",
       "fr": "Elle n'a pas vingt ans.",
-      "vocab": []
+      "vocab": [
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
+      ]
     },
     {
       "en": "We do not have time.",

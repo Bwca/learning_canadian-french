@@ -45,7 +45,8 @@
       "uk": "Хлопчик високий.",
       "fr": "Le garçon est grand.",
       "vocab": [
-        { "fr": "garçon", "en": "boy", "uk": "хлопчик" }
+        { "fr": "garçon", "en": "boy", "uk": "хлопчик" },
+        { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
     {
@@ -53,7 +54,8 @@
       "uk": "Хлопчики високі.",
       "fr": "Les garçons sont grands.",
       "vocab": [
-        { "fr": "garçon", "en": "boy", "uk": "хлопчик" }
+        { "fr": "garçon", "en": "boy", "uk": "хлопчик" },
+        { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
     {
@@ -89,7 +91,8 @@
       "fr": "Les pommes sont vertes.",
       "vocab": [
         { "fr": "pomme", "en": "apple", "uk": "яблуко" },
-        { "fr": "verte", "en": "green (fem.)", "uk": "зелений (жін. р.)" }
+        { "fr": "verte", "en": "green (fem.)", "uk": "зелений (жін. р.)" },
+        { "fr": "vert", "en": "green", "uk": "зелений" }
       ]
     }
   ]

@@ -13,6 +13,11 @@
      "fr": "parler de",
      "en": "to talk about",
      "uk": "говорити про"
+    },
+    {
+     "fr": "le film",
+     "en": "movie",
+     "uk": "фільм"
     }
    ]
   },
@@ -25,6 +30,11 @@
      "fr": "avoir besoin de",
      "en": "to need",
      "uk": "потребувати"
+    },
+    {
+     "fr": "la clé",
+     "en": "key",
+     "uk": "ключ"
     }
    ]
   },
@@ -37,6 +47,11 @@
      "fr": "jouer de",
      "en": "to play (an instrument)",
      "uk": "грати на (інструменті)"
+    },
+    {
+     "fr": "le piano",
+     "en": "piano",
+     "uk": "піаніно"
     }
    ]
   },
@@ -44,7 +59,18 @@
    "en": "She plays the guitar.",
    "uk": "Вона грає на гітарі.",
    "fr": "Elle joue de la guitare.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "jouer",
+     "en": "to play",
+     "uk": "грати"
+    },
+    {
+     "fr": "la guitare",
+     "en": "guitar",
+     "uk": "гітара"
+    }
+   ]
   },
   {
    "en": "We play hockey.",
@@ -55,6 +81,11 @@
      "fr": "jouer à",
      "en": "to play (a sport or game) — compare « jouer du piano »",
      "uk": "грати в (спорт, гру) — порівняйте « jouer du piano »"
+    },
+    {
+     "fr": "le hockey",
+     "en": "hockey",
+     "uk": "хокей"
     }
    ]
   },
@@ -67,6 +98,11 @@
      "fr": "avoir peur de",
      "en": "to be afraid of",
      "uk": "боятися"
+    },
+    {
+     "fr": "le chien",
+     "en": "dog",
+     "uk": "собака"
     }
    ]
   },
@@ -74,7 +110,18 @@
    "en": "Are you talking about the teachers?",
    "uk": "Ти говориш про вчителів?",
    "fr": "Est-ce que tu parles des professeurs?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "parler",
+     "en": "to speak, to talk",
+     "uk": "говорити"
+    },
+    {
+     "fr": "le, la prof",
+     "en": "teacher",
+     "uk": "викладач"
+    }
+   ]
   },
   {
    "en": "He takes care of the garden.",
@@ -85,6 +132,11 @@
      "fr": "s'occuper de",
      "en": "to take care of, to look after",
      "uk": "доглядати, займатися"
+    },
+    {
+     "fr": "le jardin",
+     "en": "garden",
+     "uk": "сад, город"
     }
    ]
   },
@@ -97,6 +149,11 @@
      "fr": "penser à",
      "en": "to think about — with à, not de",
      "uk": "думати про — з à, не з de"
+    },
+    {
+     "fr": "le voyage, voyager",
+     "en": "trip, to travel",
+     "uk": "подорож, подорожувати"
     }
    ]
   },
@@ -109,6 +166,16 @@
      "fr": "de chez",
      "en": "from someone's place — « chez » keeps its article: de chez le dentiste",
      "uk": "від когось — після « chez » артикль лишається: de chez le dentiste"
+    },
+    {
+     "fr": "revenir",
+     "en": "to come back",
+     "uk": "повертатися"
+    },
+    {
+     "fr": "le, la dentiste",
+     "en": "dentist",
+     "uk": "стоматолог"
     }
    ]
   }

@@ -42,7 +42,8 @@
       "uk": "Тварина велика.",
       "fr": "L'animal est grand.",
       "vocab": [
-        { "fr": "animal", "en": "animal", "uk": "тварина" }
+        { "fr": "animal", "en": "animal", "uk": "тварина" },
+        { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
     {
@@ -50,7 +51,8 @@
       "uk": "Тварини великі.",
       "fr": "Les animaux sont grands.",
       "vocab": [
-        { "fr": "animaux", "en": "animals", "uk": "тварини" }
+        { "fr": "animaux", "en": "animals", "uk": "тварини" },
+        { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
     {

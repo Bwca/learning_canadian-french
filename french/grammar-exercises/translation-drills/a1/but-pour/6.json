@@ -13,6 +13,16 @@
      "fr": "tellement",
      "en": "so (very) — in Québec far more common than « si » in speech",
      "uk": "так, такий — у Квебеку в розмові значно частіше, ніж « si »"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "avoir froid, il fait froid",
+     "en": "cold",
+     "uk": "холодно"
     }
    ]
   },
@@ -25,6 +35,11 @@
      "fr": "tellement",
      "en": "so (very) — in Québec far more common than « si » in speech",
      "uk": "так, такий — у Квебеку в розмові значно частіше, ніж « si »"
+    },
+    {
+     "fr": "gentil, gentille",
+     "en": "kind, nice",
+     "uk": "милий, добрий"
     }
    ]
   },
@@ -37,6 +52,11 @@
      "fr": "tellement de + noun",
      "en": "so much, so many (no article: tellement de neige)",
      "uk": "стільки, так багато (без артикля: tellement de neige)"
+    },
+    {
+     "fr": "la neige, neiger",
+     "en": "snow, to snow",
+     "uk": "сніг, іде сніг"
     }
    ]
   },
@@ -49,6 +69,11 @@
      "fr": "tellement de + noun",
      "en": "so much, so many (no article: tellement de neige)",
      "uk": "стільки, так багато (без артикля: tellement de neige)"
+    },
+    {
+     "fr": "le travail",
+     "en": "work, job",
+     "uk": "робота"
     }
    ]
   },
@@ -61,6 +86,16 @@
      "fr": "tellement",
      "en": "so (very) — in Québec far more common than « si » in speech",
      "uk": "так, такий — у Квебеку в розмові значно частіше, ніж « si »"
+    },
+    {
+     "fr": "parler",
+     "en": "to speak, to talk",
+     "uk": "говорити"
+    },
+    {
+     "fr": "vite",
+     "en": "fast, quickly",
+     "uk": "швидко"
     }
    ]
   },
@@ -78,6 +113,16 @@
      "fr": "le divan",
      "en": "couch (Québec; France: le canapé)",
      "uk": "диван (у Квебеку; у Франції: le canapé)"
+    },
+    {
+     "fr": "fatigué",
+     "en": "tired",
+     "uk": "втомлений"
+    },
+    {
+     "fr": "dormir",
+     "en": "to sleep",
+     "uk": "спати"
     }
    ]
   },
@@ -90,6 +135,16 @@
      "fr": "pas si",
      "en": "not so, not that — « si » is the usual word after a negative",
      "uk": "не такий уже — після заперечення зазвичай « si »"
+    },
+    {
+     "fr": "l'appartement (m.)",
+     "en": "apartment",
+     "uk": "квартира"
+    },
+    {
+     "fr": "grand",
+     "en": "big, tall",
+     "uk": "великий, високий"
     }
    ]
   },
@@ -114,6 +169,11 @@
      "fr": "du monde",
      "en": "people, a crowd (always singular)",
      "uk": "люди, натовп (завжди однина)"
+    },
+    {
+     "fr": "tellement",
+     "en": "so (very)",
+     "uk": "так, такий"
     }
    ]
   },
@@ -126,6 +186,16 @@
      "fr": "content de + infinitive",
      "en": "happy to",
      "uk": "радий (щось робити)"
+    },
+    {
+     "fr": "tellement",
+     "en": "so (very)",
+     "uk": "так, такий"
+    },
+    {
+     "fr": "voir",
+     "en": "to see",
+     "uk": "бачити"
     }
    ]
   }

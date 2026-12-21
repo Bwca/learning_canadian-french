@@ -52,7 +52,8 @@
       "uk": "Вони (чол.) не дивляться фільмів.",
       "fr": "Ils ne regardent pas de films.",
       "vocab": [
-        { "fr": "film", "en": "movie", "uk": "фільм" }
+        { "fr": "film", "en": "movie", "uk": "фільм" },
+        { "fr": "regarder", "en": "to watch, to look at", "uk": "дивитися" }
       ]
     },
     {
@@ -60,7 +61,8 @@
       "uk": "Я не говорю англійською.",
       "fr": "Je ne parle pas anglais.",
       "vocab": [
-        { "fr": "anglais", "en": "English", "uk": "англійська (мова)" }
+        { "fr": "anglais", "en": "English", "uk": "англійська (мова)" },
+        { "fr": "parler", "en": "to speak, to talk", "uk": "говорити" }
       ]
     },
     {

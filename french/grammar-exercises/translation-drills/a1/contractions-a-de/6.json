@@ -13,6 +13,16 @@
      "fr": "à + le = au, à + les = aux",
      "en": "à + la and à + l' don't change",
      "uk": "à + la і à + l' не змінюються"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le parc",
+     "en": "park",
+     "uk": "парк"
     }
    ]
   },
@@ -25,6 +35,16 @@
      "fr": "de + le = du, de + les = des",
      "en": "de + la and de + l' don't change",
      "uk": "de + la і de + l' не змінюються"
+    },
+    {
+     "fr": "revenir",
+     "en": "to come back",
+     "uk": "повертатися"
+    },
+    {
+     "fr": "le parc",
+     "en": "park",
+     "uk": "парк"
     }
    ]
   },
@@ -32,13 +52,35 @@
    "en": "We're going to the library.",
    "uk": "Ми йдемо в бібліотеку.",
    "fr": "Nous allons à la bibliothèque.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "la bibliothèque",
+     "en": "library",
+     "uk": "бібліотека"
+    }
+   ]
   },
   {
    "en": "We're coming out of the library.",
    "uk": "Ми виходимо з бібліотеки.",
    "fr": "Nous sortons de la bibliothèque.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "sortir",
+     "en": "to go out",
+     "uk": "виходити"
+    },
+    {
+     "fr": "la bibliothèque",
+     "en": "library",
+     "uk": "бібліотека"
+    }
+   ]
   },
   {
    "en": "She's talking to the children.",
@@ -49,6 +91,11 @@
      "fr": "parler à",
      "en": "to talk to",
      "uk": "говорити з"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
     }
    ]
   },
@@ -61,6 +108,11 @@
      "fr": "parler de",
      "en": "to talk about",
      "uk": "говорити про"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
     }
    ]
   },
@@ -68,13 +120,35 @@
    "en": "He's going to the airport.",
    "uk": "Він їде в аеропорт.",
    "fr": "Il va à l'aéroport.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "l'aéroport (m.)",
+     "en": "airport",
+     "uk": "аеропорт"
+    }
+   ]
   },
   {
    "en": "He's arriving from the airport.",
    "uk": "Він приїжджає з аеропорту.",
    "fr": "Il arrive de l'aéroport.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "arriver",
+     "en": "to arrive",
+     "uk": "приходити, приїжджати"
+    },
+    {
+     "fr": "l'aéroport (m.)",
+     "en": "airport",
+     "uk": "аеропорт"
+    }
+   ]
   },
   {
    "en": "I'm going to the convenience store, it's near the church.",
@@ -85,6 +159,21 @@
      "fr": "le dépanneur",
      "en": "convenience store (Québec)",
      "uk": "магазинчик біля дому (у Квебеку)"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "près de",
+     "en": "near",
+     "uk": "біля, поблизу"
+    },
+    {
+     "fr": "l'église (f.)",
+     "en": "church",
+     "uk": "церква"
     }
    ]
   },
@@ -92,7 +181,28 @@
    "en": "They're going to the stores and coming back from the market.",
    "uk": "Вони йдуть по магазинах і повертаються з ринку.",
    "fr": "Ils vont aux magasins et reviennent du marché.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le magasin",
+     "en": "store",
+     "uk": "магазин"
+    },
+    {
+     "fr": "revenir",
+     "en": "to come back",
+     "uk": "повертатися"
+    },
+    {
+     "fr": "le marché",
+     "en": "market",
+     "uk": "ринок"
+    }
+   ]
   }
  ]
 }

@@ -9,7 +9,8 @@
       "uk": "Я не дочитую книжку.",
       "fr": "Je ne finis pas le livre.",
       "vocab": [
-        { "fr": "finir", "en": "to finish", "uk": "закінчувати" }
+        { "fr": "finir", "en": "to finish", "uk": "закінчувати" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {
@@ -18,7 +19,8 @@
       "fr": "Est-ce que tu choisis le chandail rouge?",
       "vocab": [
         { "fr": "choisir", "en": "to choose", "uk": "вибирати" },
-        { "fr": "chandail", "en": "sweater (Québec)", "uk": "светр (у Квебеку)" }
+        { "fr": "chandail", "en": "sweater (Québec)", "uk": "светр (у Квебеку)" },
+        { "fr": "rouge", "en": "red", "uk": "червоний" }
       ]
     },
     {
@@ -77,7 +79,8 @@
       "uk": "Вона не годує собаку.",
       "fr": "Elle ne nourrit pas le chien.",
       "vocab": [
-        { "fr": "nourrir", "en": "to feed", "uk": "годувати" }
+        { "fr": "nourrir", "en": "to feed", "uk": "годувати" },
+        { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     },
     {

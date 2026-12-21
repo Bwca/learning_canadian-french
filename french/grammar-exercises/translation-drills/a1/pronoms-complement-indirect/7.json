@@ -13,6 +13,16 @@
      "fr": "plaire à",
      "en": "to please — « ça me plaît » = I like it (literally «it pleases me»)",
      "uk": "подобатися — « ça me plaît » = мені подобається"
+    },
+    {
+     "fr": "le chandail",
+     "en": "sweater (Québec; France: le pull)",
+     "uk": "светр (у Квебеку; у Франції: le pull)"
+    },
+    {
+     "fr": "s'il vous plaît, s'il te plaît",
+     "en": "please",
+     "uk": "будь ласка"
     }
    ]
   },
@@ -25,6 +35,16 @@
      "fr": "ça me tente",
      "en": "I feel like it (Québec; France: ça me dit, j'ai envie)",
      "uk": "мені хочеться (у Квебеку; у Франції: ça me dit, j'ai envie)"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le cinéma",
+     "en": "cinema, movie theatre",
+     "uk": "кінотеатр"
     }
    ]
   },
@@ -49,6 +69,11 @@
      "fr": "aller bien à",
      "en": "to suit, to look good on",
      "uk": "личити"
+    },
+    {
+     "fr": "la robe",
+     "en": "dress",
+     "uk": "сукня"
     }
    ]
   },
@@ -73,6 +98,11 @@
      "fr": "faire mal à",
      "en": "to hurt — « ça me fait mal » = it hurts (me)",
      "uk": "боліти — « ça me fait mal » = мені болить"
+    },
+    {
+     "fr": "le dos",
+     "en": "back",
+     "uk": "спина"
     }
    ]
   },
@@ -109,6 +139,11 @@
      "fr": "manquer à",
      "en": "the thing missed is the subject: « mes parents me manquent »",
      "uk": "той, за ким сумують, — підмет: « mes parents me manquent »"
+    },
+    {
+     "fr": "les parents (m.)",
+     "en": "parents",
+     "uk": "батьки"
     }
    ]
   },

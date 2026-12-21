@@ -18,7 +18,8 @@
       "uk": "Ти пишеш Марі повідомлення.",
       "fr": "Tu textes Marie.",
       "vocab": [
-        { "fr": "texter", "en": "to text (Québec)", "uk": "писати повідомлення (у Квебеку)" }
+        { "fr": "texter", "en": "to text (Québec)", "uk": "писати повідомлення (у Квебеку)" },
+        { "fr": "le texte", "en": "text", "uk": "текст" }
       ]
     },
     {
@@ -28,7 +29,8 @@
       "vocab": [
         { "fr": "stationner", "en": "to park (Québec)", "uk": "паркувати (у Квебеку)" },
         { "fr": "auto", "en": "car", "uk": "машина" },
-        { "fr": "devant", "en": "in front of", "uk": "перед" }
+        { "fr": "devant", "en": "in front of", "uk": "перед" },
+        { "fr": "la maison", "en": "house, home", "uk": "будинок, дім" }
       ]
     },
     {
@@ -54,7 +56,8 @@
       "uk": "Ви балакаєте по телефону.",
       "fr": "Vous jasez au téléphone.",
       "vocab": [
-        { "fr": "jaser", "en": "to chat (Québec)", "uk": "балакати, теревенити (у Квебеку)" }
+        { "fr": "jaser", "en": "to chat (Québec)", "uk": "балакати, теревенити (у Квебеку)" },
+        { "fr": "le téléphone", "en": "phone", "uk": "телефон" }
       ]
     },
     {

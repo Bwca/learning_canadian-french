@@ -18,7 +18,8 @@
       "uk": "Нам потрібна машина.",
       "fr": "Nous avons besoin d'une voiture.",
       "vocab": [
-        { "fr": "voiture", "en": "car", "uk": "машина, автомобіль" }
+        { "fr": "voiture", "en": "car", "uk": "машина, автомобіль" },
+        { "fr": "avoir besoin de", "en": "to need", "uk": "потребувати" }
       ]
     },
     {
@@ -27,7 +28,8 @@
       "fr": "J'ai envie de manger une crème glacée.",
       "vocab": [
         { "fr": "avoir envie de", "en": "to feel like", "uk": "хотіти, мати бажання" },
-        { "fr": "crème glacée", "en": "ice cream (France: glace)", "uk": "морозиво (у Франції: glace)" }
+        { "fr": "crème glacée", "en": "ice cream (France: glace)", "uk": "морозиво (у Франції: glace)" },
+        { "fr": "manger", "en": "to eat", "uk": "їсти" }
       ]
     },
     {
@@ -35,7 +37,8 @@
       "uk": "Їй хочеться потанцювати.",
       "fr": "Elle a envie de danser.",
       "vocab": [
-        { "fr": "danser", "en": "to dance", "uk": "танцювати" }
+        { "fr": "danser", "en": "to dance", "uk": "танцювати" },
+        { "fr": "avoir envie de", "en": "to feel like", "uk": "хотіти" }
       ]
     },
     {
@@ -51,7 +54,8 @@
       "uk": "Ми не можемо дочекатися, коли тебе побачимо.",
       "fr": "Nous avons hâte de te voir.",
       "vocab": [
-        { "fr": "voir", "en": "to see", "uk": "бачити" }
+        { "fr": "voir", "en": "to see", "uk": "бачити" },
+        { "fr": "avoir hâte de", "en": "to look forward to", "uk": "з нетерпінням чекати" }
       ]
     },
     {
@@ -60,7 +64,8 @@
       "fr": "Est-ce que tu as le goût d'aller au cinéma?",
       "vocab": [
         { "fr": "avoir le goût de", "en": "to feel like (Québec)", "uk": "хотіти (у Квебеку)" },
-        { "fr": "cinéma", "en": "movies", "uk": "кіно" }
+        { "fr": "cinéma", "en": "movies", "uk": "кіно" },
+        { "fr": "aller", "en": "to go", "uk": "іти, їхати" }
       ]
     },
     {
@@ -68,14 +73,19 @@
       "uk": "Йому треба поспати.",
       "fr": "Il a besoin de dormir.",
       "vocab": [
-        { "fr": "dormir", "en": "to sleep", "uk": "спати" }
+        { "fr": "dormir", "en": "to sleep", "uk": "спати" },
+        { "fr": "avoir besoin de", "en": "to need", "uk": "потребувати" }
       ]
     },
     {
       "en": "I don't feel like working today.",
       "uk": "Мені не хочеться сьогодні працювати.",
       "fr": "Je n'ai pas envie de travailler aujourd'hui.",
-      "vocab": []
+      "vocab": [
+        { "fr": "avoir envie de", "en": "to feel like", "uk": "хотіти" },
+        { "fr": "travailler", "en": "to work", "uk": "працювати" },
+        { "fr": "aujourd'hui", "en": "today", "uk": "сьогодні" }
+      ]
     },
     {
       "en": "The children can't wait to play outside.",
@@ -83,7 +93,9 @@
       "fr": "Les enfants ont hâte de jouer dehors.",
       "vocab": [
         { "fr": "jouer", "en": "to play", "uk": "гратися" },
-        { "fr": "dehors", "en": "outside", "uk": "надворі, надвір" }
+        { "fr": "dehors", "en": "outside", "uk": "надворі, надвір" },
+        { "fr": "l'enfant", "en": "child", "uk": "дитина" },
+        { "fr": "avoir hâte de", "en": "to look forward to", "uk": "з нетерпінням чекати" }
       ]
     }
   ]

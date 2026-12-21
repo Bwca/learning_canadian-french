@@ -8,13 +8,45 @@
    "en": "What will you have, ma'am?",
    "uk": "Що ви будете, пані?",
    "fr": "Qu'est-ce que vous prenez, madame?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "madame",
+     "en": "madam, Mrs.",
+     "uk": "пані"
+    }
+   ]
   },
   {
    "en": "I'll have a latte and a muffin.",
    "uk": "Я буду лате й мафін.",
    "fr": "Je prends un café au lait et un muffin.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "le café",
+     "en": "coffee, café",
+     "uk": "кава, кав'ярня"
+    },
+    {
+     "fr": "le lait",
+     "en": "milk",
+     "uk": "молоко"
+    },
+    {
+     "fr": "le muffin",
+     "en": "muffin",
+     "uk": "мафін"
+    }
+   ]
   },
   {
    "en": "My husband has tea without sugar.",
@@ -25,6 +57,26 @@
      "fr": "sans",
      "en": "without",
      "uk": "без"
+    },
+    {
+     "fr": "le mari",
+     "en": "husband",
+     "uk": "чоловік"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "le thé",
+     "en": "tea",
+     "uk": "чай"
+    },
+    {
+     "fr": "le sucre",
+     "en": "sugar",
+     "uk": "цукор"
     }
    ]
   },
@@ -37,6 +89,11 @@
      "fr": "pour emporter",
      "en": "to go, takeout (Québec also: pour apporter)",
      "uk": "з собою (у Квебеку також: pour apporter)"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
     }
    ]
   },
@@ -49,6 +106,11 @@
      "fr": "le débit",
      "en": "debit card payment (Québec: payer par débit / par Interac)",
      "uk": "оплата дебетовою карткою (у Квебеку: payer par débit / par Interac)"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
     }
    ]
   },
@@ -56,31 +118,116 @@
    "en": "Sorry, I don't understand the waiter.",
    "uk": "Вибачте, я не розумію офіціанта.",
    "fr": "Désolé, je ne comprends pas le serveur.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "désolé",
+     "en": "sorry",
+     "uk": "перепрошую, мені шкода"
+    },
+    {
+     "fr": "comprendre",
+     "en": "to understand",
+     "uk": "розуміти"
+    },
+    {
+     "fr": "le serveur, la serveuse",
+     "en": "waiter",
+     "uk": "офіціант"
+    }
+   ]
   },
   {
    "en": "He speaks fast, but I'm learning!",
    "uk": "Він говорить швидко, але я вчуся!",
    "fr": "Il parle vite, mais j'apprends!",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "parler",
+     "en": "to speak, to talk",
+     "uk": "говорити"
+    },
+    {
+     "fr": "vite",
+     "en": "fast, quickly",
+     "uk": "швидко"
+    },
+    {
+     "fr": "apprendre",
+     "en": "to learn",
+     "uk": "вчити, вивчати"
+    }
+   ]
   },
   {
    "en": "The children are having hot chocolate.",
    "uk": "Діти п'ють гарячий шоколад.",
    "fr": "Les enfants prennent un chocolat chaud.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "le chocolat",
+     "en": "chocolate",
+     "uk": "шоколад"
+    },
+    {
+     "fr": "chaud",
+     "en": "hot, warm",
+     "uk": "гарячий, теплий"
+    }
+   ]
   },
   {
    "en": "I'm taking a photo of the croissants.",
    "uk": "Я фотографую круасани.",
    "fr": "Je prends une photo des croissants.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "la photo",
+     "en": "photo",
+     "uk": "фото"
+    },
+    {
+     "fr": "le croissant",
+     "en": "croissant",
+     "uk": "круасан"
+    }
+   ]
   },
   {
    "en": "After the café, we're taking the bus.",
    "uk": "Після кав'ярні ми сідаємо на автобус.",
    "fr": "Après le café, on prend l'autobus.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le café",
+     "en": "coffee, café",
+     "uk": "кава, кав'ярня"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "l'autobus (m.)",
+     "en": "bus (Québec; France: le bus)",
+     "uk": "автобус (у Квебеку; у Франції: le bus)"
+    }
+   ]
   }
  ]
 }

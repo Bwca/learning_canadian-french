@@ -13,6 +13,16 @@
      "fr": "à l'intérieur (de)",
      "en": "inside, within",
      "uk": "всередині"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "jouer",
+     "en": "to play",
+     "uk": "грати"
     }
    ]
   },
@@ -25,6 +35,16 @@
      "fr": "dehors",
      "en": "outside (on its own; with a noun: à l'extérieur de)",
      "uk": "надворі (окремо; з іменником: à l'extérieur de)"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "avoir froid, il fait froid",
+     "en": "cold",
+     "uk": "холодно"
     }
    ]
   },
@@ -42,6 +62,11 @@
      "fr": "l'immeuble (m.)",
      "en": "building",
      "uk": "будинок, будівля"
+    },
+    {
+     "fr": "attendre",
+     "en": "to wait (for)",
+     "uk": "чекати"
     }
    ]
   },
@@ -54,6 +79,16 @@
      "fr": "au-dessus de",
      "en": "above, over",
      "uk": "над"
+    },
+    {
+     "fr": "la lampe",
+     "en": "lamp",
+     "uk": "лампа"
+    },
+    {
+     "fr": "la table",
+     "en": "table",
+     "uk": "стіл"
     }
    ]
   },
@@ -66,6 +101,16 @@
      "fr": "en dessous de",
      "en": "below, underneath (also: au-dessous de)",
      "uk": "під, нижче (також: au-dessous de)"
+    },
+    {
+     "fr": "le voisin, la voisine",
+     "en": "neighbour",
+     "uk": "сусід"
+    },
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)",
+     "uk": "жити, мешкати"
     }
    ]
   },
@@ -78,6 +123,11 @@
      "fr": "en haut, en bas",
      "en": "upstairs, downstairs",
      "uk": "нагорі, внизу"
+    },
+    {
+     "fr": "la chambre",
+     "en": "bedroom, room",
+     "uk": "спальня, кімната"
     }
    ]
   },
@@ -85,7 +135,18 @@
    "en": "The kitchen is downstairs.",
    "uk": "Кухня внизу.",
    "fr": "La cuisine est en bas.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la cuisine",
+     "en": "kitchen, cooking",
+     "uk": "кухня"
+    },
+    {
+     "fr": "en bas",
+     "en": "downstairs, below",
+     "uk": "внизу"
+    }
+   ]
   },
   {
    "en": "The hotel is at the top of the hill.",
@@ -101,6 +162,11 @@
      "fr": "la côte",
      "en": "hill, slope (Québec)",
      "uk": "пагорб, схил (у Квебеку)"
+    },
+    {
+     "fr": "l'hôtel (m.)",
+     "en": "hotel",
+     "uk": "готель"
     }
    ]
   },
@@ -113,6 +179,16 @@
      "fr": "au fond de",
      "en": "at the bottom of, at the back of",
      "uk": "на дні, у глибині"
+    },
+    {
+     "fr": "la clé",
+     "en": "key",
+     "uk": "ключ"
+    },
+    {
+     "fr": "le sac",
+     "en": "bag",
+     "uk": "сумка"
     }
    ]
   },
@@ -125,6 +201,16 @@
      "fr": "le long de",
      "en": "along",
      "uk": "вздовж"
+    },
+    {
+     "fr": "marcher",
+     "en": "to walk",
+     "uk": "ходити пішки"
+    },
+    {
+     "fr": "la rivière",
+     "en": "river",
+     "uk": "річка"
     }
    ]
   }

@@ -10,7 +10,8 @@
       "fr": "Ma mère est gentille.",
       "vocab": [
         { "fr": "ma", "en": "my (fem. singular)", "uk": "моя (жін. р., одн.)" },
-        { "fr": "mère", "en": "mother", "uk": "мати" }
+        { "fr": "mère", "en": "mother", "uk": "мати" },
+        { "fr": "gentil, gentille", "en": "kind, nice", "uk": "милий, добрий" }
       ]
     },
     {
@@ -19,7 +20,8 @@
       "fr": "Ton père est grand.",
       "vocab": [
         { "fr": "ton", "en": "your (masc. singular, informal)", "uk": "твій (чол. р., одн.)" },
-        { "fr": "père", "en": "father", "uk": "батько" }
+        { "fr": "père", "en": "father", "uk": "батько" },
+        { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
     {
@@ -29,7 +31,8 @@
       "vocab": [
         { "fr": "sa", "en": "his/her (fem. singular)", "uk": "його / її (жін. р., одн.)" },
         { "fr": "grand-mère", "en": "grandmother", "uk": "бабуся" },
-        { "fr": "quatre-vingts", "en": "eighty", "uk": "вісімдесят" }
+        { "fr": "quatre-vingts", "en": "eighty", "uk": "вісімдесят" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -38,7 +41,8 @@
       "fr": "Son grand-père a soixante-dix ans.",
       "vocab": [
         { "fr": "son", "en": "his/her (masc. singular)", "uk": "його / її (чол. р., одн.)" },
-        { "fr": "grand-père", "en": "grandfather", "uk": "дідусь" }
+        { "fr": "grand-père", "en": "grandfather", "uk": "дідусь" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -47,7 +51,8 @@
       "fr": "Notre oncle est gentil.",
       "vocab": [
         { "fr": "notre", "en": "our (singular)", "uk": "наш (одн.)" },
-        { "fr": "oncle", "en": "uncle", "uk": "дядько" }
+        { "fr": "oncle", "en": "uncle", "uk": "дядько" },
+        { "fr": "gentil, gentille", "en": "kind, nice", "uk": "милий, добрий" }
       ]
     },
     {
@@ -76,7 +81,8 @@
       "fr": "Ma nièce est petite.",
       "vocab": [
         { "fr": "ma", "en": "my (fem. singular)", "uk": "моя (жін. р., одн.)" },
-        { "fr": "nièce", "en": "niece", "uk": "племінниця" }
+        { "fr": "nièce", "en": "niece", "uk": "племінниця" },
+        { "fr": "petit", "en": "small, little", "uk": "малий, маленький" }
       ]
     },
     {

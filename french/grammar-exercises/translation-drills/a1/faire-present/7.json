@@ -13,6 +13,11 @@
      "fr": "ne … rien",
      "en": "nothing, not anything",
      "uk": "нічого"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
     }
    ]
   },
@@ -25,6 +30,11 @@
      "fr": "la fin de semaine",
      "en": "weekend (Québec; France: le week-end)",
      "uk": "вихідні (у Квебеку; у Франції: le week-end)"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
     }
    ]
   },
@@ -32,13 +42,40 @@
    "en": "Is the weather nice in Montréal?",
    "uk": "У Монреалі гарна погода?",
    "fr": "Est-ce qu'il fait beau à Montréal?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "beau, belle",
+     "en": "beautiful, nice",
+     "uk": "гарний, гарна"
+    }
+   ]
   },
   {
    "en": "It isn't cold today.",
    "uk": "Сьогодні не холодно.",
    "fr": "Il ne fait pas froid aujourd'hui.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "avoir froid, il fait froid",
+     "en": "cold",
+     "uk": "холодно"
+    },
+    {
+     "fr": "aujourd'hui",
+     "en": "today",
+     "uk": "сьогодні"
+    }
+   ]
   },
   {
    "en": "What are they doing?",
@@ -61,6 +98,16 @@
      "fr": "ne … pas de",
      "en": "after a negative, du / de la / des become « de »: je ne fais pas de sport",
      "uk": "після заперечення du / de la / des стають « de »: je ne fais pas de sport"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "le ski, skier",
+     "en": "skiing, to ski",
+     "uk": "лижі, кататися на лижах"
     }
    ]
   },
@@ -68,19 +115,47 @@
    "en": "Aren't you doing your homework?",
    "uk": "Ти не робиш домашнього завдання?",
    "fr": "Tu ne fais pas tes devoirs?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "les devoirs (m.)",
+     "en": "homework",
+     "uk": "домашнє завдання"
+    }
+   ]
   },
   {
    "en": "Do you cook?",
    "uk": "Ти готуєш?",
    "fr": "Est-ce que tu fais la cuisine?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "la cuisine",
+     "en": "kitchen, cooking",
+     "uk": "кухня"
+    }
+   ]
   },
   {
    "en": "Why are you doing that?",
    "uk": "Навіщо ти це робиш?",
    "fr": "Pourquoi est-ce que tu fais ça?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    }
+   ]
   },
   {
    "en": "She doesn't make mistakes.",
@@ -91,6 +166,16 @@
      "fr": "ne … pas de",
      "en": "after a negative, du / de la / des become « de »: je ne fais pas de sport",
      "uk": "після заперечення du / de la / des стають « de »: je ne fais pas de sport"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "l'erreur (f.)",
+     "en": "mistake",
+     "uk": "помилка"
     }
    ]
   }

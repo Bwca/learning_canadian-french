@@ -8,13 +8,45 @@
    "en": "On Monday, I go to work by metro.",
    "uk": "У понеділок я їду на роботу на метро.",
    "fr": "Lundi, je vais au travail en métro.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le travail",
+     "en": "work, job",
+     "uk": "робота"
+    },
+    {
+     "fr": "le métro",
+     "en": "subway",
+     "uk": "метро"
+    }
+   ]
   },
   {
    "en": "On Tuesday, my daughter goes to the dentist.",
    "uk": "У вівторок донька йде до стоматолога.",
    "fr": "Mardi, ma fille va chez le dentiste.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la fille",
+     "en": "girl, daughter",
+     "uk": "дівчина, донька"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le, la dentiste",
+     "en": "dentist",
+     "uk": "стоматолог"
+    }
+   ]
   },
   {
    "en": "On Wednesday, we go to the pool.",
@@ -25,6 +57,11 @@
      "fr": "la piscine",
      "en": "swimming pool",
      "uk": "басейн"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -32,19 +69,67 @@
    "en": "On Thursday, my husband goes to the gym.",
    "uk": "У четвер мій чоловік іде в спортзал.",
    "fr": "Jeudi, mon mari va au gym.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le mari",
+     "en": "husband",
+     "uk": "чоловік"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le gym",
+     "en": "gym (Québec; France: la salle de sport)",
+     "uk": "спортзал (у Квебеку; у Франції: la salle de sport)"
+    }
+   ]
   },
   {
    "en": "On Friday, we go to the restaurant with friends.",
    "uk": "У п'ятницю ми йдемо в ресторан із друзями.",
    "fr": "Vendredi, on va au restaurant avec des amis.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le restaurant",
+     "en": "restaurant",
+     "uk": "ресторан"
+    },
+    {
+     "fr": "l'ami, l'amie",
+     "en": "friend",
+     "uk": "друг, подруга"
+    }
+   ]
   },
   {
    "en": "On Saturday, I go to the market on foot.",
    "uk": "У суботу я йду на ринок пішки.",
    "fr": "Samedi, je vais au marché à pied.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le marché",
+     "en": "market",
+     "uk": "ринок"
+    },
+    {
+     "fr": "à pied",
+     "en": "on foot",
+     "uk": "пішки"
+    }
+   ]
   },
   {
    "en": "On Sunday, the children go to their grandparents'.",
@@ -55,6 +140,16 @@
      "fr": "les grands-parents",
      "en": "grandparents",
      "uk": "бабуся й дідусь"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -67,6 +162,11 @@
      "fr": "en fin de semaine",
      "en": "this weekend, on the weekend (Québec)",
      "uk": "на вихідних (у Квебеку)"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -79,6 +179,16 @@
      "fr": "ne … nulle part",
      "en": "nowhere, not anywhere",
      "uk": "нікуди"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "se reposer",
+     "en": "to rest",
+     "uk": "відпочивати"
     }
    ]
   },
@@ -86,7 +196,18 @@
    "en": "How are you? Not bad!",
    "uk": "Як справи? Непогано!",
    "fr": "Comment ça va? Pas pire!",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "pas pire",
+     "en": "not bad (Québec)",
+     "uk": "непогано (у Квебеку)"
+    }
+   ]
   }
  ]
 }

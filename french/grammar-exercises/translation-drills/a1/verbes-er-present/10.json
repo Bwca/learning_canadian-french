@@ -27,7 +27,8 @@
       "uk": "Він не готує.",
       "fr": "Il ne cuisine pas.",
       "vocab": [
-        { "fr": "cuisiner", "en": "to cook", "uk": "готувати (їжу)" }
+        { "fr": "cuisiner", "en": "to cook", "uk": "готувати (їжу)" },
+        { "fr": "la cuisine", "en": "kitchen, cooking", "uk": "кухня" }
       ]
     },
     {
@@ -69,7 +70,8 @@
       "uk": "Вони (жін.) не дивляться хокей.",
       "fr": "Elles ne regardent pas le hockey.",
       "vocab": [
-        { "fr": "regarder", "en": "to watch", "uk": "дивитися" }
+        { "fr": "regarder", "en": "to watch", "uk": "дивитися" },
+        { "fr": "le hockey", "en": "hockey", "uk": "хокей" }
       ]
     },
     {
@@ -88,7 +90,8 @@
       "vocab": [
         { "fr": "texter", "en": "to text (Québec)", "uk": "писати повідомлення (у Квебеку)" },
         { "fr": "pendant", "en": "during", "uk": "під час" },
-        { "fr": "cours", "en": "class", "uk": "урок, заняття" }
+        { "fr": "cours", "en": "class", "uk": "урок, заняття" },
+        { "fr": "le texte", "en": "text", "uk": "текст" }
       ]
     }
   ]

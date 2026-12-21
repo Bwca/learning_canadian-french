@@ -13,6 +13,16 @@
      "fr": "qu'est-ce que tu portes ?",
      "en": "what are you wearing? (informal)",
      "uk": "що на тобі вдягнено?"
+    },
+    {
+     "fr": "porter",
+     "en": "to wear, to carry",
+     "uk": "носити"
+    },
+    {
+     "fr": "aujourd'hui",
+     "en": "today",
+     "uk": "сьогодні"
     }
    ]
   },
@@ -30,6 +40,21 @@
      "fr": "jouer au tennis",
      "en": "to play tennis",
      "uk": "грати в теніс"
+    },
+    {
+     "fr": "porter",
+     "en": "to wear, to carry",
+     "uk": "носити"
+    },
+    {
+     "fr": "le tee-shirt",
+     "en": "T-shirt",
+     "uk": "футболка"
+    },
+    {
+     "fr": "le short",
+     "en": "shorts",
+     "uk": "шорти"
     }
    ]
   },
@@ -47,6 +72,16 @@
      "fr": "un imper",
      "en": "a raincoat",
      "uk": "плащ"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "mettre",
+     "en": "to put, to put on",
+     "uk": "класти, вдягати"
     }
    ]
   },
@@ -59,6 +94,21 @@
      "fr": "s'il fait chaud",
      "en": "if it's hot",
      "uk": "якщо спекотно"
+    },
+    {
+     "fr": "demain",
+     "en": "tomorrow",
+     "uk": "завтра"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "la plage",
+     "en": "beach",
+     "uk": "пляж"
     }
    ]
   },
@@ -71,6 +121,21 @@
      "fr": "une boum",
      "en": "a party (Québec: un party)",
      "uk": "вечірка (у Квебеку: un party)"
+    },
+    {
+     "fr": "porter",
+     "en": "to wear, to carry",
+     "uk": "носити"
+    },
+    {
+     "fr": "la robe",
+     "en": "dress",
+     "uk": "сукня"
+    },
+    {
+     "fr": "les collants (m.)",
+     "en": "tights",
+     "uk": "колготки"
     }
    ]
   },
@@ -83,6 +148,21 @@
      "fr": "un restaurant élégant",
      "en": "a fancy restaurant",
      "uk": "вишуканий ресторан"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "porter",
+     "en": "to wear, to carry",
+     "uk": "носити"
+    },
+    {
+     "fr": "le costume",
+     "en": "suit, costume",
+     "uk": "костюм"
     }
    ]
   },
@@ -95,6 +175,16 @@
      "fr": "le gymnase",
      "en": "the gym (Québec: le gym)",
      "uk": "спортзал (у Квебеку: le gym)"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le soir",
+     "en": "evening",
+     "uk": "вечір"
     }
    ]
   },
@@ -129,6 +219,16 @@
      "fr": "la neige",
      "en": "the snow",
      "uk": "сніг"
+    },
+    {
+     "fr": "mettre (je mets)",
+     "en": "to put, to put on",
+     "uk": "класти, вдягати"
+    },
+    {
+     "fr": "la botte",
+     "en": "boot",
+     "uk": "чобіт"
     }
    ]
   },
@@ -141,6 +241,11 @@
      "fr": "aller à la campagne",
      "en": "to go to the country",
      "uk": "їхати за місто, на село"
+    },
+    {
+     "fr": "les parents (m.)",
+     "en": "parents",
+     "uk": "батьки"
     }
    ]
   }

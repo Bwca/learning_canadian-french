@@ -13,6 +13,11 @@
      "fr": "pu",
      "en": "been able (past participle of pouvoir)",
      "uk": "зміг (дієприкметник від pouvoir)"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
     }
    ]
   },
@@ -30,6 +35,11 @@
      "fr": "le fleuve",
      "en": "(large) river, e.g. the St. Lawrence",
      "uk": "(велика) річка, напр. Святого Лаврентія"
+    },
+    {
+     "fr": "voir",
+     "en": "to see",
+     "uk": "бачити"
     }
    ]
   },
@@ -42,6 +52,16 @@
      "fr": "dû",
      "en": "had to (past participle of devoir; note the ^)",
      "uk": "мусив (дієприкметник від devoir; зверніть увагу на ^)"
+    },
+    {
+     "fr": "partir",
+     "en": "to leave",
+     "uk": "їхати, йти, вирушати"
+    },
+    {
+     "fr": "tôt",
+     "en": "early",
+     "uk": "рано"
     }
    ]
   },
@@ -49,13 +69,40 @@
    "en": "He had to work on Saturday.",
    "uk": "Він мусив працювати в суботу.",
    "fr": "Il a dû travailler samedi.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "travailler",
+     "en": "to work",
+     "uk": "працювати"
+    }
+   ]
   },
   {
    "en": "They (masc.) couldn't find the hotel.",
    "uk": "Вони (чол.) не змогли знайти готель.",
    "fr": "Ils n'ont pas pu trouver l'hôtel.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "trouver",
+     "en": "to find",
+     "uk": "знаходити"
+    },
+    {
+     "fr": "l'hôtel (m.)",
+     "en": "hotel",
+     "uk": "готель"
+    }
+   ]
   },
   {
    "en": "I found out the truth.",
@@ -78,13 +125,35 @@
    "en": "Did you (informal) manage to sleep?",
    "uk": "Тобі вдалося поспати?",
    "fr": "Est-ce que tu as pu dormir?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "dormir",
+     "en": "to sleep",
+     "uk": "спати"
+    }
+   ]
   },
   {
    "en": "He didn't want to eat.",
    "uk": "Він не захотів їсти.",
    "fr": "Il n'a pas voulu manger.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "manger",
+     "en": "to eat",
+     "uk": "їсти"
+    }
+   ]
   },
   {
    "en": "You (plural) had to wait a long time.",
@@ -95,6 +164,16 @@
      "fr": "longtemps",
      "en": "a long time",
      "uk": "довго"
+    },
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "attendre",
+     "en": "to wait (for)",
+     "uk": "чекати"
     }
    ]
   },
@@ -107,6 +186,16 @@
      "fr": "la nouvelle",
      "en": "piece of news",
      "uk": "новина"
+    },
+    {
+     "fr": "savoir",
+     "en": "to know (a fact, how to)",
+     "uk": "знати, вміти"
+    },
+    {
+     "fr": "hier",
+     "en": "yesterday",
+     "uk": "вчора"
     }
    ]
   }

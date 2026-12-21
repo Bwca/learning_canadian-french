@@ -13,6 +13,11 @@
      "fr": "ne … pas",
      "en": "wraps the pronoun and the verb: « je ne lui parle pas »",
      "uk": "охоплює займенник і дієслово: « je ne lui parle pas »"
+    },
+    {
+     "fr": "parler",
+     "en": "to speak, to talk",
+     "uk": "говорити"
     }
    ]
   },
@@ -25,6 +30,11 @@
      "fr": "ne … rien",
      "en": "nothing",
      "uk": "нічого"
+    },
+    {
+     "fr": "dire",
+     "en": "to say, to tell",
+     "uk": "казати"
     }
    ]
   },
@@ -32,19 +42,47 @@
    "en": "We don't phone them often.",
    "uk": "Ми не часто їм телефонуємо.",
    "fr": "Nous ne leur téléphonons pas souvent.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "téléphoner",
+     "en": "to phone",
+     "uk": "телефонувати"
+    },
+    {
+     "fr": "souvent",
+     "en": "often",
+     "uk": "часто"
+    }
+   ]
   },
   {
    "en": "He doesn't answer you?",
    "uk": "Він тобі не відповідає?",
    "fr": "Il ne te répond pas?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "répondre",
+     "en": "to answer",
+     "uk": "відповідати"
+    }
+   ]
   },
   {
    "en": "I'm not lending her my car.",
    "uk": "Я не позичаю їй машину.",
    "fr": "Je ne lui prête pas mon auto.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "prêter",
+     "en": "to lend",
+     "uk": "позичати"
+    },
+    {
+     "fr": "l'auto (f.)",
+     "en": "car (Québec; France: la voiture)",
+     "uk": "машина (у Квебеку; у Франції: la voiture)"
+    }
+   ]
   },
   {
    "en": "They don't write to us anymore.",
@@ -55,6 +93,11 @@
      "fr": "ne … plus",
      "en": "no longer, not anymore",
      "uk": "більше не"
+    },
+    {
+     "fr": "écrire",
+     "en": "to write",
+     "uk": "писати"
     }
    ]
   },
@@ -67,6 +110,11 @@
      "fr": "pas d'argent",
      "en": "un / du / des become de after a negative",
      "uk": "після заперечення un / du / des стають de"
+    },
+    {
+     "fr": "donner",
+     "en": "to give",
+     "uk": "давати"
     }
    ]
   },
@@ -74,13 +122,35 @@
    "en": "You're not saying hello to me?",
    "uk": "Ти зі мною не вітаєшся?",
    "fr": "Tu ne me dis pas bonjour?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "dire",
+     "en": "to say, to tell",
+     "uk": "казати"
+    },
+    {
+     "fr": "bonjour",
+     "en": "hello",
+     "uk": "добрий день"
+    }
+   ]
   },
   {
    "en": "We're not sending you (formal) the bill.",
    "uk": "Ми не надсилаємо вам рахунок.",
    "fr": "Nous ne vous envoyons pas la facture.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "envoyer",
+     "en": "to send",
+     "uk": "надсилати"
+    },
+    {
+     "fr": "la facture",
+     "en": "bill, invoice",
+     "uk": "рахунок"
+    }
+   ]
   },
   {
    "en": "She never talks to them.",
@@ -91,6 +161,11 @@
      "fr": "ne … jamais",
      "en": "never",
      "uk": "ніколи"
+    },
+    {
+     "fr": "parler",
+     "en": "to speak, to talk",
+     "uk": "говорити"
     }
    ]
   }

@@ -32,7 +32,23 @@
    "en": "You do the dishes and I clean.",
    "uk": "Ти миєш посуд, а я прибираю.",
    "fr": "Tu fais la vaisselle et je fais le ménage.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "la vaisselle",
+     "en": "dishes",
+     "uk": "посуд"
+    },
+    {
+     "fr": "faire le ménage",
+     "en": "to clean the house",
+     "uk": "прибирати"
+    }
+   ]
   },
   {
    "en": "The children make their beds.",
@@ -43,6 +59,11 @@
      "fr": "faire son lit",
      "en": "to make one's bed",
      "uk": "застеляти ліжко"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
     }
    ]
   },
@@ -55,6 +76,11 @@
      "fr": "faire des commissions",
      "en": "to run errands (Québec)",
      "uk": "ходити по справах (у Квебеку)"
+    },
+    {
+     "fr": "le centre-ville",
+     "en": "downtown",
+     "uk": "центр міста"
     }
    ]
   },
@@ -67,6 +93,11 @@
      "fr": "faire la file",
      "en": "to wait in line (Québec; France: faire la queue)",
      "uk": "стояти в черзі (у Квебеку; у Франції: faire la queue)"
+    },
+    {
+     "fr": "la banque",
+     "en": "bank",
+     "uk": "банк"
     }
    ]
   },
@@ -79,6 +110,11 @@
      "fr": "faire le plein",
      "en": "to fill up (gas)",
      "uk": "заправлятися (пальним)"
+    },
+    {
+     "fr": "le mari",
+     "en": "husband",
+     "uk": "чоловік"
     }
    ]
   },
@@ -91,6 +127,11 @@
      "fr": "faire les courses",
      "en": "to do the shopping (France; Québec: faire l'épicerie)",
      "uk": "купувати продукти (у Франції; у Квебеку: faire l'épicerie)"
+    },
+    {
+     "fr": "le marché",
+     "en": "market",
+     "uk": "ринок"
     }
    ]
   },
@@ -98,7 +139,18 @@
    "en": "Who cooks at your place?",
    "uk": "Хто у вас удома готує?",
    "fr": "Qui fait la cuisine chez vous?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "la cuisine",
+     "en": "kitchen, cooking",
+     "uk": "кухня"
+    }
+   ]
   },
   {
    "en": "I'm not doing the dishes tonight!",
@@ -109,6 +161,21 @@
      "fr": "ne … pas la",
      "en": "« la » stays: only du / de la / des / un / une become « de »",
      "uk": "« la » лишається: на « de » змінюються лише du / de la / des / un / une"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "la vaisselle",
+     "en": "dishes",
+     "uk": "посуд"
+    },
+    {
+     "fr": "le soir",
+     "en": "evening",
+     "uk": "вечір"
     }
    ]
   }

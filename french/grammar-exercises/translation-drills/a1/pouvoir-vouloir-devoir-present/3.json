@@ -13,6 +13,11 @@
      "fr": "vouloir",
      "en": "to want (je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent)",
      "uk": "хотіти (je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent)"
+    },
+    {
+     "fr": "le café",
+     "en": "coffee, café",
+     "uk": "кава, кав'ярня"
     }
    ]
   },
@@ -20,25 +25,69 @@
    "en": "Do you want to come?",
    "uk": "Хочеш прийти?",
    "fr": "Est-ce que tu veux venir?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
+    }
+   ]
   },
   {
    "en": "He wants to sleep.",
    "uk": "Він хоче спати.",
    "fr": "Il veut dormir.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "dormir",
+     "en": "to sleep",
+     "uk": "спати"
+    }
+   ]
   },
   {
    "en": "We want to leave.",
    "uk": "Ми хочемо піти.",
    "fr": "Nous voulons partir.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "partir",
+     "en": "to leave",
+     "uk": "їхати, йти, вирушати"
+    }
+   ]
   },
   {
    "en": "Would you (formal) like some tea?",
    "uk": "Хочете чаю?",
    "fr": "Est-ce que vous voulez du thé?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "le thé",
+     "en": "tea",
+     "uk": "чай"
+    }
+   ]
   },
   {
    "en": "They want to play.",
@@ -49,6 +98,11 @@
      "fr": "ils veulent",
      "en": "the vowel changes: [vœl]",
      "uk": "голосний змінюється: [vœl]"
+    },
+    {
+     "fr": "jouer",
+     "en": "to play",
+     "uk": "грати"
     }
    ]
   },
@@ -56,19 +110,52 @@
    "en": "She wants a dog.",
    "uk": "Вона хоче собаку.",
    "fr": "Elle veut un chien.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "le chien",
+     "en": "dog",
+     "uk": "собака"
+    }
+   ]
   },
   {
    "en": "We want to go to the park.",
    "uk": "Ми хочемо в парк.",
    "fr": "On veut aller au parc.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le parc",
+     "en": "park",
+     "uk": "парк"
+    }
+   ]
   },
   {
    "en": "What do you want?",
    "uk": "Чого ти хочеш?",
    "fr": "Qu'est-ce que tu veux?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    }
+   ]
   },
   {
    "en": "The children want ice cream.",
@@ -79,6 +166,16 @@
      "fr": "la crème glacée",
      "en": "ice cream (Québec; France: la glace)",
      "uk": "морозиво (у Квебеку; у Франції: la glace)"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
     }
    ]
   }

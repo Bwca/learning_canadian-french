@@ -30,6 +30,16 @@
      "fr": "s'appeler",
      "en": "here: to call each other",
      "uk": "тут: телефонувати одне одному"
+    },
+    {
+     "fr": "tout, toute, tous",
+     "en": "all, every",
+     "uk": "весь, усі"
+    },
+    {
+     "fr": "le jour",
+     "en": "day",
+     "uk": "день"
     }
    ]
   },
@@ -37,13 +47,35 @@
    "en": "They love each other.",
    "uk": "Вони кохають одне одного.",
    "fr": "Ils s'aiment.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aimer",
+     "en": "to like, to love",
+     "uk": "любити, подобатися"
+    }
+   ]
   },
   {
    "en": "My parents talk to each other in Ukrainian.",
    "uk": "Мої батьки розмовляють між собою українською.",
    "fr": "Mes parents se parlent en ukrainien.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "les parents (m.)",
+     "en": "parents",
+     "uk": "батьки"
+    },
+    {
+     "fr": "parler",
+     "en": "to speak, to talk",
+     "uk": "говорити"
+    },
+    {
+     "fr": "ukrainien, ukrainienne",
+     "en": "Ukrainian",
+     "uk": "український"
+    }
+   ]
   },
   {
    "en": "We write to each other.",
@@ -66,6 +98,11 @@
      "fr": "se retrouver",
      "en": "to meet up (as planned)",
      "uk": "зустрічатися (домовлено)"
+    },
+    {
+     "fr": "le café",
+     "en": "coffee, café",
+     "uk": "кава, кав'ярня"
     }
    ]
   },
@@ -78,6 +115,16 @@
      "fr": "se chicaner",
      "en": "to argue, to squabble (Québec; France: se disputer)",
      "uk": "сваритися (у Квебеку; у Франції: se disputer)"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "souvent",
+     "en": "often",
+     "uk": "часто"
     }
    ]
   },
@@ -109,7 +156,13 @@
    "en": "They help each other.",
    "uk": "Вони допомагають одне одному.",
    "fr": "Ils s'aident.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aider",
+     "en": "to help",
+     "uk": "допомагати"
+    }
+   ]
   }
  ]
 }

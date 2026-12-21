@@ -18,7 +18,8 @@
       "uk": "У нього болять зуби.",
       "fr": "Il a mal aux dents.",
       "vocab": [
-        { "fr": "dent", "en": "tooth", "uk": "зуб" }
+        { "fr": "dent", "en": "tooth", "uk": "зуб" },
+        { "fr": "avoir mal à", "en": "to have a pain in, to hurt", "uk": "боліти" }
       ]
     },
     {
@@ -26,14 +27,17 @@
       "uk": "У неї болить спина.",
       "fr": "Elle a mal au dos.",
       "vocab": [
-        { "fr": "dos", "en": "back", "uk": "спина" }
+        { "fr": "dos", "en": "back", "uk": "спина" },
+        { "fr": "avoir mal à", "en": "to have a pain in, to hurt", "uk": "боліти" }
       ]
     },
     {
       "en": "Where does it hurt? (informal)",
       "uk": "Де в тебе болить?",
       "fr": "Où est-ce que tu as mal?",
-      "vocab": []
+      "vocab": [
+        { "fr": "mal", "en": "badly, bad", "uk": "погано" }
+      ]
     },
     {
       "en": "I'm seasick.",
@@ -49,7 +53,8 @@
       "fr": "J'ai du mal à apprendre le français.",
       "vocab": [
         { "fr": "avoir du mal à", "en": "to find it hard to", "uk": "насилу вдаватися, бути важко" },
-        { "fr": "apprendre", "en": "to learn", "uk": "вчити" }
+        { "fr": "apprendre", "en": "to learn", "uk": "вчити" },
+        { "fr": "le français", "en": "French (language)", "uk": "французька мова" }
       ]
     },
     {
@@ -57,7 +62,8 @@
       "uk": "Нам важко заснути.",
       "fr": "Nous avons du mal à dormir.",
       "vocab": [
-        { "fr": "dormir", "en": "to sleep", "uk": "спати" }
+        { "fr": "dormir", "en": "to sleep", "uk": "спати" },
+        { "fr": "avoir mal à", "en": "to have a pain in, to hurt", "uk": "боліти" }
       ]
     },
     {
@@ -74,7 +80,8 @@
       "uk": "У мене болять ноги.",
       "fr": "J'ai mal aux pieds.",
       "vocab": [
-        { "fr": "pied", "en": "foot", "uk": "стопа, нога" }
+        { "fr": "pied", "en": "foot", "uk": "стопа, нога" },
+        { "fr": "avoir mal à", "en": "to have a pain in, to hurt", "uk": "боліти" }
       ]
     },
     {
@@ -82,7 +89,8 @@
       "uk": "У вас болить живіт?",
       "fr": "Est-ce que vous avez mal au ventre?",
       "vocab": [
-        { "fr": "ventre", "en": "stomach", "uk": "живіт" }
+        { "fr": "ventre", "en": "stomach", "uk": "живіт" },
+        { "fr": "avoir mal à", "en": "to have a pain in, to hurt", "uk": "боліти" }
       ]
     }
   ]

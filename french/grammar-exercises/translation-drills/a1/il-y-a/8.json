@@ -28,7 +28,8 @@
       "fr": "Il y a un lac près de la forêt.",
       "vocab": [
         { "fr": "lac", "en": "lake", "uk": "озеро" },
-        { "fr": "forêt", "en": "forest", "uk": "ліс" }
+        { "fr": "forêt", "en": "forest", "uk": "ліс" },
+        { "fr": "près de", "en": "near", "uk": "біля, поблизу" }
       ]
     },
     {
@@ -72,7 +73,8 @@
       "uk": "На небі є хмари.",
       "fr": "Il y a des nuages dans le ciel.",
       "vocab": [
-        { "fr": "nuage", "en": "cloud", "uk": "хмара" }
+        { "fr": "nuage", "en": "cloud", "uk": "хмара" },
+        { "fr": "le ciel", "en": "sky", "uk": "небо" }
       ]
     },
     {
@@ -80,7 +82,9 @@
       "uk": "Біля міста є пляж.",
       "fr": "Il y a une plage près de la ville.",
       "vocab": [
-        { "fr": "plage", "en": "beach", "uk": "пляж" }
+        { "fr": "plage", "en": "beach", "uk": "пляж" },
+        { "fr": "près de", "en": "near", "uk": "біля, поблизу" },
+        { "fr": "la ville", "en": "city, town", "uk": "місто" }
       ]
     },
     {

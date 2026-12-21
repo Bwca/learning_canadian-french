@@ -42,6 +42,11 @@
      "fr": "se lever",
      "en": "to get up (je me lève, nous nous levons)",
      "uk": "вставати (je me lève, nous nous levons)"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
     }
    ]
   },
@@ -54,6 +59,11 @@
      "fr": "se lever",
      "en": "to get up (je me lève, nous nous levons)",
      "uk": "вставати (je me lève, nous nous levons)"
+    },
+    {
+     "fr": "tôt",
+     "en": "early",
+     "uk": "рано"
     }
    ]
   },
@@ -66,6 +76,11 @@
      "fr": "se coucher",
      "en": "to go to bed",
      "uk": "лягати спати"
+    },
+    {
+     "fr": "tard",
+     "en": "late",
+     "uk": "пізно"
     }
    ]
   },
@@ -90,6 +105,11 @@
      "fr": "s'habiller",
      "en": "to get dressed",
      "uk": "одягатися"
+    },
+    {
+     "fr": "vite",
+     "en": "fast, quickly",
+     "uk": "швидко"
     }
    ]
   },
@@ -102,6 +122,16 @@
      "fr": "se doucher",
      "en": "to shower",
      "uk": "приймати душ"
+    },
+    {
+     "fr": "la douche",
+     "en": "shower",
+     "uk": "душ"
+    },
+    {
+     "fr": "le matin",
+     "en": "morning",
+     "uk": "ранок"
     }
    ]
   },

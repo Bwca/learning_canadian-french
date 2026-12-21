@@ -17,7 +17,8 @@
       "uk": "Нема проблем! (розмовне, без il і ne)",
       "fr": "Y a pas de problème!",
       "vocab": [
-        { "fr": "y a pas de", "en": "colloquial il n'y a pas de", "uk": "y a pas de = розмовне il n'y a pas de" }
+        { "fr": "y a pas de", "en": "colloquial il n'y a pas de", "uk": "y a pas de = розмовне il n'y a pas de" },
+        { "fr": "le problème", "en": "problem", "uk": "проблема" }
       ]
     },
     {
@@ -25,7 +26,8 @@
       "uk": "Сьогодні сонячно.",
       "fr": "Il y a du soleil aujourd'hui.",
       "vocab": [
-        { "fr": "soleil", "en": "sun", "uk": "сонце" }
+        { "fr": "soleil", "en": "sun", "uk": "сонце" },
+        { "fr": "aujourd'hui", "en": "today", "uk": "сьогодні" }
       ]
     },
     {
@@ -33,7 +35,10 @@
       "uk": "На столі завжди лежали виделки.",
       "fr": "Il y avait toujours des fourchettes sur la table.",
       "vocab": [
-        { "fr": "fourchette", "en": "fork", "uk": "виделка" }
+        { "fr": "fourchette", "en": "fork", "uk": "виделка" },
+        { "fr": "avoir (imparfait: il avait)", "en": "had, there was", "uk": "мав, було" },
+        { "fr": "toujours", "en": "always, still", "uk": "завжди, досі" },
+        { "fr": "la table", "en": "table", "uk": "стіл" }
       ]
     },
     {
@@ -41,42 +46,61 @@
       "uk": "Учора в мене вдома була вечірка.",
       "fr": "Il y a eu une fête chez moi hier.",
       "vocab": [
-        { "fr": "chez moi", "en": "at my place", "uk": "у мене вдома" }
+        { "fr": "chez moi", "en": "at my place", "uk": "у мене вдома" },
+        { "fr": "avoir (j'ai eu)", "en": "had", "uk": "мав" },
+        { "fr": "la fête", "en": "party, holiday", "uk": "свято, вечірка" },
+        { "fr": "hier", "en": "yesterday", "uk": "вчора" }
       ]
     },
     {
       "en": "There will be thirty students in the class.",
       "uk": "У класі буде тридцять учнів.",
       "fr": "Il y aura trente élèves dans la classe.",
-      "vocab": []
+      "vocab": [
+        { "fr": "avoir (futur: il aura)", "en": "will have", "uk": "матиме" },
+        { "fr": "l'élève", "en": "student, pupil", "uk": "учень" },
+        { "fr": "la classe", "en": "class, classroom", "uk": "клас" }
+      ]
     },
     {
       "en": "I saw that movie two weeks ago.",
       "uk": "Я бачив цей фільм два тижні тому.",
       "fr": "J'ai vu ce film il y a deux semaines.",
       "vocab": [
-        { "fr": "voir", "en": "to see (j'ai vu)", "uk": "бачити (j'ai vu)" }
+        { "fr": "voir", "en": "to see (j'ai vu)", "uk": "бачити (j'ai vu)" },
+        { "fr": "le film", "en": "movie", "uk": "фільм" },
+        { "fr": "la semaine", "en": "week", "uk": "тиждень" }
       ]
     },
     {
       "en": "There wasn't any snow last year.",
       "uk": "Торік снігу не було.",
       "fr": "Il n'y a pas eu de neige l'année dernière.",
-      "vocab": []
+      "vocab": [
+        { "fr": "avoir (j'ai eu)", "en": "had", "uk": "мав" },
+        { "fr": "la neige, neiger", "en": "snow, to snow", "uk": "сніг, іде сніг" },
+        { "fr": "l'année (f.)", "en": "year", "uk": "рік" },
+        { "fr": "dernier, dernière", "en": "last", "uk": "останній" }
+      ]
     },
     {
       "en": "There was often fog in the morning.",
       "uk": "Уранці часто бував туман.",
       "fr": "Il y avait souvent du brouillard le matin.",
       "vocab": [
-        { "fr": "souvent", "en": "often", "uk": "часто" }
+        { "fr": "souvent", "en": "often", "uk": "часто" },
+        { "fr": "avoir (imparfait: il avait)", "en": "had, there was", "uk": "мав, було" },
+        { "fr": "le brouillard", "en": "fog", "uk": "туман" },
+        { "fr": "le matin", "en": "morning", "uk": "ранок" }
       ]
     },
     {
       "en": "What's wrong? Is there a problem? (with est-ce que)",
       "uk": "Що сталося? Є якась проблема? (з est-ce que)",
       "fr": "Qu'est-ce qu'il y a? Est-ce qu'il y a un problème?",
-      "vocab": []
+      "vocab": [
+        { "fr": "le problème", "en": "problem", "uk": "проблема" }
+      ]
     }
   ]
 }

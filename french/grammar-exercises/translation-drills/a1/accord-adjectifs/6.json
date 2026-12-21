@@ -9,7 +9,8 @@
       "uk": "У мене великий сад.",
       "fr": "J'ai un grand jardin.",
       "vocab": [
-        { "fr": "grand", "en": "big / tall", "uk": "великий / високий" }
+        { "fr": "grand", "en": "big / tall", "uk": "великий / високий" },
+        { "fr": "le jardin", "en": "garden", "uk": "сад, город" }
       ]
     },
     {
@@ -17,7 +18,8 @@
       "uk": "У мене є добрий друг.",
       "fr": "J'ai un bon ami.",
       "vocab": [
-        { "fr": "bon", "en": "good", "uk": "добрий, хороший" }
+        { "fr": "bon", "en": "good", "uk": "добрий, хороший" },
+        { "fr": "l'ami, l'amie", "en": "friend", "uk": "друг, подруга" }
       ]
     },
     {
@@ -25,7 +27,8 @@
       "uk": "У нього гарний кіт.",
       "fr": "Il a un beau chat.",
       "vocab": [
-        { "fr": "beau", "en": "beautiful", "uk": "гарний" }
+        { "fr": "beau", "en": "beautiful", "uk": "гарний" },
+        { "fr": "le chat", "en": "cat", "uk": "кіт" }
       ]
     },
     {
@@ -33,7 +36,8 @@
       "uk": "У мене стара книжка.",
       "fr": "J'ai un vieux livre.",
       "vocab": [
-        { "fr": "vieux", "en": "old", "uk": "старий" }
+        { "fr": "vieux", "en": "old", "uk": "старий" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {
@@ -41,7 +45,8 @@
       "uk": "У нас нова сумка.",
       "fr": "Nous avons un nouveau sac.",
       "vocab": [
-        { "fr": "nouveau", "en": "new", "uk": "новий" }
+        { "fr": "nouveau", "en": "new", "uk": "новий" },
+        { "fr": "le sac", "en": "bag", "uk": "сумка" }
       ]
     },
     {
@@ -49,7 +54,8 @@
       "uk": "У тебе молодий собака.",
       "fr": "Tu as un jeune chien.",
       "vocab": [
-        { "fr": "jeune", "en": "young", "uk": "молодий" }
+        { "fr": "jeune", "en": "young", "uk": "молодий" },
+        { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     },
     {
@@ -57,7 +63,8 @@
       "uk": "У нього поганий день.",
       "fr": "Il a un mauvais jour.",
       "vocab": [
-        { "fr": "mauvais", "en": "bad", "uk": "поганий" }
+        { "fr": "mauvais", "en": "bad", "uk": "поганий" },
+        { "fr": "le jour", "en": "day", "uk": "день" }
       ]
     },
     {
@@ -65,7 +72,8 @@
       "uk": "У мене маленька книжка.",
       "fr": "J'ai un petit livre.",
       "vocab": [
-        { "fr": "petit", "en": "small", "uk": "маленький" }
+        { "fr": "petit", "en": "small", "uk": "маленький" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {
@@ -73,7 +81,8 @@
       "uk": "У нас товстий собака.",
       "fr": "Nous avons un gros chien.",
       "vocab": [
-        { "fr": "gros", "en": "fat / big", "uk": "товстий / великий" }
+        { "fr": "gros", "en": "fat / big", "uk": "товстий / великий" },
+        { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     },
     {
@@ -81,7 +90,8 @@
       "uk": "У них (чол.) гарний сад.",
       "fr": "Ils ont un joli jardin.",
       "vocab": [
-        { "fr": "joli", "en": "pretty", "uk": "гарний" }
+        { "fr": "joli", "en": "pretty", "uk": "гарний" },
+        { "fr": "le jardin", "en": "garden", "uk": "сад, город" }
       ]
     }
   ]

@@ -36,7 +36,8 @@
       "uk": "Тварини великі.",
       "fr": "Les animaux sont grands.",
       "vocab": [
-        { "fr": "animaux", "en": "animals", "uk": "тварини" }
+        { "fr": "animaux", "en": "animals", "uk": "тварини" },
+        { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
     {
@@ -54,7 +55,8 @@
       "fr": "Les prix sont élevés.",
       "vocab": [
         { "fr": "prix", "en": "price (same spelling in plural)", "uk": "ціна (однаково в множині)" },
-        { "fr": "élevé", "en": "high", "uk": "високий" }
+        { "fr": "élevé", "en": "high", "uk": "високий" },
+        { "fr": "élever", "en": "to raise", "uk": "виховувати" }
       ]
     },
     {

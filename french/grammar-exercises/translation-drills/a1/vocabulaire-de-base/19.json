@@ -21,7 +21,9 @@
       "vocab": [
         { "fr": "conduire", "en": "to drive / to lead", "uk": "керувати (авто) / вести" },
         { "fr": "le journal", "en": "the newspaper", "uk": "газета" },
-        { "fr": "le retour", "en": "the return", "uk": "повернення" }
+        { "fr": "le retour", "en": "the return", "uk": "повернення" },
+        { "fr": "le père", "en": "father", "uk": "батько" },
+        { "fr": "lire", "en": "to read", "uk": "читати" }
       ]
     },
     {
@@ -51,7 +53,8 @@
       "fr": "Sur cette photo, elle ressemble à sa mère.",
       "vocab": [
         { "fr": "la photo", "en": "the photo", "uk": "фото" },
-        { "fr": "ressembler", "en": "to look like / to resemble", "uk": "бути схожим на" }
+        { "fr": "ressembler", "en": "to look like / to resemble", "uk": "бути схожим на" },
+        { "fr": "la mère", "en": "mother", "uk": "мати" }
       ]
     },
     {
@@ -71,7 +74,10 @@
       "fr": "On va chanter ensemble au bord de la mer.",
       "vocab": [
         { "fr": "chanter", "en": "to sing", "uk": "співати" },
-        { "fr": "le bord", "en": "the edge / the side (au bord de la mer = at the seaside)", "uk": "край / берег (au bord de la mer = на березі моря)" }
+        { "fr": "le bord", "en": "the edge / the side (au bord de la mer = at the seaside)", "uk": "край / берег (au bord de la mer = на березі моря)" },
+        { "fr": "aller", "en": "to go", "uk": "іти, їхати" },
+        { "fr": "ensemble", "en": "together", "uk": "разом" },
+        { "fr": "la mer", "en": "sea", "uk": "море" }
       ]
     },
     {
@@ -80,7 +86,8 @@
       "fr": "Mon rêve, c'est de revoir mes amis.",
       "vocab": [
         { "fr": "le rêve", "en": "the dream", "uk": "мрія / сон" },
-        { "fr": "revoir", "en": "to see again", "uk": "знову побачити" }
+        { "fr": "revoir", "en": "to see again", "uk": "знову побачити" },
+        { "fr": "l'ami, l'amie", "en": "friend", "uk": "друг, подруга" }
       ]
     },
     {
@@ -89,7 +96,8 @@
       "fr": "Chacun choisit sa musique.",
       "vocab": [
         { "fr": "chacun", "en": "each one / everyone", "uk": "кожен" },
-        { "fr": "la musique", "en": "the music", "uk": "музика" }
+        { "fr": "la musique", "en": "the music", "uk": "музика" },
+        { "fr": "choisir", "en": "to choose", "uk": "обирати" }
       ]
     },
     {
@@ -98,7 +106,8 @@
       "fr": "Tiens, c'est pour toi! Embrasse ta grand-mère.",
       "vocab": [
         { "fr": "tiens", "en": "here! / well! (tiens)", "uk": "на! / ну ж! (tiens)" },
-        { "fr": "embrasser", "en": "to kiss / to hug", "uk": "цілувати / обіймати" }
+        { "fr": "embrasser", "en": "to kiss / to hug", "uk": "цілувати / обіймати" },
+        { "fr": "la grand-mère", "en": "grandmother", "uk": "бабуся" }
       ]
     }
   ]

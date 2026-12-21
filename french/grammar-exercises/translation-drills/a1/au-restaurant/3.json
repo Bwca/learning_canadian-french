@@ -13,6 +13,11 @@
      "fr": "l'addition",
      "en": "the check, the bill (Québec: also la facture)",
      "uk": "рахунок (у Квебеку також la facture)"
+    },
+    {
+     "fr": "s'il vous plaît, s'il te plaît",
+     "en": "please",
+     "uk": "будь ласка"
     }
    ]
   },
@@ -37,7 +42,33 @@
    "en": "An orange juice, three dollars, and a lemonade, two dollars. That's five dollars.",
    "uk": "Апельсиновий сік — три долари, лимонад — два. Разом п'ять доларів.",
    "fr": "Un jus d'orange, trois dollars, et une limonade, deux dollars. Ça fait cinq dollars.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le jus",
+     "en": "juice",
+     "uk": "сік"
+    },
+    {
+     "fr": "l'orange (f.)",
+     "en": "orange",
+     "uk": "апельсин"
+    },
+    {
+     "fr": "le dollar",
+     "en": "dollar",
+     "uk": "долар"
+    },
+    {
+     "fr": "la limonade",
+     "en": "lemonade",
+     "uk": "лимонад"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    }
+   ]
   },
   {
    "en": "How much is the grilled ham-and-cheese sandwich?",
@@ -48,6 +79,11 @@
      "fr": "c'est combien?",
      "en": "how much is it?",
      "uk": "скільки це коштує?"
+    },
+    {
+     "fr": "le croque-monsieur",
+     "en": "grilled ham-and-cheese sandwich",
+     "uk": "гарячий бутерброд із шинкою й сиром"
     }
    ]
   },
@@ -89,6 +125,11 @@
      "fr": "le pourboire",
      "en": "the tip",
      "uk": "чайові"
+    },
+    {
+     "fr": "comprendre",
+     "en": "to understand",
+     "uk": "розуміти"
     }
    ]
   },
@@ -118,6 +159,16 @@
      "fr": "prête-moi",
      "en": "lend me (informal)",
      "uk": "позич мені"
+    },
+    {
+     "fr": "le dollar",
+     "en": "dollar",
+     "uk": "долар"
+    },
+    {
+     "fr": "s'il vous plaît, s'il te plaît",
+     "en": "please",
+     "uk": "будь ласка"
     }
    ]
   },
@@ -130,6 +181,11 @@
      "fr": "inclus / incluse",
      "en": "included",
      "uk": "включений / включена"
+    },
+    {
+     "fr": "la taxe",
+     "en": "tax",
+     "uk": "податок"
     }
    ]
   }

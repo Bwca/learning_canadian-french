@@ -9,7 +9,8 @@
       "uk": "Коли ти їси?",
       "fr": "Quand est-ce que tu manges?",
       "vocab": [
-        { "fr": "quand", "en": "when", "uk": "коли" }
+        { "fr": "quand", "en": "when", "uk": "коли" },
+        { "fr": "manger", "en": "to eat", "uk": "їсти" }
       ]
     },
     {
@@ -17,7 +18,8 @@
       "uk": "Коли починається фільм?",
       "fr": "Quand est-ce que le film commence?",
       "vocab": [
-        { "fr": "commencer", "en": "to start", "uk": "починати(ся)" }
+        { "fr": "commencer", "en": "to start", "uk": "починати(ся)" },
+        { "fr": "le film", "en": "movie", "uk": "фільм" }
       ]
     },
     {
@@ -26,7 +28,8 @@
       "fr": "Comment est-ce que tu vas au travail?",
       "vocab": [
         { "fr": "comment", "en": "how", "uk": "як" },
-        { "fr": "travail", "en": "work", "uk": "робота" }
+        { "fr": "travail", "en": "work", "uk": "робота" },
+        { "fr": "aller", "en": "to go", "uk": "іти, їхати" }
       ]
     },
     {
@@ -52,7 +55,8 @@
       "uk": "Чому вони (чол.) вчать французьку?",
       "fr": "Pourquoi est-ce qu'ils apprennent le français?",
       "vocab": [
-        { "fr": "apprendre", "en": "to learn", "uk": "вчити" }
+        { "fr": "apprendre", "en": "to learn", "uk": "вчити" },
+        { "fr": "le français", "en": "French (language)", "uk": "французька мова" }
       ]
     },
     {
@@ -60,7 +64,8 @@
       "uk": "Де ми сьогодні вечеряємо?",
       "fr": "Où est-ce que nous mangeons ce soir?",
       "vocab": [
-        { "fr": "ce soir", "en": "tonight", "uk": "сьогодні ввечері" }
+        { "fr": "ce soir", "en": "tonight", "uk": "сьогодні ввечері" },
+        { "fr": "manger", "en": "to eat", "uk": "їсти" }
       ]
     },
     {
@@ -76,14 +81,18 @@
       "uk": "Чому він працює по суботах?",
       "fr": "Pourquoi est-ce qu'il travaille le samedi?",
       "vocab": [
-        { "fr": "le samedi", "en": "on Saturdays", "uk": "по суботах" }
+        { "fr": "le samedi", "en": "on Saturdays", "uk": "по суботах" },
+        { "fr": "travailler", "en": "to work", "uk": "працювати" }
       ]
     },
     {
       "en": "How do you (formal/plural) learn English?",
       "uk": "Як ви вчите англійську?",
       "fr": "Comment est-ce que vous apprenez l'anglais?",
-      "vocab": []
+      "vocab": [
+        { "fr": "apprendre", "en": "to learn", "uk": "вчити, вивчати" },
+        { "fr": "l'anglais (m.)", "en": "English (language)", "uk": "англійська мова" }
+      ]
     }
   ]
 }

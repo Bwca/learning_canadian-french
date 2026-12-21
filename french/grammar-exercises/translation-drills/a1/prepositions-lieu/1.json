@@ -13,6 +13,16 @@
      "fr": "sous",
      "en": "under",
      "uk": "під"
+    },
+    {
+     "fr": "le chat",
+     "en": "cat",
+     "uk": "кіт"
+    },
+    {
+     "fr": "le lit",
+     "en": "bed",
+     "uk": "ліжко"
     }
    ]
   },
@@ -25,6 +35,16 @@
      "fr": "sur",
      "en": "on",
      "uk": "на"
+    },
+    {
+     "fr": "la clé",
+     "en": "key",
+     "uk": "ключ"
+    },
+    {
+     "fr": "la table",
+     "en": "table",
+     "uk": "стіл"
     }
    ]
   },
@@ -42,6 +62,11 @@
      "fr": "le frigo",
      "en": "fridge (Québec also: le frigidaire)",
      "uk": "холодильник (у Квебеку також: le frigidaire)"
+    },
+    {
+     "fr": "le lait",
+     "en": "milk",
+     "uk": "молоко"
     }
    ]
   },
@@ -54,6 +79,11 @@
      "fr": "le cellulaire",
      "en": "cell phone (Québec; France: le portable)",
      "uk": "мобільний (у Квебеку; у Франції: le portable)"
+    },
+    {
+     "fr": "le sac",
+     "en": "bag",
+     "uk": "сумка"
     }
    ]
   },
@@ -61,7 +91,18 @@
    "en": "The book is under the chair.",
    "uk": "Книжка під стільцем.",
    "fr": "Le livre est sous la chaise.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le livre",
+     "en": "book",
+     "uk": "книжка"
+    },
+    {
+     "fr": "la chaise",
+     "en": "chair",
+     "uk": "стілець"
+    }
+   ]
   },
   {
    "en": "There's a picture on the wall.",
@@ -72,6 +113,11 @@
      "fr": "le tableau",
      "en": "picture, painting",
      "uk": "картина"
+    },
+    {
+     "fr": "le mur",
+     "en": "wall",
+     "uk": "стіна"
     }
    ]
   },
@@ -79,7 +125,18 @@
    "en": "The children are in the park.",
    "uk": "Діти в парку.",
    "fr": "Les enfants sont dans le parc.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "le parc",
+     "en": "park",
+     "uk": "парк"
+    }
+   ]
   },
   {
    "en": "The shoes are under the bed.",
@@ -90,6 +147,11 @@
      "fr": "les souliers (m.)",
      "en": "shoes (Québec; France: les chaussures)",
      "uk": "взуття (у Квебеку; у Франції: les chaussures)"
+    },
+    {
+     "fr": "le lit",
+     "en": "bed",
+     "uk": "ліжко"
     }
    ]
   },
@@ -102,6 +164,11 @@
      "fr": "l'auto (f.)",
      "en": "car (Québec; also la voiture)",
      "uk": "машина (у Квебеку; також la voiture)"
+    },
+    {
+     "fr": "la neige, neiger",
+     "en": "snow, to snow",
+     "uk": "сніг, іде сніг"
     }
    ]
   },
@@ -114,6 +181,11 @@
      "fr": "la garde-robe",
      "en": "closet (Québec; France: le placard)",
      "uk": "шафа, гардероб (у Квебеку; у Франції: le placard)"
+    },
+    {
+     "fr": "le manteau",
+     "en": "coat",
+     "uk": "пальто"
     }
    ]
   }

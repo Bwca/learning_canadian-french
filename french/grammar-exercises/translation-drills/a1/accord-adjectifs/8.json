@@ -9,7 +9,8 @@
       "uk": "Сади великі.",
       "fr": "Les jardins sont grands.",
       "vocab": [
-        { "fr": "grands", "en": "big / tall (masc. plural)", "uk": "великі / високі (чол. р. мн.)" }
+        { "fr": "grands", "en": "big / tall (masc. plural)", "uk": "великі / високі (чол. р. мн.)" },
+        { "fr": "le jardin", "en": "garden", "uk": "сад, город" }
       ]
     },
     {
@@ -17,7 +18,8 @@
       "uk": "Будинки великі.",
       "fr": "Les maisons sont grandes.",
       "vocab": [
-        { "fr": "grandes", "en": "big / tall (fem. plural)", "uk": "великі / високі (жін. р. мн.)" }
+        { "fr": "grandes", "en": "big / tall (fem. plural)", "uk": "великі / високі (жін. р. мн.)" },
+        { "fr": "la maison", "en": "house, home", "uk": "будинок, дім" }
       ]
     },
     {
@@ -25,7 +27,8 @@
       "uk": "Книжки цікаві.",
       "fr": "Les livres sont intéressants.",
       "vocab": [
-        { "fr": "intéressants", "en": "interesting (masc. plural)", "uk": "цікаві (чол. р. мн.)" }
+        { "fr": "intéressants", "en": "interesting (masc. plural)", "uk": "цікаві (чол. р. мн.)" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {
@@ -33,7 +36,8 @@
       "uk": "Історії цікаві.",
       "fr": "Les histoires sont intéressantes.",
       "vocab": [
-        { "fr": "intéressantes", "en": "interesting (fem. plural)", "uk": "цікаві (жін. р. мн.)" }
+        { "fr": "intéressantes", "en": "interesting (fem. plural)", "uk": "цікаві (жін. р. мн.)" },
+        { "fr": "l'histoire (f.)", "en": "story, history", "uk": "історія" }
       ]
     },
     {
@@ -41,7 +45,8 @@
       "uk": "Коти товсті.",
       "fr": "Les chats sont gros.",
       "vocab": [
-        { "fr": "gros", "en": "fat / big (already -s, stays the same)", "uk": "товсті / великі (уже на -s, не змінюється)" }
+        { "fr": "gros", "en": "fat / big (already -s, stays the same)", "uk": "товсті / великі (уже на -s, не змінюється)" },
+        { "fr": "le chat", "en": "cat", "uk": "кіт" }
       ]
     },
     {
@@ -49,7 +54,8 @@
       "uk": "Собаки товсті.",
       "fr": "Les chiens sont gros.",
       "vocab": [
-        { "fr": "gros", "en": "fat / big (invariable plural)", "uk": "товсті / великі (незмінна множина)" }
+        { "fr": "gros", "en": "fat / big (invariable plural)", "uk": "товсті / великі (незмінна множина)" },
+        { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     },
     {
@@ -57,7 +63,8 @@
       "uk": "Хлопці боязкі.",
       "fr": "Les garçons sont peureux.",
       "vocab": [
-        { "fr": "peureux", "en": "fearful (already -x, stays the same)", "uk": "боязкі (уже на -x, не змінюється)" }
+        { "fr": "peureux", "en": "fearful (already -x, stays the same)", "uk": "боязкі (уже на -x, не змінюється)" },
+        { "fr": "le garçon", "en": "boy", "uk": "хлопчик" }
       ]
     },
     {
@@ -65,7 +72,8 @@
       "uk": "Дівчата боязкі.",
       "fr": "Les filles sont peureuses.",
       "vocab": [
-        { "fr": "peureuses", "en": "fearful (fem. plural)", "uk": "боязкі (жін. р. мн.)" }
+        { "fr": "peureuses", "en": "fearful (fem. plural)", "uk": "боязкі (жін. р. мн.)" },
+        { "fr": "la fille", "en": "girl, daughter", "uk": "дівчина, донька" }
       ]
     },
     {
@@ -73,7 +81,8 @@
       "uk": "Чоловіки небезпечні.",
       "fr": "Les hommes sont dangereux.",
       "vocab": [
-        { "fr": "dangereux", "en": "dangerous (already -x, stays the same)", "uk": "небезпечні (уже на -x, не змінюється)" }
+        { "fr": "dangereux", "en": "dangerous (already -x, stays the same)", "uk": "небезпечні (уже на -x, не змінюється)" },
+        { "fr": "l'homme (m.)", "en": "man", "uk": "чоловік" }
       ]
     },
     {
@@ -81,7 +90,8 @@
       "uk": "Жінки небезпечні.",
       "fr": "Les femmes sont dangereuses.",
       "vocab": [
-        { "fr": "dangereuses", "en": "dangerous (fem. plural)", "uk": "небезпечні (жін. р. мн.)" }
+        { "fr": "dangereuses", "en": "dangerous (fem. plural)", "uk": "небезпечні (жін. р. мн.)" },
+        { "fr": "la femme", "en": "woman, wife", "uk": "жінка, дружина" }
       ]
     }
   ]

@@ -25,7 +25,23 @@
    "en": "Julie? I see her every day.",
    "uk": "Жулі? Я бачу її щодня.",
    "fr": "Julie? Je la vois chaque jour.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "voir",
+     "en": "to see",
+     "uk": "бачити"
+    },
+    {
+     "fr": "chaque",
+     "en": "each, every",
+     "uk": "кожен"
+    },
+    {
+     "fr": "le jour",
+     "en": "day",
+     "uk": "день"
+    }
+   ]
   },
   {
    "en": "My parents? I call them on Sunday.",
@@ -41,6 +57,11 @@
      "fr": "appeler",
      "en": "direct in French: « je les appelle »",
      "uk": "у французькій прямий додаток: « je les appelle »"
+    },
+    {
+     "fr": "les parents (m.)",
+     "en": "parents",
+     "uk": "батьки"
     }
    ]
   },
@@ -53,6 +74,21 @@
      "fr": "l'",
      "en": "le / la before a vowel or mute h: « je l'aime »",
      "uk": "le / la перед голосним або німим h: « je l'aime »"
+    },
+    {
+     "fr": "le, la prof",
+     "en": "teacher",
+     "uk": "викладач"
+    },
+    {
+     "fr": "l'élève",
+     "en": "student, pupil",
+     "uk": "учень"
+    },
+    {
+     "fr": "aimer",
+     "en": "to like, to love",
+     "uk": "любити, подобатися"
     }
    ]
   },
@@ -70,6 +106,11 @@
      "fr": "l'",
      "en": "le / la before a vowel or mute h: « je l'aime »",
      "uk": "le / la перед голосним або німим h: « je l'aime »"
+    },
+    {
+     "fr": "le frère",
+     "en": "brother",
+     "uk": "брат"
     }
    ]
   },
@@ -82,6 +123,11 @@
      "fr": "réveiller",
      "en": "to wake (someone) up",
      "uk": "будити"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
     }
    ]
   },
@@ -89,13 +135,35 @@
    "en": "Your neighbours? We're inviting them.",
    "uk": "Ваших сусідів? Ми їх запрошуємо.",
    "fr": "Vos voisins? Nous les invitons.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le voisin, la voisine",
+     "en": "neighbour",
+     "uk": "сусід"
+    },
+    {
+     "fr": "inviter",
+     "en": "to invite",
+     "uk": "запрошувати"
+    }
+   ]
   },
   {
    "en": "Sophie? He's waiting for her outside.",
    "uk": "Софі? Він чекає її надворі.",
    "fr": "Sophie? Il l'attend dehors.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "attendre",
+     "en": "to wait (for)",
+     "uk": "чекати"
+    },
+    {
+     "fr": "dehors",
+     "en": "outside",
+     "uk": "надворі"
+    }
+   ]
   },
   {
    "en": "The baby? I'm putting him to bed.",
@@ -106,6 +174,11 @@
      "fr": "coucher",
      "en": "to put (someone) to bed",
      "uk": "вкладати спати"
+    },
+    {
+     "fr": "le bébé",
+     "en": "baby",
+     "uk": "немовля"
     }
    ]
   },
@@ -113,7 +186,23 @@
    "en": "Your grandparents? You (plural) see them often?",
    "uk": "Бабусю й дідуся? Ви часто їх бачите?",
    "fr": "Vos grands-parents? Vous les voyez souvent?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "les grands-parents",
+     "en": "grandparents",
+     "uk": "дідусь і бабуся"
+    },
+    {
+     "fr": "voir",
+     "en": "to see",
+     "uk": "бачити"
+    },
+    {
+     "fr": "souvent",
+     "en": "often",
+     "uk": "часто"
+    }
+   ]
   }
  ]
 }

@@ -30,6 +30,11 @@
      "fr": "en ville",
      "en": "downtown, in town",
      "uk": "у місті, в центрі"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -42,6 +47,11 @@
      "fr": "un grand magasin",
      "en": "a department store",
      "uk": "універмаг"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -54,6 +64,11 @@
      "fr": "acheter",
      "en": "to buy",
      "uk": "купувати"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -66,6 +81,16 @@
      "fr": "les vêtements (m.)",
      "en": "clothes",
      "uk": "одяг"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "acheter",
+     "en": "to buy",
+     "uk": "купувати"
     }
    ]
   },
@@ -78,6 +103,16 @@
      "fr": "magasiner",
      "en": "to go shopping (Québec)",
      "uk": "ходити по магазинах (у Квебеку)"
+    },
+    {
+     "fr": "la sœur",
+     "en": "sister",
+     "uk": "сестра"
+    },
+    {
+     "fr": "adorer",
+     "en": "to love, to adore",
+     "uk": "обожнювати"
     }
    ]
   },
@@ -112,6 +147,11 @@
      "fr": "une veste",
      "en": "a jacket, a blazer",
      "uk": "піджак, жакет"
+    },
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
     }
    ]
   },
@@ -141,6 +181,11 @@
      "fr": "en solde",
      "en": "on sale",
      "uk": "зі знижкою"
+    },
+    {
+     "fr": "aujourd'hui",
+     "en": "today",
+     "uk": "сьогодні"
     }
    ]
   }

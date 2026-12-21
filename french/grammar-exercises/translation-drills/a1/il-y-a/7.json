@@ -10,7 +10,8 @@
       "fr": "Il y a une banque près d'ici.",
       "vocab": [
         { "fr": "banque", "en": "bank", "uk": "банк" },
-        { "fr": "ici", "en": "here", "uk": "тут" }
+        { "fr": "ici", "en": "here", "uk": "тут" },
+        { "fr": "près de", "en": "near", "uk": "біля, поблизу" }
       ]
     },
     {
@@ -28,7 +29,8 @@
       "fr": "Il y a beaucoup de magasins au centre-ville.",
       "vocab": [
         { "fr": "centre-ville", "en": "downtown", "uk": "центр міста" },
-        { "fr": "magasin", "en": "store / shop", "uk": "магазин" }
+        { "fr": "magasin", "en": "store / shop", "uk": "магазин" },
+        { "fr": "beaucoup", "en": "a lot, much", "uk": "багато" }
       ]
     },
     {
@@ -55,7 +57,8 @@
       "uk": "На цій вулиці є ресторани.",
       "fr": "Il y a des restaurants dans cette rue.",
       "vocab": [
-        { "fr": "rue", "en": "street", "uk": "вулиця" }
+        { "fr": "rue", "en": "street", "uk": "вулиця" },
+        { "fr": "le restaurant", "en": "restaurant", "uk": "ресторан" }
       ]
     },
     {

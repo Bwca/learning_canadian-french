@@ -13,6 +13,11 @@
      "fr": "boire",
      "en": "to drink",
      "uk": "пити"
+    },
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
     }
    ]
   },
@@ -25,6 +30,21 @@
      "fr": "j'aimerais",
      "en": "I'd like",
      "uk": "я хотів би"
+    },
+    {
+     "fr": "le jus",
+     "en": "juice",
+     "uk": "сік"
+    },
+    {
+     "fr": "la pomme",
+     "en": "apple",
+     "uk": "яблуко"
+    },
+    {
+     "fr": "s'il vous plaît, s'il te plaît",
+     "en": "please",
+     "uk": "будь ласка"
     }
    ]
   },
@@ -59,6 +79,11 @@
      "fr": "encore",
      "en": "still, more",
      "uk": "ще"
+    },
+    {
+     "fr": "avoir faim",
+     "en": "to be hungry",
+     "uk": "бути голодним"
     }
    ]
   },
@@ -71,6 +96,16 @@
      "fr": "ne… plus",
      "en": "not anymore",
      "uk": "вже не"
+    },
+    {
+     "fr": "merci",
+     "en": "thank you",
+     "uk": "дякую"
+    },
+    {
+     "fr": "avoir faim",
+     "en": "to be hungry",
+     "uk": "бути голодним"
     }
    ]
   },
@@ -83,6 +118,11 @@
      "fr": "bon / bonne",
      "en": "good, tasty",
      "uk": "смачний / смачна"
+    },
+    {
+     "fr": "le croissant",
+     "en": "croissant",
+     "uk": "круасан"
     }
    ]
   },
@@ -107,6 +147,16 @@
      "fr": "comment",
      "en": "how, what … like",
      "uk": "як, який"
+    },
+    {
+     "fr": "la soupe",
+     "en": "soup",
+     "uk": "суп"
+    },
+    {
+     "fr": "l'oignon (m.)",
+     "en": "onion",
+     "uk": "цибуля"
     }
    ]
   },
@@ -124,6 +174,11 @@
      "fr": "la tarte au sucre",
      "en": "sugar pie (Québec)",
      "uk": "цукровий пиріг (у Квебеку)"
+    },
+    {
+     "fr": "excellent",
+     "en": "excellent",
+     "uk": "чудовий"
     }
    ]
   },
@@ -141,6 +196,16 @@
      "fr": "pas du tout",
      "en": "not at all",
      "uk": "зовсім ні"
+    },
+    {
+     "fr": "le café",
+     "en": "coffee, café",
+     "uk": "кава, кав'ярня"
+    },
+    {
+     "fr": "bon, bonne",
+     "en": "good",
+     "uk": "добрий, смачний"
     }
    ]
   }

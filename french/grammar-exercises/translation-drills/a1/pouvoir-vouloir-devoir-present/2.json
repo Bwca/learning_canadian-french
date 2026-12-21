@@ -8,7 +8,18 @@
    "en": "Can I come in?",
    "uk": "Можна ввійти?",
    "fr": "Est-ce que je peux entrer?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "entrer",
+     "en": "to come in, to enter",
+     "uk": "заходити"
+    }
+   ]
   },
   {
    "en": "Can I pay by card?",
@@ -19,6 +30,11 @@
      "fr": "payer par carte",
      "en": "to pay by card",
      "uk": "платити карткою"
+    },
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
     }
    ]
   },
@@ -31,6 +47,16 @@
      "fr": "plus lentement",
      "en": "more slowly",
      "uk": "повільніше"
+    },
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "parler",
+     "en": "to speak, to talk",
+     "uk": "говорити"
     }
    ]
   },
@@ -38,7 +64,23 @@
    "en": "Can you close the door?",
    "uk": "Можеш зачинити двері?",
    "fr": "Tu peux fermer la porte?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "fermer",
+     "en": "to close",
+     "uk": "зачиняти"
+    },
+    {
+     "fr": "la porte",
+     "en": "door",
+     "uk": "двері"
+    }
+   ]
   },
   {
    "en": "Can we park here?",
@@ -49,6 +91,11 @@
      "fr": "stationner",
      "en": "to park (Québec; France: se garer)",
      "uk": "паркуватися (у Квебеку; у Франції: se garer)"
+    },
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
     }
    ]
   },
@@ -61,6 +108,11 @@
      "fr": "on ne peut pas",
      "en": "you can't, it's not allowed (general)",
      "uk": "не можна (загалом)"
+    },
+    {
+     "fr": "fumer",
+     "en": "to smoke",
+     "uk": "курити"
     }
    ]
   },
@@ -73,6 +125,16 @@
      "fr": "le chandail",
      "en": "sweater (Québec; France: le pull)",
      "uk": "светр (у Квебеку; у Франції: le pull)"
+    },
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "essayer",
+     "en": "to try (on)",
+     "uk": "пробувати, приміряти"
     }
    ]
   },
@@ -80,7 +142,23 @@
    "en": "Can you (formal) repeat, please?",
    "uk": "Повторіть, будь ласка.",
    "fr": "Vous pouvez répéter, s'il vous plaît?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "répéter",
+     "en": "to repeat",
+     "uk": "повторювати"
+    },
+    {
+     "fr": "s'il vous plaît, s'il te plaît",
+     "en": "please",
+     "uk": "будь ласка"
+    }
+   ]
   },
   {
    "en": "Can I have the bill?",
@@ -91,6 +169,11 @@
      "fr": "la facture",
      "en": "the bill (Québec; France: l'addition)",
      "uk": "рахунок (у Квебеку; у Франції: l'addition)"
+    },
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
     }
    ]
   },
@@ -103,6 +186,16 @@
      "fr": "-tu",
      "en": "Québec speech marks a yes/no question with « -tu » after the verb; don't write it in formal French",
      "uk": "у розмові в Квебеку « -tu » після дієслова позначає питання так/ні; у формальному письмі не вживають"
+    },
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "aider",
+     "en": "to help",
+     "uk": "допомагати"
     }
    ]
   }

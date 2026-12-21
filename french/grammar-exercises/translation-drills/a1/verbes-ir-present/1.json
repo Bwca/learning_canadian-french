@@ -27,7 +27,8 @@
       "uk": "Він має успіхи в школі.",
       "fr": "Il réussit à l'école.",
       "vocab": [
-        { "fr": "réussir", "en": "to succeed", "uk": "мати успіх, досягати успіху" }
+        { "fr": "réussir", "en": "to succeed", "uk": "мати успіх, досягати успіху" },
+        { "fr": "l'école (f.)", "en": "school", "uk": "школа" }
       ]
     },
     {
@@ -53,7 +54,8 @@
       "fr": "L'enfant grandit vite.",
       "vocab": [
         { "fr": "grandir", "en": "to grow (up)", "uk": "рости, дорослішати" },
-        { "fr": "vite", "en": "fast", "uk": "швидко" }
+        { "fr": "vite", "en": "fast", "uk": "швидко" },
+        { "fr": "l'enfant", "en": "child", "uk": "дитина" }
       ]
     },
     {
@@ -69,7 +71,8 @@
       "uk": "Він обмірковує запитання.",
       "fr": "Il réfléchit à la question.",
       "vocab": [
-        { "fr": "réfléchir à", "en": "to think about", "uk": "обмірковувати, думати про" }
+        { "fr": "réfléchir à", "en": "to think about", "uk": "обмірковувати, думати про" },
+        { "fr": "la question", "en": "question", "uk": "питання" }
       ]
     },
     {
@@ -86,7 +89,8 @@
       "uk": "Я годую кота.",
       "fr": "Je nourris le chat.",
       "vocab": [
-        { "fr": "nourrir", "en": "to feed", "uk": "годувати" }
+        { "fr": "nourrir", "en": "to feed", "uk": "годувати" },
+        { "fr": "le chat", "en": "cat", "uk": "кіт" }
       ]
     }
   ]

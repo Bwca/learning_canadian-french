@@ -18,7 +18,8 @@
       "uk": "Він має втомлений вигляд.",
       "fr": "Il a l'air fatigué.",
       "vocab": [
-        { "fr": "avoir l'air", "en": "to look/seem", "uk": "мати вигляд, здаватися" }
+        { "fr": "avoir l'air", "en": "to look/seem", "uk": "мати вигляд, здаватися" },
+        { "fr": "fatigué", "en": "tired", "uk": "втомлений" }
       ]
     },
     {
@@ -85,7 +86,8 @@
       "uk": "У неї болить живіт.",
       "fr": "Elle a mal au ventre.",
       "vocab": [
-        { "fr": "ventre", "en": "stomach", "uk": "живіт" }
+        { "fr": "ventre", "en": "stomach", "uk": "живіт" },
+        { "fr": "avoir mal à", "en": "to have a pain in, to hurt", "uk": "боліти" }
       ]
     }
   ]

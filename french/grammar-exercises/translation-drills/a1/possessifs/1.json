@@ -10,7 +10,8 @@
       "fr": "Mon frère est grand.",
       "vocab": [
         { "fr": "mon", "en": "my (masc. singular)", "uk": "мій (чол. р., одн.)" },
-        { "fr": "frère", "en": "brother", "uk": "брат" }
+        { "fr": "frère", "en": "brother", "uk": "брат" },
+        { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
     {
@@ -19,7 +20,8 @@
       "fr": "Ma sœur est grande.",
       "vocab": [
         { "fr": "ma", "en": "my (fem. singular)", "uk": "моя (жін. р., одн.)" },
-        { "fr": "sœur", "en": "sister", "uk": "сестра" }
+        { "fr": "sœur", "en": "sister", "uk": "сестра" },
+        { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
     {
@@ -28,7 +30,8 @@
       "fr": "Mon père a cinquante ans.",
       "vocab": [
         { "fr": "mon", "en": "my (masc. singular)", "uk": "мій (чол. р., одн.)" },
-        { "fr": "père", "en": "father", "uk": "батько" }
+        { "fr": "père", "en": "father", "uk": "батько" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -37,7 +40,8 @@
       "fr": "Ma mère a quarante-cinq ans.",
       "vocab": [
         { "fr": "ma", "en": "my (fem. singular)", "uk": "моя (жін. р., одн.)" },
-        { "fr": "mère", "en": "mother", "uk": "мати" }
+        { "fr": "mère", "en": "mother", "uk": "мати" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -57,7 +61,8 @@
       "fr": "Mes parents sont gentils.",
       "vocab": [
         { "fr": "mes", "en": "my (plural)", "uk": "мої (мн.)" },
-        { "fr": "parents", "en": "parents", "uk": "батьки" }
+        { "fr": "parents", "en": "parents", "uk": "батьки" },
+        { "fr": "gentil, gentille", "en": "kind, nice", "uk": "милий, добрий" }
       ]
     },
     {
@@ -66,7 +71,8 @@
       "fr": "Ma cousine est gentille.",
       "vocab": [
         { "fr": "ma", "en": "my (fem. singular)", "uk": "моя (жін. р., одн.)" },
-        { "fr": "cousine", "en": "cousin (fem.)", "uk": "двоюрідна сестра" }
+        { "fr": "cousine", "en": "cousin (fem.)", "uk": "двоюрідна сестра" },
+        { "fr": "gentil, gentille", "en": "kind, nice", "uk": "милий, добрий" }
       ]
     },
     {
@@ -75,7 +81,8 @@
       "fr": "Mes chaussures sont noires.",
       "vocab": [
         { "fr": "mes", "en": "my (plural)", "uk": "мої (мн.)" },
-        { "fr": "chaussure", "en": "shoe", "uk": "черевик, взуття" }
+        { "fr": "chaussure", "en": "shoe", "uk": "черевик, взуття" },
+        { "fr": "noir", "en": "black", "uk": "чорний" }
       ]
     },
     {
@@ -94,7 +101,8 @@
       "fr": "Mon chien est grand.",
       "vocab": [
         { "fr": "mon", "en": "my (masc. singular)", "uk": "мій (чол. р., одн.)" },
-        { "fr": "chien", "en": "dog", "uk": "собака" }
+        { "fr": "chien", "en": "dog", "uk": "собака" },
+        { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     }
   ]

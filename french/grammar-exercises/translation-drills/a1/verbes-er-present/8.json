@@ -36,7 +36,9 @@
       "uk": "Вона любить грати в теніс.",
       "fr": "Elle aime jouer au tennis.",
       "vocab": [
-        { "fr": "jouer à", "en": "to play (a sport or game)", "uk": "грати в (спорт чи гру)" }
+        { "fr": "jouer à", "en": "to play (a sport or game)", "uk": "грати в (спорт чи гру)" },
+        { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" },
+        { "fr": "le tennis", "en": "tennis", "uk": "теніс" }
       ]
     },
     {
@@ -53,7 +55,8 @@
       "uk": "Ви любите подорожувати.",
       "fr": "Vous aimez voyager.",
       "vocab": [
-        { "fr": "voyager", "en": "to travel", "uk": "подорожувати" }
+        { "fr": "voyager", "en": "to travel", "uk": "подорожувати" },
+        { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     },
     {
@@ -62,7 +65,8 @@
       "fr": "Ils détestent travailler le dimanche.",
       "vocab": [
         { "fr": "détester", "en": "to hate", "uk": "ненавидіти" },
-        { "fr": "le dimanche", "en": "on Sundays", "uk": "по неділях" }
+        { "fr": "le dimanche", "en": "on Sundays", "uk": "по неділях" },
+        { "fr": "travailler", "en": "to work", "uk": "працювати" }
       ]
     },
     {
@@ -70,7 +74,8 @@
       "uk": "Вони (жін.) люблять ходити по магазинах.",
       "fr": "Elles aiment magasiner.",
       "vocab": [
-        { "fr": "magasiner", "en": "to shop (Québec)", "uk": "ходити по магазинах (у Квебеку)" }
+        { "fr": "magasiner", "en": "to shop (Québec)", "uk": "ходити по магазинах (у Квебеку)" },
+        { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     },
     {
@@ -79,7 +84,8 @@
       "fr": "Je n'aime pas étudier le soir.",
       "vocab": [
         { "fr": "étudier", "en": "to study", "uk": "навчатися, вивчати" },
-        { "fr": "le soir", "en": "in the evening", "uk": "ввечері" }
+        { "fr": "le soir", "en": "in the evening", "uk": "ввечері" },
+        { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     },
     {
@@ -87,7 +93,8 @@
       "uk": "Ти любиш кататися на лижах? (з est-ce que)",
       "fr": "Est-ce que tu aimes skier?",
       "vocab": [
-        { "fr": "skier", "en": "to ski", "uk": "кататися на лижах" }
+        { "fr": "skier", "en": "to ski", "uk": "кататися на лижах" },
+        { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     }
   ]

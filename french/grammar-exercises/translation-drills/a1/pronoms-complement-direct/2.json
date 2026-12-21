@@ -13,6 +13,11 @@
      "fr": "les",
      "en": "them — people or things, masc. or fem.",
      "uk": "їх — люди чи речі, будь-якого роду"
+    },
+    {
+     "fr": "la clé",
+     "en": "key",
+     "uk": "ключ"
     }
    ]
   },
@@ -25,6 +30,11 @@
      "fr": "les souliers (m.)",
      "en": "shoes (Québec; France: les chaussures)",
      "uk": "взуття (у Квебеку; у Франції: les chaussures)"
+    },
+    {
+     "fr": "mettre (je mets)",
+     "en": "to put, to put on",
+     "uk": "класти, вдягати"
     }
    ]
   },
@@ -49,6 +59,16 @@
      "fr": "en ligne",
      "en": "online",
      "uk": "онлайн"
+    },
+    {
+     "fr": "le billet",
+     "en": "ticket",
+     "uk": "квиток"
+    },
+    {
+     "fr": "acheter",
+     "en": "to buy",
+     "uk": "купувати"
     }
    ]
   },
@@ -56,7 +76,18 @@
    "en": "The apples? I'm washing them.",
    "uk": "Яблука? Я їх мию.",
    "fr": "Les pommes? Je les lave.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la pomme",
+     "en": "apple",
+     "uk": "яблуко"
+    },
+    {
+     "fr": "laver",
+     "en": "to wash",
+     "uk": "мити"
+    }
+   ]
   },
   {
    "en": "The groceries? They're putting them in the car.",
@@ -67,6 +98,16 @@
      "fr": "l'épicerie (f.)",
      "en": "groceries (Québec)",
      "uk": "продукти (у Квебеку)"
+    },
+    {
+     "fr": "mettre",
+     "en": "to put, to put on",
+     "uk": "класти, вдягати"
+    },
+    {
+     "fr": "l'auto (f.)",
+     "en": "car (Québec; France: la voiture)",
+     "uk": "машина (у Квебеку; у Франції: la voiture)"
     }
    ]
   },
@@ -74,7 +115,18 @@
    "en": "The documents? You (formal) sign them here.",
    "uk": "Документи? Підпишіть їх тут.",
    "fr": "Les documents? Vous les signez ici.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le document",
+     "en": "document",
+     "uk": "документ"
+    },
+    {
+     "fr": "signer",
+     "en": "to sign",
+     "uk": "підписувати"
+    }
+   ]
   },
   {
    "en": "My glasses? I'm looking for them.",
@@ -85,6 +137,11 @@
      "fr": "chercher",
      "en": "to look for — no « for » in French: je les cherche",
      "uk": "шукати — без прийменника: je les cherche"
+    },
+    {
+     "fr": "les lunettes (f.)",
+     "en": "glasses",
+     "uk": "окуляри"
     }
    ]
   },
@@ -97,6 +154,11 @@
      "fr": "regarder",
      "en": "to look at — no « at » in French",
      "uk": "дивитися на — без прийменника"
+    },
+    {
+     "fr": "la photo",
+     "en": "photo",
+     "uk": "фото"
     }
    ]
   },
@@ -109,6 +171,11 @@
      "fr": "laisser",
      "en": "to leave (something somewhere)",
      "uk": "залишати"
+    },
+    {
+     "fr": "l'assiette (f.)",
+     "en": "plate",
+     "uk": "тарілка"
     }
    ]
   }

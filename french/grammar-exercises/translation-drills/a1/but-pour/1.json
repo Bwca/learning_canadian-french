@@ -23,6 +23,11 @@
      "fr": "l'auto (f.)",
      "en": "car (Québec; France: la voiture)",
      "uk": "машина (у Квебеку; у Франції: la voiture)"
+    },
+    {
+     "fr": "acheter",
+     "en": "to buy",
+     "uk": "купувати"
     }
    ]
   },
@@ -35,6 +40,21 @@
      "fr": "pour + infinitive",
      "en": "to, so as to (purpose)",
      "uk": "щоб (мета)"
+    },
+    {
+     "fr": "apprendre",
+     "en": "to learn",
+     "uk": "вчити, вивчати"
+    },
+    {
+     "fr": "le français",
+     "en": "French (language)",
+     "uk": "французька мова"
+    },
+    {
+     "fr": "travailler",
+     "en": "to work",
+     "uk": "працювати"
     }
    ]
   },
@@ -47,6 +67,16 @@
      "fr": "réserver",
      "en": "to reserve, to book",
      "uk": "бронювати"
+    },
+    {
+     "fr": "appeler",
+     "en": "to call",
+     "uk": "дзвонити, кликати"
+    },
+    {
+     "fr": "la table",
+     "en": "table",
+     "uk": "стіл"
     }
    ]
   },
@@ -59,6 +89,16 @@
      "fr": "gagner du temps",
      "en": "to save time",
      "uk": "зекономити час"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "le métro",
+     "en": "subway",
+     "uk": "метро"
     }
    ]
   },
@@ -71,6 +111,16 @@
      "fr": "il faut",
      "en": "you need, it takes",
      "uk": "потрібно"
+    },
+    {
+     "fr": "le passeport",
+     "en": "passport",
+     "uk": "паспорт"
+    },
+    {
+     "fr": "voyager",
+     "en": "to travel",
+     "uk": "подорожувати"
     }
    ]
   },
@@ -78,7 +128,28 @@
    "en": "I get up early to go running.",
    "uk": "Я встаю рано, щоб піти на пробіжку.",
    "fr": "Je me lève tôt pour aller courir.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "se lever",
+     "en": "to get up",
+     "uk": "вставати"
+    },
+    {
+     "fr": "tôt",
+     "en": "early",
+     "uk": "рано"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "courir",
+     "en": "to run",
+     "uk": "бігати"
+    }
+   ]
   },
   {
    "en": "He works at night to pay for his studies.",
@@ -89,6 +160,21 @@
      "fr": "payer",
      "en": "to pay for — no « pour » before the thing paid",
      "uk": "платити за — без « pour » перед тим, за що платять"
+    },
+    {
+     "fr": "travailler",
+     "en": "to work",
+     "uk": "працювати"
+    },
+    {
+     "fr": "la nuit",
+     "en": "night",
+     "uk": "ніч"
+    },
+    {
+     "fr": "les études (f.)",
+     "en": "studies",
+     "uk": "навчання"
     }
    ]
   },
@@ -101,6 +187,16 @@
      "fr": "avoir besoin de",
      "en": "to need — so the question starts with « de quoi »",
      "uk": "потребувати — тому питання починається з « de quoi »"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "le gâteau",
+     "en": "cake",
+     "uk": "торт"
     }
    ]
   },
@@ -118,6 +214,16 @@
      "fr": "demander",
      "en": "to ask for — no « pour » before the thing",
      "uk": "просити — без « pour » перед тим, що просять"
+    },
+    {
+     "fr": "écrire",
+     "en": "to write",
+     "uk": "писати"
+    },
+    {
+     "fr": "les informations (f.)",
+     "en": "information",
+     "uk": "інформація"
     }
    ]
   },
@@ -130,6 +236,31 @@
      "fr": "pour + infinitive",
      "en": "to, so as to (purpose)",
      "uk": "щоб (мета)"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "la gare",
+     "en": "train station",
+     "uk": "вокзал"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "la rue",
+     "en": "street",
+     "uk": "вулиця"
+    },
+    {
+     "fr": "à gauche",
+     "en": "on the left",
+     "uk": "ліворуч"
     }
    ]
   }

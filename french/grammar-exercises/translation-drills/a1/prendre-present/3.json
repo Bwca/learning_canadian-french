@@ -13,6 +13,11 @@
      "fr": "apprendre",
      "en": "to learn — conjugated like prendre; apprendre à + infinitive",
      "uk": "вчити, вчитися — як prendre; apprendre à + інфінітив"
+    },
+    {
+     "fr": "le français",
+     "en": "French (language)",
+     "uk": "французька мова"
     }
    ]
   },
@@ -42,6 +47,16 @@
      "fr": "nous prenons, vous prenez",
      "en": "one n, said [pʁənɔ̃], [pʁəne]",
      "uk": "одне n, вимовляють [pʁənɔ̃], [pʁəne]"
+    },
+    {
+     "fr": "apprendre",
+     "en": "to learn",
+     "uk": "вчити, вивчати"
+    },
+    {
+     "fr": "l'anglais (m.)",
+     "en": "English (language)",
+     "uk": "англійська мова"
     }
    ]
   },
@@ -54,6 +69,21 @@
      "fr": "ils prennent",
      "en": "double n, and you hear it: [pʁɛn]",
      "uk": "подвійне n, і його чути: [pʁɛn]"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "apprendre",
+     "en": "to learn",
+     "uk": "вчити, вивчати"
+    },
+    {
+     "fr": "nager",
+     "en": "to swim",
+     "uk": "плавати"
     }
    ]
   },
@@ -61,19 +91,52 @@
    "en": "You learn fast.",
    "uk": "Ти швидко вчишся.",
    "fr": "Tu apprends vite.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "apprendre",
+     "en": "to learn",
+     "uk": "вчити, вивчати"
+    },
+    {
+     "fr": "vite",
+     "en": "fast, quickly",
+     "uk": "швидко"
+    }
+   ]
   },
   {
    "en": "Are you (formal) learning the piano?",
    "uk": "Ви вчитеся грати на піаніно?",
    "fr": "Est-ce que vous apprenez le piano?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "apprendre",
+     "en": "to learn",
+     "uk": "вчити, вивчати"
+    },
+    {
+     "fr": "le piano",
+     "en": "piano",
+     "uk": "піаніно"
+    }
+   ]
   },
   {
    "en": "He's learning his lessons.",
    "uk": "Він вчить уроки.",
    "fr": "Il apprend ses leçons.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "apprendre",
+     "en": "to learn",
+     "uk": "вчити, вивчати"
+    },
+    {
+     "fr": "la leçon",
+     "en": "lesson",
+     "uk": "урок"
+    }
+   ]
   },
   {
    "en": "I'm learning a lot of words.",
@@ -84,6 +147,16 @@
      "fr": "beaucoup de",
      "en": "a lot of",
      "uk": "багато"
+    },
+    {
+     "fr": "apprendre",
+     "en": "to learn",
+     "uk": "вчити, вивчати"
+    },
+    {
+     "fr": "le mot",
+     "en": "word",
+     "uk": "слово"
     }
    ]
   },
@@ -91,7 +164,18 @@
    "en": "What are you learning at school?",
    "uk": "Що ти вчиш у школі?",
    "fr": "Qu'est-ce que tu apprends à l'école?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "apprendre",
+     "en": "to learn",
+     "uk": "вчити, вивчати"
+    },
+    {
+     "fr": "l'école (f.)",
+     "en": "school",
+     "uk": "школа"
+    }
+   ]
   },
   {
    "en": "We're learning to skate.",
@@ -102,6 +186,11 @@
      "fr": "patiner",
      "en": "to skate",
      "uk": "кататися на ковзанах"
+    },
+    {
+     "fr": "apprendre",
+     "en": "to learn",
+     "uk": "вчити, вивчати"
     }
    ]
   }

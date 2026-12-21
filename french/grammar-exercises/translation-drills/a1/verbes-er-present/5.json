@@ -10,7 +10,8 @@
       "fr": "Je cuisine le soir.",
       "vocab": [
         { "fr": "cuisiner", "en": "to cook", "uk": "готувати (їжу)" },
-        { "fr": "le soir", "en": "in the evening", "uk": "ввечері" }
+        { "fr": "le soir", "en": "in the evening", "uk": "ввечері" },
+        { "fr": "la cuisine", "en": "kitchen, cooking", "uk": "кухня" }
       ]
     },
     {
@@ -90,7 +91,8 @@
       "uk": "Він вимикає телевізор.",
       "fr": "Il ferme la télévision.",
       "vocab": [
-        { "fr": "fermer", "en": "to turn off (Québec) / to close", "uk": "вимикати (у Квебеку) / зачиняти" }
+        { "fr": "fermer", "en": "to turn off (Québec) / to close", "uk": "вимикати (у Квебеку) / зачиняти" },
+        { "fr": "la télé", "en": "TV", "uk": "телевізор" }
       ]
     }
   ]

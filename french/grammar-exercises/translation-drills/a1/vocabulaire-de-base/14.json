@@ -11,7 +11,9 @@
       "vocab": [
         { "fr": "aujourd'hui", "en": "today", "uk": "сьогодні" },
         { "fr": "retourner", "en": "to go back / to return", "uk": "повертатися / повертати" },
-        { "fr": "le mal", "en": "the harm / the pain (avoir mal = to hurt)", "uk": "зло / біль (avoir mal = боліти)" }
+        { "fr": "le mal", "en": "the harm / the pain (avoir mal = to hurt)", "uk": "зло / біль (avoir mal = боліти)" },
+        { "fr": "le médecin", "en": "doctor", "uk": "лікар" },
+        { "fr": "car", "en": "because, for (formal)", "uk": "бо, оскільки" }
       ]
     },
     {
@@ -22,7 +24,9 @@
         { "fr": "excuser", "en": "to excuse (s'excuser = to apologize)", "uk": "вибачати (s'excuser = вибачатися)" },
         { "fr": "madame", "en": "madam / Mrs.", "uk": "пані" },
         { "fr": "combien", "en": "how much / how many", "uk": "скільки" },
-        { "fr": "coûter", "en": "to cost", "uk": "коштувати" }
+        { "fr": "coûter", "en": "to cost", "uk": "коштувати" },
+        { "fr": "excusez-moi", "en": "excuse me", "uk": "перепрошую" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {
@@ -43,7 +47,9 @@
       "vocab": [
         { "fr": "le cas", "en": "the case", "uk": "випадок" },
         { "fr": "plutôt", "en": "rather", "uk": "скоріше, радше" },
-        { "fr": "dans ce cas", "en": "in that case", "uk": "у такому разі" }
+        { "fr": "dans ce cas", "en": "in that case", "uk": "у такому разі" },
+        { "fr": "prendre", "en": "to take", "uk": "брати" },
+        { "fr": "l'autobus (m.)", "en": "bus (Québec; France: le bus)", "uk": "автобус (у Квебеку; у Франції: le bus)" }
       ]
     },
     {
@@ -52,7 +58,9 @@
       "fr": "Bonne chance! Tu peux gagner.",
       "vocab": [
         { "fr": "la chance", "en": "the luck / the chance", "uk": "удача / шанс" },
-        { "fr": "gagner", "en": "to win / to earn", "uk": "вигравати / заробляти" }
+        { "fr": "gagner", "en": "to win / to earn", "uk": "вигравати / заробляти" },
+        { "fr": "bon, bonne", "en": "good", "uk": "добрий, смачний" },
+        { "fr": "pouvoir", "en": "can, to be able to", "uk": "могти" }
       ]
     },
     {
@@ -82,7 +90,9 @@
         { "fr": "pourtant", "en": "yet / however", "uk": "проте, однак" },
         { "fr": "continuer", "en": "to continue", "uk": "продовжувати" },
         { "fr": "le pas", "en": "the step (pas = not)", "uk": "крок (pas = не)" },
-        { "fr": "pas à pas", "en": "step by step", "uk": "крок за кроком" }
+        { "fr": "pas à pas", "en": "step by step", "uk": "крок за кроком" },
+        { "fr": "il pleut", "en": "it's raining", "uk": "іде дощ" },
+        { "fr": "marcher", "en": "to walk", "uk": "ходити пішки" }
       ]
     },
     {
@@ -92,7 +102,8 @@
       "vocab": [
         { "fr": "occuper", "en": "to occupy (s'occuper de = to take care of)", "uk": "займати (s'occuper de = піклуватися про)" },
         { "fr": "la façon", "en": "the way / the manner", "uk": "спосіб, манера" },
-        { "fr": "à sa façon", "en": "(in) her / his own way", "uk": "по-своєму" }
+        { "fr": "à sa façon", "en": "(in) her / his own way", "uk": "по-своєму" },
+        { "fr": "la maison", "en": "house, home", "uk": "будинок, дім" }
       ]
     },
     {

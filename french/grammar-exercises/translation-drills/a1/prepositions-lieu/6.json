@@ -13,6 +13,11 @@
      "fr": "à + city",
      "en": "in, to a city",
      "uk": "у місті, до міста"
+    },
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)",
+     "uk": "жити, мешкати"
     }
    ]
   },
@@ -25,6 +30,11 @@
      "fr": "au + masc. country",
      "en": "in a masculine country (au Canada, au Japon)",
      "uk": "у країні чоловічого роду (au Canada, au Japon)"
+    },
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)",
+     "uk": "жити, мешкати"
     }
    ]
   },
@@ -37,6 +47,16 @@
      "fr": "en + fem. country",
      "en": "in a feminine country (en Ukraine, en France)",
      "uk": "у країні жіночого роду (en Ukraine, en France)"
+    },
+    {
+     "fr": "les parents (m.)",
+     "en": "parents",
+     "uk": "батьки"
+    },
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)",
+     "uk": "жити, мешкати"
     }
    ]
   },
@@ -44,7 +64,13 @@
    "en": "She works in Québec City.",
    "uk": "Вона працює в місті Квебек.",
    "fr": "Elle travaille à Québec.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "travailler",
+     "en": "to work",
+     "uk": "працювати"
+    }
+   ]
   },
   {
    "en": "I live in Québec (the province).",
@@ -55,6 +81,11 @@
      "fr": "au Québec, à Québec",
      "en": "in the province, in the city",
      "uk": "у провінції, у місті"
+    },
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)",
+     "uk": "жити, мешкати"
     }
    ]
   },
@@ -67,6 +98,11 @@
      "fr": "aux + plural country",
      "en": "in a plural country (aux États-Unis)",
      "uk": "у країні в множині (aux États-Unis)"
+    },
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)",
+     "uk": "жити, мешкати"
     }
    ]
   },
@@ -79,6 +115,16 @@
      "fr": "chez",
      "en": "at/to someone's place or business",
      "uk": "у когось, до когось"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le, la dentiste",
+     "en": "dentist",
+     "uk": "стоматолог"
     }
    ]
   },
@@ -86,7 +132,13 @@
    "en": "We're at my sister's place.",
    "uk": "Ми в моєї сестри.",
    "fr": "Nous sommes chez ma sœur.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la sœur",
+     "en": "sister",
+     "uk": "сестра"
+    }
+   ]
   },
   {
    "en": "The metro is five minutes away on foot.",
@@ -102,6 +154,16 @@
      "fr": "à pied",
      "en": "on foot",
      "uk": "пішки"
+    },
+    {
+     "fr": "le métro",
+     "en": "subway",
+     "uk": "метро"
+    },
+    {
+     "fr": "la minute",
+     "en": "minute",
+     "uk": "хвилина"
     }
    ]
   },
@@ -114,6 +176,16 @@
      "fr": "d'ici",
      "en": "from here",
      "uk": "звідси"
+    },
+    {
+     "fr": "l'école (f.)",
+     "en": "school",
+     "uk": "школа"
+    },
+    {
+     "fr": "le kilomètre",
+     "en": "kilometre",
+     "uk": "кілометр"
     }
    ]
   }

@@ -12,7 +12,8 @@
         { "fr": "demain", "en": "tomorrow", "uk": "завтра" },
         { "fr": "le train", "en": "the train", "uk": "потяг" },
         { "fr": "descendre", "en": "to go down / to get off", "uk": "спускатися / виходити (з транспорту)" },
-        { "fr": "Québec", "en": "Quebec City", "uk": "місто Квебек" }
+        { "fr": "Québec", "en": "Quebec City", "uk": "місто Квебек" },
+        { "fr": "prendre", "en": "to take", "uk": "брати" }
       ]
     },
     {
@@ -23,7 +24,9 @@
         { "fr": "garder", "en": "to keep", "uk": "зберігати, тримати" },
         { "fr": "blanc / blanche", "en": "white", "uk": "білий / біла" },
         { "fr": "celui / celle", "en": "the one (celui-ci = this one)", "uk": "той / та (celui-ci = цей)" },
-        { "fr": "la chemise", "en": "the shirt", "uk": "сорочка" }
+        { "fr": "la chemise", "en": "the shirt", "uk": "сорочка" },
+        { "fr": "prendre", "en": "to take", "uk": "брати" },
+        { "fr": "celle-ci", "en": "this one (f.)", "uk": "ця" }
       ]
     },
     {
@@ -33,7 +36,8 @@
       "vocab": [
         { "fr": "quitter", "en": "to leave (a place / a person)", "uk": "залишати, покидати (місце / людину)" },
         { "fr": "la fin", "en": "the end", "uk": "кінець" },
-        { "fr": "la semaine", "en": "the week", "uk": "тиждень" }
+        { "fr": "la semaine", "en": "the week", "uk": "тиждень" },
+        { "fr": "le travail", "en": "work, job", "uk": "робота" }
       ]
     },
     {
@@ -62,7 +66,9 @@
       "fr": "Mon grand-père raconte des histoires de la guerre.",
       "vocab": [
         { "fr": "raconter", "en": "to tell (a story)", "uk": "розповідати" },
-        { "fr": "la guerre", "en": "the war", "uk": "війна" }
+        { "fr": "la guerre", "en": "the war", "uk": "війна" },
+        { "fr": "le grand-père", "en": "grandfather", "uk": "дідусь" },
+        { "fr": "l'histoire (f.)", "en": "story, history", "uk": "історія" }
       ]
     },
     {
@@ -73,7 +79,9 @@
         { "fr": "eh", "en": "hey", "uk": "гей" },
         { "fr": "la suite", "en": "the rest / the sequel (tout de suite = right away)", "uk": "решта / продовження (tout de suite = негайно)" },
         { "fr": "le bout", "en": "the end / the tip / the bit", "uk": "кінець / кінчик / шматочок" },
-        { "fr": "tout de suite", "en": "right away", "uk": "негайно" }
+        { "fr": "tout de suite", "en": "right away", "uk": "негайно" },
+        { "fr": "venir", "en": "to come", "uk": "приходити" },
+        { "fr": "la rue", "en": "street", "uk": "вулиця" }
       ]
     },
     {
@@ -82,7 +90,8 @@
       "fr": "Je t'envoie un message dans une minute.",
       "vocab": [
         { "fr": "envoyer", "en": "to send", "uk": "надсилати" },
-        { "fr": "la minute", "en": "the minute", "uk": "хвилина" }
+        { "fr": "la minute", "en": "the minute", "uk": "хвилина" },
+        { "fr": "le message", "en": "message", "uk": "повідомлення" }
       ]
     },
     {

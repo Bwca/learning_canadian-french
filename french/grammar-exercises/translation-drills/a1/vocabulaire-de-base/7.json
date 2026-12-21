@@ -12,7 +12,9 @@
         { "fr": "le père", "en": "the father", "uk": "батько" },
         { "fr": "la mère", "en": "the mother", "uk": "мати" },
         { "fr": "le coup", "en": "the blow / the hit (un coup de fil = a call)", "uk": "удар (un coup de fil = дзвінок)" },
-        { "fr": "le soir", "en": "the evening", "uk": "вечір" }
+        { "fr": "le soir", "en": "the evening", "uk": "вечір" },
+        { "fr": "donner", "en": "to give", "uk": "давати" },
+        { "fr": "chaque", "en": "each, every", "uk": "кожен" }
       ]
     },
     {
@@ -43,7 +45,8 @@
       "vocab": [
         { "fr": "le monde", "en": "the world / people (tout le monde)", "uk": "світ / люди (tout le monde = всі)" },
         { "fr": "chez", "en": "at (someone's place)", "uk": "у (когось удома)" },
-        { "fr": "tout le monde", "en": "everybody", "uk": "усі" }
+        { "fr": "tout le monde", "en": "everybody", "uk": "усі" },
+        { "fr": "les parents (m.)", "en": "parents", "uk": "батьки" }
       ]
     },
     {
@@ -61,7 +64,8 @@
       "fr": "Pourquoi est-ce que tu sors ce soir?",
       "vocab": [
         { "fr": "pourquoi", "en": "why", "uk": "чому" },
-        { "fr": "sortir", "en": "to go out", "uk": "виходити" }
+        { "fr": "sortir", "en": "to go out", "uk": "виходити" },
+        { "fr": "le soir", "en": "evening", "uk": "вечір" }
       ]
     },
     {
@@ -92,7 +96,8 @@
       "vocab": [
         { "fr": "après", "en": "after", "uk": "після" },
         { "fr": "la tête", "en": "the head", "uk": "голова" },
-        { "fr": "avoir mal à", "en": "to have a pain in", "uk": "боліти (у когось болить…)" }
+        { "fr": "avoir mal à", "en": "to have a pain in", "uk": "боліти (у когось болить…)" },
+        { "fr": "le film", "en": "movie", "uk": "фільм" }
       ]
     },
     {

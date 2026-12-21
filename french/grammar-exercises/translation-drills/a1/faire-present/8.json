@@ -8,7 +8,18 @@
    "en": "In January, it's very cold.",
    "uk": "У січні дуже холодно.",
    "fr": "En janvier, il fait très froid.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "avoir froid, il fait froid",
+     "en": "cold",
+     "uk": "холодно"
+    }
+   ]
   },
   {
    "en": "We go skating on the lake.",
@@ -19,6 +30,11 @@
      "fr": "faire du patin",
      "en": "to skate (Québec; France: faire du patin à glace)",
      "uk": "кататися на ковзанах (у Квебеку; у Франції: faire du patin à glace)"
+    },
+    {
+     "fr": "le lac",
+     "en": "lake",
+     "uk": "озеро"
     }
    ]
   },
@@ -31,6 +47,16 @@
      "fr": "le bonhomme de neige",
      "en": "snowman",
      "uk": "сніговик"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
     }
    ]
   },
@@ -43,6 +69,16 @@
      "fr": "le déneigement",
      "en": "snow clearing (Québec)",
      "uk": "прибирання снігу (у Квебеку)"
+    },
+    {
+     "fr": "le père",
+     "en": "father",
+     "uk": "батько"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
     }
    ]
   },
@@ -55,6 +91,11 @@
      "fr": "il neige",
      "en": "it's snowing",
      "uk": "падає сніг"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
     }
    ]
   },
@@ -62,7 +103,23 @@
    "en": "I make hot chocolate.",
    "uk": "Я варю гарячий шоколад.",
    "fr": "Je fais du chocolat chaud.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "le chocolat",
+     "en": "chocolate",
+     "uk": "шоколад"
+    },
+    {
+     "fr": "chaud",
+     "en": "hot, warm",
+     "uk": "гарячий, теплий"
+    }
+   ]
   },
   {
    "en": "We go snowshoeing in the woods.",
@@ -90,6 +147,16 @@
      "fr": "la tempête",
      "en": "storm (de neige: snowstorm)",
      "uk": "буря (de neige: заметіль)"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "l'épicerie (f.)",
+     "en": "grocery store",
+     "uk": "продуктовий магазин"
     }
    ]
   },
@@ -97,7 +164,28 @@
    "en": "It's dark at half past four!",
    "uk": "О пів на п'яту вже темно!",
    "fr": "Il fait noir à quatre heures et demie!",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "noir",
+     "en": "black",
+     "uk": "чорний"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
+    },
+    {
+     "fr": "demi, et demie",
+     "en": "half",
+     "uk": "пів, половина"
+    }
+   ]
   },
   {
    "en": "The weather isn't nice, but it's fun!",
@@ -108,6 +196,16 @@
      "fr": "c'est le fun",
      "en": "it's fun (Québec)",
      "uk": "весело (у Квебеку)"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "beau, belle",
+     "en": "beautiful, nice",
+     "uk": "гарний, гарна"
     }
    ]
   }

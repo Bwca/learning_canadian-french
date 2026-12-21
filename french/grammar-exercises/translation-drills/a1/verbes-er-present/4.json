@@ -54,7 +54,8 @@
       "uk": "Вони (чол.) люблять собак.",
       "fr": "Ils aiment les chiens.",
       "vocab": [
-        { "fr": "aimer", "en": "to like / to love", "uk": "любити, подобатися" }
+        { "fr": "aimer", "en": "to like / to love", "uk": "любити, подобатися" },
+        { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     },
     {

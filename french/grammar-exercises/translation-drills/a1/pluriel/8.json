@@ -82,7 +82,8 @@
       "fr": "Les vestes sont grises.",
       "vocab": [
         { "fr": "veste", "en": "jacket", "uk": "куртка, піджак" },
-        { "fr": "grise", "en": "grey (fem.)", "uk": "сіра (жін. р.)" }
+        { "fr": "grise", "en": "grey (fem.)", "uk": "сіра (жін. р.)" },
+        { "fr": "gris", "en": "grey", "uk": "сірий" }
       ]
     },
     {

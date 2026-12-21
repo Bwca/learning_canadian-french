@@ -25,7 +25,8 @@
       "uk": "Сьогодні вранці туман.",
       "fr": "Il y a du brouillard ce matin.",
       "vocab": [
-        { "fr": "brouillard", "en": "fog", "uk": "туман" }
+        { "fr": "brouillard", "en": "fog", "uk": "туман" },
+        { "fr": "le matin", "en": "morning", "uk": "ранок" }
       ]
     },
     {
@@ -33,7 +34,8 @@
       "uk": "Сьогодні хмарно.",
       "fr": "Il y a des nuages aujourd'hui.",
       "vocab": [
-        { "fr": "nuage", "en": "cloud", "uk": "хмара" }
+        { "fr": "nuage", "en": "cloud", "uk": "хмара" },
+        { "fr": "aujourd'hui", "en": "today", "uk": "сьогодні" }
       ]
     },
     {
@@ -41,7 +43,8 @@
       "uk": "Сьогодні ввечері гроза.",
       "fr": "Il y a un orage ce soir.",
       "vocab": [
-        { "fr": "orage", "en": "storm", "uk": "гроза" }
+        { "fr": "orage", "en": "storm", "uk": "гроза" },
+        { "fr": "le soir", "en": "evening", "uk": "вечір" }
       ]
     },
     {
@@ -50,7 +53,8 @@
       "fr": "Il y a beaucoup de pluie en automne.",
       "vocab": [
         { "fr": "automne", "en": "autumn/fall", "uk": "осінь" },
-        { "fr": "pluie", "en": "rain", "uk": "дощ" }
+        { "fr": "pluie", "en": "rain", "uk": "дощ" },
+        { "fr": "beaucoup", "en": "a lot, much", "uk": "багато" }
       ]
     },
     {
@@ -59,7 +63,8 @@
       "fr": "Il y a beaucoup de neige en hiver.",
       "vocab": [
         { "fr": "hiver", "en": "winter", "uk": "зима" },
-        { "fr": "neige", "en": "snow", "uk": "сніг" }
+        { "fr": "neige", "en": "snow", "uk": "сніг" },
+        { "fr": "beaucoup", "en": "a lot, much", "uk": "багато" }
       ]
     },
     {
@@ -67,7 +72,9 @@
       "uk": "Сьогодні дуже сонячно.",
       "fr": "Il y a beaucoup de soleil aujourd'hui.",
       "vocab": [
-        { "fr": "soleil", "en": "sun", "uk": "сонце" }
+        { "fr": "soleil", "en": "sun", "uk": "сонце" },
+        { "fr": "beaucoup", "en": "a lot, much", "uk": "багато" },
+        { "fr": "aujourd'hui", "en": "today", "uk": "сьогодні" }
       ]
     },
     {

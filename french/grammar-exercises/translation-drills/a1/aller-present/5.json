@@ -8,13 +8,40 @@
    "en": "I'm not going to work today.",
    "uk": "Сьогодні я не йду на роботу.",
    "fr": "Je ne vais pas au travail aujourd'hui.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le travail",
+     "en": "work, job",
+     "uk": "робота"
+    },
+    {
+     "fr": "aujourd'hui",
+     "en": "today",
+     "uk": "сьогодні"
+    }
+   ]
   },
   {
    "en": "Are you (plural) going to the party?",
    "uk": "Ви йдете на вечірку?",
    "fr": "Est-ce que vous allez à la fête?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "la fête",
+     "en": "party, holiday",
+     "uk": "свято, вечірка"
+    }
+   ]
   },
   {
    "en": "She never goes to the movies.",
@@ -25,6 +52,16 @@
      "fr": "ne … jamais",
      "en": "never",
      "uk": "ніколи"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le cinéma",
+     "en": "cinema, movie theatre",
+     "uk": "кінотеатр"
     }
    ]
   },
@@ -37,6 +74,16 @@
      "fr": "le samedi",
      "en": "on Saturdays (every week)",
      "uk": "щосуботи"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "l'école (f.)",
+     "en": "school",
+     "uk": "школа"
     }
    ]
   },
@@ -44,7 +91,13 @@
    "en": "When are we going to Québec City?",
    "uk": "Коли ми їдемо в місто Квебек?",
    "fr": "Quand est-ce qu'on va à Québec?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    }
+   ]
   },
   {
    "en": "Who's going to the store?",
@@ -55,6 +108,16 @@
      "fr": "qui",
      "en": "who — the verb follows directly",
      "uk": "хто — дієслово йде одразу"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le magasin",
+     "en": "store",
+     "uk": "магазин"
     }
    ]
   },
@@ -62,7 +125,18 @@
    "en": "Why aren't you going to the doctor's?",
    "uk": "Чому ти не йдеш до лікаря?",
    "fr": "Pourquoi est-ce que tu ne vas pas chez le médecin?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le médecin",
+     "en": "doctor",
+     "uk": "лікар"
+    }
+   ]
   },
   {
    "en": "We don't go to the restaurant often.",
@@ -73,6 +147,16 @@
      "fr": "n'allons",
      "en": "ne → n' before a vowel",
      "uk": "ne → n' перед голосним"
+    },
+    {
+     "fr": "souvent",
+     "en": "often",
+     "uk": "часто"
+    },
+    {
+     "fr": "le restaurant",
+     "en": "restaurant",
+     "uk": "ресторан"
     }
    ]
   },
@@ -80,13 +164,40 @@
    "en": "Is he going to Ottawa by train?",
    "uk": "Він їде в Оттаву потягом?",
    "fr": "Est-ce qu'il va à Ottawa en train?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le train",
+     "en": "train",
+     "uk": "потяг"
+    }
+   ]
   },
   {
    "en": "Where do your children go to school?",
    "uk": "Де вчаться ваші діти?",
    "fr": "Où est-ce que vos enfants vont à l'école?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "l'école (f.)",
+     "en": "school",
+     "uk": "школа"
+    }
+   ]
   }
  ]
 }

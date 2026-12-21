@@ -18,7 +18,8 @@
       "uk": "Ви вибираєте ресторан.",
       "fr": "Vous choisissez le restaurant.",
       "vocab": [
-        { "fr": "choisir", "en": "to choose", "uk": "вибирати" }
+        { "fr": "choisir", "en": "to choose", "uk": "вибирати" },
+        { "fr": "le restaurant", "en": "restaurant", "uk": "ресторан" }
       ]
     },
     {
@@ -52,7 +53,8 @@
       "fr": "Vous ralentissez près de l'école.",
       "vocab": [
         { "fr": "ralentir", "en": "to slow down", "uk": "сповільнюватися, пригальмовувати" },
-        { "fr": "près de", "en": "near", "uk": "біля" }
+        { "fr": "près de", "en": "near", "uk": "біля" },
+        { "fr": "l'école (f.)", "en": "school", "uk": "школа" }
       ]
     },
     {
@@ -78,7 +80,8 @@
       "uk": "Вони (чол.) будують будинок.",
       "fr": "Ils bâtissent une maison.",
       "vocab": [
-        { "fr": "bâtir", "en": "to build", "uk": "будувати" }
+        { "fr": "bâtir", "en": "to build", "uk": "будувати" },
+        { "fr": "la maison", "en": "house, home", "uk": "будинок, дім" }
       ]
     },
     {
@@ -86,7 +89,8 @@
       "uk": "Батьки старіють.",
       "fr": "Les parents vieillissent.",
       "vocab": [
-        { "fr": "vieillir", "en": "to get old", "uk": "старіти" }
+        { "fr": "vieillir", "en": "to get old", "uk": "старіти" },
+        { "fr": "les parents (m.)", "en": "parents", "uk": "батьки" }
       ]
     }
   ]

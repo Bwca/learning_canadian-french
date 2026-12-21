@@ -8,7 +8,9 @@
       "en": "How's it going?",
       "uk": "Як справи?",
       "fr": "Comment ça va?",
-      "vocab": []
+      "vocab": [
+        { "fr": "aller", "en": "to go", "uk": "іти, їхати" }
+      ]
     },
     {
       "en": "How are you? (formal)",
@@ -22,26 +24,36 @@
       "en": "How are you? (informal)",
       "uk": "Як ти поживаєш?",
       "fr": "Comment vas-tu?",
-      "vocab": []
+      "vocab": [
+        { "fr": "aller", "en": "to go", "uk": "іти, їхати" }
+      ]
     },
     {
       "en": "Yes, I'm doing well, and you? (informal)",
       "uk": "Так, усе добре, а ти?",
       "fr": "Oui, ça va bien, et toi?",
-      "vocab": []
+      "vocab": [
+        { "fr": "aller", "en": "to go", "uk": "іти, їхати" },
+        { "fr": "bien", "en": "well", "uk": "добре" }
+      ]
     },
     {
       "en": "I'm fine, thanks, and you? (formal)",
       "uk": "Нормально, дякую, а ви?",
       "fr": "Ça va, merci, et vous?",
-      "vocab": []
+      "vocab": [
+        { "fr": "aller", "en": "to go", "uk": "іти, їхати" },
+        { "fr": "merci", "en": "thank you", "uk": "дякую" }
+      ]
     },
     {
       "en": "I'm not doing well today.",
       "uk": "Сьогодні справи погано.",
       "fr": "Ça va mal aujourd'hui.",
       "vocab": [
-        { "fr": "mal", "en": "badly", "uk": "погано" }
+        { "fr": "mal", "en": "badly", "uk": "погано" },
+        { "fr": "aller", "en": "to go", "uk": "іти, їхати" },
+        { "fr": "aujourd'hui", "en": "today", "uk": "сьогодні" }
       ]
     },
     {
@@ -49,7 +61,8 @@
       "uk": "Справи досить добре. (у Квебеку, з ça va)",
       "fr": "Ça va pas mal.",
       "vocab": [
-        { "fr": "pas mal", "en": "not bad (Québec: pretty good)", "uk": "непогано (у Квебеку: досить добре)" }
+        { "fr": "pas mal", "en": "not bad (Québec: pretty good)", "uk": "непогано (у Квебеку: досить добре)" },
+        { "fr": "aller", "en": "to go", "uk": "іти, їхати" }
       ]
     },
     {
@@ -72,7 +85,8 @@
       "fr": "Ça fait longtemps! Comment va la vie?",
       "vocab": [
         { "fr": "ça fait longtemps", "en": "it's been a long time", "uk": "минуло багато часу" },
-        { "fr": "la vie", "en": "life", "uk": "життя" }
+        { "fr": "la vie", "en": "life", "uk": "життя" },
+        { "fr": "aller", "en": "to go", "uk": "іти, їхати" }
       ]
     }
   ]

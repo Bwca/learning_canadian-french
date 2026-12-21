@@ -10,7 +10,8 @@
       "fr": "Le boulanger vend du pain.",
       "vocab": [
         { "fr": "vendre", "en": "to sell", "uk": "продавати" },
-        { "fr": "boulanger", "en": "baker", "uk": "пекар" }
+        { "fr": "boulanger", "en": "baker", "uk": "пекар" },
+        { "fr": "le pain", "en": "bread", "uk": "хліб" }
       ]
     },
     {
@@ -19,7 +20,8 @@
       "fr": "Les boulangers vendent des croissants.",
       "vocab": [
         { "fr": "vendre", "en": "to sell", "uk": "продавати" },
-        { "fr": "boulanger", "en": "baker", "uk": "пекар" }
+        { "fr": "boulanger", "en": "baker", "uk": "пекар" },
+        { "fr": "le croissant", "en": "croissant", "uk": "круасан" }
       ]
     },
     {
@@ -28,7 +30,8 @@
       "fr": "L'enfant perd une dent.",
       "vocab": [
         { "fr": "perdre", "en": "to lose", "uk": "губити, втрачати" },
-        { "fr": "dent", "en": "tooth", "uk": "зуб" }
+        { "fr": "dent", "en": "tooth", "uk": "зуб" },
+        { "fr": "l'enfant", "en": "child", "uk": "дитина" }
       ]
     },
     {
@@ -36,7 +39,8 @@
       "uk": "Батьки втрачають терпіння.",
       "fr": "Les parents perdent patience.",
       "vocab": [
-        { "fr": "perdre patience", "en": "to lose patience", "uk": "втрачати терпіння" }
+        { "fr": "perdre patience", "en": "to lose patience", "uk": "втрачати терпіння" },
+        { "fr": "les parents (m.)", "en": "parents", "uk": "батьки" }
       ]
     },
     {
@@ -81,7 +85,8 @@
       "fr": "Le chien mord l'os.",
       "vocab": [
         { "fr": "mordre", "en": "to bite", "uk": "кусати, гризти" },
-        { "fr": "os", "en": "bone", "uk": "кістка" }
+        { "fr": "os", "en": "bone", "uk": "кістка" },
+        { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     },
     {
@@ -90,7 +95,8 @@
       "fr": "Les chiens mordent la balle.",
       "vocab": [
         { "fr": "mordre", "en": "to bite", "uk": "кусати, гризти" },
-        { "fr": "balle", "en": "ball", "uk": "м'яч" }
+        { "fr": "balle", "en": "ball", "uk": "м'яч" },
+        { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     }
   ]

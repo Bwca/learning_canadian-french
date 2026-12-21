@@ -25,6 +25,11 @@
      "fr": "est-ce que",
      "en": "after a question word: « Où est-ce que tu vas? »",
      "uk": "після питального слова: « Où est-ce que tu vas? »"
+    },
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)",
+     "uk": "жити, мешкати"
     }
    ]
   },
@@ -37,6 +42,11 @@
      "fr": "où",
      "en": "where — both « where » and « where to »",
      "uk": "де й куди"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -49,6 +59,11 @@
      "fr": "d'où",
      "en": "where from",
      "uk": "звідки"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
     }
    ]
   },
@@ -56,7 +71,13 @@
    "en": "Where do you (formal) work?",
    "uk": "Де ви працюєте?",
    "fr": "Où est-ce que vous travaillez?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "travailler",
+     "en": "to work",
+     "uk": "працювати"
+    }
+   ]
   },
   {
    "en": "Where is the nearest pharmacy?",
@@ -67,6 +88,11 @@
      "fr": "la plus proche",
      "en": "the nearest",
      "uk": "найближча"
+    },
+    {
+     "fr": "la pharmacie",
+     "en": "pharmacy",
+     "uk": "аптека"
     }
    ]
   },
@@ -79,6 +105,11 @@
      "fr": "stationner",
      "en": "to park (Québec; France: se garer)",
      "uk": "паркуватися (у Квебеку; у Франції: se garer)"
+    },
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
     }
    ]
   },
@@ -86,19 +117,47 @@
    "en": "Where are we eating tonight?",
    "uk": "Де ми вечеряємо сьогодні?",
    "fr": "Où est-ce qu'on mange ce soir?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "manger",
+     "en": "to eat",
+     "uk": "їсти"
+    },
+    {
+     "fr": "le soir",
+     "en": "evening",
+     "uk": "вечір"
+    }
+   ]
   },
   {
    "en": "Where are my keys?",
    "uk": "Де мої ключі?",
    "fr": "Où sont mes clés?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la clé",
+     "en": "key",
+     "uk": "ключ"
+    }
+   ]
   },
   {
    "en": "Where does this bus go?",
    "uk": "Куди їде цей автобус?",
    "fr": "Où est-ce que cet autobus va?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "l'autobus (m.)",
+     "en": "bus (Québec; France: le bus)",
+     "uk": "автобус (у Квебеку; у Франції: le bus)"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    }
+   ]
   }
  ]
 }

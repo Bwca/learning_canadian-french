@@ -29,7 +29,8 @@
       "fr": "La caissière rend la monnaie.",
       "vocab": [
         { "fr": "rendre", "en": "to give back", "uk": "повертати, віддавати" },
-        { "fr": "monnaie", "en": "change (coins)", "uk": "решта, дрібні гроші" }
+        { "fr": "monnaie", "en": "change (coins)", "uk": "решта, дрібні гроші" },
+        { "fr": "la caissière, le caissier", "en": "cashier", "uk": "касирка, касир" }
       ]
     },
     {
@@ -84,7 +85,8 @@
       "fr": "Le dépanneur vend du lait.",
       "vocab": [
         { "fr": "vendre", "en": "to sell", "uk": "продавати" },
-        { "fr": "dépanneur", "en": "convenience store (Québec)", "uk": "крамниця біля дому, «депаннер» (у Квебеку)" }
+        { "fr": "dépanneur", "en": "convenience store (Québec)", "uk": "крамниця біля дому, «депаннер» (у Квебеку)" },
+        { "fr": "le lait", "en": "milk", "uk": "молоко" }
       ]
     },
     {

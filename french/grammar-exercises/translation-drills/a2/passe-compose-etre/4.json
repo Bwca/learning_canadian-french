@@ -20,13 +20,30 @@
    "en": "My brother was born in 2010.",
    "uk": "Мій брат народився 2010 року.",
    "fr": "Mon frère est né en 2010.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le frère",
+     "en": "brother",
+     "uk": "брат"
+    },
+    {
+     "fr": "naître (né, née)",
+     "en": "to be born",
+     "uk": "народитися"
+    }
+   ]
   },
   {
    "en": "Where were you (informal, masc.) born?",
    "uk": "Де ти народився?",
    "fr": "Où est-ce que tu es né?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "naître (né, née)",
+     "en": "to be born",
+     "uk": "народитися"
+    }
+   ]
   },
   {
    "en": "His grandfather died last year.",
@@ -42,6 +59,11 @@
      "fr": "l'année passée",
      "en": "last year (Québec; also l'année dernière)",
      "uk": "торік (у Квебеку; також l'année dernière)"
+    },
+    {
+     "fr": "le grand-père",
+     "en": "grandfather",
+     "uk": "дідусь"
     }
    ]
   },
@@ -54,6 +76,11 @@
      "fr": "la chanteuse",
      "en": "singer (fem.)",
      "uk": "співачка"
+    },
+    {
+     "fr": "mort, morte",
+     "en": "dead, died",
+     "uk": "мертвий, помер"
     }
    ]
   },
@@ -83,6 +110,11 @@
      "fr": "célèbre",
      "en": "famous",
      "uk": "відомий"
+    },
+    {
+     "fr": "devenir",
+     "en": "to become",
+     "uk": "ставати"
     }
    ]
   },
@@ -95,6 +127,11 @@
      "fr": "revenu",
      "en": "come back (past participle of revenir)",
      "uk": "повернувся (дієприкметник від revenir)"
+    },
+    {
+     "fr": "hier",
+     "en": "yesterday",
+     "uk": "вчора"
     }
    ]
   },
@@ -107,6 +144,16 @@
      "fr": "le cadeau",
      "en": "gift",
      "uk": "подарунок"
+    },
+    {
+     "fr": "la tante",
+     "en": "aunt",
+     "uk": "тітка"
+    },
+    {
+     "fr": "revenir",
+     "en": "to come back",
+     "uk": "повертатися"
     }
    ]
   },
@@ -114,7 +161,18 @@
    "en": "You (informal, fem.) became a mom!",
    "uk": "Ти стала мамою!",
    "fr": "Tu es devenue maman!",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "devenir",
+     "en": "to become",
+     "uk": "ставати"
+    },
+    {
+     "fr": "maman",
+     "en": "mom",
+     "uk": "мама"
+    }
+   ]
   }
  ]
 }

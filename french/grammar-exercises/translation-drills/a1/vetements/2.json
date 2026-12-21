@@ -13,6 +13,16 @@
      "fr": "pour hommes et femmes",
      "en": "for men and women",
      "uk": "для чоловіків і жінок"
+    },
+    {
+     "fr": "le magasin",
+     "en": "store",
+     "uk": "магазин"
+    },
+    {
+     "fr": "les vêtements (m.)",
+     "en": "clothes",
+     "uk": "одяг"
     }
    ]
   },
@@ -64,6 +74,16 @@
      "fr": "un blouson",
      "en": "a jacket (short, casual)",
      "uk": "куртка"
+    },
+    {
+     "fr": "le frère",
+     "en": "brother",
+     "uk": "брат"
+    },
+    {
+     "fr": "la porte",
+     "en": "door",
+     "uk": "двері"
     }
    ]
   },
@@ -81,6 +101,16 @@
      "fr": "deux cents",
      "en": "two hundred",
      "uk": "двісті"
+    },
+    {
+     "fr": "coûter",
+     "en": "to cost",
+     "uk": "коштувати"
+    },
+    {
+     "fr": "le dollar",
+     "en": "dollar",
+     "uk": "долар"
     }
    ]
   },
@@ -98,6 +128,11 @@
      "fr": "un chemisier",
      "en": "a blouse",
      "uk": "блузка"
+    },
+    {
+     "fr": "acheter",
+     "en": "to buy",
+     "uk": "купувати"
     }
    ]
   },
@@ -110,6 +145,16 @@
      "fr": "une robe",
      "en": "a dress",
      "uk": "сукня"
+    },
+    {
+     "fr": "aimer",
+     "en": "to like, to love",
+     "uk": "любити, подобатися"
+    },
+    {
+     "fr": "nouveau, nouvelle",
+     "en": "new",
+     "uk": "новий"
     }
    ]
   },
@@ -127,6 +172,16 @@
      "fr": "une cravate",
      "en": "a tie",
      "uk": "краватка"
+    },
+    {
+     "fr": "le père",
+     "en": "father",
+     "uk": "батько"
+    },
+    {
+     "fr": "la porte",
+     "en": "door",
+     "uk": "двері"
     }
    ]
   },
@@ -171,6 +226,16 @@
      "fr": "une chemise",
      "en": "a shirt",
      "uk": "сорочка"
+    },
+    {
+     "fr": "porter",
+     "en": "to wear, to carry",
+     "uk": "носити"
+    },
+    {
+     "fr": "blanc, blanche",
+     "en": "white",
+     "uk": "білий, біла"
     }
    ]
   }

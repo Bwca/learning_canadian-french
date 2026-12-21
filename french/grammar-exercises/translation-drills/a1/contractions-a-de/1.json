@@ -35,6 +35,11 @@
      "fr": "de l'",
      "en": "de + le / la before a vowel",
      "uk": "de + le / la перед голосним"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
     }
    ]
   },
@@ -47,6 +52,11 @@
      "fr": "les États-Unis",
      "en": "the United States (masc. pl.)",
      "uk": "Сполучені Штати (чол. рід, мн.)"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
     }
    ]
   },
@@ -59,6 +69,11 @@
      "fr": "la Gaspésie",
      "en": "the Gaspé Peninsula (Québec region)",
      "uk": "півострів Гаспе (регіон Квебеку)"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
     }
    ]
   },
@@ -71,6 +86,11 @@
      "fr": "le Mexique",
      "en": "Mexico (masc.)",
      "uk": "Мексика (чол. рід)"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
     }
    ]
   },
@@ -83,6 +103,11 @@
      "fr": "de + feminine country",
      "en": "no article: « de France », « d'Ukraine »",
      "uk": "без артикля: « de France », « d'Ukraine »"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
     }
    ]
   },
@@ -112,6 +137,16 @@
      "fr": "partir de",
      "en": "to leave (a place)",
      "uk": "іти, їхати звідкись"
+    },
+    {
+     "fr": "le bureau",
+     "en": "office, desk",
+     "uk": "офіс, письмовий стіл"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
     }
    ]
   },
@@ -124,6 +159,16 @@
      "fr": "sortir de",
      "en": "to go out of",
      "uk": "виходити з"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "l'école (f.)",
+     "en": "school",
+     "uk": "школа"
     }
    ]
   },
@@ -136,6 +181,11 @@
      "fr": "les Laurentides (f.)",
      "en": "the Laurentians (mountains north of Montréal)",
      "uk": "Лорентиди (гори на північ від Монреаля)"
+    },
+    {
+     "fr": "revenir",
+     "en": "to come back",
+     "uk": "повертатися"
     }
    ]
   }

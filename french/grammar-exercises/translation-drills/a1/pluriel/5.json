@@ -18,7 +18,8 @@
       "uk": "У неї кілька книжок.",
       "fr": "Elle a plusieurs livres.",
       "vocab": [
-        { "fr": "plusieurs", "en": "several", "uk": "кілька" }
+        { "fr": "plusieurs", "en": "several", "uk": "кілька" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {
@@ -26,7 +27,8 @@
       "uk": "У нас кілька яблук.",
       "fr": "Nous avons quelques pommes.",
       "vocab": [
-        { "fr": "quelques", "en": "a few", "uk": "кілька, декілька" }
+        { "fr": "quelques", "en": "a few", "uk": "кілька, декілька" },
+        { "fr": "la pomme", "en": "apple", "uk": "яблуко" }
       ]
     },
     {

@@ -13,6 +13,21 @@
      "fr": "aussi",
      "en": "also, too",
      "uk": "також"
+    },
+    {
+     "fr": "parler",
+     "en": "to speak, to talk",
+     "uk": "говорити"
+    },
+    {
+     "fr": "l'anglais (m.)",
+     "en": "English (language)",
+     "uk": "англійська мова"
+    },
+    {
+     "fr": "le français",
+     "en": "French (language)",
+     "uk": "французька мова"
     }
    ]
   },
@@ -37,6 +52,16 @@
      "fr": "moi non plus",
      "en": "me neither (agreeing with a negative)",
      "uk": "я теж ні (згода з запереченням)"
+    },
+    {
+     "fr": "aimer",
+     "en": "to like, to love",
+     "uk": "любити, подобатися"
+    },
+    {
+     "fr": "le café",
+     "en": "coffee, café",
+     "uk": "кава, кав'ярня"
     }
    ]
   },
@@ -49,6 +74,26 @@
      "fr": "en plus",
      "en": "plus, what's more, on top of that",
      "uk": "до того ж, крім того"
+    },
+    {
+     "fr": "l'appartement (m.)",
+     "en": "apartment",
+     "uk": "квартира"
+    },
+    {
+     "fr": "grand",
+     "en": "big, tall",
+     "uk": "великий, високий"
+    },
+    {
+     "fr": "près de",
+     "en": "near",
+     "uk": "біля, поблизу"
+    },
+    {
+     "fr": "le métro",
+     "en": "subway",
+     "uk": "метро"
     }
    ]
   },
@@ -61,6 +106,16 @@
      "fr": "ou",
      "en": "or (no accent; « où » with an accent = where)",
      "uk": "чи, або (без наголосу; « où » з наголосом = де)"
+    },
+    {
+     "fr": "le café",
+     "en": "coffee, café",
+     "uk": "кава, кав'ярня"
+    },
+    {
+     "fr": "le thé",
+     "en": "tea",
+     "uk": "чай"
     }
    ]
   },
@@ -73,6 +128,21 @@
      "fr": "sinon",
      "en": "otherwise, or else",
      "uk": "інакше"
+    },
+    {
+     "fr": "se dépêcher",
+     "en": "to hurry",
+     "uk": "поспішати"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "en retard",
+     "en": "late",
+     "uk": "із запізненням"
     }
    ]
   },
@@ -80,7 +150,33 @@
    "en": "Take your coat, otherwise you'll be cold.",
    "uk": "Візьми пальто, інакше змерзнеш.",
    "fr": "Prends ton manteau, sinon tu vas avoir froid.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "le manteau",
+     "en": "coat",
+     "uk": "пальто"
+    },
+    {
+     "fr": "sinon",
+     "en": "otherwise",
+     "uk": "інакше"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "avoir froid, il fait froid",
+     "en": "cold",
+     "uk": "холодно"
+    }
+   ]
   },
   {
    "en": "He doesn't eat meat, and neither does she.",
@@ -91,6 +187,16 @@
      "fr": "non plus",
      "en": "neither, either (after a negative)",
      "uk": "теж ні"
+    },
+    {
+     "fr": "manger",
+     "en": "to eat",
+     "uk": "їсти"
+    },
+    {
+     "fr": "la viande",
+     "en": "meat",
+     "uk": "м'ясо"
     }
    ]
   },
@@ -103,6 +209,11 @@
      "fr": "c'est pas cher",
      "en": "casual speech drops « ne » — very common in Québec",
      "uk": "у розмові « ne » випадає — дуже поширено в Квебеку"
+    },
+    {
+     "fr": "bon, bonne",
+     "en": "good",
+     "uk": "добрий, смачний"
     }
    ]
   },
@@ -115,6 +226,16 @@
      "fr": "ou … ou",
      "en": "either … or",
      "uk": "або … або"
+    },
+    {
+     "fr": "sortir",
+     "en": "to go out",
+     "uk": "виходити"
+    },
+    {
+     "fr": "rester",
+     "en": "to stay",
+     "uk": "залишатися"
     }
    ]
   }

@@ -13,6 +13,11 @@
      "fr": "devoir + noun",
      "en": "to owe",
      "uk": "бути винним (гроші)"
+    },
+    {
+     "fr": "le dollar",
+     "en": "dollar",
+     "uk": "долар"
     }
    ]
   },
@@ -20,7 +25,13 @@
    "en": "How much do you owe me?",
    "uk": "Скільки ти мені винен?",
    "fr": "Tu me dois combien?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    }
+   ]
   },
   {
    "en": "How much do I owe you?",
@@ -43,6 +54,11 @@
      "fr": "devoir être",
      "en": "must be (probably)",
      "uk": "мабуть, напевно"
+    },
+    {
+     "fr": "fatigué",
+     "en": "tired",
+     "uk": "втомлений"
     }
    ]
   },
@@ -50,25 +66,69 @@
    "en": "She must be sick.",
    "uk": "Вона, мабуть, хвора.",
    "fr": "Elle doit être malade.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "malade",
+     "en": "sick",
+     "uk": "хворий"
+    }
+   ]
   },
   {
    "en": "That must be expensive.",
    "uk": "Це, мабуть, дорого.",
    "fr": "Ça doit être cher.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "cher, chère",
+     "en": "expensive, dear",
+     "uk": "дорогий"
+    }
+   ]
   },
   {
    "en": "They must be hungry.",
    "uk": "Вони, мабуть, голодні.",
    "fr": "Ils doivent avoir faim.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "avoir faim",
+     "en": "to be hungry",
+     "uk": "бути голодним"
+    }
+   ]
   },
   {
    "en": "You (formal) must be Mrs. Roy?",
    "uk": "Ви, мабуть, пані Руа?",
    "fr": "Vous devez être madame Roy?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "madame",
+     "en": "madam, Mrs.",
+     "uk": "пані"
+    }
+   ]
   },
   {
    "en": "I owe money to my brother.",
@@ -79,6 +139,16 @@
      "fr": "l'argent (m.)",
      "en": "money",
      "uk": "гроші"
+    },
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "le frère",
+     "en": "brother",
+     "uk": "брат"
     }
    ]
   },
@@ -91,6 +161,21 @@
      "fr": "bientôt",
      "en": "soon",
      "uk": "скоро"
+    },
+    {
+     "fr": "l'autobus (m.)",
+     "en": "bus (Québec; France: le bus)",
+     "uk": "автобус (у Квебеку; у Франції: le bus)"
+    },
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "arriver",
+     "en": "to arrive",
+     "uk": "приходити, приїжджати"
     }
    ]
   }

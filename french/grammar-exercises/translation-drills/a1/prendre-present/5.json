@@ -13,6 +13,16 @@
      "fr": "l'auto (f.)",
      "en": "car (Québec; also la voiture)",
      "uk": "машина (у Квебеку; також la voiture)"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "l'hiver (m.)",
+     "en": "winter",
+     "uk": "зима"
     }
    ]
   },
@@ -20,7 +30,13 @@
    "en": "What are you having?",
    "uk": "Що ти будеш?",
    "fr": "Qu'est-ce que tu prends?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    }
+   ]
   },
   {
    "en": "She doesn't take sugar.",
@@ -31,6 +47,16 @@
      "fr": "ne … pas de",
      "en": "du becomes « de » after a negative",
      "uk": "du після заперечення стає « de »"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "le sucre",
+     "en": "sugar",
+     "uk": "цукор"
     }
    ]
   },
@@ -43,6 +69,16 @@
      "fr": "quel",
      "en": "which (masc.)",
      "uk": "який (чол. рід)"
+    },
+    {
+     "fr": "l'autobus (m.)",
+     "en": "bus (Québec; France: le bus)",
+     "uk": "автобус (у Квебеку; у Франції: le bus)"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
     }
    ]
   },
@@ -50,37 +86,103 @@
    "en": "We don't understand the rules.",
    "uk": "Ми не розуміємо правил.",
    "fr": "Nous ne comprenons pas les règles.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "comprendre",
+     "en": "to understand",
+     "uk": "розуміти"
+    },
+    {
+     "fr": "la règle",
+     "en": "rule",
+     "uk": "правило"
+    }
+   ]
   },
   {
    "en": "Are the children learning French at school?",
    "uk": "Діти вчать французьку в школі?",
    "fr": "Est-ce que les enfants apprennent le français à l'école?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "apprendre",
+     "en": "to learn",
+     "uk": "вчити, вивчати"
+    },
+    {
+     "fr": "le français",
+     "en": "French (language)",
+     "uk": "французька мова"
+    },
+    {
+     "fr": "l'école (f.)",
+     "en": "school",
+     "uk": "школа"
+    }
+   ]
   },
   {
    "en": "Why aren't you taking the metro?",
    "uk": "Чому ти не їдеш на метро?",
    "fr": "Pourquoi est-ce que tu ne prends pas le métro?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "le métro",
+     "en": "subway",
+     "uk": "метро"
+    }
+   ]
   },
   {
    "en": "They don't take vacations.",
    "uk": "Вони не беруть відпустки.",
    "fr": "Ils ne prennent pas de vacances.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "les vacances (f.)",
+     "en": "vacation, holidays",
+     "uk": "відпустка, канікули"
+    }
+   ]
   },
   {
    "en": "What are you (plural) learning?",
    "uk": "Що ви вчите?",
    "fr": "Qu'est-ce que vous apprenez?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "apprendre",
+     "en": "to learn",
+     "uk": "вчити, вивчати"
+    }
+   ]
   },
   {
    "en": "I don't understand why.",
    "uk": "Я не розумію чому.",
    "fr": "Je ne comprends pas pourquoi.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "comprendre",
+     "en": "to understand",
+     "uk": "розуміти"
+    }
+   ]
   }
  ]
 }

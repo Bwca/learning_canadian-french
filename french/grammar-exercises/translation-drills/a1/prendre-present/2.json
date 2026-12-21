@@ -13,6 +13,11 @@
      "fr": "prendre rendez-vous",
      "en": "to make an appointment",
      "uk": "записуватися на прийом"
+    },
+    {
+     "fr": "le médecin",
+     "en": "doctor",
+     "uk": "лікар"
     }
    ]
   },
@@ -37,6 +42,11 @@
      "fr": "prendre sa retraite",
      "en": "to retire",
      "uk": "виходити на пенсію"
+    },
+    {
+     "fr": "le père",
+     "en": "father",
+     "uk": "батько"
     }
    ]
   },
@@ -49,6 +59,11 @@
      "fr": "prendre un verre",
      "en": "to have a drink",
      "uk": "випити (чогось)"
+    },
+    {
+     "fr": "le travail",
+     "en": "work, job",
+     "uk": "робота"
     }
    ]
   },
@@ -61,6 +76,11 @@
      "fr": "les vacances (f. pl.)",
      "en": "vacation — always plural",
      "uk": "відпустка, канікули — завжди множина"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
     }
    ]
   },
@@ -85,6 +105,11 @@
      "fr": "prendre une décision",
      "en": "to make a decision",
      "uk": "ухвалювати рішення"
+    },
+    {
+     "fr": "bon, bonne",
+     "en": "good",
+     "uk": "добрий, смачний"
     }
    ]
   },
@@ -97,6 +122,11 @@
      "fr": "prendre soin de",
      "en": "to take care of",
      "uk": "піклуватися про"
+    },
+    {
+     "fr": "la mère",
+     "en": "mother",
+     "uk": "мати"
     }
    ]
   },
@@ -109,6 +139,16 @@
      "fr": "prendre froid",
      "en": "to catch a chill",
      "uk": "застуджуватися"
+    },
+    {
+     "fr": "mettre (je mets)",
+     "en": "to put, to put on",
+     "uk": "класти, вдягати"
+    },
+    {
+     "fr": "le manteau",
+     "en": "coat",
+     "uk": "пальто"
     }
    ]
   },
@@ -121,6 +161,16 @@
      "fr": "prendre",
      "en": "here: to accept",
      "uk": "тут: приймати"
+    },
+    {
+     "fr": "la carte",
+     "en": "card, map",
+     "uk": "картка, мапа"
+    },
+    {
+     "fr": "le crédit",
+     "en": "credit",
+     "uk": "кредит"
     }
    ]
   }

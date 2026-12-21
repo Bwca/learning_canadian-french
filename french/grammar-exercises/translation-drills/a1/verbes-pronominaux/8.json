@@ -25,6 +25,16 @@
      "fr": "se brosser les dents",
      "en": "to brush one's teeth — the reflexive shows whose, so « les », not « mes »",
      "uk": "чистити зуби — зворотний займенник показує чиї, тому « les », а не « mes »"
+    },
+    {
+     "fr": "laver",
+     "en": "to wash",
+     "uk": "мити"
+    },
+    {
+     "fr": "la main",
+     "en": "hand",
+     "uk": "рука (кисть)"
     }
    ]
   },
@@ -32,7 +42,18 @@
    "en": "He brushes his hair.",
    "uk": "Він розчісує волосся.",
    "fr": "Il se brosse les cheveux.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "se brosser",
+     "en": "to brush",
+     "uk": "чистити (щіткою)"
+    },
+    {
+     "fr": "les cheveux (m.)",
+     "en": "hair",
+     "uk": "волосся"
+    }
+   ]
   },
   {
    "en": "I dry my hair.",
@@ -43,6 +64,11 @@
      "fr": "se sécher",
      "en": "to dry (oneself) — je me sèche",
      "uk": "сушитися — je me sèche"
+    },
+    {
+     "fr": "les cheveux (m.)",
+     "en": "hair",
+     "uk": "волосся"
     }
    ]
   },
@@ -50,7 +76,23 @@
    "en": "The children wash their hands.",
    "uk": "Діти миють руки.",
    "fr": "Les enfants se lavent les mains.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "laver",
+     "en": "to wash",
+     "uk": "мити"
+    },
+    {
+     "fr": "la main",
+     "en": "hand",
+     "uk": "рука (кисть)"
+    }
+   ]
   },
   {
    "en": "We brush our teeth after supper.",
@@ -61,6 +103,16 @@
      "fr": "le souper",
      "en": "supper (Québec; France: le dîner)",
      "uk": "вечеря (у Квебеку; у Франції: le dîner)"
+    },
+    {
+     "fr": "se brosser",
+     "en": "to brush",
+     "uk": "чистити (щіткою)"
+    },
+    {
+     "fr": "la dent",
+     "en": "tooth",
+     "uk": "зуб"
     }
    ]
   },
@@ -80,7 +132,18 @@
    "en": "He shaves in the morning.",
    "uk": "Він голиться вранці.",
    "fr": "Il se rase le matin.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "se raser",
+     "en": "to shave",
+     "uk": "голитися"
+    },
+    {
+     "fr": "le matin",
+     "en": "morning",
+     "uk": "ранок"
+    }
+   ]
   },
   {
    "en": "I wash my face.",
@@ -91,6 +154,11 @@
      "fr": "le visage",
      "en": "face",
      "uk": "обличчя"
+    },
+    {
+     "fr": "laver",
+     "en": "to wash",
+     "uk": "мити"
     }
    ]
   },
@@ -98,7 +166,18 @@
    "en": "You brush your hair.",
    "uk": "Ти розчісуєшся.",
    "fr": "Tu te brosses les cheveux.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "se brosser",
+     "en": "to brush",
+     "uk": "чистити (щіткою)"
+    },
+    {
+     "fr": "les cheveux (m.)",
+     "en": "hair",
+     "uk": "волосся"
+    }
+   ]
   }
  ]
 }

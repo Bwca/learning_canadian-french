@@ -63,7 +63,8 @@
       "uk": "Батьки добрі.",
       "fr": "Les parents sont gentils.",
       "vocab": [
-        { "fr": "parents", "en": "parents", "uk": "батьки" }
+        { "fr": "parents", "en": "parents", "uk": "батьки" },
+        { "fr": "gentil, gentille", "en": "kind, nice", "uk": "милий, добрий" }
       ]
     },
     {

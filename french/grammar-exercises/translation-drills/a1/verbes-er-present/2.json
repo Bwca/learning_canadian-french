@@ -18,7 +18,8 @@
       "uk": "Ви говорите англійською.",
       "fr": "Vous parlez anglais.",
       "vocab": [
-        { "fr": "parler", "en": "to speak", "uk": "говорити" }
+        { "fr": "parler", "en": "to speak", "uk": "говорити" },
+        { "fr": "l'anglais (m.)", "en": "English (language)", "uk": "англійська мова" }
       ]
     },
     {
@@ -71,7 +72,8 @@
       "uk": "Ми вивчаємо французьку.",
       "fr": "Nous étudions le français.",
       "vocab": [
-        { "fr": "étudier", "en": "to study", "uk": "навчатися, вивчати" }
+        { "fr": "étudier", "en": "to study", "uk": "навчатися, вивчати" },
+        { "fr": "le français", "en": "French (language)", "uk": "французька мова" }
       ]
     },
     {

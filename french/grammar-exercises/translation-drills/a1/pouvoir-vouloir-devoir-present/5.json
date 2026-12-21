@@ -18,6 +18,11 @@
      "fr": "+ infinitive",
      "en": "the second verb stays in the infinitive: je peux venir",
      "uk": "друге дієслово лишається в інфінітиві: je peux venir"
+    },
+    {
+     "fr": "travailler",
+     "en": "to work",
+     "uk": "працювати"
     }
    ]
   },
@@ -25,13 +30,35 @@
    "en": "You have to eat.",
    "uk": "Тобі треба їсти.",
    "fr": "Tu dois manger.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "manger",
+     "en": "to eat",
+     "uk": "їсти"
+    }
+   ]
   },
   {
    "en": "He has to leave.",
    "uk": "Він мусить піти.",
    "fr": "Il doit partir.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "partir",
+     "en": "to leave",
+     "uk": "їхати, йти, вирушати"
+    }
+   ]
   },
   {
    "en": "We have to pay the rent.",
@@ -42,6 +69,16 @@
      "fr": "le loyer",
      "en": "rent",
      "uk": "орендна плата"
+    },
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "payer",
+     "en": "to pay (for)",
+     "uk": "платити"
     }
    ]
   },
@@ -54,6 +91,16 @@
      "fr": "remplir",
      "en": "to fill out",
      "uk": "заповнювати"
+    },
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "le formulaire",
+     "en": "form",
+     "uk": "бланк, анкета"
     }
    ]
   },
@@ -66,6 +113,11 @@
      "fr": "ils doivent",
      "en": "[dwav]: the v is heard",
      "uk": "[dwav]: v чути"
+    },
+    {
+     "fr": "étudier",
+     "en": "to study",
+     "uk": "вчитися"
     }
    ]
   },
@@ -73,25 +125,89 @@
    "en": "We have to get up early.",
    "uk": "Нам треба рано вставати.",
    "fr": "On doit se lever tôt.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "se lever",
+     "en": "to get up",
+     "uk": "вставати"
+    },
+    {
+     "fr": "tôt",
+     "en": "early",
+     "uk": "рано"
+    }
+   ]
   },
   {
    "en": "She has to go to the dentist.",
    "uk": "Їй треба до стоматолога.",
    "fr": "Elle doit aller chez le dentiste.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le, la dentiste",
+     "en": "dentist",
+     "uk": "стоматолог"
+    }
+   ]
   },
   {
    "en": "I have to do the groceries.",
    "uk": "Мені треба купити продукти.",
    "fr": "Je dois faire l'épicerie.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "l'épicerie (f.)",
+     "en": "grocery store",
+     "uk": "продуктовий магазин"
+    }
+   ]
   },
   {
    "en": "The children have to sleep.",
    "uk": "Дітям треба спати.",
    "fr": "Les enfants doivent dormir.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "dormir",
+     "en": "to sleep",
+     "uk": "спати"
+    }
+   ]
   }
  ]
 }

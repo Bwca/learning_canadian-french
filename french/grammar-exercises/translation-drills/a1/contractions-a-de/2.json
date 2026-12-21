@@ -18,6 +18,11 @@
      "fr": "l'auto (f.)",
      "en": "car (Québec; also la voiture)",
      "uk": "машина (у Квебеку; також la voiture)"
+    },
+    {
+     "fr": "le voisin, la voisine",
+     "en": "neighbour",
+     "uk": "сусід"
     }
    ]
   },
@@ -25,7 +30,23 @@
    "en": "The house door is red.",
    "uk": "Двері будинку червоні.",
    "fr": "La porte de la maison est rouge.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la porte",
+     "en": "door",
+     "uk": "двері"
+    },
+    {
+     "fr": "la maison",
+     "en": "house, home",
+     "uk": "будинок, дім"
+    },
+    {
+     "fr": "rouge",
+     "en": "red",
+     "uk": "червоний"
+    }
+   ]
   },
   {
    "en": "These are the children's toys.",
@@ -36,6 +57,11 @@
      "fr": "les jouets (m.)",
      "en": "toys",
      "uk": "іграшки"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
     }
    ]
   },
@@ -43,7 +69,18 @@
    "en": "It's the teacher's book.",
    "uk": "Це книжка вчителя.",
    "fr": "C'est le livre du professeur.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le livre",
+     "en": "book",
+     "uk": "книжка"
+    },
+    {
+     "fr": "le, la prof",
+     "en": "teacher",
+     "uk": "викладач"
+    }
+   ]
   },
   {
    "en": "What is the hotel's address?",
@@ -54,6 +91,16 @@
      "fr": "de l'",
      "en": "before a vowel or mute h",
      "uk": "перед голосним або німим h"
+    },
+    {
+     "fr": "l'adresse (f.)",
+     "en": "address",
+     "uk": "адреса"
+    },
+    {
+     "fr": "l'hôtel (m.)",
+     "en": "hotel",
+     "uk": "готель"
     }
    ]
   },
@@ -61,19 +108,57 @@
    "en": "The store's hours are on the door.",
    "uk": "Години роботи магазину — на дверях.",
    "fr": "Les heures du magasin sont sur la porte.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
+    },
+    {
+     "fr": "le magasin",
+     "en": "store",
+     "uk": "магазин"
+    },
+    {
+     "fr": "la porte",
+     "en": "door",
+     "uk": "двері"
+    }
+   ]
   },
   {
    "en": "It's the girls' room.",
    "uk": "Це кімната дівчат.",
    "fr": "C'est la chambre des filles.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la chambre",
+     "en": "bedroom, room",
+     "uk": "спальня, кімната"
+    },
+    {
+     "fr": "la fille",
+     "en": "girl, daughter",
+     "uk": "дівчина, донька"
+    }
+   ]
   },
   {
    "en": "The dog's name is Max.",
    "uk": "Собаку звати Макс.",
    "fr": "Le nom du chien est Max.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le nom",
+     "en": "name",
+     "uk": "ім'я, назва"
+    },
+    {
+     "fr": "le chien",
+     "en": "dog",
+     "uk": "собака"
+    }
+   ]
   },
   {
    "en": "It's the end of the movie.",
@@ -84,6 +169,11 @@
      "fr": "la fin",
      "en": "the end",
      "uk": "кінець"
+    },
+    {
+     "fr": "le film",
+     "en": "movie",
+     "uk": "фільм"
     }
    ]
   },
@@ -91,7 +181,23 @@
    "en": "Here is the restaurant menu.",
    "uk": "Ось меню ресторану.",
    "fr": "Voici le menu du restaurant.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "voici",
+     "en": "here is",
+     "uk": "ось"
+    },
+    {
+     "fr": "le menu",
+     "en": "menu",
+     "uk": "меню"
+    },
+    {
+     "fr": "le restaurant",
+     "en": "restaurant",
+     "uk": "ресторан"
+    }
+   ]
   }
  ]
 }

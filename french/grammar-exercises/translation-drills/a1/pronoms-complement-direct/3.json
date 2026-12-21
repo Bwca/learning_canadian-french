@@ -13,6 +13,11 @@
      "fr": "me, te",
      "en": "me, you — m', t' before a vowel",
      "uk": "мене, тебе — m', t' перед голосним"
+    },
+    {
+     "fr": "aimer",
+     "en": "to like, to love",
+     "uk": "любити, подобатися"
     }
    ]
   },
@@ -25,6 +30,11 @@
      "fr": "me, te",
      "en": "me, you — m', t' before a vowel",
      "uk": "мене, тебе — m', t' перед голосним"
+    },
+    {
+     "fr": "aimer",
+     "en": "to like, to love",
+     "uk": "любити, подобатися"
     }
    ]
   },
@@ -66,6 +76,11 @@
      "fr": "souper",
      "en": "to have supper (Québec; France: dîner)",
      "uk": "вечеряти (у Квебеку; у Франції: dîner)"
+    },
+    {
+     "fr": "inviter",
+     "en": "to invite",
+     "uk": "запрошувати"
     }
    ]
   },
@@ -83,6 +98,11 @@
      "fr": "attendre",
      "en": "to wait for — no « for » in French",
      "uk": "чекати на — без прийменника"
+    },
+    {
+     "fr": "la porte",
+     "en": "door",
+     "uk": "двері"
     }
    ]
   },
@@ -90,13 +110,25 @@
    "en": "Do you hear me?",
    "uk": "Ти мене чуєш?",
    "fr": "Est-ce que tu m'entends?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "entendre",
+     "en": "to hear",
+     "uk": "чути"
+    }
+   ]
   },
   {
    "en": "We understand you (formal).",
    "uk": "Ми вас розуміємо.",
    "fr": "Nous vous comprenons.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "comprendre",
+     "en": "to understand",
+     "uk": "розуміти"
+    }
+   ]
   },
   {
    "en": "My mother is picking me up at six.",
@@ -107,6 +139,16 @@
      "fr": "venir chercher quelqu'un",
      "en": "to pick someone up",
      "uk": "забирати когось, заїжджати по когось"
+    },
+    {
+     "fr": "la mère",
+     "en": "mother",
+     "uk": "мати"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
     }
    ]
   },
@@ -114,7 +156,13 @@
    "en": "Are you looking at me?",
    "uk": "Ти на мене дивишся?",
    "fr": "Est-ce que tu me regardes?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "regarder",
+     "en": "to watch, to look at",
+     "uk": "дивитися"
+    }
+   ]
   }
  ]
 }

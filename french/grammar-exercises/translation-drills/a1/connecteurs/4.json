@@ -13,6 +13,11 @@
      "fr": "d'abord",
      "en": "first, first of all",
      "uk": "спершу"
+    },
+    {
+     "fr": "se lever",
+     "en": "to get up",
+     "uk": "вставати"
     }
    ]
   },
@@ -25,6 +30,16 @@
      "fr": "ensuite",
      "en": "then, next",
      "uk": "потім, далі"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "la douche",
+     "en": "shower",
+     "uk": "душ"
     }
    ]
   },
@@ -42,6 +57,11 @@
      "fr": "le déjeuner",
      "en": "breakfast (Québec; France: le petit-déjeuner)",
      "uk": "сніданок (у Квебеку; у Франції: le petit-déjeuner)"
+    },
+    {
+     "fr": "manger",
+     "en": "to eat",
+     "uk": "їсти"
     }
    ]
   },
@@ -54,6 +74,16 @@
      "fr": "après ça",
      "en": "after that",
      "uk": "після цього"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "le métro",
+     "en": "subway",
+     "uk": "метро"
     }
    ]
   },
@@ -66,6 +96,16 @@
      "fr": "enfin",
      "en": "finally, at last",
      "uk": "нарешті"
+    },
+    {
+     "fr": "arriver",
+     "en": "to arrive",
+     "uk": "приходити, приїжджати"
+    },
+    {
+     "fr": "le travail",
+     "en": "work, job",
+     "uk": "робота"
     }
    ]
   },
@@ -73,7 +113,33 @@
    "en": "First, we go to the market, then to the bakery.",
    "uk": "Спершу ми йдемо на ринок, потім у пекарню.",
    "fr": "D'abord, on va au marché, puis à la boulangerie.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "d'abord",
+     "en": "first, first of all",
+     "uk": "спершу"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le marché",
+     "en": "market",
+     "uk": "ринок"
+    },
+    {
+     "fr": "puis",
+     "en": "then",
+     "uk": "потім"
+    },
+    {
+     "fr": "la boulangerie",
+     "en": "bakery",
+     "uk": "пекарня"
+    }
+   ]
   },
   {
    "en": "First you mix, then you cook.",
@@ -84,6 +150,21 @@
      "fr": "faire cuire",
      "en": "to cook (food)",
      "uk": "готувати, варити"
+    },
+    {
+     "fr": "d'abord",
+     "en": "first, first of all",
+     "uk": "спершу"
+    },
+    {
+     "fr": "mélanger",
+     "en": "to mix",
+     "uk": "змішувати"
+    },
+    {
+     "fr": "ensuite",
+     "en": "then, next",
+     "uk": "потім"
     }
    ]
   },
@@ -96,6 +177,16 @@
      "fr": "finalement",
      "en": "in the end — often a change of plan",
      "uk": "зрештою — часто про зміну планів"
+    },
+    {
+     "fr": "rester",
+     "en": "to stay",
+     "uk": "залишатися"
+    },
+    {
+     "fr": "la maison",
+     "en": "house, home",
+     "uk": "будинок, дім"
     }
    ]
   },
@@ -108,6 +199,21 @@
      "fr": "après + noun",
      "en": "after",
      "uk": "після"
+    },
+    {
+     "fr": "le film",
+     "en": "movie",
+     "uk": "фільм"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le restaurant",
+     "en": "restaurant",
+     "uk": "ресторан"
     }
    ]
   },
@@ -120,6 +226,16 @@
      "fr": "remercier",
      "en": "to thank",
      "uk": "дякувати"
+    },
+    {
+     "fr": "enfin",
+     "en": "finally",
+     "uk": "нарешті"
+    },
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
     }
    ]
   }

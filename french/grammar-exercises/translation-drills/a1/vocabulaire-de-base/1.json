@@ -61,7 +61,9 @@
         { "fr": "le mois", "en": "the month", "uk": "місяць" },
         { "fr": "les pâtes (f.)", "en": "the pasta", "uk": "макарони" },
         { "fr": "chaque", "en": "each / every", "uk": "кожен / кожна" },
-        { "fr": "vendredi", "en": "Friday", "uk": "п'ятниця" }
+        { "fr": "vendredi", "en": "Friday", "uk": "п'ятниця" },
+        { "fr": "ce mois-ci", "en": "this month", "uk": "цього місяця" },
+        { "fr": "manger", "en": "to eat", "uk": "їсти" }
       ]
     },
     {
@@ -70,7 +72,8 @@
       "fr": "Quelle voiture est-ce que tu veux?",
       "vocab": [
         { "fr": "quel / quelle / quels / quelles", "en": "which / what", "uk": "який / яка / які" },
-        { "fr": "la voiture", "en": "the car", "uk": "машина" }
+        { "fr": "la voiture", "en": "the car", "uk": "машина" },
+        { "fr": "vouloir", "en": "to want", "uk": "хотіти" }
       ]
     },
     {
@@ -81,7 +84,9 @@
         { "fr": "leur / leurs", "en": "their", "uk": "їхній / їхні" },
         { "fr": "dix", "en": "ten", "uk": "десять" },
         { "fr": "douze", "en": "twelve", "uk": "дванадцять" },
-        { "fr": "avoir … ans", "en": "to be … years old", "uk": "мати … років" }
+        { "fr": "avoir … ans", "en": "to be … years old", "uk": "мати … років" },
+        { "fr": "le fils", "en": "son", "uk": "син" },
+        { "fr": "la fille", "en": "girl, daughter", "uk": "дівчина, донька" }
       ]
     },
     {
@@ -100,7 +105,9 @@
       "vocab": [
         { "fr": "tout / toute / tous / toutes", "en": "all / every / whole", "uk": "весь / вся / всі / цілий" },
         { "fr": "donc", "en": "so / therefore", "uk": "отже, тож" },
-        { "fr": "pouvoir", "en": "can", "uk": "могти" }
+        { "fr": "pouvoir", "en": "can", "uk": "могти" },
+        { "fr": "l'enfant", "en": "child", "uk": "дитина" },
+        { "fr": "manger", "en": "to eat", "uk": "їсти" }
       ]
     }
   ]

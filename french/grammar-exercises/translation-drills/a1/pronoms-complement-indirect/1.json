@@ -23,6 +23,11 @@
      "fr": "dire quelque chose à quelqu'un",
      "en": "to say / tell something to someone (je dis, tu dis, il dit, nous disons, vous dites, ils disent)",
      "uk": "казати щось комусь (je dis, tu dis, il dit, nous disons, vous dites, ils disent)"
+    },
+    {
+     "fr": "la vérité",
+     "en": "truth",
+     "uk": "правда"
     }
    ]
   },
@@ -35,6 +40,11 @@
      "fr": "dire quelque chose à quelqu'un",
      "en": "to say / tell something to someone (je dis, tu dis, il dit, nous disons, vous dites, ils disent)",
      "uk": "казати щось комусь (je dis, tu dis, il dit, nous disons, vous dites, ils disent)"
+    },
+    {
+     "fr": "le secret",
+     "en": "secret",
+     "uk": "таємниця"
     }
    ]
   },
@@ -47,6 +57,11 @@
      "fr": "parler à",
      "en": "to talk to — so « me parle » (Ukrainian: «зі мною»)",
      "uk": "говорити з — тож « me parle »"
+    },
+    {
+     "fr": "le français",
+     "en": "French (language)",
+     "uk": "французька мова"
     }
    ]
   },
@@ -59,6 +74,16 @@
      "fr": "téléphoner à",
      "en": "to phone (someone) — indirect: « je lui téléphone »; but « appeler » is direct: « je l'appelle »",
      "uk": "телефонувати (комусь) — непрямий: « je lui téléphone »; а « appeler » прямий: « je l'appelle »"
+    },
+    {
+     "fr": "le téléphone",
+     "en": "phone",
+     "uk": "телефон"
+    },
+    {
+     "fr": "demain",
+     "en": "tomorrow",
+     "uk": "завтра"
     }
    ]
   },
@@ -71,6 +96,21 @@
      "fr": "écrire à",
      "en": "to write to (j'écris, il écrit, ils écrivent)",
      "uk": "писати комусь (j'écris, il écrit, ils écrivent)"
+    },
+    {
+     "fr": "la sœur",
+     "en": "sister",
+     "uk": "сестра"
+    },
+    {
+     "fr": "chaque",
+     "en": "each, every",
+     "uk": "кожен"
+    },
+    {
+     "fr": "la semaine",
+     "en": "week",
+     "uk": "тиждень"
     }
    ]
   },
@@ -83,6 +123,11 @@
      "fr": "donner à",
      "en": "to give to",
      "uk": "давати комусь"
+    },
+    {
+     "fr": "le cadeau",
+     "en": "gift, present",
+     "uk": "подарунок"
     }
    ]
   },
@@ -95,6 +140,11 @@
      "fr": "envoyer à",
      "en": "to send to (j'envoie)",
      "uk": "надсилати комусь (j'envoie)"
+    },
+    {
+     "fr": "la photo",
+     "en": "photo",
+     "uk": "фото"
     }
    ]
   },
@@ -131,6 +181,11 @@
      "fr": "texter",
      "en": "to text (Québec; France: envoyer un SMS / un texto)",
      "uk": "писати повідомлення (у Квебеку; у Франції: envoyer un SMS / un texto)"
+    },
+    {
+     "fr": "le texte",
+     "en": "text",
+     "uk": "текст"
     }
    ]
   }

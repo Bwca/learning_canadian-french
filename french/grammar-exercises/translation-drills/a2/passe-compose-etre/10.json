@@ -13,6 +13,16 @@
      "fr": "l'été passé",
      "en": "last summer",
      "uk": "минулого літа"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "l'ami, l'amie",
+     "en": "friend",
+     "uk": "друг, подруга"
     }
    ]
   },
@@ -25,6 +35,11 @@
      "fr": "partir de",
      "en": "to leave (a place)",
      "uk": "виїжджати з"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
     }
    ]
   },
@@ -32,19 +47,52 @@
    "en": "We (masc.) arrived at noon.",
    "uk": "Ми (чол.) приїхали опівдні.",
    "fr": "Nous sommes arrivés à midi.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "arriver",
+     "en": "to arrive",
+     "uk": "приходити, приїжджати"
+    },
+    {
+     "fr": "midi",
+     "en": "noon",
+     "uk": "полудень"
+    }
+   ]
   },
   {
    "en": "Léo went up to the Château Frontenac.",
    "uk": "Лео піднявся до Шато Фронтенак.",
    "fr": "Léo est monté au Château Frontenac.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "monter",
+     "en": "to go up, to get on",
+     "uk": "підніматися, сідати"
+    },
+    {
+     "fr": "le château",
+     "en": "castle",
+     "uk": "замок"
+    }
+   ]
   },
   {
    "en": "Emma fell in the street.",
    "uk": "Емма впала на вулиці.",
    "fr": "Emma est tombée dans la rue.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "tomber",
+     "en": "to fall",
+     "uk": "падати"
+    },
+    {
+     "fr": "la rue",
+     "en": "street",
+     "uk": "вулиця"
+    }
+   ]
   },
   {
    "en": "In the evening, we (masc.) went out to a restaurant.",
@@ -55,6 +103,16 @@
      "fr": "le soir",
      "en": "in the evening",
      "uk": "увечері"
+    },
+    {
+     "fr": "sortir",
+     "en": "to go out",
+     "uk": "виходити"
+    },
+    {
+     "fr": "le restaurant",
+     "en": "restaurant",
+     "uk": "ресторан"
     }
    ]
   },
@@ -62,25 +120,74 @@
    "en": "Léo stayed at the hotel.",
    "uk": "Лео залишився в готелі.",
    "fr": "Léo est resté à l'hôtel.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "rester",
+     "en": "to stay",
+     "uk": "залишатися"
+    },
+    {
+     "fr": "l'hôtel (m.)",
+     "en": "hotel",
+     "uk": "готель"
+    }
+   ]
   },
   {
    "en": "The girls came back at midnight.",
    "uk": "Дівчата повернулися опівночі.",
    "fr": "Les filles sont revenues à minuit.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la fille",
+     "en": "girl, daughter",
+     "uk": "дівчина, донька"
+    },
+    {
+     "fr": "revenir",
+     "en": "to come back",
+     "uk": "повертатися"
+    },
+    {
+     "fr": "minuit",
+     "en": "midnight",
+     "uk": "північ"
+    }
+   ]
   },
   {
    "en": "On Sunday, we (masc.) went home.",
    "uk": "У неділю ми (чол.) повернулися додому.",
    "fr": "Dimanche, nous sommes rentrés à la maison.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "rentrer",
+     "en": "to go home, to come back",
+     "uk": "повертатися додому"
+    },
+    {
+     "fr": "la maison",
+     "en": "house, home",
+     "uk": "будинок, дім"
+    }
+   ]
   },
   {
    "en": "Did you (informal, masc.) go to Québec City too?",
    "uk": "Ти теж їздив до Квебека?",
    "fr": "Est-ce que tu es allé à Québec aussi?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "aussi",
+     "en": "also, too",
+     "uk": "також"
+    }
+   ]
   }
  ]
 }

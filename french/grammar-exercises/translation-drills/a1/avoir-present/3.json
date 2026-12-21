@@ -10,7 +10,8 @@
       "fr": "J'ai dix ans.",
       "vocab": [
         { "fr": "dix", "en": "ten", "uk": "десять" },
-        { "fr": "an", "en": "year", "uk": "рік" }
+        { "fr": "an", "en": "year", "uk": "рік" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -19,7 +20,8 @@
       "fr": "Tu as douze ans.",
       "vocab": [
         { "fr": "douze", "en": "twelve", "uk": "дванадцять" },
-        { "fr": "an", "en": "year", "uk": "рік" }
+        { "fr": "an", "en": "year", "uk": "рік" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -28,7 +30,8 @@
       "fr": "Il a vingt ans.",
       "vocab": [
         { "fr": "vingt", "en": "twenty", "uk": "двадцять" },
-        { "fr": "an", "en": "year", "uk": "рік" }
+        { "fr": "an", "en": "year", "uk": "рік" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -37,7 +40,8 @@
       "fr": "Elle a dix-huit ans.",
       "vocab": [
         { "fr": "dix-huit", "en": "eighteen", "uk": "вісімнадцять" },
-        { "fr": "an", "en": "year", "uk": "рік" }
+        { "fr": "an", "en": "year", "uk": "рік" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -47,7 +51,8 @@
       "vocab": [
         { "fr": "père", "en": "father", "uk": "батько" },
         { "fr": "cinquante", "en": "fifty", "uk": "п'ятдесят" },
-        { "fr": "an", "en": "year", "uk": "рік" }
+        { "fr": "an", "en": "year", "uk": "рік" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -57,7 +62,8 @@
       "vocab": [
         { "fr": "mère", "en": "mother", "uk": "мати" },
         { "fr": "quarante-cinq", "en": "forty-five", "uk": "сорок п'ять" },
-        { "fr": "an", "en": "year", "uk": "рік" }
+        { "fr": "an", "en": "year", "uk": "рік" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -66,7 +72,8 @@
       "fr": "Ils ont seize ans.",
       "vocab": [
         { "fr": "seize", "en": "sixteen", "uk": "шістнадцять" },
-        { "fr": "an", "en": "year", "uk": "рік" }
+        { "fr": "an", "en": "year", "uk": "рік" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -83,7 +90,8 @@
       "fr": "Elle a trente ans.",
       "vocab": [
         { "fr": "trente", "en": "thirty", "uk": "тридцять" },
-        { "fr": "an", "en": "year", "uk": "рік" }
+        { "fr": "an", "en": "year", "uk": "рік" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -93,7 +101,8 @@
       "vocab": [
         { "fr": "grand-père", "en": "grandfather", "uk": "дідусь" },
         { "fr": "soixante-dix", "en": "seventy", "uk": "сімдесят" },
-        { "fr": "an", "en": "year", "uk": "рік" }
+        { "fr": "an", "en": "year", "uk": "рік" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     }
   ]

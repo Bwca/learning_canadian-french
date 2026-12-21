@@ -12,7 +12,9 @@
         { "fr": "commencer", "en": "to start / to begin", "uk": "починати" },
         { "fr": "finir", "en": "to finish", "uk": "закінчувати" },
         { "fr": "entrer", "en": "to enter / to come in", "uk": "входити, заходити" },
-        { "fr": "vite", "en": "quickly / fast", "uk": "швидко" }
+        { "fr": "vite", "en": "quickly / fast", "uk": "швидко" },
+        { "fr": "le film", "en": "movie", "uk": "фільм" },
+        { "fr": "l'heure (f.)", "en": "hour, time, o'clock", "uk": "година" }
       ]
     },
     {
@@ -22,7 +24,9 @@
       "vocab": [
         { "fr": "tomber", "en": "to fall", "uk": "падати" },
         { "fr": "le côté", "en": "the side", "uk": "бік, сторона" },
-        { "fr": "attention", "en": "careful", "uk": "обережно" }
+        { "fr": "attention", "en": "careful", "uk": "обережно" },
+        { "fr": "aller", "en": "to go", "uk": "іти, їхати" },
+        { "fr": "autre", "en": "other", "uk": "інший" }
       ]
     },
     {
@@ -31,7 +35,9 @@
       "fr": "Tu sembles fatigué, est-ce que tu dors assez?",
       "vocab": [
         { "fr": "sembler", "en": "to seem", "uk": "здаватися" },
-        { "fr": "assez", "en": "enough", "uk": "досить, достатньо" }
+        { "fr": "assez", "en": "enough", "uk": "досить, достатньо" },
+        { "fr": "fatigué", "en": "tired", "uk": "втомлений" },
+        { "fr": "dormir", "en": "to sleep", "uk": "спати" }
       ]
     },
     {
@@ -40,7 +46,8 @@
       "fr": "C'est le dernier mot du livre.",
       "vocab": [
         { "fr": "dernier / dernière", "en": "last", "uk": "останній / остання" },
-        { "fr": "le mot", "en": "the word", "uk": "слово" }
+        { "fr": "le mot", "en": "the word", "uk": "слово" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {
@@ -50,7 +57,9 @@
       "vocab": [
         { "fr": "tant", "en": "so much / so many", "uk": "так багато, стільки" },
         { "fr": "peu", "en": "little / not much", "uk": "мало, небагато" },
-        { "fr": "juste", "en": "fair / just / right", "uk": "справедливий / саме, якраз / правильний" }
+        { "fr": "juste", "en": "fair / just / right", "uk": "справедливий / саме, якраз / правильний" },
+        { "fr": "le travail", "en": "work, job", "uk": "робота" },
+        { "fr": "le temps", "en": "time", "uk": "час" }
       ]
     },
     {
@@ -60,7 +69,8 @@
       "vocab": [
         { "fr": "mal", "en": "badly / bad", "uk": "погано / поганий" },
         { "fr": "aider", "en": "to help", "uk": "допомагати" },
-        { "fr": "se sentir", "en": "to feel", "uk": "почуватися" }
+        { "fr": "se sentir", "en": "to feel", "uk": "почуватися" },
+        { "fr": "pouvoir", "en": "can, to be able to", "uk": "могти" }
       ]
     },
     {
@@ -91,7 +101,10 @@
         { "fr": "porter", "en": "to carry / to wear", "uk": "нести / носити (одяг)" },
         { "fr": "l'eau (f.)", "en": "the water", "uk": "вода" },
         { "fr": "tirer", "en": "to pull / to shoot", "uk": "тягнути / стріляти" },
-        { "fr": "la valise", "en": "the suitcase", "uk": "валіза" }
+        { "fr": "la valise", "en": "the suitcase", "uk": "валіза" },
+        { "fr": "la dame", "en": "lady", "uk": "пані" },
+        { "fr": "la porte", "en": "door", "uk": "двері" },
+        { "fr": "la bouteille", "en": "bottle", "uk": "пляшка" }
       ]
     },
     {
@@ -103,7 +116,9 @@
         { "fr": "la place", "en": "the place / the seat / the square", "uk": "місце / сидіння / площа" },
         { "fr": "la terre", "en": "the earth / the ground", "uk": "земля / ґрунт" },
         { "fr": "en fait", "en": "in fact", "uk": "насправді" },
-        { "fr": "par terre", "en": "on the ground / floor", "uk": "на землі / на підлозі" }
+        { "fr": "par terre", "en": "on the ground / floor", "uk": "на землі / на підлозі" },
+        { "fr": "alors", "en": "so, then", "uk": "тож, тоді" },
+        { "fr": "manger", "en": "to eat", "uk": "їсти" }
       ]
     }
   ]

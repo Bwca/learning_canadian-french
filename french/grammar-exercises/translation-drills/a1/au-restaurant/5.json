@@ -13,6 +13,11 @@
      "fr": "le poisson",
      "en": "fish",
      "uk": "риба"
+    },
+    {
+     "fr": "aimer",
+     "en": "to like, to love",
+     "uk": "любити, подобатися"
     }
    ]
   },
@@ -42,6 +47,16 @@
      "fr": "faire l'épicerie",
      "en": "to do the grocery shopping (Québec)",
      "uk": "ходити по продукти (у Квебеку)"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le marché",
+     "en": "market",
+     "uk": "ринок"
     }
    ]
   },
@@ -54,6 +69,21 @@
      "fr": "acheter",
      "en": "to buy",
      "uk": "купувати"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "la tomate",
+     "en": "tomato",
+     "uk": "помідор"
+    },
+    {
+     "fr": "l'orange (f.)",
+     "en": "orange",
+     "uk": "апельсин"
     }
    ]
   },
@@ -83,6 +113,11 @@
      "fr": "le kilo",
      "en": "a kilo, per kilo",
      "uk": "за кілограм"
+    },
+    {
+     "fr": "le dollar",
+     "en": "dollar",
+     "uk": "долар"
     }
    ]
   },
@@ -90,7 +125,28 @@
    "en": "Give me two kilos of apples, please. (formal)",
    "uk": "Дайте мені два кілограми яблук, будь ласка.",
    "fr": "Donnez-moi deux kilos de pommes, s'il vous plaît.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "donner",
+     "en": "to give",
+     "uk": "давати"
+    },
+    {
+     "fr": "le kilo",
+     "en": "kilo",
+     "uk": "кілограм"
+    },
+    {
+     "fr": "la pomme",
+     "en": "apple",
+     "uk": "яблуко"
+    },
+    {
+     "fr": "s'il vous plaît, s'il te plaît",
+     "en": "please",
+     "uk": "будь ласка"
+    }
+   ]
   },
   {
    "en": "Do you want bread with butter and jam? (informal)",
@@ -106,6 +162,16 @@
      "fr": "la confiture",
      "en": "jam",
      "uk": "варення, джем"
+    },
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "le pain",
+     "en": "bread",
+     "uk": "хліб"
     }
    ]
   },
@@ -123,6 +189,16 @@
      "fr": "la moutarde",
      "en": "mustard",
      "uk": "гірчиця"
+    },
+    {
+     "fr": "mettre (je mets)",
+     "en": "to put, to put on",
+     "uk": "класти, вдягати"
+    },
+    {
+     "fr": "le sel",
+     "en": "salt",
+     "uk": "сіль"
     }
    ]
   },
@@ -140,6 +216,11 @@
      "fr": "les frites",
      "en": "French fries",
      "uk": "картопля фрі"
+    },
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
     }
    ]
   }

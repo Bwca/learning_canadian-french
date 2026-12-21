@@ -13,6 +13,16 @@
      "fr": "pronoun + infinitive",
      "en": "goes before the infinitive: « je vais lui dire »",
      "uk": "стоїть перед інфінітивом: « je vais lui dire »"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "dire",
+     "en": "to say, to tell",
+     "uk": "казати"
     }
    ]
   },
@@ -25,6 +35,21 @@
      "fr": "pronoun + infinitive",
      "en": "goes before the infinitive: « je vais lui dire »",
      "uk": "стоїть перед інфінітивом: « je vais lui dire »"
+    },
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "prêter",
+     "en": "to lend",
+     "uk": "позичати"
+    },
+    {
+     "fr": "le dollar",
+     "en": "dollar",
+     "uk": "долар"
     }
    ]
   },
@@ -32,31 +57,96 @@
    "en": "We have to answer them.",
    "uk": "Ми мусимо їм відповісти.",
    "fr": "Nous devons leur répondre.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "répondre",
+     "en": "to answer",
+     "uk": "відповідати"
+    }
+   ]
   },
   {
    "en": "She wants to talk to you (formal).",
    "uk": "Вона хоче з вами поговорити.",
    "fr": "Elle veut vous parler.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "parler",
+     "en": "to speak, to talk",
+     "uk": "говорити"
+    }
+   ]
   },
   {
    "en": "I'm going to write to you.",
    "uk": "Я тобі напишу.",
    "fr": "Je vais t'écrire.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "écrire",
+     "en": "to write",
+     "uk": "писати"
+    }
+   ]
   },
   {
    "en": "Can you (formal) give me the menu?",
    "uk": "Можете дати мені меню?",
    "fr": "Est-ce que vous pouvez me donner le menu?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "donner",
+     "en": "to give",
+     "uk": "давати"
+    },
+    {
+     "fr": "le menu",
+     "en": "menu",
+     "uk": "меню"
+    }
+   ]
   },
   {
    "en": "They're going to send us the photos.",
    "uk": "Вони надішлють нам фото.",
    "fr": "Ils vont nous envoyer les photos.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "envoyer",
+     "en": "to send",
+     "uk": "надсилати"
+    },
+    {
+     "fr": "la photo",
+     "en": "photo",
+     "uk": "фото"
+    }
+   ]
   },
   {
    "en": "I don't want to talk to her.",
@@ -67,6 +157,16 @@
      "fr": "ne … pas + modal",
      "en": "negation wraps the modal; the pronoun stays with the infinitive",
      "uk": "заперечення охоплює модальне дієслово; займенник лишається з інфінітивом"
+    },
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "parler",
+     "en": "to speak, to talk",
+     "uk": "говорити"
     }
    ]
   },
@@ -74,13 +174,40 @@
    "en": "You have to phone them.",
    "uk": "Ти мусиш їм зателефонувати.",
    "fr": "Tu dois leur téléphoner.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "téléphoner",
+     "en": "to phone",
+     "uk": "телефонувати"
+    }
+   ]
   },
   {
    "en": "We're going to show you the house.",
    "uk": "Ми покажемо тобі будинок.",
    "fr": "On va te montrer la maison.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "montrer",
+     "en": "to show",
+     "uk": "показувати"
+    },
+    {
+     "fr": "la maison",
+     "en": "house, home",
+     "uk": "будинок, дім"
+    }
+   ]
   }
  ]
 }

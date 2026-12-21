@@ -41,14 +41,18 @@
       "en": "You are wrong. (formal)",
       "uk": "Ви помиляєтеся.",
       "fr": "Vous avez tort.",
-      "vocab": []
+      "vocab": [
+        { "fr": "avoir tort", "en": "to be wrong", "uk": "помилятися" }
+      ]
     },
     {
       "en": "My mother is always right.",
       "uk": "Моя мама завжди має рацію.",
       "fr": "Ma mère a toujours raison.",
       "vocab": [
-        { "fr": "toujours", "en": "always", "uk": "завжди" }
+        { "fr": "toujours", "en": "always", "uk": "завжди" },
+        { "fr": "la mère", "en": "mother", "uk": "мати" },
+        { "fr": "avoir raison", "en": "to be right", "uk": "мати рацію" }
       ]
     },
     {
@@ -64,20 +68,25 @@
       "uk": "Їй пощастило жити в Квебеку.",
       "fr": "Elle a la chance d'habiter au Québec.",
       "vocab": [
-        { "fr": "habiter", "en": "to live", "uk": "жити, мешкати" }
+        { "fr": "habiter", "en": "to live", "uk": "жити, мешкати" },
+        { "fr": "la chance", "en": "luck", "uk": "удача" }
       ]
     },
     {
       "en": "Am I right?",
       "uk": "Я маю рацію?",
       "fr": "Est-ce que j'ai raison?",
-      "vocab": []
+      "vocab": [
+        { "fr": "avoir raison", "en": "to be right", "uk": "мати рацію" }
+      ]
     },
     {
       "en": "You're not wrong. (informal)",
       "uk": "Ти не помиляєшся.",
       "fr": "Tu n'as pas tort.",
-      "vocab": []
+      "vocab": [
+        { "fr": "avoir tort", "en": "to be wrong", "uk": "помилятися" }
+      ]
     }
   ]
 }

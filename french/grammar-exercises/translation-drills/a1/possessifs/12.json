@@ -37,6 +37,11 @@
      "fr": "à moi, à toi, à lui, à elle, à nous, à vous, à eux, à elles",
      "en": "être à + stressed pronoun = to belong to (mine, yours…)",
      "uk": "être à + наголошений займенник = належати (мій, твій…)"
+    },
+    {
+     "fr": "le stylo",
+     "en": "pen",
+     "uk": "ручка"
     }
    ]
   },
@@ -49,6 +54,11 @@
      "fr": "à elle, à lui",
      "en": "hers, his — clearer than son/sa, which don't show the owner's gender",
      "uk": "її, його — чіткіше, ніж son/sa, які не показують рід власника"
+    },
+    {
+     "fr": "la clé",
+     "en": "key",
+     "uk": "ключ"
     }
    ]
   },
@@ -68,7 +78,18 @@
    "en": "Is this coat yours, sir?",
    "uk": "Це ваше пальто, пане?",
    "fr": "Est-ce que ce manteau est à vous, monsieur?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le manteau",
+     "en": "coat",
+     "uk": "пальто"
+    },
+    {
+     "fr": "monsieur",
+     "en": "sir, Mr.",
+     "uk": "пан"
+    }
+   ]
   },
   {
    "en": "The dog is theirs.",
@@ -79,6 +100,11 @@
      "fr": "à eux, à elles",
      "en": "theirs (masc. or mixed, fem.)",
      "uk": "їхній (чол. або змішаний, жін.)"
+    },
+    {
+     "fr": "le chien",
+     "en": "dog",
+     "uk": "собака"
     }
    ]
   },
@@ -103,6 +129,11 @@
      "fr": "la tuque",
      "en": "winter hat (Québec; France: le bonnet)",
      "uk": "зимова шапка (у Квебеку; у Франції: le bonnet)"
+    },
+    {
+     "fr": "rouge",
+     "en": "red",
+     "uk": "червоний"
     }
    ]
   },
@@ -115,6 +146,16 @@
      "fr": "être à + person",
      "en": "to belong to someone (no 's in French)",
      "uk": "належати комусь (без 's)"
+    },
+    {
+     "fr": "la botte",
+     "en": "boot",
+     "uk": "чобіт"
+    },
+    {
+     "fr": "le frère",
+     "en": "brother",
+     "uk": "брат"
     }
    ]
   }

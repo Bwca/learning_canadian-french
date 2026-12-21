@@ -82,7 +82,8 @@
       "uk": "Сьогодні немає снігу.",
       "fr": "Il n'y a pas de neige aujourd'hui.",
       "vocab": [
-        { "fr": "neige", "en": "snow", "uk": "сніг" }
+        { "fr": "neige", "en": "snow", "uk": "сніг" },
+        { "fr": "aujourd'hui", "en": "today", "uk": "сьогодні" }
       ]
     }
   ]

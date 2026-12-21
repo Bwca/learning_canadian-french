@@ -9,7 +9,8 @@
       "uk": "Сад прекрасний.",
       "fr": "Le jardin est beau.",
       "vocab": [
-        { "fr": "beau", "en": "beautiful", "uk": "прекрасний, гарний" }
+        { "fr": "beau", "en": "beautiful", "uk": "прекрасний, гарний" },
+        { "fr": "le jardin", "en": "garden", "uk": "сад, город" }
       ]
     },
     {
@@ -17,7 +18,8 @@
       "uk": "Квітка прекрасна.",
       "fr": "La fleur est belle.",
       "vocab": [
-        { "fr": "belle", "en": "beautiful (fem.)", "uk": "прекрасна, гарна (жін. р.)" }
+        { "fr": "belle", "en": "beautiful (fem.)", "uk": "прекрасна, гарна (жін. р.)" },
+        { "fr": "la fleur", "en": "flower", "uk": "квітка" }
       ]
     },
     {
@@ -25,7 +27,8 @@
       "uk": "Книжка стара.",
       "fr": "Le livre est vieux.",
       "vocab": [
-        { "fr": "vieux", "en": "old", "uk": "старий" }
+        { "fr": "vieux", "en": "old", "uk": "старий" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {
@@ -33,7 +36,8 @@
       "uk": "Будинок старий.",
       "fr": "La maison est vieille.",
       "vocab": [
-        { "fr": "vieille", "en": "old (fem.)", "uk": "стара (жін. р.)" }
+        { "fr": "vieille", "en": "old (fem.)", "uk": "стара (жін. р.)" },
+        { "fr": "la maison", "en": "house, home", "uk": "будинок, дім" }
       ]
     },
     {
@@ -41,7 +45,8 @@
       "uk": "Кіт білий.",
       "fr": "Le chat est blanc.",
       "vocab": [
-        { "fr": "blanc", "en": "white", "uk": "білий" }
+        { "fr": "blanc", "en": "white", "uk": "білий" },
+        { "fr": "le chat", "en": "cat", "uk": "кіт" }
       ]
     },
     {
@@ -49,7 +54,8 @@
       "uk": "Сукня біла.",
       "fr": "La robe est blanche.",
       "vocab": [
-        { "fr": "blanche", "en": "white (fem.)", "uk": "біла (жін. р.)" }
+        { "fr": "blanche", "en": "white (fem.)", "uk": "біла (жін. р.)" },
+        { "fr": "la robe", "en": "dress", "uk": "сукня" }
       ]
     },
     {
@@ -57,7 +63,8 @@
       "uk": "Хліб м'який.",
       "fr": "Le pain est doux.",
       "vocab": [
-        { "fr": "doux", "en": "soft / sweet / mild", "uk": "м'який / солодкий / лагідний" }
+        { "fr": "doux", "en": "soft / sweet / mild", "uk": "м'який / солодкий / лагідний" },
+        { "fr": "le pain", "en": "bread", "uk": "хліб" }
       ]
     },
     {
@@ -65,7 +72,8 @@
       "uk": "Вода тепла.",
       "fr": "L'eau est douce.",
       "vocab": [
-        { "fr": "douce", "en": "soft / sweet / mild (fem.)", "uk": "м'яка / солодка / лагідна (жін. р.)" }
+        { "fr": "douce", "en": "soft / sweet / mild (fem.)", "uk": "м'яка / солодка / лагідна (жін. р.)" },
+        { "fr": "l'eau (f.)", "en": "water", "uk": "вода" }
       ]
     },
     {
@@ -73,7 +81,8 @@
       "uk": "День довгий.",
       "fr": "Le jour est long.",
       "vocab": [
-        { "fr": "long", "en": "long", "uk": "довгий" }
+        { "fr": "long", "en": "long", "uk": "довгий" },
+        { "fr": "le jour", "en": "day", "uk": "день" }
       ]
     },
     {
@@ -81,7 +90,8 @@
       "uk": "Тиждень довгий.",
       "fr": "La semaine est longue.",
       "vocab": [
-        { "fr": "longue", "en": "long (fem.)", "uk": "довга (жін. р.)" }
+        { "fr": "longue", "en": "long (fem.)", "uk": "довга (жін. р.)" },
+        { "fr": "la semaine", "en": "week", "uk": "тиждень" }
       ]
     }
   ]

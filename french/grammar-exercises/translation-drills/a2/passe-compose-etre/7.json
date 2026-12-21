@@ -13,6 +13,11 @@
      "fr": "chez le dentiste",
      "en": "to the dentist's",
      "uk": "до стоматолога"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -20,7 +25,13 @@
    "en": "When did she arrive?",
    "uk": "Коли вона приїхала?",
    "fr": "Quand est-ce qu'elle est arrivée?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "arriver",
+     "en": "to arrive",
+     "uk": "приходити, приїжджати"
+    }
+   ]
   },
   {
    "en": "Have they (masc.) left already?",
@@ -31,6 +42,11 @@
      "fr": "déjà",
      "en": "already",
      "uk": "вже"
+    },
+    {
+     "fr": "partir",
+     "en": "to leave",
+     "uk": "їхати, йти, вирушати"
     }
    ]
   },
@@ -43,6 +59,11 @@
      "fr": "à quelle heure",
      "en": "at what time",
      "uk": "о котрій"
+    },
+    {
+     "fr": "rentrer",
+     "en": "to go home, to come back",
+     "uk": "повертатися додому"
     }
    ]
   },
@@ -55,6 +76,11 @@
      "fr": "il y a deux jours",
      "en": "two days ago",
      "uk": "два дні тому"
+    },
+    {
+     "fr": "revenir",
+     "en": "to come back",
+     "uk": "повертатися"
     }
    ]
   },
@@ -62,7 +88,18 @@
    "en": "I (masc.) arrived in Canada three years ago.",
    "uk": "Я приїхав до Канади три роки тому.",
    "fr": "Je suis arrivé au Canada il y a trois ans.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "arriver",
+     "en": "to arrive",
+     "uk": "приходити, приїжджати"
+    },
+    {
+     "fr": "l'an (m.)",
+     "en": "year",
+     "uk": "рік"
+    }
+   ]
   },
   {
    "en": "Last week, we (masc.) went to Ottawa.",
@@ -73,6 +110,11 @@
      "fr": "la semaine passée",
      "en": "last week (Québec; also la semaine dernière)",
      "uk": "минулого тижня (у Квебеку; також la semaine dernière)"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -85,6 +127,16 @@
      "fr": "le spectacle",
      "en": "show",
      "uk": "вистава, шоу"
+    },
+    {
+     "fr": "les parents (m.)",
+     "en": "parents",
+     "uk": "батьки"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
     }
    ]
   },
@@ -97,6 +149,11 @@
      "fr": "la fin de semaine",
      "en": "the weekend (Québec; France: le week-end)",
      "uk": "вихідні (у Квебеку; у Франції: le week-end)"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -109,6 +166,16 @@
      "fr": "hier matin",
      "en": "yesterday morning",
      "uk": "учора вранці"
+    },
+    {
+     "fr": "sortir",
+     "en": "to go out",
+     "uk": "виходити"
+    },
+    {
+     "fr": "tôt",
+     "en": "early",
+     "uk": "рано"
     }
    ]
   }

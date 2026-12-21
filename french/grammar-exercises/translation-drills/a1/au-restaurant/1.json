@@ -20,7 +20,13 @@
    "en": "Yes, I'm very hungry.",
    "uk": "Так, я дуже голодний.",
    "fr": "Oui, j'ai très faim.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "avoir faim",
+     "en": "to be hungry",
+     "uk": "бути голодним"
+    }
+   ]
   },
   {
    "en": "Do you want a sandwich or a pizza? (informal)",
@@ -31,6 +37,16 @@
      "fr": "tu veux",
      "en": "do you want (informal)",
      "uk": "хочеш"
+    },
+    {
+     "fr": "le sandwich",
+     "en": "sandwich",
+     "uk": "сендвіч"
+    },
+    {
+     "fr": "la pizza",
+     "en": "pizza",
+     "uk": "піца"
     }
    ]
   },
@@ -48,6 +64,11 @@
      "fr": "s'il te plaît",
      "en": "please (informal)",
      "uk": "будь ласка (до «ти»)"
+    },
+    {
+     "fr": "la pizza",
+     "en": "pizza",
+     "uk": "піца"
     }
    ]
   },
@@ -55,7 +76,13 @@
    "en": "What do you want? (informal)",
    "uk": "Що ти хочеш?",
    "fr": "Qu'est-ce que tu veux?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    }
+   ]
   },
   {
    "en": "I would like a ham sandwich.",
@@ -71,6 +98,11 @@
      "fr": "le jambon",
      "en": "ham",
      "uk": "шинка"
+    },
+    {
+     "fr": "le sandwich",
+     "en": "sandwich",
+     "uk": "сендвіч"
     }
    ]
   },
@@ -100,6 +132,11 @@
      "fr": "je t'invite",
      "en": "it's my treat (informal)",
      "uk": "я пригощаю"
+    },
+    {
+     "fr": "le café",
+     "en": "coffee, café",
+     "uk": "кава, кав'ярня"
     }
    ]
   },
@@ -112,6 +149,16 @@
      "fr": "une crêpe",
      "en": "a crepe",
      "uk": "млинець"
+    },
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
+    },
+    {
+     "fr": "le hot-dog",
+     "en": "hot dog",
+     "uk": "хот-дог"
     }
    ]
   },
@@ -124,6 +171,11 @@
      "fr": "vraiment",
      "en": "really",
      "uk": "справді"
+    },
+    {
+     "fr": "avoir faim",
+     "en": "to be hungry",
+     "uk": "бути голодним"
     }
    ]
   }

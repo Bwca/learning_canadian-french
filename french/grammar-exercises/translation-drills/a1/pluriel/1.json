@@ -25,7 +25,8 @@
       "uk": "Стіл маленький.",
       "fr": "La table est petite.",
       "vocab": [
-        { "fr": "table", "en": "table", "uk": "стіл" }
+        { "fr": "table", "en": "table", "uk": "стіл" },
+        { "fr": "petit", "en": "small, little", "uk": "малий, маленький" }
       ]
     },
     {
@@ -50,7 +51,8 @@
       "uk": "У неї п'ять квітів.",
       "fr": "Elle a cinq fleurs.",
       "vocab": [
-        { "fr": "cinq", "en": "five", "uk": "п'ять" }
+        { "fr": "cinq", "en": "five", "uk": "п'ять" },
+        { "fr": "la fleur", "en": "flower", "uk": "квітка" }
       ]
     },
     {
@@ -58,7 +60,8 @@
       "uk": "Машина червона.",
       "fr": "La voiture est rouge.",
       "vocab": [
-        { "fr": "rouge", "en": "red", "uk": "червоний" }
+        { "fr": "rouge", "en": "red", "uk": "червоний" },
+        { "fr": "la voiture", "en": "car", "uk": "машина" }
       ]
     },
     {

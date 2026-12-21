@@ -13,6 +13,11 @@
      "fr": "se lever",
      "en": "to get up",
      "uk": "вставати"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
     }
    ]
   },
@@ -25,6 +30,11 @@
      "fr": "se coucher",
      "en": "to go to bed",
      "uk": "лягати спати"
+    },
+    {
+     "fr": "tard",
+     "en": "late",
+     "uk": "пізно"
     }
    ]
   },
@@ -37,6 +47,11 @@
      "fr": "se réveiller",
      "en": "to wake up",
      "uk": "прокидатися"
+    },
+    {
+     "fr": "tôt",
+     "en": "early",
+     "uk": "рано"
     }
    ]
   },
@@ -66,6 +81,11 @@
      "fr": "se promener",
      "en": "to go for a walk",
      "uk": "гуляти"
+    },
+    {
+     "fr": "le parc",
+     "en": "park",
+     "uk": "парк"
     }
    ]
   },
@@ -78,6 +98,11 @@
      "fr": "s'amuser",
      "en": "to have fun",
      "uk": "розважатися"
+    },
+    {
+     "fr": "la fête",
+     "en": "party, holiday",
+     "uk": "свято, вечірка"
     }
    ]
   },
@@ -90,6 +115,11 @@
      "fr": "se marier",
      "en": "to get married",
      "uk": "одружуватися"
+    },
+    {
+     "fr": "les parents (m.)",
+     "en": "parents",
+     "uk": "батьки"
     }
    ]
   },
@@ -97,7 +127,18 @@
    "en": "I (masc.) didn't get up early.",
    "uk": "Я встав не рано.",
    "fr": "Je ne me suis pas levé tôt.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "se lever",
+     "en": "to get up",
+     "uk": "вставати"
+    },
+    {
+     "fr": "tôt",
+     "en": "early",
+     "uk": "рано"
+    }
+   ]
   },
   {
    "en": "She got ready for work.",
@@ -108,6 +149,11 @@
      "fr": "se préparer",
      "en": "to get ready",
      "uk": "збиратися, готуватися"
+    },
+    {
+     "fr": "le travail",
+     "en": "work, job",
+     "uk": "робота"
     }
    ]
   },
@@ -120,6 +166,21 @@
      "fr": "s'endormir",
      "en": "to fall asleep",
      "uk": "засинати"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "endormi",
+     "en": "asleep",
+     "uk": "сплячий"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
     }
    ]
   }

@@ -11,7 +11,8 @@
       "vocab": [
         { "fr": "la police", "en": "the police", "uk": "поліція" },
         { "fr": "l'arme (f.)", "en": "the weapon", "uk": "зброя" },
-        { "fr": "partout", "en": "everywhere", "uk": "скрізь" }
+        { "fr": "partout", "en": "everywhere", "uk": "скрізь" },
+        { "fr": "chercher", "en": "to look for", "uk": "шукати" }
       ]
     },
     {
@@ -20,7 +21,9 @@
       "fr": "Il dit la vérité, mais personne ne le reconnaît.",
       "vocab": [
         { "fr": "la vérité", "en": "the truth", "uk": "правда" },
-        { "fr": "reconnaître", "en": "to recognize", "uk": "впізнавати / визнавати" }
+        { "fr": "reconnaître", "en": "to recognize", "uk": "впізнавати / визнавати" },
+        { "fr": "dire", "en": "to say, to tell", "uk": "казати" },
+        { "fr": "ne… personne", "en": "nobody", "uk": "ніхто" }
       ]
     },
     {
@@ -38,7 +41,9 @@
       "fr": "Mes parents me permettent d'aller au cinéma.",
       "vocab": [
         { "fr": "permettre", "en": "to allow", "uk": "дозволяти" },
-        { "fr": "le cinéma", "en": "the movies, the cinema", "uk": "кіно" }
+        { "fr": "le cinéma", "en": "the movies, the cinema", "uk": "кіно" },
+        { "fr": "les parents (m.)", "en": "parents", "uk": "батьки" },
+        { "fr": "aller", "en": "to go", "uk": "іти, їхати" }
       ]
     },
     {
@@ -47,7 +52,9 @@
       "fr": "Quelqu'un frappe à la porte et crie.",
       "vocab": [
         { "fr": "frapper", "en": "to hit / to knock", "uk": "бити / стукати" },
-        { "fr": "crier", "en": "to shout", "uk": "кричати" }
+        { "fr": "crier", "en": "to shout", "uk": "кричати" },
+        { "fr": "quelqu'un", "en": "someone", "uk": "хтось" },
+        { "fr": "la porte", "en": "door", "uk": "двері" }
       ]
     },
     {
@@ -69,7 +76,8 @@
         { "fr": "l'âge (m.)", "en": "the age", "uk": "вік" },
         { "fr": "préparer", "en": "to prepare", "uk": "готувати" },
         { "fr": "propre", "en": "clean / own (ma propre voiture = my own car)", "uk": "чистий / власний (ma propre voiture = моя власна машина)" },
-        { "fr": "le dîner", "en": "lunch (Québec)", "uk": "обід (у Квебеку)" }
+        { "fr": "le dîner", "en": "lunch (Québec)", "uk": "обід (у Квебеку)" },
+        { "fr": "devoir", "en": "must, to have to", "uk": "мусити" }
       ]
     },
     {
@@ -80,7 +88,8 @@
         { "fr": "le service", "en": "the service / the favour", "uk": "послуга, обслуговування / ласка" },
         { "fr": "apporter", "en": "to bring", "uk": "приносити" },
         { "fr": "le jeu", "en": "the game", "uk": "гра" },
-        { "fr": "rendre un service", "en": "to do a favour", "uk": "зробити послугу" }
+        { "fr": "rendre un service", "en": "to do a favour", "uk": "зробити послугу" },
+        { "fr": "pouvoir", "en": "can, to be able to", "uk": "могти" }
       ]
     },
     {
@@ -102,7 +111,9 @@
         { "fr": "découvrir", "en": "to discover", "uk": "відкривати, виявляти" },
         { "fr": "la jambe", "en": "the leg", "uk": "нога" },
         { "fr": "sauver", "en": "to save / to rescue", "uk": "рятувати" },
-        { "fr": "cassé / cassée", "en": "broken", "uk": "зламаний / зламана" }
+        { "fr": "cassé / cassée", "en": "broken", "uk": "зламаний / зламана" },
+        { "fr": "le médecin", "en": "doctor", "uk": "лікар" },
+        { "fr": "aller", "en": "to go", "uk": "іти, їхати" }
       ]
     }
   ]

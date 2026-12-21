@@ -85,7 +85,8 @@
       "fr": "Les prix sont élevés.",
       "vocab": [
         { "fr": "prix", "en": "price (same spelling in plural)", "uk": "ціна (однаково в множині)" },
-        { "fr": "élevé", "en": "high", "uk": "високий" }
+        { "fr": "élevé", "en": "high", "uk": "високий" },
+        { "fr": "élever", "en": "to raise", "uk": "виховувати" }
       ]
     }
   ]

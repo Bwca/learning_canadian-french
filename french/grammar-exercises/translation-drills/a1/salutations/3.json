@@ -8,7 +8,10 @@
       "en": "Thank you very much!",
       "uk": "Щиро дякую!",
       "fr": "Merci beaucoup!",
-      "vocab": []
+      "vocab": [
+        { "fr": "merci", "en": "thank you", "uk": "дякую" },
+        { "fr": "beaucoup", "en": "a lot, much", "uk": "багато" }
+      ]
     },
     {
       "en": "You're welcome.",
@@ -39,7 +42,8 @@
       "uk": "Каву, будь ласка. (до «ви»)",
       "fr": "Un café, s'il vous plaît.",
       "vocab": [
-        { "fr": "café", "en": "coffee", "uk": "кава" }
+        { "fr": "café", "en": "coffee", "uk": "кава" },
+        { "fr": "s'il vous plaît, s'il te plaît", "en": "please", "uk": "будь ласка" }
       ]
     },
     {
@@ -47,20 +51,26 @@
       "uk": "Води, будь ласка. (до «ти»)",
       "fr": "De l'eau, s'il te plaît.",
       "vocab": [
-        { "fr": "eau", "en": "water", "uk": "вода" }
+        { "fr": "eau", "en": "water", "uk": "вода" },
+        { "fr": "s'il vous plaît, s'il te plaît", "en": "please", "uk": "будь ласка" }
       ]
     },
     {
       "en": "Excuse me, sir. (formal)",
       "uk": "Вибачте, пане.",
       "fr": "Excusez-moi, monsieur.",
-      "vocab": []
+      "vocab": [
+        { "fr": "excusez-moi", "en": "excuse me", "uk": "перепрошую" },
+        { "fr": "monsieur", "en": "sir, Mr.", "uk": "пан" }
+      ]
     },
     {
       "en": "Excuse me, Paul. (informal)",
       "uk": "Вибач, Поле.",
       "fr": "Excuse-moi, Paul.",
-      "vocab": []
+      "vocab": [
+        { "fr": "excusez-moi", "en": "excuse me", "uk": "перепрошую" }
+      ]
     },
     {
       "en": "Forgive me, I'm late. (formal)",
@@ -75,7 +85,9 @@
       "en": "Sorry? (didn't hear)",
       "uk": "Перепрошую? (не розчув)",
       "fr": "Pardon?",
-      "vocab": []
+      "vocab": [
+        { "fr": "pardon", "en": "sorry, excuse me", "uk": "вибачте" }
+      ]
     }
   ]
 }

@@ -18,6 +18,11 @@
      "fr": "et demie",
      "en": "thirty (half past)",
      "uk": "і тридцять (пів на)"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
     }
    ]
   },
@@ -35,6 +40,11 @@
      "fr": "le repas",
      "en": "the meal",
      "uk": "прийом їжі"
+    },
+    {
+     "fr": "le matin",
+     "en": "morning",
+     "uk": "ранок"
     }
    ]
   },
@@ -52,6 +62,11 @@
      "fr": "la cafétéria",
      "en": "the cafeteria (Québec)",
      "uk": "їдальня (у Квебеку)"
+    },
+    {
+     "fr": "aujourd'hui",
+     "en": "today",
+     "uk": "сьогодні"
     }
    ]
   },
@@ -64,6 +79,11 @@
      "fr": "souper",
      "en": "to have supper (Québec)",
      "uk": "вечеряти (у Квебеку)"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
     }
    ]
   },
@@ -76,6 +96,11 @@
      "fr": "mettre la table",
      "en": "to set the table",
      "uk": "накривати на стіл"
+    },
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
     }
    ]
   },
@@ -83,7 +108,28 @@
    "en": "OK, I'm going to set the table.",
    "uk": "Гаразд, я накрию на стіл.",
    "fr": "D'accord, je vais mettre la table.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "être d'accord",
+     "en": "to agree",
+     "uk": "погоджуватися"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "mettre",
+     "en": "to put, to put on",
+     "uk": "класти, вдягати"
+    },
+    {
+     "fr": "la table",
+     "en": "table",
+     "uk": "стіл"
+    }
+   ]
   },
   {
    "en": "There's a plate, a fork and a knife.",
@@ -138,6 +184,11 @@
      "fr": "le poulet rôti",
      "en": "roast chicken",
      "uk": "запечена курка"
+    },
+    {
+     "fr": "le plat",
+     "en": "dish",
+     "uk": "страва"
     }
    ]
   },
@@ -155,6 +206,16 @@
      "fr": "le thon",
      "en": "tuna",
      "uk": "тунець"
+    },
+    {
+     "fr": "adorer",
+     "en": "to love, to adore",
+     "uk": "обожнювати"
+    },
+    {
+     "fr": "détester",
+     "en": "to hate",
+     "uk": "ненавидіти"
     }
    ]
   }

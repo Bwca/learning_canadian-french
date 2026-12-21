@@ -13,6 +13,11 @@
      "fr": "faire du / de la / des",
      "en": "to do a sport or activity (faire du ski, de la natation)",
      "uk": "займатися спортом чи заняттям (faire du ski, de la natation)"
+    },
+    {
+     "fr": "le vélo",
+     "en": "bike",
+     "uk": "велосипед"
     }
    ]
   },
@@ -25,6 +30,11 @@
      "fr": "la natation",
      "en": "swimming",
      "uk": "плавання"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
     }
    ]
   },
@@ -37,6 +47,16 @@
      "fr": "le ski de fond",
      "en": "cross-country skiing",
      "uk": "бігові лижі"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "fondre",
+     "en": "to melt",
+     "uk": "танути"
     }
    ]
   },
@@ -44,7 +64,18 @@
    "en": "Do you play music?",
    "uk": "Ти граєш музику?",
    "fr": "Est-ce que tu fais de la musique?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "la musique",
+     "en": "music",
+     "uk": "музика"
+    }
+   ]
   },
   {
    "en": "My son plays hockey and does karate.",
@@ -55,6 +86,21 @@
      "fr": "jouer au / faire du",
      "en": "games with a ball or puck: jouer au; other sports: faire du",
      "uk": "ігри з м'ячем чи шайбою: jouer au; інші види спорту: faire du"
+    },
+    {
+     "fr": "le fils",
+     "en": "son",
+     "uk": "син"
+    },
+    {
+     "fr": "le hockey",
+     "en": "hockey",
+     "uk": "хокей"
+    },
+    {
+     "fr": "le karaté",
+     "en": "karate",
+     "uk": "карате"
     }
    ]
   },
@@ -67,6 +113,16 @@
      "fr": "ne … pas de",
      "en": "after a negative, du / de la / des become « de »: je ne fais pas de sport",
      "uk": "після заперечення du / de la / des стають « de »: je ne fais pas de sport"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "le sport",
+     "en": "sport",
+     "uk": "спорт"
     }
    ]
   },
@@ -79,6 +135,11 @@
      "fr": "la randonnée",
      "en": "hiking",
      "uk": "піший туризм"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
     }
    ]
   },
@@ -91,6 +152,16 @@
      "fr": "l'été",
      "en": "in summer (habitually)",
      "uk": "улітку (зазвичай)"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "le camping",
+     "en": "camping, campground",
+     "uk": "кемпінг"
     }
    ]
   },
@@ -103,6 +174,11 @@
      "fr": "la course",
      "en": "running",
      "uk": "біг"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
     }
    ]
   },
@@ -115,6 +191,11 @@
      "fr": "la planche à neige",
      "en": "snowboarding (Québec; France: le snowboard)",
      "uk": "сноуборд (у Квебеку; у Франції: le snowboard)"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
     }
    ]
   }

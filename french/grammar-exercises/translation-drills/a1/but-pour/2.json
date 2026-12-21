@@ -13,6 +13,21 @@
      "fr": "pour ne pas + infinitive",
      "en": "so as not to — both « ne pas » go BEFORE the verb",
      "uk": "щоб не — обидва « ne pas » стоять ПЕРЕД дієсловом"
+    },
+    {
+     "fr": "partir",
+     "en": "to leave",
+     "uk": "їхати, йти, вирушати"
+    },
+    {
+     "fr": "tôt",
+     "en": "early",
+     "uk": "рано"
+    },
+    {
+     "fr": "en retard",
+     "en": "late",
+     "uk": "із запізненням"
     }
    ]
   },
@@ -25,6 +40,21 @@
      "fr": "pour ne pas + infinitive",
      "en": "so as not to — both « ne pas » go BEFORE the verb",
      "uk": "щоб не — обидва « ne pas » стоять ПЕРЕД дієсловом"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "la note",
+     "en": "note, grade",
+     "uk": "нотатка, оцінка"
+    },
+    {
+     "fr": "oublier",
+     "en": "to forget",
+     "uk": "забувати"
     }
    ]
   },
@@ -37,6 +67,21 @@
      "fr": "doucement",
      "en": "quietly, gently",
      "uk": "тихо, обережно"
+    },
+    {
+     "fr": "parler",
+     "en": "to speak, to talk",
+     "uk": "говорити"
+    },
+    {
+     "fr": "réveiller",
+     "en": "to wake up",
+     "uk": "будити, прокидатися"
+    },
+    {
+     "fr": "le bébé",
+     "en": "baby",
+     "uk": "немовля"
     }
    ]
   },
@@ -49,6 +94,16 @@
      "fr": "se mouiller",
      "en": "to get wet",
      "uk": "змокнути"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "le parapluie",
+     "en": "umbrella",
+     "uk": "парасолька"
     }
    ]
   },
@@ -61,6 +116,16 @@
      "fr": "la tuque",
      "en": "knitted winter hat (Québec; France: le bonnet)",
      "uk": "в'язана шапка (у Квебеку; у Франції: le bonnet)"
+    },
+    {
+     "fr": "mettre (je mets)",
+     "en": "to put, to put on",
+     "uk": "класти, вдягати"
+    },
+    {
+     "fr": "avoir froid, il fait froid",
+     "en": "cold",
+     "uk": "холодно"
     }
    ]
   },
@@ -73,6 +138,21 @@
      "fr": "plus tard",
      "en": "later",
      "uk": "пізніше, потім"
+    },
+    {
+     "fr": "manger",
+     "en": "to eat",
+     "uk": "їсти"
+    },
+    {
+     "fr": "maintenant",
+     "en": "now",
+     "uk": "зараз"
+    },
+    {
+     "fr": "avoir faim",
+     "en": "to be hungry",
+     "uk": "бути голодним"
     }
    ]
   },
@@ -85,6 +165,21 @@
      "fr": "manquer",
      "en": "to miss (a bus, a plane)",
      "uk": "пропустити, не встигнути на"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "le taxi",
+     "en": "taxi",
+     "uk": "таксі"
+    },
+    {
+     "fr": "l'avion (m.)",
+     "en": "plane",
+     "uk": "літак"
     }
    ]
   },
@@ -97,6 +192,16 @@
      "fr": "se perdre",
      "en": "to get lost — the pronoun matches the person: pour ne pas te perdre",
      "uk": "загубитися — займенник відповідає особі: pour ne pas te perdre"
+    },
+    {
+     "fr": "écrire",
+     "en": "to write",
+     "uk": "писати"
+    },
+    {
+     "fr": "l'adresse (f.)",
+     "en": "address",
+     "uk": "адреса"
     }
    ]
   },
@@ -119,6 +224,11 @@
      "fr": "pas d'appels",
      "en": "after a negative, des → de",
      "uk": "після заперечення des → de"
+    },
+    {
+     "fr": "recevoir",
+     "en": "to receive",
+     "uk": "отримувати"
     }
    ]
   },
@@ -136,6 +246,16 @@
      "fr": "déranger",
      "en": "to bother, to disturb",
      "uk": "турбувати"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "le voisin, la voisine",
+     "en": "neighbour",
+     "uk": "сусід"
     }
    ]
   }

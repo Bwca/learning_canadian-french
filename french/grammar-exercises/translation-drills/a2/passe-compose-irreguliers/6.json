@@ -13,6 +13,11 @@
      "fr": "ouvert",
      "en": "opened (past participle of ouvrir)",
      "uk": "відчинив (дієприкметник від ouvrir)"
+    },
+    {
+     "fr": "la fenêtre",
+     "en": "window",
+     "uk": "вікно"
     }
    ]
   },
@@ -20,7 +25,23 @@
    "en": "The store opened at nine o'clock.",
    "uk": "Магазин відкрився о дев'ятій.",
    "fr": "Le magasin a ouvert à neuf heures.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le magasin",
+     "en": "store",
+     "uk": "магазин"
+    },
+    {
+     "fr": "ouvert",
+     "en": "open",
+     "uk": "відчинений, відкритий"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
+    }
+   ]
   },
   {
    "en": "She gave me a scarf.",
@@ -48,6 +69,16 @@
      "fr": "la professeure",
      "en": "teacher (fem.; Québec spelling)",
      "uk": "учителька (написання, прийняте у Квебеку)"
+    },
+    {
+     "fr": "offrir",
+     "en": "to offer, to give (a gift)",
+     "uk": "дарувати, пропонувати"
+    },
+    {
+     "fr": "la fleur",
+     "en": "flower",
+     "uk": "квітка"
     }
    ]
   },
@@ -60,6 +91,16 @@
      "fr": "découvert",
      "en": "discovered (past participle of découvrir)",
      "uk": "відкрив, знайшов (дієприкметник від découvrir)"
+    },
+    {
+     "fr": "petit",
+     "en": "small, little",
+     "uk": "малий, маленький"
+    },
+    {
+     "fr": "le restaurant",
+     "en": "restaurant",
+     "uk": "ресторан"
     }
    ]
   },
@@ -67,7 +108,23 @@
    "en": "I discovered Québec music.",
    "uk": "Я відкрила для себе квебекську музику.",
    "fr": "J'ai découvert la musique québécoise.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "découvrir",
+     "en": "to discover",
+     "uk": "відкривати"
+    },
+    {
+     "fr": "la musique",
+     "en": "music",
+     "uk": "музика"
+    },
+    {
+     "fr": "québécois",
+     "en": "Québécois",
+     "uk": "квебекський"
+    }
+   ]
   },
   {
    "en": "He ran in the park.",
@@ -78,6 +135,11 @@
      "fr": "couru",
      "en": "run (past participle of courir)",
      "uk": "бігав (дієприкметник від courir)"
+    },
+    {
+     "fr": "le parc",
+     "en": "park",
+     "uk": "парк"
     }
    ]
   },
@@ -85,19 +147,52 @@
    "en": "She ran the Montréal marathon.",
    "uk": "Вона пробігла Монреальський марафон.",
    "fr": "Elle a couru le marathon de Montréal.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "courir",
+     "en": "to run",
+     "uk": "бігати"
+    },
+    {
+     "fr": "le marathon",
+     "en": "marathon",
+     "uk": "марафон"
+    }
+   ]
   },
   {
    "en": "Who opened the door?",
    "uk": "Хто відчинив двері?",
    "fr": "Qui a ouvert la porte?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "ouvert",
+     "en": "open",
+     "uk": "відчинений, відкритий"
+    },
+    {
+     "fr": "la porte",
+     "en": "door",
+     "uk": "двері"
+    }
+   ]
   },
   {
    "en": "You (informal) didn't open my gift!",
    "uk": "Ти не відкрив мій подарунок!",
    "fr": "Tu n'as pas ouvert mon cadeau!",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "ouvert",
+     "en": "open",
+     "uk": "відчинений, відкритий"
+    },
+    {
+     "fr": "le cadeau",
+     "en": "gift, present",
+     "uk": "подарунок"
+    }
+   ]
   }
  ]
 }

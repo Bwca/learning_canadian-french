@@ -30,6 +30,11 @@
      "fr": "prendre + food or drink",
      "en": "to have (eat or drink)",
      "uk": "їсти чи пити, брати (страву, напій)"
+    },
+    {
+     "fr": "le café",
+     "en": "coffee, café",
+     "uk": "кава, кав'ярня"
     }
    ]
   },
@@ -54,6 +59,11 @@
      "fr": "nous prenons, vous prenez",
      "en": "one n, said [pʁənɔ̃], [pʁəne]",
      "uk": "одне n, вимовляють [pʁənɔ̃], [pʁəne]"
+    },
+    {
+     "fr": "le métro",
+     "en": "subway",
+     "uk": "метро"
     }
    ]
   },
@@ -66,6 +76,11 @@
      "fr": "nous prenons, vous prenez",
      "en": "one n, said [pʁənɔ̃], [pʁəne]",
      "uk": "одне n, вимовляють [pʁənɔ̃], [pʁəne]"
+    },
+    {
+     "fr": "le sucre",
+     "en": "sugar",
+     "uk": "цукор"
     }
    ]
   },
@@ -78,6 +93,11 @@
      "fr": "ils prennent",
      "en": "double n, and you hear it: [pʁɛn]",
      "uk": "подвійне n, і його чути: [pʁɛn]"
+    },
+    {
+     "fr": "le train",
+     "en": "train",
+     "uk": "потяг"
     }
    ]
   },
@@ -90,6 +110,16 @@
      "fr": "le déjeuner",
      "en": "breakfast (Québec; France: le petit-déjeuner)",
      "uk": "сніданок (у Квебеку; у Франції: le petit-déjeuner)"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
     }
    ]
   },
@@ -97,7 +127,18 @@
    "en": "We're taking a taxi.",
    "uk": "Ми беремо таксі.",
    "fr": "On prend un taxi.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "le taxi",
+     "en": "taxi",
+     "uk": "таксі"
+    }
+   ]
   },
   {
    "en": "I'm taking a picture.",
@@ -120,6 +161,16 @@
      "fr": "la collation",
      "en": "snack (Québec; France: le goûter)",
      "uk": "перекус (у Квебеку; у Франції: le goûter)"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
     }
    ]
   }

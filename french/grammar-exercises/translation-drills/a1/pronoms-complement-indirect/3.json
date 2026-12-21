@@ -18,6 +18,16 @@
      "fr": "téléphoner à",
      "en": "to phone (someone) — indirect: « je lui téléphone »; but « appeler » is direct: « je l'appelle »",
      "uk": "телефонувати (комусь) — непрямий: « je lui téléphone »; а « appeler » прямий: « je l'appelle »"
+    },
+    {
+     "fr": "les parents (m.)",
+     "en": "parents",
+     "uk": "батьки"
+    },
+    {
+     "fr": "le téléphone",
+     "en": "phone",
+     "uk": "телефон"
     }
    ]
   },
@@ -30,6 +40,16 @@
      "fr": "lire",
      "en": "to read (je lis, il lit, ils lisent)",
      "uk": "читати (je lis, il lit, ils lisent)"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "l'histoire (f.)",
+     "en": "story, history",
+     "uk": "історія"
     }
    ]
   },
@@ -42,6 +62,11 @@
      "fr": "dire bonjour à",
      "en": "to say hello to",
      "uk": "вітатися з"
+    },
+    {
+     "fr": "le voisin, la voisine",
+     "en": "neighbour",
+     "uk": "сусід"
     }
    ]
   },
@@ -49,7 +74,23 @@
    "en": "Your friends? You're sending them an invitation.",
    "uk": "Твої друзі? Ти надсилаєш їм запрошення.",
    "fr": "Tes amis? Tu leur envoies une invitation.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "l'ami, l'amie",
+     "en": "friend",
+     "uk": "друг, подруга"
+    },
+    {
+     "fr": "envoyer",
+     "en": "to send",
+     "uk": "надсилати"
+    },
+    {
+     "fr": "l'invitation (f.)",
+     "en": "invitation",
+     "uk": "запрошення"
+    }
+   ]
   },
   {
    "en": "The students? The teacher gives them homework.",
@@ -60,6 +101,21 @@
      "fr": "les devoirs (m.)",
      "en": "homework",
      "uk": "домашнє завдання"
+    },
+    {
+     "fr": "l'élève",
+     "en": "student, pupil",
+     "uk": "учень"
+    },
+    {
+     "fr": "le, la prof",
+     "en": "teacher",
+     "uk": "викладач"
+    },
+    {
+     "fr": "donner",
+     "en": "to give",
+     "uk": "давати"
     }
    ]
   },
@@ -67,13 +123,45 @@
    "en": "The customers? He answers them quickly.",
    "uk": "Клієнти? Він швидко їм відповідає.",
    "fr": "Les clients? Il leur répond vite.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le client, la cliente",
+     "en": "customer",
+     "uk": "клієнт"
+    },
+    {
+     "fr": "répondre",
+     "en": "to answer",
+     "uk": "відповідати"
+    },
+    {
+     "fr": "vite",
+     "en": "fast, quickly",
+     "uk": "швидко"
+    }
+   ]
   },
   {
    "en": "My cousins? I write to them in English.",
    "uk": "Двоюрідні брати? Я пишу їм англійською.",
    "fr": "Mes cousins? Je leur écris en anglais.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le cousin, la cousine",
+     "en": "cousin",
+     "uk": "двоюрідний брат, двоюрідна сестра"
+    },
+    {
+     "fr": "écrire",
+     "en": "to write",
+     "uk": "писати"
+    },
+    {
+     "fr": "l'anglais (m.)",
+     "en": "English (language)",
+     "uk": "англійська мова"
+    }
+   ]
   },
   {
    "en": "The tourists? She shows them the Old Port.",
@@ -84,6 +172,16 @@
      "fr": "le Vieux-Port",
      "en": "the Old Port (Montréal, Québec City)",
      "uk": "Старий порт (Монреаль, Квебек)"
+    },
+    {
+     "fr": "le, la touriste",
+     "en": "tourist",
+     "uk": "турист"
+    },
+    {
+     "fr": "montrer",
+     "en": "to show",
+     "uk": "показувати"
     }
    ]
   },
@@ -101,6 +199,21 @@
      "fr": "leurs (possessive)",
      "en": "their — « leurs enfants » (their children) vs « leur prêtent » (lend to them)",
      "uk": "їхні — « leurs enfants » vs « leur prêtent » (позичають їм)"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "prêter",
+     "en": "to lend",
+     "uk": "позичати"
+    },
+    {
+     "fr": "l'auto (f.)",
+     "en": "car (Québec; France: la voiture)",
+     "uk": "машина (у Квебеку; у Франції: la voiture)"
     }
    ]
   },
@@ -118,6 +231,11 @@
      "fr": "la crème glacée",
      "en": "ice cream (Québec; France: la glace)",
      "uk": "морозиво (у Квебеку; у Франції: la glace)"
+    },
+    {
+     "fr": "jeune",
+     "en": "young",
+     "uk": "молодий"
     }
    ]
   }

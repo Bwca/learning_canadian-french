@@ -20,7 +20,18 @@
    "en": "Actually, it's not expensive.",
    "uk": "Насправді це недорого.",
    "fr": "En fait, ce n'est pas cher.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "cher, chère",
+     "en": "expensive, dear",
+     "uk": "дорогий"
+    }
+   ]
   },
   {
    "en": "I like sports, for example hockey.",
@@ -31,6 +42,21 @@
      "fr": "par exemple",
      "en": "for example",
      "uk": "наприклад"
+    },
+    {
+     "fr": "aimer",
+     "en": "to like, to love",
+     "uk": "любити, подобатися"
+    },
+    {
+     "fr": "le sport",
+     "en": "sport",
+     "uk": "спорт"
+    },
+    {
+     "fr": "le hockey",
+     "en": "hockey",
+     "uk": "хокей"
     }
    ]
   },
@@ -43,6 +69,11 @@
      "fr": "en tout cas",
      "en": "anyway, in any case",
      "uk": "у всякому разі"
+    },
+    {
+     "fr": "demain",
+     "en": "tomorrow",
+     "uk": "завтра"
     }
    ]
   },
@@ -60,6 +91,11 @@
      "fr": "la job",
      "en": "job (Québec: feminine; France: le job / le travail)",
      "uk": "робота (у Квебеку жін. рід; у Франції: le job / le travail)"
+    },
+    {
+     "fr": "bon, bonne",
+     "en": "good",
+     "uk": "добрий, смачний"
     }
    ]
   },
@@ -72,6 +108,16 @@
      "fr": "d'ailleurs",
      "en": "besides, moreover",
      "uk": "до речі, до того ж"
+    },
+    {
+     "fr": "trop",
+     "en": "too, too much",
+     "uk": "занадто"
+    },
+    {
+     "fr": "loin de",
+     "en": "far from",
+     "uk": "далеко від"
     }
    ]
   },
@@ -84,6 +130,11 @@
      "fr": "ben",
      "en": "well… (casual, very Québec; from « bien »)",
      "uk": "ну… (розмовне, дуже квебекське; від « bien »)"
+    },
+    {
+     "fr": "savoir",
+     "en": "to know (a fact, how to)",
+     "uk": "знати, вміти"
     }
    ]
   },
@@ -96,6 +147,16 @@
      "fr": "c'est-à-dire",
      "en": "that is to say, I mean",
      "uk": "тобто"
+    },
+    {
+     "fr": "travailler",
+     "en": "to work",
+     "uk": "працювати"
+    },
+    {
+     "fr": "la maison",
+     "en": "house, home",
+     "uk": "будинок, дім"
     }
    ]
   },
@@ -108,6 +169,16 @@
      "fr": "honnêtement",
      "en": "honestly",
      "uk": "чесно кажучи"
+    },
+    {
+     "fr": "préférer",
+     "en": "to prefer",
+     "uk": "віддавати перевагу"
+    },
+    {
+     "fr": "l'été (m.)",
+     "en": "summer",
+     "uk": "літо"
     }
    ]
   },
@@ -120,6 +191,16 @@
      "fr": "bien sûr",
      "en": "of course",
      "uk": "звичайно"
+    },
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
     }
    ]
   }

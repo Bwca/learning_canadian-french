@@ -55,7 +55,8 @@
       "fr": "Les avions atterrissent la nuit.",
       "vocab": [
         { "fr": "atterrir", "en": "to land", "uk": "приземлятися" },
-        { "fr": "la nuit", "en": "at night", "uk": "вночі" }
+        { "fr": "la nuit", "en": "at night", "uk": "вночі" },
+        { "fr": "l'avion (m.)", "en": "plane", "uk": "літак" }
       ]
     },
     {
@@ -63,7 +64,8 @@
       "uk": "Кіт гладшає.",
       "fr": "Le chat grossit.",
       "vocab": [
-        { "fr": "grossir", "en": "to gain weight", "uk": "гладшати, набирати вагу" }
+        { "fr": "grossir", "en": "to gain weight", "uk": "гладшати, набирати вагу" },
+        { "fr": "le chat", "en": "cat", "uk": "кіт" }
       ]
     },
     {
@@ -71,7 +73,8 @@
       "uk": "Коти гладшають.",
       "fr": "Les chats grossissent.",
       "vocab": [
-        { "fr": "grossir", "en": "to gain weight", "uk": "гладшати, набирати вагу" }
+        { "fr": "grossir", "en": "to gain weight", "uk": "гладшати, набирати вагу" },
+        { "fr": "le chat", "en": "cat", "uk": "кіт" }
       ]
     },
     {

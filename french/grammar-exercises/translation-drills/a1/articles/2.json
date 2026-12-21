@@ -19,7 +19,8 @@
       "fr": "La lune est belle ce soir.",
       "vocab": [
         { "fr": "lune", "en": "moon", "uk": "місяць (на небі)" },
-        { "fr": "ce soir", "en": "tonight", "uk": "сьогодні ввечері" }
+        { "fr": "ce soir", "en": "tonight", "uk": "сьогодні ввечері" },
+        { "fr": "beau, belle", "en": "beautiful, nice", "uk": "гарний, гарна" }
       ]
     },
     {

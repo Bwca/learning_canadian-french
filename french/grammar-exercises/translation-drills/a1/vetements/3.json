@@ -13,6 +13,21 @@
      "fr": "je mets",
      "en": "I put on",
      "uk": "я вдягаю"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "avoir froid, il fait froid",
+     "en": "cold",
+     "uk": "холодно"
+    },
+    {
+     "fr": "le pull",
+     "en": "sweater",
+     "uk": "светр"
     }
    ]
   },
@@ -25,6 +40,16 @@
      "fr": "porter",
      "en": "to wear",
      "uk": "носити, бути вдягненим у"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "demain",
+     "en": "tomorrow",
+     "uk": "завтра"
     }
    ]
   },
@@ -42,6 +67,21 @@
      "fr": "un polo",
      "en": "a polo shirt",
      "uk": "футболка-поло"
+    },
+    {
+     "fr": "demain",
+     "en": "tomorrow",
+     "uk": "завтра"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "porter",
+     "en": "to wear, to carry",
+     "uk": "носити"
     }
    ]
   },
@@ -54,6 +94,11 @@
      "fr": "nous mettons",
      "en": "we put on",
      "uk": "ми вдягаємо"
+    },
+    {
+     "fr": "le manteau",
+     "en": "coat",
+     "uk": "пальто"
     }
    ]
   },
@@ -88,6 +133,11 @@
      "fr": "des bottes",
      "en": "boots",
      "uk": "чоботи"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
     }
    ]
   },
@@ -100,6 +150,21 @@
      "fr": "en été",
      "en": "in summer",
      "uk": "улітку"
+    },
+    {
+     "fr": "porter",
+     "en": "to wear, to carry",
+     "uk": "носити"
+    },
+    {
+     "fr": "toujours",
+     "en": "always, still",
+     "uk": "завжди, досі"
+    },
+    {
+     "fr": "le chapeau",
+     "en": "hat",
+     "uk": "капелюх"
     }
    ]
   },
@@ -122,6 +187,16 @@
      "fr": "un foulard",
      "en": "a scarf (Québec; France: une écharpe)",
      "uk": "шарф (у Квебеку; у Франції: une écharpe)"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "avoir froid, il fait froid",
+     "en": "cold",
+     "uk": "холодно"
     }
    ]
   },
@@ -134,6 +209,16 @@
      "fr": "il met",
      "en": "he puts on",
      "uk": "він вдягає"
+    },
+    {
+     "fr": "la cravate",
+     "en": "tie",
+     "uk": "краватка"
+    },
+    {
+     "fr": "le travail",
+     "en": "work, job",
+     "uk": "робота"
     }
    ]
   },
@@ -146,6 +231,21 @@
      "fr": "beau / belle",
      "en": "beautiful, nice",
      "uk": "гарний / гарна"
+    },
+    {
+     "fr": "porter",
+     "en": "to wear, to carry",
+     "uk": "носити"
+    },
+    {
+     "fr": "la chemise",
+     "en": "shirt",
+     "uk": "сорочка"
+    },
+    {
+     "fr": "aujourd'hui",
+     "en": "today",
+     "uk": "сьогодні"
     }
    ]
   }

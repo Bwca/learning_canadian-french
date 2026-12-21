@@ -41,7 +41,8 @@
       "uk": "У тебе шість книжок.",
       "fr": "Tu as six livres.",
       "vocab": [
-        { "fr": "six", "en": "six", "uk": "шість" }
+        { "fr": "six", "en": "six", "uk": "шість" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {
@@ -58,7 +59,8 @@
       "uk": "У мене вісім яблук.",
       "fr": "J'ai huit pommes.",
       "vocab": [
-        { "fr": "huit", "en": "eight", "uk": "вісім" }
+        { "fr": "huit", "en": "eight", "uk": "вісім" },
+        { "fr": "la pomme", "en": "apple", "uk": "яблуко" }
       ]
     },
     {

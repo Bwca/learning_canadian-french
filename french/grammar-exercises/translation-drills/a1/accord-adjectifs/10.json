@@ -9,7 +9,8 @@
       "uk": "Сад прекрасний.",
       "fr": "Le jardin est beau.",
       "vocab": [
-        { "fr": "beau", "en": "beautiful", "uk": "прекрасний, гарний" }
+        { "fr": "beau", "en": "beautiful", "uk": "прекрасний, гарний" },
+        { "fr": "le jardin", "en": "garden", "uk": "сад, город" }
       ]
     },
     {
@@ -17,7 +18,8 @@
       "uk": "Сади прекрасні.",
       "fr": "Les jardins sont beaux.",
       "vocab": [
-        { "fr": "beaux", "en": "beautiful (masc. plural)", "uk": "прекрасні (чол. р. мн.)" }
+        { "fr": "beaux", "en": "beautiful (masc. plural)", "uk": "прекрасні (чол. р. мн.)" },
+        { "fr": "le jardin", "en": "garden", "uk": "сад, город" }
       ]
     },
     {
@@ -25,7 +27,8 @@
       "uk": "Квітка прекрасна.",
       "fr": "La fleur est belle.",
       "vocab": [
-        { "fr": "belle", "en": "beautiful (fem.)", "uk": "прекрасна, гарна (жін. р.)" }
+        { "fr": "belle", "en": "beautiful (fem.)", "uk": "прекрасна, гарна (жін. р.)" },
+        { "fr": "la fleur", "en": "flower", "uk": "квітка" }
       ]
     },
     {
@@ -33,7 +36,8 @@
       "uk": "Квіти прекрасні.",
       "fr": "Les fleurs sont belles.",
       "vocab": [
-        { "fr": "belles", "en": "beautiful (fem. plural)", "uk": "прекрасні (жін. р. мн.)" }
+        { "fr": "belles", "en": "beautiful (fem. plural)", "uk": "прекрасні (жін. р. мн.)" },
+        { "fr": "la fleur", "en": "flower", "uk": "квітка" }
       ]
     },
     {
@@ -41,7 +45,8 @@
       "uk": "Будинок старий?",
       "fr": "Est-ce que la maison est vieille?",
       "vocab": [
-        { "fr": "vieille", "en": "old (fem.)", "uk": "стара (жін. р.)" }
+        { "fr": "vieille", "en": "old (fem.)", "uk": "стара (жін. р.)" },
+        { "fr": "la maison", "en": "house, home", "uk": "будинок, дім" }
       ]
     },
     {
@@ -49,7 +54,8 @@
       "uk": "Будинки старі?",
       "fr": "Est-ce que les maisons sont vieilles?",
       "vocab": [
-        { "fr": "vieilles", "en": "old (fem. plural)", "uk": "старі (жін. р. мн.)" }
+        { "fr": "vieilles", "en": "old (fem. plural)", "uk": "старі (жін. р. мн.)" },
+        { "fr": "la maison", "en": "house, home", "uk": "будинок, дім" }
       ]
     },
     {
@@ -57,7 +63,8 @@
       "uk": "У мене гарна ідея.",
       "fr": "J'ai une bonne idée.",
       "vocab": [
-        { "fr": "bonne", "en": "good (fem.)", "uk": "добра, хороша (жін. р.)" }
+        { "fr": "bonne", "en": "good (fem.)", "uk": "добра, хороша (жін. р.)" },
+        { "fr": "l'idée (f.)", "en": "idea", "uk": "ідея" }
       ]
     },
     {
@@ -65,7 +72,8 @@
       "uk": "У нас гарні ідеї.",
       "fr": "Nous avons de bonnes idées.",
       "vocab": [
-        { "fr": "bonnes", "en": "good (fem. plural)", "uk": "добрі, хороші (жін. р. мн.)" }
+        { "fr": "bonnes", "en": "good (fem. plural)", "uk": "добрі, хороші (жін. р. мн.)" },
+        { "fr": "l'idée (f.)", "en": "idea", "uk": "ідея" }
       ]
     },
     {
@@ -73,7 +81,10 @@
       "uk": "Хлопчик щасливий і розумний.",
       "fr": "Le garçon est heureux et intelligent.",
       "vocab": [
-        { "fr": "et", "en": "and", "uk": "і" }
+        { "fr": "et", "en": "and", "uk": "і" },
+        { "fr": "le garçon", "en": "boy", "uk": "хлопчик" },
+        { "fr": "heureux, heureuse", "en": "happy", "uk": "щасливий" },
+        { "fr": "intelligent", "en": "smart", "uk": "розумний" }
       ]
     },
     {
@@ -82,7 +93,8 @@
       "fr": "Les filles sont heureuses et intelligentes.",
       "vocab": [
         { "fr": "heureuses", "en": "happy (fem. plural)", "uk": "щасливі (жін. р. мн.)" },
-        { "fr": "intelligentes", "en": "intelligent / smart (fem. plural)", "uk": "розумні (жін. р. мн.)" }
+        { "fr": "intelligentes", "en": "intelligent / smart (fem. plural)", "uk": "розумні (жін. р. мн.)" },
+        { "fr": "la fille", "en": "girl, daughter", "uk": "дівчина, донька" }
       ]
     }
   ]

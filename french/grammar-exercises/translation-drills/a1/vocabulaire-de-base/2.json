@@ -22,7 +22,9 @@
       "vocab": [
         { "fr": "deuxième", "en": "second (2nd)", "uk": "другий (2-й)" },
         { "fr": "troisième", "en": "third", "uk": "третій" },
-        { "fr": "l'enfant (m./f.)", "en": "the child", "uk": "дитина" }
+        { "fr": "l'enfant (m./f.)", "en": "the child", "uk": "дитина" },
+        { "fr": "le fils", "en": "son", "uk": "син" },
+        { "fr": "la fille", "en": "girl, daughter", "uk": "дівчина, донька" }
       ]
     },
     {
@@ -33,7 +35,8 @@
         { "fr": "cinq", "en": "five", "uk": "п'ять" },
         { "fr": "deux", "en": "two", "uk": "два" },
         { "fr": "trois", "en": "three", "uk": "три" },
-        { "fr": "le garçon", "en": "the boy", "uk": "хлопець" }
+        { "fr": "le garçon", "en": "the boy", "uk": "хлопець" },
+        { "fr": "la fille", "en": "girl, daughter", "uk": "дівчина, донька" }
       ]
     },
     {
@@ -44,7 +47,9 @@
         { "fr": "quatre", "en": "four", "uk": "чотири" },
         { "fr": "six", "en": "six", "uk": "шість" },
         { "fr": "quelques", "en": "a few / some", "uk": "кілька, декілька" },
-        { "fr": "le poisson", "en": "the fish", "uk": "риба" }
+        { "fr": "le poisson", "en": "the fish", "uk": "риба" },
+        { "fr": "le chat", "en": "cat", "uk": "кіт" },
+        { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     },
     {
@@ -68,7 +73,9 @@
       "vocab": [
         { "fr": "treize", "en": "thirteen", "uk": "тринадцять" },
         { "fr": "quatorze", "en": "fourteen", "uk": "чотирнадцять" },
-        { "fr": "seize", "en": "sixteen", "uk": "шістнадцять" }
+        { "fr": "seize", "en": "sixteen", "uk": "шістнадцять" },
+        { "fr": "le fils", "en": "son", "uk": "син" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -78,7 +85,9 @@
       "vocab": [
         { "fr": "dix-sept", "en": "seventeen", "uk": "сімнадцять" },
         { "fr": "dix-huit", "en": "eighteen", "uk": "вісімнадцять" },
-        { "fr": "dix-neuf", "en": "nineteen", "uk": "дев'ятнадцять" }
+        { "fr": "dix-neuf", "en": "nineteen", "uk": "дев'ятнадцять" },
+        { "fr": "la fille", "en": "girl, daughter", "uk": "дівчина, донька" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -90,7 +99,10 @@
         { "fr": "soixante", "en": "sixty", "uk": "шістдесят" },
         { "fr": "cent", "en": "one hundred", "uk": "сто" },
         { "fr": "coûter", "en": "to cost", "uk": "коштувати" },
-        { "fr": "le vélo", "en": "the bike", "uk": "велосипед" }
+        { "fr": "le vélo", "en": "the bike", "uk": "велосипед" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" },
+        { "fr": "le dollar", "en": "dollar", "uk": "долар" },
+        { "fr": "le sac", "en": "bag", "uk": "сумка" }
       ]
     },
     {
@@ -101,7 +113,9 @@
         { "fr": "quarante", "en": "forty", "uk": "сорок" },
         { "fr": "mille", "en": "one thousand", "uk": "тисяча" },
         { "fr": "habiter", "en": "to live (somewhere)", "uk": "жити, мешкати" },
-        { "fr": "la rue", "en": "the street", "uk": "вулиця" }
+        { "fr": "la rue", "en": "the street", "uk": "вулиця" },
+        { "fr": "la personne", "en": "person", "uk": "людина, особа" },
+        { "fr": "la ville", "en": "city, town", "uk": "місто" }
       ]
     },
     {
@@ -111,7 +125,11 @@
       "vocab": [
         { "fr": "soixante-dix", "en": "seventy", "uk": "сімдесят" },
         { "fr": "quatre-vingts", "en": "eighty", "uk": "вісімдесят" },
-        { "fr": "quatre-vingt-dix", "en": "ninety", "uk": "дев'яносто" }
+        { "fr": "quatre-vingt-dix", "en": "ninety", "uk": "дев'яносто" },
+        { "fr": "la grand-mère", "en": "grandmother", "uk": "бабуся" },
+        { "fr": "la mère", "en": "mother", "uk": "мати" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" },
+        { "fr": "le grand-père", "en": "grandfather", "uk": "дідусь" }
       ]
     }
   ]

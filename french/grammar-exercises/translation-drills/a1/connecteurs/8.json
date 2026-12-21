@@ -13,6 +13,16 @@
      "fr": "à Québec",
      "en": "in Québec City; « au Québec » = in the province",
      "uk": "у місті Квебек; « au Québec » = у провінції"
+    },
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)",
+     "uk": "жити, мешкати"
+    },
+    {
+     "fr": "travailler",
+     "en": "to work",
+     "uk": "працювати"
     }
    ]
   },
@@ -20,7 +30,23 @@
    "en": "First, the city is beautiful.",
    "uk": "По-перше, місто красиве.",
    "fr": "D'abord, la ville est belle.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "d'abord",
+     "en": "first, first of all",
+     "uk": "спершу"
+    },
+    {
+     "fr": "la ville",
+     "en": "city, town",
+     "uk": "місто"
+    },
+    {
+     "fr": "beau, belle",
+     "en": "beautiful, nice",
+     "uk": "гарний, гарна"
+    }
+   ]
   },
   {
    "en": "Plus, people are friendly.",
@@ -31,6 +57,11 @@
      "fr": "sympathique",
      "en": "friendly, nice (casual: sympa)",
      "uk": "привітний, симпатичний (розмовне: sympa)"
+    },
+    {
+     "fr": "les gens",
+     "en": "people",
+     "uk": "люди"
     }
    ]
   },
@@ -43,6 +74,16 @@
      "fr": "par contre",
      "en": "on the other hand, however — very common in Québec",
      "uk": "натомість, зате — дуже поширене в Квебеку"
+    },
+    {
+     "fr": "l'hiver (m.)",
+     "en": "winter",
+     "uk": "зима"
+    },
+    {
+     "fr": "long, longue",
+     "en": "long",
+     "uk": "довгий"
     }
    ]
   },
@@ -55,6 +96,21 @@
      "fr": "c'est pourquoi",
      "en": "that's why — a bit formal, good in writing",
      "uk": "ось чому — трохи офіційно, добре на письмі"
+    },
+    {
+     "fr": "acheter",
+     "en": "to buy",
+     "uk": "купувати"
+    },
+    {
+     "fr": "bon, bonne",
+     "en": "good",
+     "uk": "добрий, смачний"
+    },
+    {
+     "fr": "le manteau",
+     "en": "coat",
+     "uk": "пальто"
     }
    ]
   },
@@ -67,6 +123,16 @@
      "fr": "quand même",
      "en": "anyway, still, all the same",
      "uk": "все одно, усе ж таки"
+    },
+    {
+     "fr": "cher, chère",
+     "en": "expensive, dear",
+     "uk": "дорогий"
+    },
+    {
+     "fr": "acheter",
+     "en": "to buy",
+     "uk": "купувати"
     }
    ]
   },
@@ -79,6 +145,21 @@
      "fr": "comme",
      "en": "as, since — at the START of the sentence, giving the cause first",
      "uk": "оскільки, через те що — на ПОЧАТКУ речення, причина йде першою"
+    },
+    {
+     "fr": "l'auto (f.)",
+     "en": "car (Québec; France: la voiture)",
+     "uk": "машина (у Квебеку; у Франції: la voiture)"
+    },
+    {
+     "fr": "marcher",
+     "en": "to walk",
+     "uk": "ходити пішки"
+    },
+    {
+     "fr": "beaucoup",
+     "en": "a lot, much",
+     "uk": "багато"
     }
    ]
   },
@@ -108,6 +189,31 @@
      "fr": "grâce à",
      "en": "thanks to — something good (+ noun: grâce au, à la, aux)",
      "uk": "завдяки — щось добре (+ іменник: grâce au, à la, aux)"
+    },
+    {
+     "fr": "le voisin, la voisine",
+     "en": "neighbour",
+     "uk": "сусід"
+    },
+    {
+     "fr": "parler",
+     "en": "to speak, to talk",
+     "uk": "говорити"
+    },
+    {
+     "fr": "le français",
+     "en": "French (language)",
+     "uk": "французька мова"
+    },
+    {
+     "fr": "chaque",
+     "en": "each, every",
+     "uk": "кожен"
+    },
+    {
+     "fr": "le jour",
+     "en": "day",
+     "uk": "день"
     }
    ]
   },
@@ -120,6 +226,16 @@
      "fr": "bref",
      "en": "in short",
      "uk": "коротше"
+    },
+    {
+     "fr": "adorer",
+     "en": "to love, to adore",
+     "uk": "обожнювати"
+    },
+    {
+     "fr": "la vie",
+     "en": "life",
+     "uk": "життя"
     }
    ]
   }

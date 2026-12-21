@@ -11,7 +11,8 @@
       "vocab": [
         { "fr": "il y a + time", "en": "… ago", "uk": "il y a + час = … тому" },
         { "fr": "apprendre à", "en": "to learn to (j'ai appris)", "uk": "навчитися (j'ai appris)" },
-        { "fr": "conduire", "en": "to drive", "uk": "водити (машину)" }
+        { "fr": "conduire", "en": "to drive", "uk": "водити (машину)" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -19,7 +20,9 @@
       "uk": "Ми зустріли Тома в парку дві години тому.",
       "fr": "Nous avons rencontré Tom au parc il y a deux heures.",
       "vocab": [
-        { "fr": "rencontrer", "en": "to meet", "uk": "зустрічати" }
+        { "fr": "rencontrer", "en": "to meet", "uk": "зустрічати" },
+        { "fr": "le parc", "en": "park", "uk": "парк" },
+        { "fr": "l'heure (f.)", "en": "hour, time, o'clock", "uk": "година" }
       ]
     },
     {
@@ -27,21 +30,26 @@
       "uk": "Вона прийшла п'ять хвилин тому.",
       "fr": "Elle est arrivée il y a cinq minutes.",
       "vocab": [
-        { "fr": "arriver", "en": "to arrive (takes être: elle est arrivée)", "uk": "прибувати (з être: elle est arrivée)" }
+        { "fr": "arriver", "en": "to arrive (takes être: elle est arrivée)", "uk": "прибувати (з être: elle est arrivée)" },
+        { "fr": "la minute", "en": "minute", "uk": "хвилина" }
       ]
     },
     {
       "en": "I ate an hour ago.",
       "uk": "Я їв годину тому.",
       "fr": "J'ai mangé il y a une heure.",
-      "vocab": []
+      "vocab": [
+        { "fr": "manger", "en": "to eat", "uk": "їсти" },
+        { "fr": "l'heure (f.)", "en": "hour, time, o'clock", "uk": "година" }
+      ]
     },
     {
       "en": "They (masc.) moved three years ago.",
       "uk": "Вони (чол.) переїхали три роки тому.",
       "fr": "Ils ont déménagé il y a trois ans.",
       "vocab": [
-        { "fr": "déménager", "en": "to move (house)", "uk": "переїжджати (на нове житло)" }
+        { "fr": "déménager", "en": "to move (house)", "uk": "переїжджати (на нове житло)" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -49,7 +57,9 @@
       "uk": "Він подзвонив мамі два дні тому.",
       "fr": "Il a appelé sa mère il y a deux jours.",
       "vocab": [
-        { "fr": "appeler", "en": "to call", "uk": "дзвонити" }
+        { "fr": "appeler", "en": "to call", "uk": "дзвонити" },
+        { "fr": "la mère", "en": "mother", "uk": "мати" },
+        { "fr": "le jour", "en": "day", "uk": "день" }
       ]
     },
     {
@@ -57,7 +67,10 @@
       "uk": "Я почав учити французьку місяць тому.",
       "fr": "J'ai commencé à apprendre le français il y a un mois.",
       "vocab": [
-        { "fr": "commencer à", "en": "to start to", "uk": "починати (щось робити)" }
+        { "fr": "commencer à", "en": "to start to", "uk": "починати (щось робити)" },
+        { "fr": "apprendre", "en": "to learn", "uk": "вчити, вивчати" },
+        { "fr": "le français", "en": "French (language)", "uk": "французька мова" },
+        { "fr": "le mois", "en": "month", "uk": "місяць" }
       ]
     },
     {
@@ -66,7 +79,8 @@
       "fr": "Nous avons acheté cette maison il y a longtemps.",
       "vocab": [
         { "fr": "acheter", "en": "to buy", "uk": "купувати" },
-        { "fr": "longtemps", "en": "a long time", "uk": "довго, давно" }
+        { "fr": "longtemps", "en": "a long time", "uk": "довго, давно" },
+        { "fr": "la maison", "en": "house, home", "uk": "будинок, дім" }
       ]
     },
     {
@@ -75,14 +89,19 @@
       "fr": "Il y a longtemps que je n'ai pas eu de nouvelles de Sophie.",
       "vocab": [
         { "fr": "il y a longtemps que", "en": "it's been a long time since", "uk": "il y a longtemps que = уже давно (як)" },
-        { "fr": "avoir des nouvelles de", "en": "to hear from", "uk": "мати новини від когось" }
+        { "fr": "avoir des nouvelles de", "en": "to hear from", "uk": "мати новини від когось" },
+        { "fr": "avoir (j'ai eu)", "en": "had", "uk": "мав" }
       ]
     },
     {
       "en": "The movie started ten minutes ago.",
       "uk": "Фільм почався десять хвилин тому.",
       "fr": "Le film a commencé il y a dix minutes.",
-      "vocab": []
+      "vocab": [
+        { "fr": "le film", "en": "movie", "uk": "фільм" },
+        { "fr": "commencer", "en": "to start, to begin", "uk": "починати" },
+        { "fr": "la minute", "en": "minute", "uk": "хвилина" }
+      ]
     }
   ]
 }

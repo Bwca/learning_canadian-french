@@ -81,7 +81,8 @@
       "fr": "Le chauffeur répond à la question.",
       "vocab": [
         { "fr": "répondre à", "en": "to answer", "uk": "відповідати (на щось)" },
-        { "fr": "chauffeur", "en": "driver", "uk": "водій" }
+        { "fr": "chauffeur", "en": "driver", "uk": "водій" },
+        { "fr": "la question", "en": "question", "uk": "питання" }
       ]
     },
     {

@@ -8,7 +8,18 @@
    "en": "I (masc.) didn't go to work.",
    "uk": "Я не ходив на роботу.",
    "fr": "Je ne suis pas allé au travail.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le travail",
+     "en": "work, job",
+     "uk": "робота"
+    }
+   ]
   },
   {
    "en": "She didn't come to class.",
@@ -19,6 +30,11 @@
      "fr": "le cours",
      "en": "class, lesson",
      "uk": "заняття, урок"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
     }
    ]
   },
@@ -31,6 +47,11 @@
      "fr": "longtemps",
      "en": "long, a long time",
      "uk": "довго"
+    },
+    {
+     "fr": "rester",
+     "en": "to stay",
+     "uk": "залишатися"
     }
    ]
   },
@@ -43,6 +64,11 @@
      "fr": "hier soir",
      "en": "last night",
      "uk": "учора ввечері"
+    },
+    {
+     "fr": "sortir",
+     "en": "to go out",
+     "uk": "виходити"
     }
    ]
   },
@@ -55,6 +81,16 @@
      "fr": "pas encore",
      "en": "not yet",
      "uk": "ще не"
+    },
+    {
+     "fr": "le train",
+     "en": "train",
+     "uk": "потяг"
+    },
+    {
+     "fr": "arriver",
+     "en": "to arrive",
+     "uk": "приходити, приїжджати"
     }
    ]
   },
@@ -67,6 +103,11 @@
      "fr": "ne… jamais",
      "en": "never",
      "uk": "ніколи не"
+    },
+    {
+     "fr": "retourner",
+     "en": "to go back, to return",
+     "uk": "повертатися"
     }
    ]
   },
@@ -79,6 +120,16 @@
      "fr": "la Gaspésie",
      "en": "the Gaspé Peninsula",
      "uk": "півострів Гаспе"
+    },
+    {
+     "fr": "ne… jamais",
+     "en": "never",
+     "uk": "ніколи"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -86,13 +137,30 @@
    "en": "You (informal, masc.) didn't fall!",
    "uk": "Ти не впав!",
    "fr": "Tu n'es pas tombé!",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "tomber",
+     "en": "to fall",
+     "uk": "падати"
+    }
+   ]
   },
   {
    "en": "My sisters didn't come home.",
    "uk": "Мої сестри не повернулися додому.",
    "fr": "Mes sœurs ne sont pas rentrées.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la sœur",
+     "en": "sister",
+     "uk": "сестра"
+    },
+    {
+     "fr": "rentrer",
+     "en": "to go home, to come back",
+     "uk": "повертатися додому"
+    }
+   ]
   },
   {
    "en": "Nobody came.",
@@ -103,6 +171,11 @@
      "fr": "personne ne…",
      "en": "nobody",
      "uk": "ніхто не…"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
     }
    ]
   }

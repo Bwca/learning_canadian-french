@@ -13,6 +13,16 @@
      "fr": "plu",
      "en": "rained (past participle of pleuvoir)",
      "uk": "ішов дощ (дієприкметник від pleuvoir)"
+    },
+    {
+     "fr": "tout, toute, tous",
+     "en": "all, every",
+     "uk": "весь, усі"
+    },
+    {
+     "fr": "la journée",
+     "en": "day (all day long)",
+     "uk": "день"
     }
    ]
   },
@@ -25,6 +35,16 @@
      "fr": "neiger → neigé",
      "en": "to snow → snowed (regular)",
      "uk": "іти (про сніг) → ішов (правильне)"
+    },
+    {
+     "fr": "hier",
+     "en": "yesterday",
+     "uk": "вчора"
+    },
+    {
+     "fr": "le soir",
+     "en": "evening",
+     "uk": "вечір"
     }
    ]
   },
@@ -37,6 +57,16 @@
      "fr": "il a fallu",
      "en": "it was necessary, (we) had to (falloir)",
      "uk": "довелося (falloir)"
+    },
+    {
+     "fr": "attendre",
+     "en": "to wait (for)",
+     "uk": "чекати"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
     }
    ]
   },
@@ -49,6 +79,16 @@
      "fr": "plaire à → plu",
      "en": "to please → pleased (same form as pleuvoir!)",
      "uk": "подобатися → сподобався (та сама форма, що й від pleuvoir!)"
+    },
+    {
+     "fr": "le spectacle",
+     "en": "show",
+     "uk": "вистава, шоу"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
     }
    ]
   },
@@ -61,6 +101,11 @@
      "fr": "ri",
      "en": "laughed (past participle of rire)",
      "uk": "сміявся (дієприкметник від rire)"
+    },
+    {
+     "fr": "beaucoup",
+     "en": "a lot, much",
+     "uk": "багато"
     }
    ]
   },
@@ -85,6 +130,21 @@
      "fr": "alors",
      "en": "so",
      "uk": "тож"
+    },
+    {
+     "fr": "pleuvoir (il a plu)",
+     "en": "to rain",
+     "uk": "іти (про дощ)"
+    },
+    {
+     "fr": "rester",
+     "en": "to stay",
+     "uk": "залишатися"
+    },
+    {
+     "fr": "la maison",
+     "en": "house, home",
+     "uk": "будинок, дім"
     }
    ]
   },
@@ -97,6 +157,11 @@
      "fr": "peint",
      "en": "painted (past participle of peindre)",
      "uk": "пофарбував (дієприкметник від peindre)"
+    },
+    {
+     "fr": "la chambre",
+     "en": "bedroom, room",
+     "uk": "спальня, кімната"
     }
    ]
   },
@@ -121,7 +186,23 @@
    "en": "We received good news.",
    "uk": "Ми отримали добру новину.",
    "fr": "Nous avons reçu une bonne nouvelle.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "recevoir",
+     "en": "to receive",
+     "uk": "отримувати"
+    },
+    {
+     "fr": "bon, bonne",
+     "en": "good",
+     "uk": "добрий, смачний"
+    },
+    {
+     "fr": "nouveau, nouvelle",
+     "en": "new",
+     "uk": "новий"
+    }
+   ]
   }
  ]
 }

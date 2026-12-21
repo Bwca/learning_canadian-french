@@ -82,7 +82,8 @@
       "uk": "Вони (жін.) готові?",
       "fr": "Est-ce qu'elles sont prêtes?",
       "vocab": [
-        { "fr": "prêt", "en": "ready", "uk": "готовий" }
+        { "fr": "prêt", "en": "ready", "uk": "готовий" },
+        { "fr": "prêter", "en": "to lend", "uk": "позичати" }
       ]
     }
   ]

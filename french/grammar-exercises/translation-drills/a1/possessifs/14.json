@@ -30,6 +30,16 @@
      "fr": "aux",
      "en": "à + les",
      "uk": "à + les"
+    },
+    {
+     "fr": "avoir mal à",
+     "en": "to have a pain in, to hurt",
+     "uk": "боліти"
+    },
+    {
+     "fr": "le pied",
+     "en": "foot",
+     "uk": "нога (стопа)"
     }
    ]
   },
@@ -54,6 +64,11 @@
      "fr": "les cheveux (m. pl.)",
      "en": "hair (on the head) — plural in French",
      "uk": "волосся — у французькій множина"
+    },
+    {
+     "fr": "court, courte",
+     "en": "short",
+     "uk": "короткий"
     }
    ]
   },
@@ -66,6 +81,16 @@
      "fr": "j'ai mal à la tête",
      "en": "body parts usually take le/la/les, not mon/ma/mes, when it's clear whose they are",
      "uk": "з частинами тіла зазвичай le/la/les, а не mon/ma/mes, коли зрозуміло, чиї вони"
+    },
+    {
+     "fr": "se lever",
+     "en": "to get up",
+     "uk": "вставати"
+    },
+    {
+     "fr": "la main",
+     "en": "hand",
+     "uk": "рука (кисть)"
     }
    ]
   },
@@ -73,13 +98,35 @@
    "en": "I close my eyes.",
    "uk": "Я заплющую очі.",
    "fr": "Je ferme les yeux.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "fermer",
+     "en": "to close",
+     "uk": "зачиняти"
+    },
+    {
+     "fr": "les yeux (m.), l'œil",
+     "en": "eyes",
+     "uk": "очі"
+    }
+   ]
   },
   {
    "en": "My back hurts.",
    "uk": "У мене болить спина.",
    "fr": "J'ai mal au dos.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "avoir mal à",
+     "en": "to have a pain in, to hurt",
+     "uk": "боліти"
+    },
+    {
+     "fr": "le dos",
+     "en": "back",
+     "uk": "спина"
+    }
+   ]
   },
   {
    "en": "My eyes are tired.",
@@ -90,6 +137,11 @@
      "fr": "mes yeux",
      "en": "as the subject, a body part takes the possessive",
      "uk": "як підмет частина тіла вживається з присвійним"
+    },
+    {
+     "fr": "fatigué",
+     "en": "tired",
+     "uk": "втомлений"
     }
    ]
   },
@@ -97,7 +149,18 @@
    "en": "Her hair is long.",
    "uk": "Її волосся довге.",
    "fr": "Ses cheveux sont longs.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "les cheveux (m.)",
+     "en": "hair",
+     "uk": "волосся"
+    },
+    {
+     "fr": "long, longue",
+     "en": "long",
+     "uk": "довгий"
+    }
+   ]
   },
   {
    "en": "His hands are cold.",
@@ -108,6 +171,11 @@
      "fr": "la main",
      "en": "hand (feminine)",
      "uk": "рука, кисть (жін. рід)"
+    },
+    {
+     "fr": "froid",
+     "en": "cold",
+     "uk": "холодний"
     }
    ]
   }

@@ -13,6 +13,16 @@
      "fr": "le cinéma",
      "en": "the movies, movie theatre",
      "uk": "кіно, кінотеатр"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "hier",
+     "en": "yesterday",
+     "uk": "вчора"
     }
    ]
   },
@@ -25,6 +35,11 @@
      "fr": "en train",
      "en": "by train",
      "uk": "потягом"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -54,6 +69,11 @@
      "fr": "la sœur",
      "en": "sister",
      "uk": "сестра"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
     }
    ]
   },
@@ -61,7 +81,23 @@
    "en": "The train arrived at eight o'clock.",
    "uk": "Потяг прибув о восьмій.",
    "fr": "Le train est arrivé à huit heures.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le train",
+     "en": "train",
+     "uk": "потяг"
+    },
+    {
+     "fr": "arriver",
+     "en": "to arrive",
+     "uk": "приходити, приїжджати"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
+    }
+   ]
   },
   {
    "en": "My mother arrived late.",
@@ -72,6 +108,16 @@
      "fr": "en retard",
      "en": "late (after the set time)",
      "uk": "із запізненням"
+    },
+    {
+     "fr": "la mère",
+     "en": "mother",
+     "uk": "мати"
+    },
+    {
+     "fr": "arriver",
+     "en": "to arrive",
+     "uk": "приходити, приїжджати"
     }
    ]
   },
@@ -101,6 +147,16 @@
      "fr": "l'avion (m.)",
      "en": "plane",
      "uk": "літак"
+    },
+    {
+     "fr": "partir",
+     "en": "to leave",
+     "uk": "їхати, йти, вирушати"
+    },
+    {
+     "fr": "le matin",
+     "en": "morning",
+     "uk": "ранок"
     }
    ]
   },
@@ -130,6 +186,16 @@
      "fr": "l'autobus (m.)",
      "en": "bus (Québec; France: le bus)",
      "uk": "автобус (у Квебеку; у Франції: le bus)"
+    },
+    {
+     "fr": "arriver",
+     "en": "to arrive",
+     "uk": "приходити, приїжджати"
+    },
+    {
+     "fr": "partir",
+     "en": "to leave",
+     "uk": "їхати, йти, вирушати"
     }
    ]
   }

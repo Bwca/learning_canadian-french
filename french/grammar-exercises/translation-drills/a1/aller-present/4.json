@@ -20,7 +20,23 @@
    "en": "I'm fine, thanks.",
    "uk": "Добре, дякую.",
    "fr": "Ça va bien, merci.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "bien",
+     "en": "well",
+     "uk": "добре"
+    },
+    {
+     "fr": "merci",
+     "en": "thank you",
+     "uk": "дякую"
+    }
+   ]
   },
   {
    "en": "I'm feeling better.",
@@ -38,13 +54,35 @@
    "en": "My grandmother is feeling better.",
    "uk": "Бабусі краще.",
    "fr": "Ma grand-mère va mieux.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la grand-mère",
+     "en": "grandmother",
+     "uk": "бабуся"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "mieux",
+     "en": "better",
+     "uk": "краще"
+    }
+   ]
   },
   {
    "en": "Things aren't going well.",
    "uk": "Не все гаразд.",
    "fr": "Ça ne va pas.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    }
+   ]
   },
   {
    "en": "Not bad!",
@@ -74,7 +112,23 @@
    "en": "Are your children well?",
    "uk": "Як ваші діти?",
    "fr": "Vos enfants vont bien?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "bien",
+     "en": "well",
+     "uk": "добре"
+    }
+   ]
   },
   {
    "en": "Let's go!",

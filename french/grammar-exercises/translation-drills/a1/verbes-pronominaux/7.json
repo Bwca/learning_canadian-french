@@ -13,6 +13,11 @@
      "fr": "laver / se laver",
      "en": "to wash something / to wash (oneself)",
      "uk": "мити щось / митися"
+    },
+    {
+     "fr": "l'auto (f.)",
+     "en": "car (Québec; France: la voiture)",
+     "uk": "машина (у Квебеку; у Франції: la voiture)"
     }
    ]
   },
@@ -37,6 +42,16 @@
      "fr": "coucher / se coucher",
      "en": "to put to bed / to go to bed",
      "uk": "вкладати спати / лягати спати"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "puis",
+     "en": "then",
+     "uk": "потім"
     }
    ]
   },
@@ -49,6 +64,11 @@
      "fr": "appeler / s'appeler",
      "en": "to call / to be called",
      "uk": "телефонувати, кликати / звуватися"
+    },
+    {
+     "fr": "la mère",
+     "en": "mother",
+     "uk": "мати"
     }
    ]
   },
@@ -56,7 +76,18 @@
    "en": "My mother's name is Nadia.",
    "uk": "Мою маму звати Надія.",
    "fr": "Ma mère s'appelle Nadia.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la mère",
+     "en": "mother",
+     "uk": "мати"
+    },
+    {
+     "fr": "appeler",
+     "en": "to call",
+     "uk": "дзвонити, кликати"
+    }
+   ]
   },
   {
    "en": "She wakes the children up at seven.",
@@ -67,6 +98,16 @@
      "fr": "réveiller / se réveiller",
      "en": "to wake someone up / to wake up",
      "uk": "будити / прокидатися"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
     }
    ]
   },
@@ -74,7 +115,18 @@
    "en": "She wakes up at six.",
    "uk": "Вона прокидається о шостій.",
    "fr": "Elle se réveille à six heures.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "réveiller",
+     "en": "to wake up",
+     "uk": "будити, прокидатися"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
+    }
+   ]
   },
   {
    "en": "We walk the dog.",
@@ -85,6 +137,11 @@
      "fr": "promener / se promener",
      "en": "to walk (a dog) / to go for a walk",
      "uk": "вигулювати / гуляти"
+    },
+    {
+     "fr": "le chien",
+     "en": "dog",
+     "uk": "собака"
     }
    ]
   },
@@ -92,7 +149,13 @@
    "en": "We go for a walk.",
    "uk": "Ми гуляємо.",
    "fr": "Nous nous promenons.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "se promener",
+     "en": "to go for a walk",
+     "uk": "гуляти"
+    }
+   ]
   },
   {
    "en": "He dresses the baby, then he gets dressed.",
@@ -103,6 +166,16 @@
      "fr": "habiller / s'habiller",
      "en": "to dress someone / to get dressed",
      "uk": "одягати когось / одягатися"
+    },
+    {
+     "fr": "le bébé",
+     "en": "baby",
+     "uk": "немовля"
+    },
+    {
+     "fr": "puis",
+     "en": "then",
+     "uk": "потім"
     }
    ]
   }

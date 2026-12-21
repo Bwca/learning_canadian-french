@@ -44,13 +44,35 @@
    "en": "How do you say « thank you » in French?",
    "uk": "Як сказати «дякую» французькою?",
    "fr": "Comment est-ce qu'on dit « thank you » en français?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "dire",
+     "en": "to say, to tell",
+     "uk": "казати"
+    },
+    {
+     "fr": "le français",
+     "en": "French (language)",
+     "uk": "французька мова"
+    }
+   ]
   },
   {
    "en": "How do you go to work?",
    "uk": "Як ти їздиш на роботу?",
    "fr": "Comment est-ce que tu vas au travail?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "le travail",
+     "en": "work, job",
+     "uk": "робота"
+    }
+   ]
   },
   {
    "en": "What is your apartment like?",
@@ -61,6 +83,11 @@
      "fr": "Comment est…?",
      "en": "What is … like? (describing)",
      "uk": "Який…? (опис)"
+    },
+    {
+     "fr": "l'appartement (m.)",
+     "en": "apartment",
+     "uk": "квартира"
     }
    ]
   },
@@ -68,7 +95,13 @@
    "en": "What is your sister like?",
    "uk": "Яка твоя сестра?",
    "fr": "Comment est ta sœur?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la sœur",
+     "en": "sister",
+     "uk": "сестра"
+    }
+   ]
   },
   {
    "en": "How does it work?",
@@ -79,6 +112,11 @@
      "fr": "marcher",
      "en": "here: to work (a machine)",
      "uk": "тут: працювати (про пристрій)"
+    },
+    {
+     "fr": "ça marche",
+     "en": "it works, OK",
+     "uk": "працює, домовилися"
     }
    ]
   },

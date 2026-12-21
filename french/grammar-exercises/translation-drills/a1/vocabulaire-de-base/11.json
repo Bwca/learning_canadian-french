@@ -76,7 +76,8 @@
         { "fr": "marcher", "en": "to walk / to work (function)", "uk": "ходити / працювати (про пристрій)" },
         { "fr": "longtemps", "en": "for a long time", "uk": "довго" },
         { "fr": "la rue", "en": "the street", "uk": "вулиця" },
-        { "fr": "le pied", "en": "the foot", "uk": "нога (стопа)" }
+        { "fr": "le pied", "en": "the foot", "uk": "нога (стопа)" },
+        { "fr": "avoir mal à", "en": "to have a pain in, to hurt", "uk": "боліти" }
       ]
     },
     {
@@ -99,7 +100,8 @@
         { "fr": "apprendre", "en": "to learn", "uk": "вчити(ся), дізнаватися" },
         { "fr": "changer", "en": "to change", "uk": "змінювати(ся)" },
         { "fr": "le travail", "en": "the work / the job", "uk": "робота, праця" },
-        { "fr": "changer de", "en": "to change (one thing for another)", "uk": "міняти (одне на інше)" }
+        { "fr": "changer de", "en": "to change (one thing for another)", "uk": "міняти (одне на інше)" },
+        { "fr": "le français", "en": "French (language)", "uk": "французька мова" }
       ]
     },
     {

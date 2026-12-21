@@ -18,7 +18,8 @@
       "uk": "Будинок великий.",
       "fr": "La maison est grande.",
       "vocab": [
-        { "fr": "grande", "en": "big / tall (fem.)", "uk": "велика / висока (жін. р.)" }
+        { "fr": "grande", "en": "big / tall (fem.)", "uk": "велика / висока (жін. р.)" },
+        { "fr": "la maison", "en": "house, home", "uk": "будинок, дім" }
       ]
     },
     {
@@ -26,7 +27,8 @@
       "uk": "Хлопчик маленький.",
       "fr": "Le garçon est petit.",
       "vocab": [
-        { "fr": "petit", "en": "small", "uk": "маленький" }
+        { "fr": "petit", "en": "small", "uk": "маленький" },
+        { "fr": "le garçon", "en": "boy", "uk": "хлопчик" }
       ]
     },
     {
@@ -34,7 +36,8 @@
       "uk": "Дівчинка маленька.",
       "fr": "La fille est petite.",
       "vocab": [
-        { "fr": "petite", "en": "small (fem.)", "uk": "маленька (жін. р.)" }
+        { "fr": "petite", "en": "small (fem.)", "uk": "маленька (жін. р.)" },
+        { "fr": "la fille", "en": "girl, daughter", "uk": "дівчина, донька" }
       ]
     },
     {
@@ -42,7 +45,8 @@
       "uk": "Сад гарний.",
       "fr": "Le jardin est joli.",
       "vocab": [
-        { "fr": "joli", "en": "pretty", "uk": "гарний" }
+        { "fr": "joli", "en": "pretty", "uk": "гарний" },
+        { "fr": "le jardin", "en": "garden", "uk": "сад, город" }
       ]
     },
     {
@@ -50,7 +54,8 @@
       "uk": "Квітка гарна.",
       "fr": "La fleur est jolie.",
       "vocab": [
-        { "fr": "jolie", "en": "pretty (fem.)", "uk": "гарна (жін. р.)" }
+        { "fr": "jolie", "en": "pretty (fem.)", "uk": "гарна (жін. р.)" },
+        { "fr": "la fleur", "en": "flower", "uk": "квітка" }
       ]
     },
     {
@@ -67,7 +72,8 @@
       "uk": "Жінка задоволена.",
       "fr": "La femme est contente.",
       "vocab": [
-        { "fr": "contente", "en": "happy (fem.)", "uk": "задоволена, рада (жін. р.)" }
+        { "fr": "contente", "en": "happy (fem.)", "uk": "задоволена, рада (жін. р.)" },
+        { "fr": "la femme", "en": "woman, wife", "uk": "жінка, дружина" }
       ]
     },
     {
@@ -75,7 +81,8 @@
       "uk": "Хлопчик розумний.",
       "fr": "Le garçon est intelligent.",
       "vocab": [
-        { "fr": "intelligent", "en": "intelligent / smart", "uk": "розумний" }
+        { "fr": "intelligent", "en": "intelligent / smart", "uk": "розумний" },
+        { "fr": "le garçon", "en": "boy", "uk": "хлопчик" }
       ]
     },
     {
@@ -83,7 +90,8 @@
       "uk": "Дівчинка розумна.",
       "fr": "La fille est intelligente.",
       "vocab": [
-        { "fr": "intelligente", "en": "intelligent / smart (fem.)", "uk": "розумна (жін. р.)" }
+        { "fr": "intelligente", "en": "intelligent / smart (fem.)", "uk": "розумна (жін. р.)" },
+        { "fr": "la fille", "en": "girl, daughter", "uk": "дівчина, донька" }
       ]
     }
   ]

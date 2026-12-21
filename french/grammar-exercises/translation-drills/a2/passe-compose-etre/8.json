@@ -13,6 +13,21 @@
      "fr": "le marché",
      "en": "market",
      "uk": "ринок"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "acheter",
+     "en": "to buy",
+     "uk": "купувати"
+    },
+    {
+     "fr": "la pomme",
+     "en": "apple",
+     "uk": "яблуко"
     }
    ]
   },
@@ -20,7 +35,28 @@
    "en": "She arrived at the restaurant and ate a soup.",
    "uk": "Вона прийшла в ресторан і з'їла суп.",
    "fr": "Elle est arrivée au restaurant et elle a mangé une soupe.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "arriver",
+     "en": "to arrive",
+     "uk": "приходити, приїжджати"
+    },
+    {
+     "fr": "le restaurant",
+     "en": "restaurant",
+     "uk": "ресторан"
+    },
+    {
+     "fr": "manger",
+     "en": "to eat",
+     "uk": "їсти"
+    },
+    {
+     "fr": "la soupe",
+     "en": "soup",
+     "uk": "суп"
+    }
+   ]
   },
   {
    "en": "They (masc.) went out and played hockey.",
@@ -31,6 +67,11 @@
      "fr": "jouer au hockey",
      "en": "to play hockey",
      "uk": "грати в хокей"
+    },
+    {
+     "fr": "sortir",
+     "en": "to go out",
+     "uk": "виходити"
     }
    ]
   },
@@ -38,7 +79,28 @@
    "en": "We (fem.) stayed at home and watched a movie.",
    "uk": "Ми (жін.) залишилися вдома й подивилися фільм.",
    "fr": "Nous sommes restées à la maison et nous avons regardé un film.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "rester",
+     "en": "to stay",
+     "uk": "залишатися"
+    },
+    {
+     "fr": "la maison",
+     "en": "house, home",
+     "uk": "будинок, дім"
+    },
+    {
+     "fr": "regarder",
+     "en": "to watch, to look at",
+     "uk": "дивитися"
+    },
+    {
+     "fr": "le film",
+     "en": "movie",
+     "uk": "фільм"
+    }
+   ]
   },
   {
    "en": "He fell and lost his phone.",
@@ -54,6 +116,11 @@
      "fr": "perdre → perdu",
      "en": "to lose → lost",
      "uk": "губити → загубив"
+    },
+    {
+     "fr": "tomber",
+     "en": "to fall",
+     "uk": "падати"
     }
    ]
   },
@@ -66,6 +133,21 @@
      "fr": "appeler",
      "en": "to call (on the phone)",
      "uk": "телефонувати"
+    },
+    {
+     "fr": "rentrer",
+     "en": "to go home, to come back",
+     "uk": "повертатися додому"
+    },
+    {
+     "fr": "la maison",
+     "en": "house, home",
+     "uk": "будинок, дім"
+    },
+    {
+     "fr": "la mère",
+     "en": "mother",
+     "uk": "мати"
     }
    ]
   },
@@ -78,6 +160,16 @@
      "fr": "les clés (f.)",
      "en": "keys",
      "uk": "ключі"
+    },
+    {
+     "fr": "partir",
+     "en": "to leave",
+     "uk": "їхати, йти, вирушати"
+    },
+    {
+     "fr": "oublier",
+     "en": "to forget",
+     "uk": "забувати"
     }
    ]
   },
@@ -90,6 +182,21 @@
      "fr": "dormir → dormi",
      "en": "to sleep → slept",
      "uk": "спати → спав"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "monter",
+     "en": "to go up, to get on",
+     "uk": "підніматися, сідати"
+    },
+    {
+     "fr": "la chambre",
+     "en": "bedroom, room",
+     "uk": "спальня, кімната"
     }
    ]
   },
@@ -97,7 +204,23 @@
    "en": "My father was born in Lviv and worked in Kyiv.",
    "uk": "Мій тато народився у Львові й працював у Києві.",
    "fr": "Mon père est né à Lviv et il a travaillé à Kyiv.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le père",
+     "en": "father",
+     "uk": "батько"
+    },
+    {
+     "fr": "naître (né, née)",
+     "en": "to be born",
+     "uk": "народитися"
+    },
+    {
+     "fr": "travailler",
+     "en": "to work",
+     "uk": "працювати"
+    }
+   ]
   },
   {
    "en": "She came in and closed the door.",
@@ -108,6 +231,16 @@
      "fr": "fermer",
      "en": "to close",
      "uk": "зачиняти"
+    },
+    {
+     "fr": "l'entrée (f.)",
+     "en": "entrance, starter",
+     "uk": "вхід, закуска"
+    },
+    {
+     "fr": "la porte",
+     "en": "door",
+     "uk": "двері"
     }
    ]
   }

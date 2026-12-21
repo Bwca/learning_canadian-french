@@ -13,6 +13,16 @@
      "fr": "des chaussures",
      "en": "shoes (Québec: des souliers)",
      "uk": "взуття, черевики (у Квебеку: des souliers)"
+    },
+    {
+     "fr": "avoir besoin de",
+     "en": "to need",
+     "uk": "потребувати"
+    },
+    {
+     "fr": "nouveau, nouvelle",
+     "en": "new",
+     "uk": "новий"
     }
    ]
   },
@@ -37,6 +47,16 @@
      "fr": "des sandales",
      "en": "sandals",
      "uk": "сандалі"
+    },
+    {
+     "fr": "l'été (m.)",
+     "en": "summer",
+     "uk": "літо"
+    },
+    {
+     "fr": "porter",
+     "en": "to wear, to carry",
+     "uk": "носити"
     }
    ]
   },
@@ -49,6 +69,21 @@
      "fr": "ces",
      "en": "these",
      "uk": "ці"
+    },
+    {
+     "fr": "la botte",
+     "en": "boot",
+     "uk": "чобіт"
+    },
+    {
+     "fr": "coûter",
+     "en": "to cost",
+     "uk": "коштувати"
+    },
+    {
+     "fr": "le dollar",
+     "en": "dollar",
+     "uk": "долар"
     }
    ]
   },
@@ -71,6 +106,16 @@
      "fr": "des baskets",
      "en": "sneakers (Québec: des espadrilles)",
      "uk": "кросівки (у Квебеку: des espadrilles)"
+    },
+    {
+     "fr": "le sport",
+     "en": "sport",
+     "uk": "спорт"
+    },
+    {
+     "fr": "porter",
+     "en": "to wear, to carry",
+     "uk": "носити"
     }
    ]
   },
@@ -83,6 +128,11 @@
      "fr": "un survêtement",
      "en": "a tracksuit",
      "uk": "спортивний костюм"
+    },
+    {
+     "fr": "bleu",
+     "en": "blue",
+     "uk": "синій, блакитний"
     }
    ]
   },
@@ -95,6 +145,16 @@
      "fr": "un maillot de bain",
      "en": "a swimsuit (Québec: un costume de bain)",
      "uk": "купальник, плавки (у Квебеку: un costume de bain)"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "la plage",
+     "en": "beach",
+     "uk": "пляж"
     }
    ]
   },
@@ -112,6 +172,16 @@
      "fr": "des lunettes de soleil",
      "en": "sunglasses",
      "uk": "сонцезахисні окуляри"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "mettre",
+     "en": "to put, to put on",
+     "uk": "класти, вдягати"
     }
    ]
   },
@@ -124,6 +194,16 @@
      "fr": "des lunettes (f.)",
      "en": "glasses",
      "uk": "окуляри"
+    },
+    {
+     "fr": "le grand-père",
+     "en": "grandfather",
+     "uk": "дідусь"
+    },
+    {
+     "fr": "la porte",
+     "en": "door",
+     "uk": "двері"
     }
    ]
   },
@@ -141,6 +221,11 @@
      "fr": "trop",
      "en": "too",
      "uk": "занадто"
+    },
+    {
+     "fr": "petit",
+     "en": "small, little",
+     "uk": "малий, маленький"
     }
    ]
   }

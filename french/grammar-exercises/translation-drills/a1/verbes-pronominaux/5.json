@@ -13,6 +13,11 @@
      "fr": "se lever",
      "en": "to get up (je me lève, nous nous levons)",
      "uk": "вставати (je me lève, nous nous levons)"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
     }
    ]
   },
@@ -20,7 +25,18 @@
    "en": "Do you shower in the evening?",
    "uk": "Ти приймаєш душ увечері?",
    "fr": "Est-ce que tu te douches le soir?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la douche",
+     "en": "shower",
+     "uk": "душ"
+    },
+    {
+     "fr": "le soir",
+     "en": "evening",
+     "uk": "вечір"
+    }
+   ]
   },
   {
    "en": "Does she take care of the dog?",
@@ -31,6 +47,11 @@
      "fr": "s'occuper de",
      "en": "to take care of",
      "uk": "доглядати"
+    },
+    {
+     "fr": "le chien",
+     "en": "dog",
+     "uk": "собака"
     }
    ]
   },
@@ -62,7 +83,18 @@
    "en": "Is he interested in politics?",
    "uk": "Він цікавиться політикою?",
    "fr": "Est-ce qu'il s'intéresse à la politique?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "intéresser",
+     "en": "to interest",
+     "uk": "цікавити"
+    },
+    {
+     "fr": "la politique",
+     "en": "politics",
+     "uk": "політика"
+    }
+   ]
   },
   {
    "en": "Why do they argue?",
@@ -85,6 +117,11 @@
      "fr": "se sentir",
      "en": "to feel (je me sens, vous vous sentez)",
      "uk": "почуватися (je me sens, vous vous sentez)"
+    },
+    {
+     "fr": "mieux",
+     "en": "better",
+     "uk": "краще"
     }
    ]
   },
@@ -92,13 +129,30 @@
    "en": "How do you feel?",
    "uk": "Як ти почуваєшся?",
    "fr": "Comment est-ce que tu te sens?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "se sentir",
+     "en": "to feel",
+     "uk": "почуватися"
+    }
+   ]
   },
   {
    "en": "Is your son called Max?",
    "uk": "Твого сина звати Макс?",
    "fr": "Est-ce que ton fils s'appelle Max?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le fils",
+     "en": "son",
+     "uk": "син"
+    },
+    {
+     "fr": "appeler",
+     "en": "to call",
+     "uk": "дзвонити, кликати"
+    }
+   ]
   }
  ]
 }

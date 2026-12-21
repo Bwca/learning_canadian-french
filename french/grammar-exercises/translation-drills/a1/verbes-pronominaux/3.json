@@ -49,6 +49,11 @@
      "fr": "s'occuper de",
      "en": "to take care of, to look after",
      "uk": "доглядати, займатися"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
     }
    ]
   },
@@ -61,6 +66,11 @@
      "fr": "s'intéresser à",
      "en": "to be interested in",
      "uk": "цікавитися"
+    },
+    {
+     "fr": "la musique",
+     "en": "music",
+     "uk": "музика"
     }
    ]
   },
@@ -73,6 +83,16 @@
      "fr": "au",
      "en": "à + le",
      "uk": "à + le"
+    },
+    {
+     "fr": "intéresser",
+     "en": "to interest",
+     "uk": "цікавити"
+    },
+    {
+     "fr": "le hockey",
+     "en": "hockey",
+     "uk": "хокей"
     }
    ]
   },
@@ -85,6 +105,11 @@
      "fr": "s'inquiéter",
      "en": "to worry — é becomes è: je m'inquiète",
      "uk": "хвилюватися — é стає è: je m'inquiète"
+    },
+    {
+     "fr": "inquiet, inquiète",
+     "en": "worried",
+     "uk": "стурбований"
     }
    ]
   },
@@ -114,6 +139,16 @@
      "fr": "s'amuser",
      "en": "to have fun",
      "uk": "розважатися, веселитися"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "la neige, neiger",
+     "en": "snow, to snow",
+     "uk": "сніг, іде сніг"
     }
    ]
   },
@@ -126,6 +161,16 @@
      "fr": "s'ennuyer de",
      "en": "to miss someone (Québec; France: … me manque)",
      "uk": "сумувати за кимось (у Квебеку; у Франції: … me manque)"
+    },
+    {
+     "fr": "la mère",
+     "en": "mother",
+     "uk": "мати"
+    },
+    {
+     "fr": "la sœur",
+     "en": "sister",
+     "uk": "сестра"
     }
    ]
   }

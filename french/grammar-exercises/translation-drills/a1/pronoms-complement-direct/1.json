@@ -18,6 +18,16 @@
      "fr": "le, la",
      "en": "it, him / her — matches the noun's gender: le livre → le, la clé → la",
      "uk": "його / її — за родом іменника: le livre → le, la clé → la"
+    },
+    {
+     "fr": "le livre",
+     "en": "book",
+     "uk": "книжка"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
     }
    ]
   },
@@ -47,6 +57,16 @@
      "fr": "le, la",
      "en": "it, him / her — matches the noun's gender: le livre → le, la clé → la",
      "uk": "його / її — за родом іменника: le livre → le, la clé → la"
+    },
+    {
+     "fr": "la soupe",
+     "en": "soup",
+     "uk": "суп"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
     }
    ]
   },
@@ -59,6 +79,11 @@
      "fr": "l'auto (f.)",
      "en": "car (Québec; also la voiture)",
      "uk": "машина (у Квебеку; також la voiture)"
+    },
+    {
+     "fr": "vendre",
+     "en": "to sell",
+     "uk": "продавати"
     }
    ]
   },
@@ -66,7 +91,23 @@
    "en": "The cake? The children are eating it.",
    "uk": "Торт? Діти його їдять.",
    "fr": "Le gâteau? Les enfants le mangent.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le gâteau",
+     "en": "cake",
+     "uk": "торт"
+    },
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "manger",
+     "en": "to eat",
+     "uk": "їсти"
+    }
+   ]
   },
   {
    "en": "The newspaper? He reads it every morning.",
@@ -77,6 +118,21 @@
      "fr": "le journal",
      "en": "newspaper (masc.)",
      "uk": "газета (чол. рід у французькій)"
+    },
+    {
+     "fr": "lire",
+     "en": "to read",
+     "uk": "читати"
+    },
+    {
+     "fr": "chaque",
+     "en": "each, every",
+     "uk": "кожен"
+    },
+    {
+     "fr": "le matin",
+     "en": "morning",
+     "uk": "ранок"
     }
    ]
   },
@@ -89,6 +145,11 @@
      "fr": "la porte",
      "en": "door — one door, so « la » (Ukrainian « двері » is plural)",
      "uk": "двері — одні, тож « la »"
+    },
+    {
+     "fr": "fermer",
+     "en": "to close",
+     "uk": "зачиняти"
     }
    ]
   },
@@ -96,13 +157,40 @@
    "en": "The question? I understand it.",
    "uk": "Запитання? Я його розумію.",
    "fr": "La question? Je la comprends.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la question",
+     "en": "question",
+     "uk": "питання"
+    },
+    {
+     "fr": "comprendre",
+     "en": "to understand",
+     "uk": "розуміти"
+    }
+   ]
   },
   {
    "en": "The coffee? You (formal) take it with milk?",
    "uk": "Каву? Ви п'єте її з молоком?",
    "fr": "Le café? Vous le prenez avec du lait?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le café",
+     "en": "coffee, café",
+     "uk": "кава, кав'ярня"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "le lait",
+     "en": "milk",
+     "uk": "молоко"
+    }
+   ]
   },
   {
    "en": "This sweater? I'm buying it!",
@@ -118,6 +206,11 @@
      "fr": "le chandail",
      "en": "sweater (Québec; France: le pull)",
      "uk": "светр (у Квебеку; у Франції: le pull)"
+    },
+    {
+     "fr": "acheter",
+     "en": "to buy",
+     "uk": "купувати"
     }
    ]
   }

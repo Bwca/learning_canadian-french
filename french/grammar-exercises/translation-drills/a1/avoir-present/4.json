@@ -74,7 +74,8 @@
       "fr": "J'ai envie de manger une pizza.",
       "vocab": [
         { "fr": "avoir envie de", "en": "to feel like", "uk": "хотіти, мати бажання" },
-        { "fr": "manger", "en": "to eat", "uk": "їсти" }
+        { "fr": "manger", "en": "to eat", "uk": "їсти" },
+        { "fr": "la pizza", "en": "pizza", "uk": "піца" }
       ]
     },
     {
@@ -82,7 +83,8 @@
       "uk": "Їй потрібен час.",
       "fr": "Elle a besoin de temps.",
       "vocab": [
-        { "fr": "avoir besoin de", "en": "to need", "uk": "потребувати" }
+        { "fr": "avoir besoin de", "en": "to need", "uk": "потребувати" },
+        { "fr": "le temps", "en": "time", "uk": "час" }
       ]
     }
   ]

@@ -9,7 +9,8 @@
       "uk": "Малюкові один рік.",
       "fr": "Le bébé a un an.",
       "vocab": [
-        { "fr": "bébé", "en": "baby", "uk": "немовля, малюк" }
+        { "fr": "bébé", "en": "baby", "uk": "немовля, малюк" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -17,7 +18,8 @@
       "uk": "Хлопчикові сім років.",
       "fr": "Le garçon a sept ans.",
       "vocab": [
-        { "fr": "garçon", "en": "boy", "uk": "хлопчик" }
+        { "fr": "garçon", "en": "boy", "uk": "хлопчик" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -25,7 +27,8 @@
       "uk": "Дівчинці дев'ять років.",
       "fr": "La fille a neuf ans.",
       "vocab": [
-        { "fr": "fille", "en": "girl / daughter", "uk": "дівчинка / донька" }
+        { "fr": "fille", "en": "girl / daughter", "uk": "дівчинка / донька" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -33,7 +36,8 @@
       "uk": "Нам двадцять п'ять років.",
       "fr": "Nous avons vingt-cinq ans.",
       "vocab": [
-        { "fr": "vingt-cinq", "en": "twenty-five", "uk": "двадцять п'ять" }
+        { "fr": "vingt-cinq", "en": "twenty-five", "uk": "двадцять п'ять" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -41,7 +45,8 @@
       "uk": "Їм (жін.) тридцять два роки.",
       "fr": "Elles ont trente-deux ans.",
       "vocab": [
-        { "fr": "trente-deux", "en": "thirty-two", "uk": "тридцять два" }
+        { "fr": "trente-deux", "en": "thirty-two", "uk": "тридцять два" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -49,7 +54,8 @@
       "uk": "Вам шістдесят років.",
       "fr": "Vous avez soixante ans.",
       "vocab": [
-        { "fr": "soixante", "en": "sixty", "uk": "шістдесят" }
+        { "fr": "soixante", "en": "sixty", "uk": "шістдесят" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -57,7 +63,8 @@
       "uk": "Мені двадцять два роки.",
       "fr": "J'ai vingt-deux ans.",
       "vocab": [
-        { "fr": "vingt-deux", "en": "twenty-two", "uk": "двадцять два" }
+        { "fr": "vingt-deux", "en": "twenty-two", "uk": "двадцять два" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -65,7 +72,8 @@
       "uk": "Йому чотирнадцять років.",
       "fr": "Il a quatorze ans.",
       "vocab": [
-        { "fr": "quatorze", "en": "fourteen", "uk": "чотирнадцять" }
+        { "fr": "quatorze", "en": "fourteen", "uk": "чотирнадцять" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -73,7 +81,8 @@
       "uk": "Їй дев'ятнадцять років.",
       "fr": "Elle a dix-neuf ans.",
       "vocab": [
-        { "fr": "dix-neuf", "en": "nineteen", "uk": "дев'ятнадцять" }
+        { "fr": "dix-neuf", "en": "nineteen", "uk": "дев'ятнадцять" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
     {
@@ -81,7 +90,8 @@
       "uk": "Їм (чол.) сорок років.",
       "fr": "Ils ont quarante ans.",
       "vocab": [
-        { "fr": "quarante", "en": "forty", "uk": "сорок" }
+        { "fr": "quarante", "en": "forty", "uk": "сорок" },
+        { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     }
   ]

@@ -9,7 +9,8 @@
       "uk": "Я не вибираю десерт.",
       "fr": "Je ne choisis pas le dessert.",
       "vocab": [
-        { "fr": "choisir", "en": "to choose", "uk": "вибирати" }
+        { "fr": "choisir", "en": "to choose", "uk": "вибирати" },
+        { "fr": "le dessert", "en": "dessert", "uk": "десерт" }
       ]
     },
     {
@@ -88,7 +89,8 @@
       "fr": "Est-ce que les enfants grandissent vite?",
       "vocab": [
         { "fr": "grandir", "en": "to grow (up)", "uk": "рости, дорослішати" },
-        { "fr": "vite", "en": "fast", "uk": "швидко" }
+        { "fr": "vite", "en": "fast", "uk": "швидко" },
+        { "fr": "l'enfant", "en": "child", "uk": "дитина" }
       ]
     }
   ]

@@ -30,13 +30,45 @@
    "en": "She had a baby in March.",
    "uk": "У березні в неї народилася дитина.",
    "fr": "Elle a eu un bébé en mars.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "avoir (j'ai eu)",
+     "en": "had",
+     "uk": "мав"
+    },
+    {
+     "fr": "le bébé",
+     "en": "baby",
+     "uk": "немовля"
+    }
+   ]
   },
   {
    "en": "We had a lot of snow this winter.",
    "uk": "Цієї зими в нас було багато снігу.",
    "fr": "Nous avons eu beaucoup de neige cet hiver.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "avoir (j'ai eu)",
+     "en": "had",
+     "uk": "мав"
+    },
+    {
+     "fr": "beaucoup",
+     "en": "a lot, much",
+     "uk": "багато"
+    },
+    {
+     "fr": "la neige, neiger",
+     "en": "snow, to snow",
+     "uk": "сніг, іде сніг"
+    },
+    {
+     "fr": "l'hiver (m.)",
+     "en": "winter",
+     "uk": "зима"
+    }
+   ]
   },
   {
    "en": "He was sick for three days.",
@@ -52,6 +84,16 @@
      "fr": "pendant",
      "en": "for (a length of time)",
      "uk": "протягом"
+    },
+    {
+     "fr": "malade",
+     "en": "sick",
+     "uk": "хворий"
+    },
+    {
+     "fr": "le jour",
+     "en": "day",
+     "uk": "день"
     }
    ]
   },
@@ -59,7 +101,23 @@
    "en": "The concert was a success.",
    "uk": "Концерт мав успіх.",
    "fr": "Le concert a été un succès.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le concert",
+     "en": "concert",
+     "uk": "концерт"
+    },
+    {
+     "fr": "être (j'ai été)",
+     "en": "been, was",
+     "uk": "був"
+    },
+    {
+     "fr": "le succès",
+     "en": "success",
+     "uk": "успіх"
+    }
+   ]
   },
   {
    "en": "I did my homework.",
@@ -87,6 +145,11 @@
      "fr": "en fin de semaine",
      "en": "on the weekend (Québec; France: le week-end)",
      "uk": "на вихідних (у Квебеку; у Франції: le week-end)"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
     }
    ]
   },
@@ -99,6 +162,16 @@
      "fr": "le gâteau",
      "en": "cake",
      "uk": "торт"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "l'anniversaire (m.)",
+     "en": "birthday",
+     "uk": "день народження"
     }
    ]
   },
@@ -123,6 +196,11 @@
      "fr": "il fait froid",
      "en": "it's cold (weather)",
      "uk": "холодно (про погоду)"
+    },
+    {
+     "fr": "hier",
+     "en": "yesterday",
+     "uk": "вчора"
     }
    ]
   }

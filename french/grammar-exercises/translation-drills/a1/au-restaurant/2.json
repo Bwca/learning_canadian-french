@@ -13,6 +13,11 @@
      "fr": "vous désirez?",
      "en": "what would you like?",
      "uk": "що бажаєте?"
+    },
+    {
+     "fr": "madame",
+     "en": "madam, Mrs.",
+     "uk": "пані"
     }
    ]
   },
@@ -25,6 +30,11 @@
      "fr": "un jus d'orange",
      "en": "an orange juice",
      "uk": "апельсиновий сік"
+    },
+    {
+     "fr": "s'il vous plaît, s'il te plaît",
+     "en": "please",
+     "uk": "будь ласка"
     }
    ]
   },
@@ -32,7 +42,13 @@
    "en": "And for you, sir?",
    "uk": "А вам, пане?",
    "fr": "Et pour vous, monsieur?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "monsieur",
+     "en": "sir, Mr.",
+     "uk": "пан"
+    }
+   ]
   },
   {
    "en": "Give me a lemonade, please. (formal)",
@@ -48,6 +64,11 @@
      "fr": "une limonade",
      "en": "a lemon soda (Québec: a lemonade)",
      "uk": "лимонний газований напій (у Квебеку: лимонад)"
+    },
+    {
+     "fr": "s'il vous plaît, s'il te plaît",
+     "en": "please",
+     "uk": "будь ласка"
     }
    ]
   },
@@ -82,6 +103,11 @@
      "fr": "un café au lait",
      "en": "a coffee with milk",
      "uk": "кава з молоком"
+    },
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
     }
    ]
   },
@@ -94,6 +120,11 @@
      "fr": "la carte",
      "en": "the menu",
      "uk": "меню"
+    },
+    {
+     "fr": "s'il vous plaît, s'il te plaît",
+     "en": "please",
+     "uk": "будь ласка"
     }
    ]
   },
@@ -118,6 +149,11 @@
      "fr": "la soupe aux pois",
      "en": "pea soup (Québec)",
      "uk": "гороховий суп (у Квебеку)"
+    },
+    {
+     "fr": "recommander",
+     "en": "to recommend",
+     "uk": "рекомендувати"
     }
    ]
   },

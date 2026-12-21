@@ -20,7 +20,13 @@
    "en": "What's your name? (casual)",
    "uk": "Як тебе звати? (розмовне)",
    "fr": "Tu t'appelles comment?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "appeler",
+     "en": "to call",
+     "uk": "дзвонити, кликати"
+    }
+   ]
   },
   {
    "en": "What are you doing? (casual)",
@@ -31,6 +37,11 @@
      "fr": "quoi",
      "en": "what — after a preposition or at the end in casual speech: « de quoi », « Tu fais quoi? »",
      "uk": "що — після прийменника або в кінці в розмові: « de quoi », « Tu fais quoi? »"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
     }
    ]
   },
@@ -38,13 +49,25 @@
    "en": "How much is it? (casual)",
    "uk": "Скільки це? (розмовне)",
    "fr": "Ça coûte combien?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "coûter",
+     "en": "to cost",
+     "uk": "коштувати"
+    }
+   ]
   },
   {
    "en": "When are you coming? (casual)",
    "uk": "Коли прийдеш? (розмовне)",
    "fr": "Tu arrives quand?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "arriver",
+     "en": "to arrive",
+     "uk": "приходити, приїжджати"
+    }
+   ]
   },
   {
    "en": "Who are you going with? (casual)",
@@ -55,6 +78,11 @@
      "fr": "y",
      "en": "there — goes before the verb",
      "uk": "туди — стоїть перед дієсловом"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -62,7 +90,18 @@
    "en": "What time do you finish? (casual)",
    "uk": "О котрій закінчуєш? (розмовне)",
    "fr": "Tu finis à quelle heure?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "finir",
+     "en": "to finish",
+     "uk": "закінчувати"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
+    }
+   ]
   },
   {
    "en": "Which one do you want? (casual)",
@@ -73,6 +112,11 @@
      "fr": "lequel, laquelle",
      "en": "which one",
      "uk": "котрий, котра"
+    },
+    {
+     "fr": "vouloir",
+     "en": "to want",
+     "uk": "хотіти"
     }
    ]
   },
@@ -80,13 +124,25 @@
    "en": "Where do you work? (casual)",
    "uk": "Де працюєш? (розмовне)",
    "fr": "Tu travailles où?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "travailler",
+     "en": "to work",
+     "uk": "працювати"
+    }
+   ]
   },
   {
    "en": "Where are you from? (casual)",
    "uk": "Звідки ти? (розмовне)",
    "fr": "Tu viens d'où?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
+    }
+   ]
   }
  ]
 }

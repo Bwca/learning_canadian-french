@@ -20,7 +20,8 @@
       "fr": "Mets tes choses sur la table.",
       "vocab": [
         { "fr": "mettre", "en": "to put / to put on", "uk": "класти / вдягати" },
-        { "fr": "la chose", "en": "the thing", "uk": "річ" }
+        { "fr": "la chose", "en": "the thing", "uk": "річ" },
+        { "fr": "la table", "en": "table", "uk": "стіл" }
       ]
     },
     {
@@ -30,7 +31,8 @@
       "vocab": [
         { "fr": "croire", "en": "to believe", "uk": "вірити, гадати" },
         { "fr": "arriver", "en": "to arrive / to happen", "uk": "прибувати / траплятися" },
-        { "fr": "toi", "en": "you (stressed, informal)", "uk": "ти, тебе (наголошене, неформально)" }
+        { "fr": "toi", "en": "you (stressed, informal)", "uk": "ти, тебе (наголошене, неформально)" },
+        { "fr": "le soir", "en": "evening", "uk": "вечір" }
       ]
     },
     {
@@ -39,7 +41,8 @@
       "fr": "Est-ce que je peux vous demander quelque chose?",
       "vocab": [
         { "fr": "demander", "en": "to ask", "uk": "питати, просити" },
-        { "fr": "quelque chose", "en": "something", "uk": "щось" }
+        { "fr": "quelque chose", "en": "something", "uk": "щось" },
+        { "fr": "pouvoir", "en": "can, to be able to", "uk": "могти" }
       ]
     },
     {
@@ -48,7 +51,8 @@
       "fr": "Il reste seul à la maison.",
       "vocab": [
         { "fr": "rester", "en": "to stay / to remain", "uk": "залишатися" },
-        { "fr": "seul / seule", "en": "alone / only", "uk": "сам / сама, єдиний" }
+        { "fr": "seul / seule", "en": "alone / only", "uk": "сам / сама, єдиний" },
+        { "fr": "la maison", "en": "house, home", "uk": "будинок, дім" }
       ]
     },
     {
@@ -58,7 +62,10 @@
       "vocab": [
         { "fr": "laisser", "en": "to leave / to let", "uk": "залишати / дозволяти" },
         { "fr": "notre / nos", "en": "our", "uk": "наш / наші" },
-        { "fr": "autre", "en": "other", "uk": "інший" }
+        { "fr": "autre", "en": "other", "uk": "інший" },
+        { "fr": "la voiture", "en": "car", "uk": "машина" },
+        { "fr": "la maison", "en": "house, home", "uk": "будинок, дім" },
+        { "fr": "prendre", "en": "to take", "uk": "брати" }
       ]
     },
     {
@@ -68,7 +75,8 @@
       "vocab": [
         { "fr": "passer", "en": "to pass / to spend (time)", "uk": "проходити / проводити (час)" },
         { "fr": "trop", "en": "too / too much", "uk": "занадто / забагато" },
-        { "fr": "le temps", "en": "the time / the weather", "uk": "час / погода" }
+        { "fr": "le temps", "en": "the time / the weather", "uk": "час / погода" },
+        { "fr": "le téléphone", "en": "phone", "uk": "телефон" }
       ]
     },
     {
@@ -77,7 +85,8 @@
       "fr": "Mon fils a les yeux bleus.",
       "vocab": [
         { "fr": "l'œil (m.) / les yeux", "en": "the eye / the eyes", "uk": "око / очі" },
-        { "fr": "bleu / bleue", "en": "blue", "uk": "блакитний / синій" }
+        { "fr": "bleu / bleue", "en": "blue", "uk": "блакитний / синій" },
+        { "fr": "le fils", "en": "son", "uk": "син" }
       ]
     },
     {
@@ -87,7 +96,8 @@
       "vocab": [
         { "fr": "encore", "en": "again / still", "uk": "знову / ще" },
         { "fr": "trouver", "en": "to find", "uk": "знаходити" },
-        { "fr": "chercher", "en": "to look for", "uk": "шукати" }
+        { "fr": "chercher", "en": "to look for", "uk": "шукати" },
+        { "fr": "la clé", "en": "key", "uk": "ключ" }
       ]
     },
     {
@@ -97,7 +107,8 @@
       "vocab": [
         { "fr": "tout (pronom)", "en": "everything / all (pronoun)", "uk": "все, усе (займенник)" },
         { "fr": "tout (adverbe)", "en": "all / quite (adverb)", "uk": "зовсім, цілком (прислівник)" },
-        { "fr": "prêt / prête", "en": "ready", "uk": "готовий / готова" }
+        { "fr": "prêt / prête", "en": "ready", "uk": "готовий / готова" },
+        { "fr": "seul", "en": "alone, only", "uk": "сам, єдиний" }
       ]
     }
   ]

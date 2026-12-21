@@ -64,7 +64,8 @@
       "fr": "Ils démolissent le vieux garage.",
       "vocab": [
         { "fr": "démolir", "en": "to demolish", "uk": "зносити, руйнувати" },
-        { "fr": "vieux", "en": "old", "uk": "старий" }
+        { "fr": "vieux", "en": "old", "uk": "старий" },
+        { "fr": "le garage", "en": "garage", "uk": "гараж" }
       ]
     },
     {
@@ -82,7 +83,8 @@
       "fr": "Le chien salit le tapis.",
       "vocab": [
         { "fr": "salir", "en": "to get (something) dirty", "uk": "бруднити" },
-        { "fr": "tapis", "en": "carpet", "uk": "килим" }
+        { "fr": "tapis", "en": "carpet", "uk": "килим" },
+        { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     },
     {

@@ -18,6 +18,11 @@
      "fr": "aller + infinitive",
      "en": "going to (near future)",
      "uk": "збиратися (найближче майбутнє)"
+    },
+    {
+     "fr": "acheter",
+     "en": "to buy",
+     "uk": "купувати"
     }
    ]
   },
@@ -25,31 +30,91 @@
    "en": "We're going to call you tonight.",
    "uk": "Ми тобі подзвонимо сьогодні ввечері.",
    "fr": "On va t'appeler ce soir.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "appeler",
+     "en": "to call",
+     "uk": "дзвонити, кликати"
+    },
+    {
+     "fr": "le soir",
+     "en": "evening",
+     "uk": "вечір"
+    }
+   ]
   },
   {
    "en": "She's going to invite them.",
    "uk": "Вона їх запросить.",
    "fr": "Elle va les inviter.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "inviter",
+     "en": "to invite",
+     "uk": "запрошувати"
+    }
+   ]
   },
   {
    "en": "Are you going to watch it?",
    "uk": "Ти його подивишся?",
    "fr": "Est-ce que tu vas le regarder?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "regarder",
+     "en": "to watch, to look at",
+     "uk": "дивитися"
+    }
+   ]
   },
   {
    "en": "They're going to help us.",
    "uk": "Вони нам допоможуть.",
    "fr": "Ils vont nous aider.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "aider",
+     "en": "to help",
+     "uk": "допомагати"
+    }
+   ]
   },
   {
    "en": "I'm going to wait for you (formal) here.",
    "uk": "Я чекатиму вас тут.",
    "fr": "Je vais vous attendre ici.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "attendre",
+     "en": "to wait (for)",
+     "uk": "чекати"
+    }
+   ]
   },
   {
    "en": "He's not going to finish it.",
@@ -60,6 +125,11 @@
      "fr": "ne va pas + pronoun + infinitive",
      "en": "negation around « va »",
      "uk": "заперечення навколо « va »"
+    },
+    {
+     "fr": "finir",
+     "en": "to finish",
+     "uk": "закінчувати"
     }
    ]
   },
@@ -67,19 +137,67 @@
    "en": "The dishes? I'm going to do them.",
    "uk": "Посуд? Я його помию.",
    "fr": "La vaisselle? Je vais la faire.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la vaisselle",
+     "en": "dishes",
+     "uk": "посуд"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    }
+   ]
   },
   {
    "en": "My parents are going to pick me up.",
    "uk": "Батьки по мене заїдуть.",
    "fr": "Mes parents vont venir me chercher.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "les parents (m.)",
+     "en": "parents",
+     "uk": "батьки"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
+    },
+    {
+     "fr": "chercher",
+     "en": "to look for",
+     "uk": "шукати"
+    }
+   ]
   },
   {
    "en": "We're not going to forget you!",
    "uk": "Ми тебе не забудемо!",
    "fr": "On ne va pas t'oublier!",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "oublier",
+     "en": "to forget",
+     "uk": "забувати"
+    }
+   ]
   }
  ]
 }

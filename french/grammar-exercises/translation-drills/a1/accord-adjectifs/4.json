@@ -45,7 +45,8 @@
       "uk": "Кава дорога.",
       "fr": "Le café est cher.",
       "vocab": [
-        { "fr": "cher", "en": "expensive / dear", "uk": "дорогий" }
+        { "fr": "cher", "en": "expensive / dear", "uk": "дорогий" },
+        { "fr": "le café", "en": "coffee, café", "uk": "кава, кав'ярня" }
       ]
     },
     {
@@ -53,7 +54,8 @@
       "uk": "Куртка дорога.",
       "fr": "La veste est chère.",
       "vocab": [
-        { "fr": "chère", "en": "expensive / dear (fem.)", "uk": "дорога (жін. р.)" }
+        { "fr": "chère", "en": "expensive / dear (fem.)", "uk": "дорога (жін. р.)" },
+        { "fr": "la veste", "en": "jacket", "uk": "піджак, куртка" }
       ]
     },
     {
@@ -61,7 +63,8 @@
       "uk": "Сумка легка.",
       "fr": "Le sac est léger.",
       "vocab": [
-        { "fr": "léger", "en": "light (weight)", "uk": "легкий (на вагу)" }
+        { "fr": "léger", "en": "light (weight)", "uk": "легкий (на вагу)" },
+        { "fr": "le sac", "en": "bag", "uk": "сумка" }
       ]
     },
     {
@@ -69,7 +72,8 @@
       "uk": "Куртка легка.",
       "fr": "La veste est légère.",
       "vocab": [
-        { "fr": "légère", "en": "light (weight) (fem.)", "uk": "легка (на вагу, жін. р.)" }
+        { "fr": "légère", "en": "light (weight) (fem.)", "uk": "легка (на вагу, жін. р.)" },
+        { "fr": "la veste", "en": "jacket", "uk": "піджак, куртка" }
       ]
     },
     {
@@ -77,7 +81,8 @@
       "uk": "Чоловік — іноземець.",
       "fr": "L'homme est étranger.",
       "vocab": [
-        { "fr": "étranger", "en": "foreign", "uk": "іноземний, чужий" }
+        { "fr": "étranger", "en": "foreign", "uk": "іноземний, чужий" },
+        { "fr": "l'homme (m.)", "en": "man", "uk": "чоловік" }
       ]
     },
     {

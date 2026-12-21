@@ -9,7 +9,8 @@
       "uk": "Добрий день, мене звати Жулі.",
       "fr": "Bonjour, je m'appelle Julie.",
       "vocab": [
-        { "fr": "s'appeler", "en": "to be called (je m'appelle = my name is)", "uk": "називатися (je m'appelle = мене звати)" }
+        { "fr": "s'appeler", "en": "to be called (je m'appelle = my name is)", "uk": "називатися (je m'appelle = мене звати)" },
+        { "fr": "bonjour", "en": "hello", "uk": "добрий день" }
       ]
     },
     {
@@ -17,7 +18,8 @@
       "uk": "Привіт, мене звати Марк.",
       "fr": "Salut, je m'appelle Marc.",
       "vocab": [
-        { "fr": "salut", "en": "hi (informal)", "uk": "привіт (неформально)" }
+        { "fr": "salut", "en": "hi (informal)", "uk": "привіт (неформально)" },
+        { "fr": "appeler", "en": "to call", "uk": "дзвонити, кликати" }
       ]
     },
     {
@@ -25,7 +27,8 @@
       "uk": "Добрий вечір, пані.",
       "fr": "Bonsoir, madame.",
       "vocab": [
-        { "fr": "bonsoir", "en": "good evening", "uk": "добрий вечір" }
+        { "fr": "bonsoir", "en": "good evening", "uk": "добрий вечір" },
+        { "fr": "madame", "en": "madam, Mrs.", "uk": "пані" }
       ]
     },
     {
@@ -33,7 +36,8 @@
       "uk": "Добрий день усім!",
       "fr": "Bonjour à tous!",
       "vocab": [
-        { "fr": "à tous", "en": "everyone (to all)", "uk": "усім" }
+        { "fr": "à tous", "en": "everyone (to all)", "uk": "усім" },
+        { "fr": "bonjour", "en": "hello", "uk": "добрий день" }
       ]
     },
     {
@@ -56,7 +60,11 @@
       "en": "I speak French and English.",
       "uk": "Я розмовляю французькою та англійською.",
       "fr": "Je parle français et anglais.",
-      "vocab": []
+      "vocab": [
+        { "fr": "parler", "en": "to speak, to talk", "uk": "говорити" },
+        { "fr": "le français", "en": "French (language)", "uk": "французька мова" },
+        { "fr": "l'anglais (m.)", "en": "English (language)", "uk": "англійська мова" }
+      ]
     },
     {
       "en": "Nice to meet you. (said by a woman)",
@@ -72,7 +80,8 @@
       "fr": "Ravi de vous rencontrer, monsieur.",
       "vocab": [
         { "fr": "ravi de", "en": "delighted to", "uk": "радий (+ інфінітив)" },
-        { "fr": "rencontrer", "en": "to meet", "uk": "знайомитися, зустрічати" }
+        { "fr": "rencontrer", "en": "to meet", "uk": "знайомитися, зустрічати" },
+        { "fr": "monsieur", "en": "sir, Mr.", "uk": "пан" }
       ]
     },
     {

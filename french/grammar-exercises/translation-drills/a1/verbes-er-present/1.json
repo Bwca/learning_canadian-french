@@ -17,7 +17,8 @@
       "uk": "Ти говориш французькою.",
       "fr": "Tu parles français.",
       "vocab": [
-        { "fr": "parler", "en": "to speak", "uk": "говорити" }
+        { "fr": "parler", "en": "to speak", "uk": "говорити" },
+        { "fr": "le français", "en": "French (language)", "uk": "французька мова" }
       ]
     },
     {
@@ -43,7 +44,8 @@
       "uk": "Я слухаю радіо.",
       "fr": "J'écoute la radio.",
       "vocab": [
-        { "fr": "écouter", "en": "to listen to", "uk": "слухати" }
+        { "fr": "écouter", "en": "to listen to", "uk": "слухати" },
+        { "fr": "la radio", "en": "radio", "uk": "радіо" }
       ]
     },
     {
@@ -51,7 +53,8 @@
       "uk": "Ти граєш у хокей.",
       "fr": "Tu joues au hockey.",
       "vocab": [
-        { "fr": "jouer à", "en": "to play (a sport or game)", "uk": "грати в (спорт чи гру)" }
+        { "fr": "jouer à", "en": "to play (a sport or game)", "uk": "грати в (спорт чи гру)" },
+        { "fr": "le hockey", "en": "hockey", "uk": "хокей" }
       ]
     },
     {
@@ -59,7 +62,8 @@
       "uk": "Він дивиться телевізор.",
       "fr": "Il regarde la télévision.",
       "vocab": [
-        { "fr": "regarder", "en": "to watch", "uk": "дивитися" }
+        { "fr": "regarder", "en": "to watch", "uk": "дивитися" },
+        { "fr": "la télé", "en": "TV", "uk": "телевізор" }
       ]
     },
     {

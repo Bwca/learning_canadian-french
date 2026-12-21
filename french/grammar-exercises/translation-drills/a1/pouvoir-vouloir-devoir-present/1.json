@@ -18,6 +18,11 @@
      "fr": "+ infinitive",
      "en": "the second verb stays in the infinitive: je peux venir",
      "uk": "друге дієслово лишається в інфінітиві: je peux venir"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
     }
    ]
   },
@@ -30,6 +35,11 @@
      "fr": "m'aider",
      "en": "to help me — « me » goes before the infinitive",
      "uk": "допомогти мені — « me » стоїть перед інфінітивом"
+    },
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
     }
    ]
   },
@@ -37,19 +47,52 @@
    "en": "He can drive.",
    "uk": "Він уміє водити.",
    "fr": "Il peut conduire.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "conduire",
+     "en": "to drive",
+     "uk": "водити (машину)"
+    }
+   ]
   },
   {
    "en": "We can leave.",
    "uk": "Ми можемо йти.",
    "fr": "Nous pouvons partir.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "partir",
+     "en": "to leave",
+     "uk": "їхати, йти, вирушати"
+    }
+   ]
   },
   {
    "en": "Can you (formal) repeat?",
    "uk": "Можете повторити?",
    "fr": "Est-ce que vous pouvez répéter?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "répéter",
+     "en": "to repeat",
+     "uk": "повторювати"
+    }
+   ]
   },
   {
    "en": "They can stay.",
@@ -60,6 +103,11 @@
      "fr": "ils peuvent",
      "en": "the vowel changes: [pœv]",
      "uk": "голосний змінюється: [pœv]"
+    },
+    {
+     "fr": "rester",
+     "en": "to stay",
+     "uk": "залишатися"
     }
    ]
   },
@@ -67,13 +115,40 @@
    "en": "She can speak three languages.",
    "uk": "Вона розмовляє трьома мовами.",
    "fr": "Elle peut parler trois langues.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "parler",
+     "en": "to speak, to talk",
+     "uk": "говорити"
+    },
+    {
+     "fr": "la langue",
+     "en": "language, tongue",
+     "uk": "мова, язик"
+    }
+   ]
   },
   {
    "en": "We can start.",
    "uk": "Можемо починати.",
    "fr": "On peut commencer.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "commencer",
+     "en": "to start, to begin",
+     "uk": "починати"
+    }
+   ]
   },
   {
    "en": "I can't sleep.",
@@ -84,6 +159,16 @@
      "fr": "ne … pas",
      "en": "wraps the first verb only: je ne peux pas venir",
      "uk": "охоплює лише перше дієслово: je ne peux pas venir"
+    },
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "dormir",
+     "en": "to sleep",
+     "uk": "спати"
     }
    ]
   },
@@ -91,7 +176,28 @@
    "en": "The children can play outside.",
    "uk": "Діти можуть гратися надворі.",
    "fr": "Les enfants peuvent jouer dehors.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "l'enfant",
+     "en": "child",
+     "uk": "дитина"
+    },
+    {
+     "fr": "pouvoir",
+     "en": "can, to be able to",
+     "uk": "могти"
+    },
+    {
+     "fr": "jouer",
+     "en": "to play",
+     "uk": "грати"
+    },
+    {
+     "fr": "dehors",
+     "en": "outside",
+     "uk": "надворі"
+    }
+   ]
   }
  ]
 }

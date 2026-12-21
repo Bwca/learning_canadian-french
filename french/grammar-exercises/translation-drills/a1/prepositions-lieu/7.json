@@ -8,7 +8,18 @@
    "en": "Excuse me, where is the metro?",
    "uk": "Перепрошую, де метро?",
    "fr": "Excusez-moi, où est le métro?",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "excusez-moi",
+     "en": "excuse me",
+     "uk": "перепрошую"
+    },
+    {
+     "fr": "le métro",
+     "en": "subway",
+     "uk": "метро"
+    }
+   ]
   },
   {
    "en": "Turn (formal) left.",
@@ -19,6 +30,11 @@
      "fr": "tourner",
      "en": "to turn",
      "uk": "повертати"
+    },
+    {
+     "fr": "à gauche",
+     "en": "on the left",
+     "uk": "ліворуч"
     }
    ]
   },
@@ -31,6 +47,16 @@
      "fr": "le feu",
      "en": "traffic light (Québec speech: les lumières)",
      "uk": "світлофор (розмовне в Квебеку: les lumières)"
+    },
+    {
+     "fr": "tourner",
+     "en": "to turn",
+     "uk": "повертати"
+    },
+    {
+     "fr": "à droite",
+     "en": "on the right",
+     "uk": "праворуч"
     }
    ]
   },
@@ -43,6 +69,11 @@
      "fr": "tout droit",
      "en": "straight ahead — not « à droite » (right)!",
      "uk": "прямо — не плутати з « à droite » (праворуч)!"
+    },
+    {
+     "fr": "continuer",
+     "en": "to continue, to go on",
+     "uk": "продовжувати"
     }
    ]
   },
@@ -55,6 +86,11 @@
      "fr": "traverser",
      "en": "to cross",
      "uk": "переходити"
+    },
+    {
+     "fr": "la rue",
+     "en": "street",
+     "uk": "вулиця"
     }
    ]
   },
@@ -62,7 +98,23 @@
    "en": "Take the second street on the right.",
    "uk": "Поверніть на другу вулицю праворуч.",
    "fr": "Prenez la deuxième rue à droite.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "la rue",
+     "en": "street",
+     "uk": "вулиця"
+    },
+    {
+     "fr": "à droite",
+     "en": "on the right",
+     "uk": "праворуч"
+    }
+   ]
   },
   {
    "en": "Go to the end of the street.",
@@ -73,6 +125,16 @@
      "fr": "jusqu'au bout de",
      "en": "to the end of",
      "uk": "до кінця"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
+    },
+    {
+     "fr": "la rue",
+     "en": "street",
+     "uk": "вулиця"
     }
    ]
   },
@@ -85,6 +147,11 @@
      "fr": "sur votre gauche",
      "en": "on your left",
      "uk": "ліворуч від вас"
+    },
+    {
+     "fr": "le musée",
+     "en": "museum",
+     "uk": "музей"
     }
    ]
   },
@@ -97,6 +164,16 @@
      "fr": "la gare",
      "en": "train station",
      "uk": "вокзал"
+    },
+    {
+     "fr": "en face de",
+     "en": "opposite",
+     "uk": "навпроти"
+    },
+    {
+     "fr": "le parc",
+     "en": "park",
+     "uk": "парк"
     }
    ]
   },
@@ -109,6 +186,16 @@
      "fr": "le dépanneur",
      "en": "convenience store (Québec)",
      "uk": "магазин біля дому (у Квебеку)"
+    },
+    {
+     "fr": "le coin",
+     "en": "corner",
+     "uk": "кут, ріг"
+    },
+    {
+     "fr": "à côté de",
+     "en": "next to",
+     "uk": "поруч із"
     }
    ]
   }

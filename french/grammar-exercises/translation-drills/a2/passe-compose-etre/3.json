@@ -64,6 +64,16 @@
      "fr": "l'arrêt (m.)",
      "en": "stop (bus, metro)",
      "uk": "зупинка"
+    },
+    {
+     "fr": "descendre",
+     "en": "to go down, to get off",
+     "uk": "спускатися, виходити"
+    },
+    {
+     "fr": "prochain",
+     "en": "next",
+     "uk": "наступний"
     }
    ]
   },
@@ -76,6 +86,16 @@
      "fr": "tomber",
      "en": "to fall",
      "uk": "падати"
+    },
+    {
+     "fr": "petit",
+     "en": "small, little",
+     "uk": "малий, маленький"
+    },
+    {
+     "fr": "le garçon",
+     "en": "boy",
+     "uk": "хлопчик"
     }
    ]
   },
@@ -88,6 +108,16 @@
      "fr": "la glace",
      "en": "ice",
      "uk": "лід"
+    },
+    {
+     "fr": "la sœur",
+     "en": "sister",
+     "uk": "сестра"
+    },
+    {
+     "fr": "tomber",
+     "en": "to fall",
+     "uk": "падати"
     }
    ]
   },
@@ -100,6 +130,16 @@
      "fr": "toute la nuit",
      "en": "all night",
      "uk": "цілу ніч"
+    },
+    {
+     "fr": "la neige, neiger",
+     "en": "snow, to snow",
+     "uk": "сніг, іде сніг"
+    },
+    {
+     "fr": "tomber",
+     "en": "to fall",
+     "uk": "падати"
     }
    ]
   },
@@ -119,7 +159,18 @@
    "en": "I (fem.) went back to the store.",
    "uk": "Я повернулася до магазину.",
    "fr": "Je suis retournée au magasin.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "retourner",
+     "en": "to go back, to return",
+     "uk": "повертатися"
+    },
+    {
+     "fr": "le magasin",
+     "en": "store",
+     "uk": "магазин"
+    }
+   ]
   },
   {
    "en": "The cat climbed up the tree and fell.",
@@ -130,6 +181,16 @@
      "fr": "monter dans un arbre",
      "en": "to climb a tree",
      "uk": "вилазити на дерево"
+    },
+    {
+     "fr": "le chat",
+     "en": "cat",
+     "uk": "кіт"
+    },
+    {
+     "fr": "tomber",
+     "en": "to fall",
+     "uk": "падати"
     }
    ]
   }

@@ -13,6 +13,11 @@
      "fr": "l'été passé",
      "en": "last summer",
      "uk": "минулого літа"
+    },
+    {
+     "fr": "aller",
+     "en": "to go",
+     "uk": "іти, їхати"
     }
    ]
   },
@@ -20,31 +25,101 @@
    "en": "We saw whales.",
    "uk": "Ми бачили китів.",
    "fr": "Nous avons vu des baleines.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "voir",
+     "en": "to see",
+     "uk": "бачити"
+    },
+    {
+     "fr": "la baleine",
+     "en": "whale",
+     "uk": "кит"
+    }
+   ]
   },
   {
    "en": "My son was born in Montréal.",
    "uk": "Мій син народився в Монреалі.",
    "fr": "Mon fils est né à Montréal.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le fils",
+     "en": "son",
+     "uk": "син"
+    },
+    {
+     "fr": "naître (né, née)",
+     "en": "to be born",
+     "uk": "народитися"
+    }
+   ]
   },
   {
    "en": "I had to take a taxi.",
    "uk": "Мені довелося взяти таксі.",
    "fr": "J'ai dû prendre un taxi.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "devoir",
+     "en": "must, to have to",
+     "uk": "мусити"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "le taxi",
+     "en": "taxi",
+     "uk": "таксі"
+    }
+   ]
   },
   {
    "en": "She came to Canada and learned French.",
    "uk": "Вона приїхала до Канади й вивчила французьку.",
    "fr": "Elle est venue au Canada et elle a appris le français.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
+    },
+    {
+     "fr": "apprendre",
+     "en": "to learn",
+     "uk": "вчити, вивчати"
+    },
+    {
+     "fr": "le français",
+     "en": "French (language)",
+     "uk": "французька мова"
+    }
+   ]
   },
   {
    "en": "He said nothing and left.",
    "uk": "Він нічого не сказав і пішов.",
    "fr": "Il n'a rien dit et il est parti.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "rien",
+     "en": "nothing",
+     "uk": "нічого"
+    },
+    {
+     "fr": "dire",
+     "en": "to say, to tell",
+     "uk": "казати"
+    },
+    {
+     "fr": "partir",
+     "en": "to leave",
+     "uk": "їхати, йти, вирушати"
+    }
+   ]
   },
   {
    "en": "We received your (informal) email yesterday.",
@@ -55,6 +130,16 @@
      "fr": "le courriel",
      "en": "email (Québec)",
      "uk": "електронний лист (у Квебеку)"
+    },
+    {
+     "fr": "recevoir",
+     "en": "to receive",
+     "uk": "отримувати"
+    },
+    {
+     "fr": "hier",
+     "en": "yesterday",
+     "uk": "вчора"
     }
    ]
   },
@@ -62,19 +147,62 @@
    "en": "They (fem.) took the train and arrived in the evening.",
    "uk": "Вони (жін.) сіли на потяг і приїхали ввечері.",
    "fr": "Elles ont pris le train et elles sont arrivées le soir.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "prendre",
+     "en": "to take",
+     "uk": "брати"
+    },
+    {
+     "fr": "le train",
+     "en": "train",
+     "uk": "потяг"
+    },
+    {
+     "fr": "arriver",
+     "en": "to arrive",
+     "uk": "приходити, приїжджати"
+    },
+    {
+     "fr": "le soir",
+     "en": "evening",
+     "uk": "вечір"
+    }
+   ]
   },
   {
    "en": "It rained, but we (masc.) went out.",
    "uk": "Ішов дощ, але ми (чол.) вийшли надвір.",
    "fr": "Il a plu, mais nous sommes sortis.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "pleuvoir (il a plu)",
+     "en": "to rain",
+     "uk": "іти (про дощ)"
+    },
+    {
+     "fr": "sortir",
+     "en": "to go out",
+     "uk": "виходити"
+    }
+   ]
   },
   {
    "en": "I (masc.) lived in Kyiv and came to Canada in 2023.",
    "uk": "Я жив у Києві й приїхав до Канади 2023 року.",
    "fr": "J'ai vécu à Kyiv et je suis venu au Canada en 2023.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "vivre",
+     "en": "to live",
+     "uk": "жити"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
+    }
+   ]
   }
  ]
 }

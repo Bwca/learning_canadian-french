@@ -20,7 +20,8 @@
       "fr": "Sa voiture est rouge.",
       "vocab": [
         { "fr": "sa", "en": "his/her (fem. singular)", "uk": "його / її (жін. р., одн.)" },
-        { "fr": "voiture", "en": "car", "uk": "машина" }
+        { "fr": "voiture", "en": "car", "uk": "машина" },
+        { "fr": "rouge", "en": "red", "uk": "червоний" }
       ]
     },
     {
@@ -29,7 +30,8 @@
       "fr": "Ses chaussures sont noires.",
       "vocab": [
         { "fr": "ses", "en": "his/her (plural)", "uk": "його / її (мн.)" },
-        { "fr": "chaussure", "en": "shoe", "uk": "черевик, взуття" }
+        { "fr": "chaussure", "en": "shoe", "uk": "черевик, взуття" },
+        { "fr": "noir", "en": "black", "uk": "чорний" }
       ]
     },
     {
@@ -38,7 +40,8 @@
       "fr": "Son frère est grand.",
       "vocab": [
         { "fr": "son", "en": "his/her (masc. singular)", "uk": "його / її (чол. р., одн.)" },
-        { "fr": "frère", "en": "brother", "uk": "брат" }
+        { "fr": "frère", "en": "brother", "uk": "брат" },
+        { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
     {
@@ -47,7 +50,8 @@
       "fr": "Sa sœur est gentille.",
       "vocab": [
         { "fr": "sa", "en": "his/her (fem. singular)", "uk": "його / її (жін. р., одн.)" },
-        { "fr": "sœur", "en": "sister", "uk": "сестра" }
+        { "fr": "sœur", "en": "sister", "uk": "сестра" },
+        { "fr": "gentil, gentille", "en": "kind, nice", "uk": "милий, добрий" }
       ]
     },
     {
@@ -56,7 +60,8 @@
       "fr": "Son ami est content.",
       "vocab": [
         { "fr": "son", "en": "his/her (masc. singular)", "uk": "його / її (чол. р., одн.)" },
-        { "fr": "ami", "en": "friend", "uk": "друг" }
+        { "fr": "ami", "en": "friend", "uk": "друг" },
+        { "fr": "content", "en": "happy, glad", "uk": "задоволений, радий" }
       ]
     },
     {
@@ -75,7 +80,8 @@
       "fr": "Ses parents sont gentils.",
       "vocab": [
         { "fr": "ses", "en": "his/her (plural)", "uk": "його / її (мн.)" },
-        { "fr": "parents", "en": "parents", "uk": "батьки" }
+        { "fr": "parents", "en": "parents", "uk": "батьки" },
+        { "fr": "gentil, gentille", "en": "kind, nice", "uk": "милий, добрий" }
       ]
     },
     {
@@ -84,7 +90,8 @@
       "fr": "Sa maison est grande.",
       "vocab": [
         { "fr": "sa", "en": "his/her (fem. singular)", "uk": "його / її (жін. р., одн.)" },
-        { "fr": "maison", "en": "house", "uk": "будинок" }
+        { "fr": "maison", "en": "house", "uk": "будинок" },
+        { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
     {
@@ -93,7 +100,8 @@
       "fr": "Son idée est bonne.",
       "vocab": [
         { "fr": "son", "en": "his/her (masc. singular)", "uk": "його / її (чол. р., одн.)" },
-        { "fr": "idée", "en": "idea", "uk": "ідея" }
+        { "fr": "idée", "en": "idea", "uk": "ідея" },
+        { "fr": "bon, bonne", "en": "good", "uk": "добрий, смачний" }
       ]
     }
   ]

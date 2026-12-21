@@ -54,6 +54,11 @@
      "fr": "faire du / de la / des",
      "en": "to do a sport or activity (faire du ski, de la natation)",
      "uk": "займатися спортом чи заняттям (faire du ski, de la natation)"
+    },
+    {
+     "fr": "le yoga",
+     "en": "yoga",
+     "uk": "йога"
     }
    ]
   },
@@ -78,6 +83,11 @@
      "fr": "faire du / de la / des",
      "en": "to do a sport or activity (faire du ski, de la natation)",
      "uk": "займатися спортом чи заняттям (faire du ski, de la natation)"
+    },
+    {
+     "fr": "le sport",
+     "en": "sport",
+     "uk": "спорт"
     }
    ]
   },
@@ -90,6 +100,11 @@
      "fr": "on fait",
      "en": "on = nous in speech, with the « il » form",
      "uk": "on = nous у розмові, з формою « il »"
+    },
+    {
+     "fr": "la pause",
+     "en": "break",
+     "uk": "перерва"
     }
    ]
   },
@@ -102,6 +117,16 @@
      "fr": "le souper",
      "en": "supper (Québec; France: le dîner)",
      "uk": "вечеря (у Квебеку; у Франції: le dîner)"
+    },
+    {
+     "fr": "le père",
+     "en": "father",
+     "uk": "батько"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
     }
    ]
   },
@@ -114,6 +139,11 @@
      "fr": "le gâteau",
      "en": "cake",
      "uk": "торт"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
     }
    ]
   },
@@ -126,6 +156,16 @@
      "fr": "beaucoup de",
      "en": "a lot of — « de », not « des »",
      "uk": "багато — « de », а не « des »"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "l'erreur (f.)",
+     "en": "mistake",
+     "uk": "помилка"
     }
    ]
   }

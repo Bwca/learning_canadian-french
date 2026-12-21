@@ -13,6 +13,16 @@
      "fr": "devant",
      "en": "in front of",
      "uk": "перед"
+    },
+    {
+     "fr": "l'auto (f.)",
+     "en": "car (Québec; France: la voiture)",
+     "uk": "машина (у Квебеку; у Франції: la voiture)"
+    },
+    {
+     "fr": "la maison",
+     "en": "house, home",
+     "uk": "будинок, дім"
     }
    ]
   },
@@ -30,6 +40,11 @@
      "fr": "la cour",
      "en": "yard (Québec: la cour arrière = backyard)",
      "uk": "подвір'я (у Квебеку: la cour arrière = задній двір)"
+    },
+    {
+     "fr": "la maison",
+     "en": "house, home",
+     "uk": "будинок, дім"
     }
    ]
   },
@@ -42,6 +57,21 @@
      "fr": "entre",
      "en": "between",
      "uk": "між"
+    },
+    {
+     "fr": "la banque",
+     "en": "bank",
+     "uk": "банк"
+    },
+    {
+     "fr": "la pharmacie",
+     "en": "pharmacy",
+     "uk": "аптека"
+    },
+    {
+     "fr": "le café",
+     "en": "coffee, café",
+     "uk": "кава, кав'ярня"
     }
    ]
   },
@@ -49,7 +79,13 @@
    "en": "I'm in front of the school.",
    "uk": "Я перед школою.",
    "fr": "Je suis devant l'école.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "l'école (f.)",
+     "en": "school",
+     "uk": "школа"
+    }
+   ]
   },
   {
    "en": "Who's behind you?",
@@ -72,6 +108,11 @@
      "fr": "l'arrêt d'autobus (m.)",
      "en": "bus stop",
      "uk": "автобусна зупинка"
+    },
+    {
+     "fr": "la bibliothèque",
+     "en": "library",
+     "uk": "бібліотека"
     }
    ]
   },
@@ -84,6 +125,16 @@
      "fr": "le divan",
      "en": "sofa (Québec; France: le canapé)",
      "uk": "диван (у Квебеку; у Франції: le canapé)"
+    },
+    {
+     "fr": "le chat",
+     "en": "cat",
+     "uk": "кіт"
+    },
+    {
+     "fr": "la chaise",
+     "en": "chair",
+     "uk": "стілець"
     }
    ]
   },
@@ -96,6 +147,11 @@
      "fr": "être assis",
      "en": "to be sitting",
      "uk": "сидіти"
+    },
+    {
+     "fr": "le frère",
+     "en": "brother",
+     "uk": "брат"
     }
    ]
   },
@@ -108,6 +164,11 @@
      "fr": "le stationnement",
      "en": "parking lot (Québec; France: le parking)",
      "uk": "парковка (у Квебеку; у Франції: le parking)"
+    },
+    {
+     "fr": "le magasin",
+     "en": "store",
+     "uk": "магазин"
     }
    ]
   },

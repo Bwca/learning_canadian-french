@@ -13,6 +13,16 @@
      "fr": "un quatre et demie",
      "en": "a Québec apartment size: 4 rooms + a bathroom",
      "uk": "розмір квартири в Квебеку: 4 кімнати + ванна"
+    },
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)",
+     "uk": "жити, мешкати"
+    },
+    {
+     "fr": "l'étage (m.)",
+     "en": "floor, storey",
+     "uk": "поверх"
     }
    ]
   },
@@ -20,7 +30,23 @@
    "en": "The living room is between the kitchen and my bedroom.",
    "uk": "Вітальня між кухнею і моєю спальнею.",
    "fr": "Le salon est entre la cuisine et ma chambre.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le salon",
+     "en": "living room",
+     "uk": "вітальня"
+    },
+    {
+     "fr": "la cuisine",
+     "en": "kitchen, cooking",
+     "uk": "кухня"
+    },
+    {
+     "fr": "la chambre",
+     "en": "bedroom, room",
+     "uk": "спальня, кімната"
+    }
+   ]
   },
   {
    "en": "The TV is in front of the sofa.",
@@ -31,6 +57,11 @@
      "fr": "le divan",
      "en": "sofa (Québec; France: le canapé)",
      "uk": "диван (у Квебеку; у Франції: le canapé)"
+    },
+    {
+     "fr": "la télé",
+     "en": "TV",
+     "uk": "телевізор"
     }
    ]
   },
@@ -43,6 +74,16 @@
      "fr": "le bureau",
      "en": "desk; also office",
      "uk": "письмовий стіл; також офіс"
+    },
+    {
+     "fr": "à côté de",
+     "en": "next to",
+     "uk": "поруч із"
+    },
+    {
+     "fr": "la fenêtre",
+     "en": "window",
+     "uk": "вікно"
     }
    ]
   },
@@ -50,19 +91,57 @@
    "en": "There's snow in front of the door!",
    "uk": "Перед дверима сніг!",
    "fr": "Il y a de la neige devant la porte!",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la neige, neiger",
+     "en": "snow, to snow",
+     "uk": "сніг, іде сніг"
+    },
+    {
+     "fr": "la porte",
+     "en": "door",
+     "uk": "двері"
+    }
+   ]
   },
   {
    "en": "The bakery is across from our building.",
    "uk": "Пекарня навпроти нашого будинку.",
    "fr": "La boulangerie est en face de notre immeuble.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "la boulangerie",
+     "en": "bakery",
+     "uk": "пекарня"
+    },
+    {
+     "fr": "en face de",
+     "en": "opposite",
+     "uk": "навпроти"
+    },
+    {
+     "fr": "l'immeuble (m.)",
+     "en": "apartment building",
+     "uk": "багатоквартирний будинок"
+    }
+   ]
   },
   {
    "en": "The park is behind the school.",
    "uk": "Парк за школою.",
    "fr": "Le parc est derrière l'école.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le parc",
+     "en": "park",
+     "uk": "парк"
+    },
+    {
+     "fr": "l'école (f.)",
+     "en": "school",
+     "uk": "школа"
+    }
+   ]
   },
   {
    "en": "The grocery store is near the metro.",
@@ -73,6 +152,16 @@
      "fr": "l'épicerie (f.)",
      "en": "grocery store",
      "uk": "продуктовий магазин"
+    },
+    {
+     "fr": "près de",
+     "en": "near",
+     "uk": "біля, поблизу"
+    },
+    {
+     "fr": "le métro",
+     "en": "subway",
+     "uk": "метро"
     }
    ]
   },
@@ -85,6 +174,16 @@
      "fr": "chez moi",
      "en": "(my) home",
      "uk": "дім, у мене вдома"
+    },
+    {
+     "fr": "le travail",
+     "en": "work, job",
+     "uk": "робота"
+    },
+    {
+     "fr": "loin de",
+     "en": "far from",
+     "uk": "далеко від"
     }
    ]
   },
@@ -92,7 +191,23 @@
    "en": "The cat sleeps on the bed, not under the bed.",
    "uk": "Кіт спить на ліжку, а не під ліжком.",
    "fr": "Le chat dort sur le lit, pas sous le lit.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "le chat",
+     "en": "cat",
+     "uk": "кіт"
+    },
+    {
+     "fr": "dormir",
+     "en": "to sleep",
+     "uk": "спати"
+    },
+    {
+     "fr": "le lit",
+     "en": "bed",
+     "uk": "ліжко"
+    }
+   ]
   }
  ]
 }

@@ -18,6 +18,16 @@
      "fr": "le dépanneur",
      "en": "corner store (Québec; France: l'épicerie)",
      "uk": "магазинчик біля дому (у Квебеку; у Франції: l'épicerie)"
+    },
+    {
+     "fr": "acheter",
+     "en": "to buy",
+     "uk": "купувати"
+    },
+    {
+     "fr": "le lait",
+     "en": "milk",
+     "uk": "молоко"
     }
    ]
   },
@@ -30,6 +40,11 @@
      "fr": "aller / venir / sortir… + infinitive",
      "en": "after going and coming verbs, no « pour »: the verb follows directly",
      "uk": "після дієслів руху « pour » не потрібне: дієслово йде одразу"
+    },
+    {
+     "fr": "manger",
+     "en": "to eat",
+     "uk": "їсти"
     }
    ]
   },
@@ -54,6 +69,11 @@
      "fr": "prendre un verre",
      "en": "to have a drink",
      "uk": "випити по келиху"
+    },
+    {
+     "fr": "sortir",
+     "en": "to go out",
+     "uk": "виходити"
     }
    ]
   },
@@ -66,6 +86,11 @@
      "fr": "monter",
      "en": "to go up, to go upstairs",
      "uk": "підніматися нагору"
+    },
+    {
+     "fr": "dormir",
+     "en": "to sleep",
+     "uk": "спати"
     }
    ]
   },
@@ -78,6 +103,11 @@
      "fr": "aller chercher",
      "en": "to go get, to fetch",
      "uk": "сходити по, піти забрати"
+    },
+    {
+     "fr": "la botte",
+     "en": "boot",
+     "uk": "чобіт"
     }
    ]
   },
@@ -90,6 +120,16 @@
      "fr": "revenir",
      "en": "to come back",
      "uk": "повертатися"
+    },
+    {
+     "fr": "chercher",
+     "en": "to look for",
+     "uk": "шукати"
+    },
+    {
+     "fr": "la clé",
+     "en": "key",
+     "uk": "ключ"
     }
    ]
   },
@@ -107,6 +147,16 @@
      "fr": "déménager",
      "en": "to move (house)",
      "uk": "переїжджати"
+    },
+    {
+     "fr": "l'ami, l'amie",
+     "en": "friend",
+     "uk": "друг, подруга"
+    },
+    {
+     "fr": "venir",
+     "en": "to come",
+     "uk": "приходити"
     }
    ]
   },
@@ -119,6 +169,16 @@
      "fr": "pour",
      "en": "not a going/coming verb, so « pour » is needed",
      "uk": "це не дієслово руху, тому « pour » потрібне"
+    },
+    {
+     "fr": "travailler",
+     "en": "to work",
+     "uk": "працювати"
+    },
+    {
+     "fr": "vivre",
+     "en": "to live",
+     "uk": "жити"
     }
    ]
   },
@@ -131,6 +191,16 @@
      "fr": "annuler",
      "en": "to cancel",
      "uk": "скасовувати"
+    },
+    {
+     "fr": "appeler",
+     "en": "to call",
+     "uk": "дзвонити, кликати"
+    },
+    {
+     "fr": "le rendez-vous",
+     "en": "appointment",
+     "uk": "зустріч, запис"
     }
    ]
   }

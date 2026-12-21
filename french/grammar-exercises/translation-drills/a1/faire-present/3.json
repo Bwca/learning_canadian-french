@@ -13,6 +13,11 @@
      "fr": "il fait + adjective",
      "en": "weather: it's … (il fait beau, froid, chaud)",
      "uk": "погода: … (il fait beau, froid, chaud)"
+    },
+    {
+     "fr": "beau, belle",
+     "en": "beautiful, nice",
+     "uk": "гарний, гарна"
     }
    ]
   },
@@ -32,7 +37,23 @@
    "en": "It's hot today.",
    "uk": "Сьогодні спекотно.",
    "fr": "Il fait chaud aujourd'hui.",
-   "vocab": []
+   "vocab": [
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "chaud",
+     "en": "hot, warm",
+     "uk": "гарячий, теплий"
+    },
+    {
+     "fr": "aujourd'hui",
+     "en": "today",
+     "uk": "сьогодні"
+    }
+   ]
   },
   {
    "en": "What's the weather like?",
@@ -67,6 +88,11 @@
      "fr": "mauvais",
      "en": "bad",
      "uk": "поганий"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
     }
    ]
   },
@@ -79,6 +105,11 @@
      "fr": "il fait gris",
      "en": "it's overcast, grey",
      "uk": "похмуро"
+    },
+    {
+     "fr": "le matin",
+     "en": "morning",
+     "uk": "ранок"
     }
    ]
   },
@@ -91,6 +122,16 @@
      "fr": "frais",
      "en": "cool, fresh",
      "uk": "прохолодний, свіжий"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "le soir",
+     "en": "evening",
+     "uk": "вечір"
     }
    ]
   },
@@ -103,6 +144,11 @@
      "fr": "il fait noir",
      "en": "it's dark (Québec, common; also: il fait nuit)",
      "uk": "темно (у Квебеку поширене; також: il fait nuit)"
+    },
+    {
+     "fr": "l'heure (f.)",
+     "en": "hour, time, o'clock",
+     "uk": "година"
     }
    ]
   },
@@ -115,6 +161,16 @@
      "fr": "doux",
      "en": "mild (weather); soft",
      "uk": "м'який, теплий (про погоду)"
+    },
+    {
+     "fr": "faire",
+     "en": "to do, to make",
+     "uk": "робити"
+    },
+    {
+     "fr": "avoir froid, il fait froid",
+     "en": "cold",
+     "uk": "холодно"
     }
    ]
   }

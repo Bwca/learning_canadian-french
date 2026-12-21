@@ -16,19 +16,27 @@
       "en": "Are you French? (informal, masc., intonation only)",
       "uk": "Ти француз? (лише інтонація)",
       "fr": "Tu es français?",
-      "vocab": []
+      "vocab": [
+        { "fr": "le français", "en": "French (language)", "uk": "французька мова" }
+      ]
     },
     {
       "en": "Do you speak English? (informal, with est-ce que)",
       "uk": "Ти розмовляєш англійською? (з est-ce que)",
       "fr": "Est-ce que tu parles anglais?",
-      "vocab": []
+      "vocab": [
+        { "fr": "parler", "en": "to speak, to talk", "uk": "говорити" },
+        { "fr": "l'anglais (m.)", "en": "English (language)", "uk": "англійська мова" }
+      ]
     },
     {
       "en": "Do you speak English? (informal, intonation only)",
       "uk": "Ти розмовляєш англійською? (лише інтонація)",
       "fr": "Tu parles anglais?",
-      "vocab": []
+      "vocab": [
+        { "fr": "parler", "en": "to speak, to talk", "uk": "говорити" },
+        { "fr": "l'anglais (m.)", "en": "English (language)", "uk": "англійська мова" }
+      ]
     },
     {
       "en": "Are you coming to the movies? (Québec, with -tu)",
@@ -36,7 +44,8 @@
       "fr": "Tu viens-tu au cinéma?",
       "vocab": [
         { "fr": "-tu", "en": "Québec question marker after the verb", "uk": "-tu = квебекська частка питання після дієслова" },
-        { "fr": "venir", "en": "to come", "uk": "приходити, іти" }
+        { "fr": "venir", "en": "to come", "uk": "приходити, іти" },
+        { "fr": "le cinéma", "en": "cinema, movie theatre", "uk": "кінотеатр" }
       ]
     },
     {
@@ -44,7 +53,8 @@
       "uk": "Ти любиш яблука? (у Квебеку, з -tu)",
       "fr": "Tu aimes-tu les pommes?",
       "vocab": [
-        { "fr": "pomme", "en": "apple", "uk": "яблуко" }
+        { "fr": "pomme", "en": "apple", "uk": "яблуко" },
+        { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     },
     {
@@ -52,28 +62,35 @@
       "uk": "Хочеш кави? (у Квебеку, з -tu)",
       "fr": "Tu veux-tu un café?",
       "vocab": [
-        { "fr": "vouloir", "en": "to want (tu veux)", "uk": "хотіти (tu veux)" }
+        { "fr": "vouloir", "en": "to want (tu veux)", "uk": "хотіти (tu veux)" },
+        { "fr": "le café", "en": "coffee, café", "uk": "кава, кав'ярня" }
       ]
     },
     {
       "en": "Is he coming tonight? (intonation only)",
       "uk": "Він прийде сьогодні ввечері? (лише інтонація)",
       "fr": "Il vient ce soir?",
-      "vocab": []
+      "vocab": [
+        { "fr": "venir", "en": "to come", "uk": "приходити" },
+        { "fr": "le soir", "en": "evening", "uk": "вечір" }
+      ]
     },
     {
       "en": "Are you hungry? (Québec, with -tu)",
       "uk": "Ти голодний? (у Квебеку, з -tu)",
       "fr": "Tu as-tu faim?",
       "vocab": [
-        { "fr": "tu as-tu", "en": "spoken t'as-tu", "uk": "tu as-tu = у мовленні t'as-tu" }
+        { "fr": "tu as-tu", "en": "spoken t'as-tu", "uk": "tu as-tu = у мовленні t'as-tu" },
+        { "fr": "avoir faim", "en": "to be hungry", "uk": "бути голодним" }
       ]
     },
     {
       "en": "Are you doing OK? (Québec, with ça and -tu)",
       "uk": "Ти як, нормально? (у Квебеку, з ça і -tu)",
       "fr": "Ça va-tu?",
-      "vocab": []
+      "vocab": [
+        { "fr": "aller", "en": "to go", "uk": "іти, їхати" }
+      ]
     }
   ]
 }

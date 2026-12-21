@@ -18,7 +18,8 @@
       "uk": "У залі є парти.",
       "fr": "Il y a des bureaux dans la salle.",
       "vocab": [
-        { "fr": "bureau", "en": "desk", "uk": "парта, письмовий стіл" }
+        { "fr": "bureau", "en": "desk", "uk": "парта, письмовий стіл" },
+        { "fr": "la salle", "en": "room, hall", "uk": "зала, кімната" }
       ]
     },
     {
@@ -52,7 +53,9 @@
       "uk": "У коридорі багато студентів.",
       "fr": "Il y a beaucoup d'étudiants dans le couloir.",
       "vocab": [
-        { "fr": "couloir", "en": "hallway", "uk": "коридор" }
+        { "fr": "couloir", "en": "hallway", "uk": "коридор" },
+        { "fr": "beaucoup", "en": "a lot, much", "uk": "багато" },
+        { "fr": "l'étudiant, l'étudiante", "en": "student", "uk": "студент" }
       ]
     },
     {

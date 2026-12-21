@@ -29,7 +29,8 @@
         { "fr": "le / la / les", "en": "the", "uk": "означений артикль (чол. / жін. / мн.)" },
         { "fr": "avec", "en": "with", "uk": "з, разом з" },
         { "fr": "un / une", "en": "a / an", "uk": "неозначений артикль (чол. / жін.)" },
-        { "fr": "la banque", "en": "the bank", "uk": "банк" }
+        { "fr": "la banque", "en": "the bank", "uk": "банк" },
+        { "fr": "l'ami, l'amie", "en": "friend", "uk": "друг, подруга" }
       ]
     },
     {
@@ -40,7 +41,8 @@
         { "fr": "elle", "en": "she / it", "uk": "вона / воно" },
         { "fr": "aller", "en": "to go", "uk": "іти, їхати" },
         { "fr": "en (préposition)", "en": "in / to (a country)", "uk": "в, у, до (країни)" },
-        { "fr": "son / sa / ses", "en": "his / her (masc.)", "uk": "його / її (свій)" }
+        { "fr": "son / sa / ses", "en": "his / her (masc.)", "uk": "його / її (свій)" },
+        { "fr": "la mère", "en": "mother", "uk": "мати" }
       ]
     },
     {
@@ -97,7 +99,9 @@
         { "fr": "dans", "en": "in / inside", "uk": "в, у, всередині" },
         { "fr": "ou", "en": "or", "uk": "або, чи" },
         { "fr": "sur", "en": "on", "uk": "на" },
-        { "fr": "la clé", "en": "the key", "uk": "ключ" }
+        { "fr": "la clé", "en": "the key", "uk": "ключ" },
+        { "fr": "le sac", "en": "bag", "uk": "сумка" },
+        { "fr": "la table", "en": "table", "uk": "стіл" }
       ]
     },
     {
@@ -106,7 +110,8 @@
       "fr": "Est-ce que tu vas à Montréal? Oui, j'y vais.",
       "vocab": [
         { "fr": "y", "en": "there (j'y vais)", "uk": "туди, там (j'y vais)" },
-        { "fr": "est-ce que", "en": "question marker", "uk": "питальний зворот (чи)" }
+        { "fr": "est-ce que", "en": "question marker", "uk": "питальний зворот (чи)" },
+        { "fr": "aller", "en": "to go", "uk": "іти, їхати" }
       ]
     },
     {
