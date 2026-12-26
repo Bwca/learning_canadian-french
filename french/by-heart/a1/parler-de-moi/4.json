@@ -1,0 +1,104 @@
+{
+ "title": {
+  "en": "My weekend",
+  "uk": "Мої вихідні"
+ },
+ "note": {
+  "en": "Swap in your own name, city and details once you know it — then it's your own text.",
+  "uk": "Коли вивчите, підставте своє ім'я, місто й інші подробиці — і текст стане вашим власним."
+ },
+ "lines": [
+  {
+   "fr": "La fin de semaine, je me repose.",
+   "en": "On the weekend, I rest.",
+   "uk": "На вихідних я відпочиваю."
+  },
+  {
+   "fr": "Le samedi matin, je fais l'épicerie avec mon mari.",
+   "en": "On Saturday mornings, I do the grocery shopping with my husband.",
+   "uk": "У суботу зранку я з чоловіком купую продукти."
+  },
+  {
+   "fr": "L'après-midi, on va au parc avec les enfants.",
+   "en": "In the afternoon, we go to the park with the children.",
+   "uk": "Після обіду ми йдемо з дітьми в парк."
+  },
+  {
+   "fr": "L'hiver, on patine ou on glisse.",
+   "en": "In winter, we skate or go sledding.",
+   "uk": "Узимку ми катаємося на ковзанах або на санчатах."
+  },
+  {
+   "fr": "Le samedi soir, on mange au restaurant ou on regarde un film.",
+   "en": "On Saturday evenings, we eat at a restaurant or watch a movie.",
+   "uk": "У суботу ввечері ми їмо в ресторані або дивимося фільм."
+  },
+  {
+   "fr": "Le dimanche, je téléphone à mes parents.",
+   "en": "On Sundays, I phone my parents.",
+   "uk": "У неділю я телефоную батькам."
+  },
+  {
+   "fr": "Ensuite, je prépare mon sac pour la semaine.",
+   "en": "Then I get my bag ready for the week.",
+   "uk": "Потім я збираю сумку на тиждень."
+  },
+  {
+   "fr": "C'est le fun, la fin de semaine!",
+   "en": "Weekends are fun!",
+   "uk": "Вихідні — це класно!"
+  }
+ ],
+ "vocab": [
+  {
+   "fr": "la fin de semaine",
+   "en": "weekend (Québec; France: le week-end)",
+   "uk": "вихідні (у Квебеку; у Франції: le week-end)"
+  },
+  {
+   "fr": "se reposer",
+   "en": "to rest",
+   "uk": "відпочивати"
+  },
+  {
+   "fr": "le samedi",
+   "en": "on Saturdays (every Saturday)",
+   "uk": "по суботах"
+  },
+  {
+   "fr": "faire l'épicerie",
+   "en": "to do the grocery shopping (Québec; France: faire les courses)",
+   "uk": "купувати продукти (у Квебеку; у Франції: faire les courses)"
+  },
+  {
+   "fr": "on",
+   "en": "we (everyday speech)",
+   "uk": "ми (у розмові)"
+  },
+  {
+   "fr": "patiner",
+   "en": "to skate",
+   "uk": "кататися на ковзанах"
+  },
+  {
+   "fr": "glisser",
+   "en": "to go sledding (Québec)",
+   "uk": "кататися на санчатах (у Квебеку)"
+  },
+  {
+   "fr": "ensuite",
+   "en": "then, next",
+   "uk": "потім"
+  },
+  {
+   "fr": "préparer son sac",
+   "en": "to get one's bag ready",
+   "uk": "збирати сумку"
+  },
+  {
+   "fr": "c'est le fun",
+   "en": "it's fun (Québec)",
+   "uk": "це класно (у Квебеку)"
+  }
+ ]
+}

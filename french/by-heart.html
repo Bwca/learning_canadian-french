@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="pageTitle">Learn by Heart</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bulma/0.9.4/css/bulma.min.css">
+    <style>
+        :root { --font-scale: 1; }
+        html { font-size: calc(16px * var(--font-scale)); }
+        body { line-height: 1.6; }
+        .container { max-width: 800px; margin: auto; text-align: center; }
+        .text-box { text-align: left; }
+        .line { display: flex; gap: 0.6rem; align-items: flex-start; padding: 0.35rem 0.4rem; border-radius: 6px; }
+        .line.playing { background-color: #fff3bf; }
+        .line .play-line { flex: none; }
+        .line-body { flex: 1; }
+        .line-fr { font-size: 1.35rem; font-weight: 600; line-height: 1.8; }
+        .speaker { color: #485fc7; margin-right: 0.3rem; }
+        .line-tr { color: #6b6b6b; font-size: 1rem; }
+        .blank { font: inherit; font-family: ui-monospace, monospace; letter-spacing: 0.05em; color: #485fc7; background: #eef1fb;
+                 border: none; border-bottom: 2px solid #485fc7; border-radius: 3px; padding: 0 2px; cursor: pointer; }
+        .blank.revealed { font-family: inherit; letter-spacing: normal; color: #257942; background: #effaf3; border-bottom-color: #48c78e; }
+        .note { margin-bottom: 1rem; }
+        .vocab-hints { margin-top: 1rem; }
+        .vocab-hints .tag { cursor: pointer; margin-right: 6px; margin-bottom: 6px; font-size: 1rem; height: auto; padding: 0.6em 0.9em; }
+        .hidden { display: none; }
+        .font-size-toolbar { display: flex; justify-content: center; gap: 8px; align-items: center; margin-bottom: 1rem; }
+        .toggles { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: center; margin: 1rem 0; }
+        .levels .button.is-selected { background-color: #485fc7; color: #fff; }
+        a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, .tag:focus-visible {
+            outline: 3px solid #004080;
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav class="page-nav level is-mobile mb-4">
+            <a href="index.html">← <span data-i18n="allTools">All tools</span></a>
+        </nav>
+        <h1 class="title" data-i18n="pageTitle">Learn by Heart</h1>
+        <p class="subtitle is-6" data-i18n="intro">
+            Learn a short text by heart. Read it or listen to it a few times, then hide more and more of it and say it from memory.
+            Click a blank to peek at the word.
+        </p>
+
+        <div class="font-size-toolbar" role="group" data-i18n-attr="aria-label:textSizeControls">
+            <span><span data-i18n="textSize">Text size:</span> <span id="fontSizeValue">100%</span></span>
+            <button type="button" class="button is-small" id="fontDecrease" data-i18n-attr="aria-label:textSmaller">A−</button>
+            <button type="button" class="button is-small" id="fontReset" data-i18n-attr="aria-label:textReset" data-i18n="textResetButton">Reset</button>
+            <button type="button" class="button is-small" id="fontIncrease" data-i18n-attr="aria-label:textBigger">A+</button>
+        </div>
+
+        <div class="field hidden" id="library"></div>
+        <div class="field">
+            <div class="file has-name is-boxed">
+                <label class="file-label">
+                    <input class="file-input" type="file" id="fileInput" accept=".json">
+                    <span class="file-cta">
+                        <span class="file-label" data-i18n="chooseFile">Choose a text…</span>
+                    </span>
+                </label>
+            </div>
+        </div>
+        <div class="field">
+            <label class="label" for="voiceSelect" data-i18n="frenchVoice">French voice</label>
+            <div class="control">
+                <div class="select">
+                    <select id="voiceSelect"></select>
+                </div>
+            </div>
+            <p id="voiceIndicator" class="help" aria-live="polite"></p>
+            <p id="speechError" class="help has-text-danger" aria-live="polite"></p>
+        </div>
+        <div class="field">
+            <label class="label" for="speechRate"><span data-i18n="speechSpeed">Speech speed:</span> <span id="speechRateValue">100%</span></label>
+            <div class="control">
+                <input type="range" id="speechRate" min="0.5" max="1.5" step="0.1" value="1">
+            </div>
+        </div>
+
+        <div id="textView" class="hidden">
+            <h2 class="subtitle" id="textTitle"></h2>
+            <p class="label" data-i18n="howMuch">How much of the text to show</p>
+            <div class="buttons is-centered levels" id="levels" role="group" data-i18n-attr="aria-label:howMuch"></div>
+            <div class="buttons is-centered">
+                <button class="button is-small" id="newGaps" data-i18n="newGaps">🔀 Hide other words</button>
+                <button class="button is-small" id="revealAll" data-i18n="revealAll">👁 Show all words</button>
+            </div>
+            <div class="toggles">
+                <label class="checkbox"><input type="checkbox" id="showTranslation"> <span data-i18n="showTranslation">Show translation</span></label>
+                <label class="checkbox"><input type="checkbox" id="repeatGap"> <span data-i18n="repeatGap">Pause after each line so I can repeat it</span></label>
+                <label class="checkbox"><input type="checkbox" id="buildUp"> <span data-i18n="buildUp">Build up: line 1, then 1–2, then 1–3…</span></label>
+            </div>
+            <div class="buttons is-centered">
+                <button class="button is-primary" id="playButton" data-i18n="readAll">▶ Read the whole text</button>
+                <button class="button" id="stopButton" disabled data-i18n="stop">⏹ Stop</button>
+            </div>
+            <div class="box text-box">
+                <p class="note" id="note"></p>
+                <div id="lines"></div>
+                <div class="vocab-hints" id="vocab"></div>
+            </div>
+        </div>
+    </div>
+    <script src="../i18n.js"></script>
+    <script src="../library.js"></script>
+    <script>
+        defineStrings({
+            en: {
+                pageTitle: "Learn by Heart",
+                intro: "Learn a short text by heart. Read it or listen to it a few times, then hide more and more of it and say it from memory. Click a blank to peek at the word.",
+                chooseFile: "Choose a text…",
+                pickText: "Pick a text to learn…",
+                howMuch: "How much of the text to show",
+                level0: "Whole text",
+                level1: "Some words hidden",
+                level2: "Half hidden",
+                level3: "First letters",
+                level4: "Translation only",
+                newGaps: "🔀 Hide other words",
+                revealAll: "👁 Show all words",
+                showTranslation: "Show translation",
+                repeatGap: "Pause after each line so I can repeat it",
+                buildUp: "Build up: line 1, then 1–2, then 1–3…",
+                readAll: "▶ Read the whole text",
+                stop: "⏹ Stop",
+                hearLine: "Hear line {n}",
+                hiddenWord: "Hidden word, click to show it",
+            },
+            uk: {
+                pageTitle: "Вивчити напам'ять",
+                intro: "Вивчіть короткий текст напам'ять. Прочитайте або прослухайте його кілька разів, потім ховайте дедалі більше й розповідайте з пам'яті. Натисніть на пропуск, щоб підглянути слово.",
+                chooseFile: "Виберіть текст…",
+                pickText: "Виберіть текст для вивчення…",
+                howMuch: "Скільки тексту показувати",
+                level0: "Увесь текст",
+                level1: "Деякі слова сховано",
+                level2: "Сховано половину",
+                level3: "Перші літери",
+                level4: "Лише переклад",
+                newGaps: "🔀 Сховати інші слова",
+                revealAll: "👁 Показати всі слова",
+                showTranslation: "Показати переклад",
+                repeatGap: "Пауза після кожного рядка, щоб встигнути повторити",
+                buildUp: "Поступово: рядок 1, потім 1–2, потім 1–3…",
+                readAll: "▶ Прочитати весь текст",
+                stop: "⏹ Стоп",
+                hearLine: "Прослухати рядок {n}",
+                hiddenWord: "Сховане слово, натисніть, щоб показати",
+            },
+        });
+
+        const VOICE_STORAGE_KEY = "byHeartVoiceURI";
+        const FONT_SCALE_KEY = "byHeartFontScale";
+        const SPEECH_RATE_KEY = "byHeartSpeechRate";
+        const LEVEL_KEY = "byHeartLevel";
+        const SHOW_TRANSLATION_KEY = "byHeartShowTranslation";
+        const REPEAT_GAP_KEY = "byHeartRepeatGap";
+        const BUILD_UP_KEY = "byHeartBuildUp";
+        const LEVELS = 5;
+        // Share of words hidden at the "some" and "half" levels.
+        const HIDE_SHARE = [0, 0.25, 0.5];
+        const FONT_SCALE_MIN = 0.8;
+        const FONT_SCALE_MAX = 2;
+        const FONT_SCALE_STEP = 0.1;
+
+        let lines = [];          // { fr, en, uk, speaker? }
+        let frenchVoices = [];
+        let selectedVoice = null;
+        let level = Math.min(LEVELS - 1, Math.max(0, parseInt(localStorage.getItem(LEVEL_KEY), 10) || 0));
+        let gapSeed = 1;
+
+        const voiceSelect = document.getElementById("voiceSelect");
+        const voiceIndicator = document.getElementById("voiceIndicator");
+        const speechError = document.getElementById("speechError");
+        const playButton = document.getElementById("playButton");
+        const stopButton = document.getElementById("stopButton");
+        const showTranslation = document.getElementById("showTranslation");
+        const repeatGap = document.getElementById("repeatGap");
+        const buildUp = document.getElementById("buildUp");
+
+        function escapeHtml(str) {
+            return String(str)
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;");
+        }
+
+        function reportSpeechFailure() {
+            if (selectedVoice && !selectedVoice.localService) setText(speechError, "speechFailedNetwork", { voice: selectedVoice.name });
+            else setText(speechError, "speechFailedGeneric");
+        }
+
+        // --- Text size ---
+        let fontScale = parseFloat(localStorage.getItem(FONT_SCALE_KEY)) || 1;
+        function applyFontScale() {
+            document.documentElement.style.setProperty("--font-scale", fontScale);
+            document.getElementById("fontSizeValue").textContent = `${Math.round(fontScale * 100)}%`;
+        }
+        function setFontScale(next) {
+            fontScale = Math.min(FONT_SCALE_MAX, Math.max(FONT_SCALE_MIN, next));
+            localStorage.setItem(FONT_SCALE_KEY, fontScale);
+            applyFontScale();
+        }
+        document.getElementById("fontIncrease").addEventListener("click", () => setFontScale(fontScale + FONT_SCALE_STEP));
+        document.getElementById("fontDecrease").addEventListener("click", () => setFontScale(fontScale - FONT_SCALE_STEP));
+        document.getElementById("fontReset").addEventListener("click", () => setFontScale(1));
+        applyFontScale();
+
+        // --- Voices: prefer a local fr-CA one ---
+        function populateVoices() {
+            frenchVoices = speechSynthesis.getVoices().filter(v => v.lang.toLowerCase().startsWith("fr"));
+            if (frenchVoices.length === 0) {
+                voiceSelect.innerHTML = `<option value="" data-i18n="noFrenchVoice">${t("noFrenchVoice")}</option>`;
+                setText(voiceIndicator, "noFrenchVoiceHint");
+                selectedVoice = null;
+                return;
+            }
+            voiceSelect.innerHTML = frenchVoices
+                .map(v => `<option value="${escapeHtml(v.voiceURI)}">${escapeHtml(v.name)} (${escapeHtml(v.lang)})</option>`)
+                .join("");
+            const savedURI = localStorage.getItem(VOICE_STORAGE_KEY);
+            selectedVoice = frenchVoices.find(v => v.voiceURI === savedURI)
+                || frenchVoices.find(v => v.lang.toLowerCase() === "fr-ca" && v.localService)
+                || frenchVoices.find(v => v.lang.toLowerCase() === "fr-ca")
+                || frenchVoices.find(v => v.localService)
+                || frenchVoices[0];
+            voiceSelect.value = selectedVoice.voiceURI;
+            describeSelectedVoice();
+        }
+        function describeSelectedVoice() {
+            if (!selectedVoice) return;
+            setText(voiceIndicator, selectedVoice.localService ? "usingVoice" : "usingNetworkVoice",
+                { voice: `${selectedVoice.name} (${selectedVoice.lang})` });
+        }
+        voiceSelect.addEventListener("change", () => {
+            selectedVoice = frenchVoices.find(v => v.voiceURI === voiceSelect.value) || null;
+            if (selectedVoice) {
+                localStorage.setItem(VOICE_STORAGE_KEY, selectedVoice.voiceURI);
+                describeSelectedVoice();
+            }
+        });
+        populateVoices();
+        if (speechSynthesis.onvoiceschanged !== undefined) speechSynthesis.onvoiceschanged = populateVoices;
+
+        // --- Speed ---
+        const speechRateInput = document.getElementById("speechRate");
+        const speechRateValue = document.getElementById("speechRateValue");
+        let speechRate = parseFloat(localStorage.getItem(SPEECH_RATE_KEY)) || 1;
+        function applySpeechRate() {
+            speechRateInput.value = speechRate;
+            speechRateValue.textContent = `${Math.round(speechRate * 100)}%`;
+        }
+        speechRateInput.addEventListener("input", () => {
+            speechRate = parseFloat(speechRateInput.value);
+            localStorage.setItem(SPEECH_RATE_KEY, speechRate);
+            applySpeechRate();
+        });
+        applySpeechRate();
+
+        // --- Speech (with the same keep-alive and stall retry as the other pages) ---
+        const pendingUtterances = [];
+        const STALL_TIMEOUT_MS = 1500;
+        const MAX_SPEAK_ATTEMPTS = 3;
+
+        function speak(text) {
+            return new Promise(resolve => {
+                if (!text || !text.trim()) { resolve(); return; }
+                let attempt = 0;
+                const attemptSpeak = () => {
+                    attempt++;
+                    const utterance = new SpeechSynthesisUtterance(text);
+                    utterance.lang = selectedVoice ? selectedVoice.lang : "fr-CA";
+                    utterance.rate = speechRate;
+                    if (selectedVoice) utterance.voice = selectedVoice;
+                    pendingUtterances.push(utterance);
+
+                    let settled = false;
+                    let started = false;
+                    let stallTimer = null;
+                    const forget = () => {
+                        const i = pendingUtterances.indexOf(utterance);
+                        if (i !== -1) pendingUtterances.splice(i, 1);
+                        clearTimeout(stallTimer);
+                    };
+                    const checkStall = () => {
+                        if (started || settled) return;
+                        if (speechSynthesis.speaking) { stallTimer = setTimeout(checkStall, STALL_TIMEOUT_MS); return; }
+                        settled = true;
+                        forget();
+                        speechSynthesis.cancel();
+                        if (attempt < MAX_SPEAK_ATTEMPTS) attemptSpeak();
+                        else { reportSpeechFailure(); resolve(); }
+                    };
+                    stallTimer = setTimeout(checkStall, STALL_TIMEOUT_MS);
+
+                    utterance.onstart = () => { started = true; };
+                    utterance.onend = () => {
+                        if (settled) return;
+                        settled = true;
+                        forget();
+                        clearText(speechError);
+                        resolve();
+                    };
+                    utterance.onerror = event => {
+                        if (settled) return;
+                        settled = true;
+                        forget();
+                        if (event.error === "interrupted" || event.error === "canceled") resolve();
+                        else if (!started && attempt < MAX_SPEAK_ATTEMPTS) attemptSpeak();
+                        else { reportSpeechFailure(); resolve(); }
+                    };
+                    speechSynthesis.speak(utterance);
+                };
+                attemptSpeak();
+            });
+        }
+
+        // --- Hiding words ---
+        // A word is letters/digits, with ' or - inside it (« j'habite », « peut-être »).
+        const WORD = /([\p{L}\p{M}\p{N}]+(?:['’\-][\p{L}\p{M}\p{N}]+)*)/u;
+
+        // The same seed hides the same words, so the gaps don't jump around on every redraw.
+        function pseudoRandom(lineIndex, wordIndex) {
+            let x = (gapSeed * 2654435761 + lineIndex * 40503 + wordIndex * 9973) >>> 0;
+            x ^= x >>> 15; x = Math.imul(x, 2246822519) >>> 0;
+            x ^= x >>> 13; x = Math.imul(x, 3266489917) >>> 0;
+            x ^= x >>> 16;
+            return (x >>> 0) / 4294967296;
+        }
+
+        function isHidden(lineIndex, wordIndex) {
+            if (level >= 3) return true;
+            return pseudoRandom(lineIndex, wordIndex) < HIDE_SHARE[level];
+        }
+
+        function blankFor(word) {
+            const letters = [...word];
+            if (level === 3) return letters[0] + letters.slice(1).map(ch => (/['’\-]/.test(ch) ? ch : "_")).join("");
+            return letters.map(ch => (/['’\-]/.test(ch) ? ch : "_")).join("");
+        }
+
+        function renderLineFr(line, lineIndex) {
+            let wordIndex = 0;
+            const html = line.fr.split(WORD).map((part, i) => {
+                if (i % 2 === 0) return escapeHtml(part);
+                const index = wordIndex++;
+                if (!isHidden(lineIndex, index)) return escapeHtml(part);
+                return `<button type="button" class="blank" data-word="${escapeHtml(part)}" data-blank="${escapeHtml(blankFor(part))}"
+                    data-i18n-attr="aria-label:hiddenWord">${escapeHtml(blankFor(part))}</button>`;
+            }).join("");
+            const speaker = line.speaker ? `<span class="speaker">${escapeHtml(line.speaker)}:</span>` : "";
+            return speaker + html;
+        }
+
+        function render() {
+            const container = document.getElementById("lines");
+            container.innerHTML = lines.map((line, index) => `
+                <div class="line" data-index="${index}">
+                    <button type="button" class="button is-small is-light play-line" data-index="${index}"
+                        data-i18n-attr="aria-label:hearLine" data-i18n-vars='{"n":${index + 1}}'>🔊</button>
+                    <div class="line-body">
+                        <div class="line-fr" lang="fr">${renderLineFr(line, index)}</div>
+                        <div class="line-tr" ${contentAttrs(line)}></div>
+                    </div>
+                </div>`).join("");
+            container.querySelectorAll(".play-line").forEach(button => {
+                const index = Number(button.dataset.index);
+                button.addEventListener("click", () => play([[index]]));
+            });
+            container.querySelectorAll(".blank").forEach(blank => {
+                blank.addEventListener("click", () => {
+                    const revealed = blank.classList.toggle("revealed");
+                    blank.textContent = revealed ? blank.dataset.word : blank.dataset.blank;
+                });
+            });
+            applyTranslations(container);
+            applyTranslationToggle();
+            renderLevels();
+        }
+
+        function renderLevels() {
+            const levels = document.getElementById("levels");
+            levels.innerHTML = Array.from({ length: LEVELS }, (_, i) =>
+                `<button type="button" class="button is-small${i === level ? " is-selected" : ""}" data-level="${i}"
+                    aria-pressed="${i === level}" data-i18n="level${i}"></button>`).join("");
+            levels.querySelectorAll("button").forEach(button => button.addEventListener("click", () => {
+                level = Number(button.dataset.level);
+                localStorage.setItem(LEVEL_KEY, level);
+                render();
+            }));
+            applyTranslations(levels);
+            document.getElementById("newGaps").disabled = level === 0;
+            document.getElementById("revealAll").disabled = level === 0;
+        }
+
+        // Translation only means the French is gone, so the translation has to show.
+        function applyTranslationToggle() {
+            const show = showTranslation.checked || level === 4;
+            document.querySelectorAll(".line-tr").forEach(el => el.classList.toggle("hidden", !show));
+        }
+
+        document.getElementById("newGaps").addEventListener("click", () => { gapSeed++; render(); });
+        document.getElementById("revealAll").addEventListener("click", () => {
+            document.querySelectorAll(".blank").forEach(blank => {
+                blank.classList.add("revealed");
+                blank.textContent = blank.dataset.word;
+            });
+        });
+
+        showTranslation.checked = localStorage.getItem(SHOW_TRANSLATION_KEY) === "true";
+        showTranslation.addEventListener("change", () => { localStorage.setItem(SHOW_TRANSLATION_KEY, showTranslation.checked); applyTranslationToggle(); });
+        repeatGap.checked = localStorage.getItem(REPEAT_GAP_KEY) === "true";
+        repeatGap.addEventListener("change", () => localStorage.setItem(REPEAT_GAP_KEY, repeatGap.checked));
+        buildUp.checked = localStorage.getItem(BUILD_UP_KEY) === "true";
+        buildUp.addEventListener("change", () => localStorage.setItem(BUILD_UP_KEY, buildUp.checked));
+
+        // --- Playback ---
+        // play() takes groups of line indexes. After each line (or, when building up,
+        // after each group) it can pause as long as the speech took, so there's time to repeat.
+        let playbackRun = 0;
+        const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
+
+        function setPlaying(index) {
+            document.querySelectorAll(".line").forEach(el =>
+                el.classList.toggle("playing", Number(el.dataset.index) === index));
+        }
+
+        function stopPlayback() {
+            playbackRun++;
+            speechSynthesis.cancel();
+            setPlaying(-1);
+            stopButton.disabled = true;
+        }
+
+        async function play(groups) {
+            stopPlayback();
+            const run = playbackRun;
+            stopButton.disabled = false;
+            const several = groups.length > 1 || groups[0].length > 1;
+            for (const group of groups) {
+                const groupStarted = Date.now();
+                for (const index of group) {
+                    if (run !== playbackRun) return;
+                    setPlaying(index);
+                    const started = Date.now();
+                    await speak(lines[index].fr);
+                    if (run !== playbackRun) return;
+                    if (repeatGap.checked && several && !buildUp.checked) await wait(Date.now() - started + 500);
+                }
+                if (run !== playbackRun) return;
+                if (repeatGap.checked && buildUp.checked && groups.length > 1) await wait(Date.now() - groupStarted + 700);
+                else if (buildUp.checked) await wait(700);
+            }
+            if (run === playbackRun) stopPlayback();
+        }
+
+        playButton.addEventListener("click", () => {
+            const all = lines.map((_, i) => i);
+            play(buildUp.checked ? all.map((_, i) => all.slice(0, i + 1)) : [all]);
+        });
+        stopButton.addEventListener("click", stopPlayback);
+
+        // --- Loading a text ---
+        function renderVocab(vocab) {
+            const container = document.getElementById("vocab");
+            container.innerHTML = (vocab || [])
+                .map(v => `<button type="button" class="tag is-light" data-fr="${escapeHtml(v.fr)}">🔊 <span lang="fr">${escapeHtml(v.fr)}</span>&nbsp;— <span ${contentAttrs(v)}></span></button>`)
+                .join("");
+            container.querySelectorAll(".tag").forEach(tag => tag.addEventListener("click", () => {
+                stopPlayback();
+                speak(tag.dataset.fr.replace(/\s*\([^)]*\)/g, ""));
+            }));
+            applyTranslations(container);
+        }
+
+        function loadText(data) {
+            stopPlayback();
+            lines = data.lines || [];
+            gapSeed = 1;
+            const title = document.getElementById("textTitle");
+            title.innerHTML = `<span ${contentAttrs(data.title || "")}></span>`;
+            const note = document.getElementById("note");
+            note.innerHTML = data.note ? `<span ${contentAttrs(data.note)}></span>` : "";
+            note.classList.toggle("hidden", !data.note);
+            applyTranslations(title);
+            applyTranslations(note);
+            renderVocab(data.vocab);
+            render();
+            document.getElementById("textView").classList.remove("hidden");
+        }
+
+        mountLibrarySelect(document.getElementById("library"), "byheart", "pickText", text => loadText(JSON.parse(text)));
+
+        document.getElementById("fileInput").addEventListener("change", async function () {
+            const file = this.files[0];
+            if (!file) return;
+            loadText(JSON.parse(await file.text()));
+        });
+    </script>
+</body>
+</html>

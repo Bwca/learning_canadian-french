@@ -1,0 +1,115 @@
+{
+ "title": {
+  "en": "At the café",
+  "uk": "У кав'ярні"
+ },
+ "note": {
+  "en": "Learn both parts, so you can order and also understand what you'll be asked.",
+  "uk": "Вивчіть обидві ролі: так ви зможете і замовити, і зрозуміти, що вас запитають."
+ },
+ "lines": [
+  {
+   "speaker": "Paul",
+   "fr": "Bonjour! Qu'est-ce que je vous sers?",
+   "en": "Hello! What can I get you?",
+   "uk": "Добрий день! Що вам подати?"
+  },
+  {
+   "speaker": "Olena",
+   "fr": "Bonjour! Un café au lait, s'il vous plaît.",
+   "en": "Hello! A café au lait, please.",
+   "uk": "Добрий день! Каву з молоком, будь ласка."
+  },
+  {
+   "speaker": "Paul",
+   "fr": "Petit ou grand?",
+   "en": "Small or large?",
+   "uk": "Маленьку чи велику?"
+  },
+  {
+   "speaker": "Olena",
+   "fr": "Grand, s'il vous plaît. Et un croissant aussi.",
+   "en": "Large, please. And a croissant too.",
+   "uk": "Велику, будь ласка. І ще круасан."
+  },
+  {
+   "speaker": "Paul",
+   "fr": "Pour ici ou pour emporter?",
+   "en": "For here or to go?",
+   "uk": "Тут чи з собою?"
+  },
+  {
+   "speaker": "Olena",
+   "fr": "Pour emporter.",
+   "en": "To go.",
+   "uk": "З собою."
+  },
+  {
+   "speaker": "Paul",
+   "fr": "Ça fait six dollars cinquante.",
+   "en": "That's six fifty.",
+   "uk": "З вас шість доларів п'ятдесят."
+  },
+  {
+   "speaker": "Olena",
+   "fr": "Je peux payer par carte?",
+   "en": "Can I pay by card?",
+   "uk": "Можна оплатити карткою?"
+  },
+  {
+   "speaker": "Paul",
+   "fr": "Bien sûr. Voilà!",
+   "en": "Of course. There you go!",
+   "uk": "Звісно. Прошу!"
+  },
+  {
+   "speaker": "Olena",
+   "fr": "Merci, bonne journée!",
+   "en": "Thanks, have a nice day!",
+   "uk": "Дякую, гарного дня!"
+  },
+  {
+   "speaker": "Paul",
+   "fr": "Vous aussi!",
+   "en": "You too!",
+   "uk": "І вам!"
+  }
+ ],
+ "vocab": [
+  {
+   "fr": "servir",
+   "en": "to serve",
+   "uk": "подавати"
+  },
+  {
+   "fr": "le café au lait",
+   "en": "coffee with milk",
+   "uk": "кава з молоком"
+  },
+  {
+   "fr": "pour emporter",
+   "en": "to go, takeout",
+   "uk": "з собою"
+  },
+  {
+   "fr": "ça fait",
+   "en": "that comes to",
+   "uk": "з вас, разом"
+  },
+  {
+   "fr": "payer par carte",
+   "en": "to pay by card",
+   "uk": "платити карткою"
+  },
+  {
+   "fr": "bien sûr",
+   "en": "of course",
+   "uk": "звісно"
+  },
+  {
+   "fr": "voilà",
+   "en": "there you go",
+   "uk": "прошу, ось"
+  }
+ ]
+}

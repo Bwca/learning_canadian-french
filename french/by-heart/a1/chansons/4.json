@@ -1,0 +1,94 @@
+{
+ "title": {
+  "en": "Alouette (traditional song)",
+  "uk": "Alouette (народна пісня)"
+ },
+ "note": {
+  "en": "A Québec folk song from the fur-trade era, great for body parts: each verse adds one (la tête, le bec, le cou…).",
+  "uk": "Квебекська народна пісня часів торгівлі хутром, добра для вивчення частин тіла: кожен куплет додає ще одну (la tête, le bec, le cou…)."
+ },
+ "lines": [
+  {
+   "fr": "Alouette, gentille alouette,",
+   "en": "Lark, lovely lark,",
+   "uk": "Жайворонку, милий жайворонку,"
+  },
+  {
+   "fr": "Alouette, je te plumerai.",
+   "en": "Lark, I'll pluck your feathers.",
+   "uk": "Жайворонку, я тебе обскубу."
+  },
+  {
+   "fr": "Je te plumerai la tête,",
+   "en": "I'll pluck your head,",
+   "uk": "Обскубу тобі голівку,"
+  },
+  {
+   "fr": "Je te plumerai la tête,",
+   "en": "I'll pluck your head,",
+   "uk": "Обскубу тобі голівку,"
+  },
+  {
+   "fr": "Et la tête, et la tête,",
+   "en": "And the head, and the head,",
+   "uk": "І голівку, і голівку,"
+  },
+  {
+   "fr": "Alouette, alouette, oh!",
+   "en": "Lark, lark, oh!",
+   "uk": "Жайворонку, жайворонку, ой!"
+  },
+  {
+   "fr": "Je te plumerai le bec,",
+   "en": "I'll pluck your beak,",
+   "uk": "Обскубу тобі дзьобик,"
+  },
+  {
+   "fr": "Je te plumerai le bec,",
+   "en": "I'll pluck your beak,",
+   "uk": "Обскубу тобі дзьобик,"
+  },
+  {
+   "fr": "Et le bec, et la tête,",
+   "en": "And the beak, and the head,",
+   "uk": "І дзьобик, і голівку,"
+  },
+  {
+   "fr": "Alouette, alouette, oh!",
+   "en": "Lark, lark, oh!",
+   "uk": "Жайворонку, жайворонку, ой!"
+  }
+ ],
+ "vocab": [
+  {
+   "fr": "l'alouette (f.)",
+   "en": "lark",
+   "uk": "жайворонок"
+  },
+  {
+   "fr": "gentil, gentille",
+   "en": "nice, lovely",
+   "uk": "милий"
+  },
+  {
+   "fr": "plumer",
+   "en": "to pluck",
+   "uk": "скубти пір'я"
+  },
+  {
+   "fr": "je te plumerai",
+   "en": "I will pluck you (future tense)",
+   "uk": "я тебе обскубу (майбутній час)"
+  },
+  {
+   "fr": "la tête",
+   "en": "head",
+   "uk": "голова"
+  },
+  {
+   "fr": "le bec",
+   "en": "beak",
+   "uk": "дзьоб"
+  }
+ ]
+}

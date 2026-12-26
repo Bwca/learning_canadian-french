@@ -1,0 +1,124 @@
+{
+ "title": {
+  "en": "Making an appointment by phone",
+  "uk": "Запис до лікаря телефоном"
+ },
+ "note": {
+  "en": "Swap in your own name, city and details once you know it — then it's your own text.",
+  "uk": "Коли вивчите, підставте своє ім'я, місто й інші подробиці — і текст стане вашим власним."
+ },
+ "lines": [
+  {
+   "speaker": "Julie",
+   "fr": "Clinique Saint-Denis, bonjour!",
+   "en": "Saint-Denis Clinic, hello!",
+   "uk": "Клініка Сен-Дені, добрий день!"
+  },
+  {
+   "speaker": "Olena",
+   "fr": "Bonjour, je voudrais prendre un rendez-vous avec le docteur Roy.",
+   "en": "Hello, I'd like to make an appointment with Doctor Roy.",
+   "uk": "Добрий день, я хотіла б записатися на прийом до доктора Руа."
+  },
+  {
+   "speaker": "Julie",
+   "fr": "Oui. Quel est votre nom, s'il vous plaît?",
+   "en": "Yes. What's your name, please?",
+   "uk": "Так. Як вас звати, будь ласка?"
+  },
+  {
+   "speaker": "Olena",
+   "fr": "Olena Kovalenko.",
+   "en": "Olena Kovalenko.",
+   "uk": "Олена Коваленко."
+  },
+  {
+   "speaker": "Julie",
+   "fr": "Est-ce que mardi à dix heures, ça vous va?",
+   "en": "Does Tuesday at ten suit you?",
+   "uk": "Вівторок о десятій вам підходить?"
+  },
+  {
+   "speaker": "Olena",
+   "fr": "Mardi, je travaille. Est-ce que vous avez quelque chose jeudi?",
+   "en": "On Tuesday I work. Do you have anything on Thursday?",
+   "uk": "У вівторок я працюю. У вас є щось на четвер?"
+  },
+  {
+   "speaker": "Julie",
+   "fr": "Jeudi à quatre heures et quart?",
+   "en": "Thursday at a quarter past four?",
+   "uk": "У четвер о чверть на п'яту?"
+  },
+  {
+   "speaker": "Olena",
+   "fr": "Parfait!",
+   "en": "Perfect!",
+   "uk": "Чудово!"
+  },
+  {
+   "speaker": "Julie",
+   "fr": "N'oubliez pas votre carte d'assurance maladie.",
+   "en": "Don't forget your health insurance card.",
+   "uk": "Не забудьте картку медичного страхування."
+  },
+  {
+   "speaker": "Olena",
+   "fr": "D'accord. Merci, au revoir!",
+   "en": "OK. Thank you, goodbye!",
+   "uk": "Добре. Дякую, до побачення!"
+  }
+ ],
+ "vocab": [
+  {
+   "fr": "la clinique",
+   "en": "clinic",
+   "uk": "клініка"
+  },
+  {
+   "fr": "je voudrais",
+   "en": "I would like",
+   "uk": "я хотів би, я хотіла б"
+  },
+  {
+   "fr": "prendre un rendez-vous",
+   "en": "to make an appointment",
+   "uk": "записатися на прийом"
+  },
+  {
+   "fr": "ça vous va?",
+   "en": "does that suit you?",
+   "uk": "вам підходить?"
+  },
+  {
+   "fr": "quelque chose",
+   "en": "something, anything",
+   "uk": "щось"
+  },
+  {
+   "fr": "et quart",
+   "en": "a quarter past",
+   "uk": "чверть на (наступну)"
+  },
+  {
+   "fr": "parfait",
+   "en": "perfect",
+   "uk": "чудово"
+  },
+  {
+   "fr": "oublier",
+   "en": "to forget",
+   "uk": "забувати"
+  },
+  {
+   "fr": "la carte d'assurance maladie",
+   "en": "health insurance card (the Québec RAMQ card)",
+   "uk": "картка медичного страхування (квебекська картка RAMQ)"
+  },
+  {
+   "fr": "d'accord",
+   "en": "OK, all right",
+   "uk": "добре, гаразд"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "title": {
+  "en": "My day",
+  "uk": "Мій день"
+ },
+ "note": {
+  "en": "Swap in your own name, city and details once you know it — then it's your own text.",
+  "uk": "Коли вивчите, підставте своє ім'я, місто й інші подробиці — і текст стане вашим власним."
+ },
+ "lines": [
+  {
+   "fr": "Je me lève à six heures et demie.",
+   "en": "I get up at half past six.",
+   "uk": "Я встаю о пів на сьому."
+  },
+  {
+   "fr": "Je prends une douche et je déjeune avec ma famille.",
+   "en": "I take a shower and have breakfast with my family.",
+   "uk": "Я приймаю душ і снідаю з родиною."
+  },
+  {
+   "fr": "Je pars au travail à sept heures et demie.",
+   "en": "I leave for work at half past seven.",
+   "uk": "Я йду на роботу о пів на восьму."
+  },
+  {
+   "fr": "Je prends l'autobus, puis le métro.",
+   "en": "I take the bus, then the metro.",
+   "uk": "Я їду автобусом, потім метро."
+  },
+  {
+   "fr": "Je travaille de huit heures à quatre heures.",
+   "en": "I work from eight to four.",
+   "uk": "Я працюю з восьмої до четвертої."
+  },
+  {
+   "fr": "À midi, je dîne avec mes collègues.",
+   "en": "At noon, I have lunch with my colleagues.",
+   "uk": "Опівдні я обідаю з колегами."
+  },
+  {
+   "fr": "Le soir, je soupe à la maison et je fais mes devoirs de français.",
+   "en": "In the evening, I have supper at home and do my French homework.",
+   "uk": "Увечері я вечеряю вдома й роблю домашнє завдання з французької."
+  },
+  {
+   "fr": "Je me couche vers dix heures et demie.",
+   "en": "I go to bed at around half past ten.",
+   "uk": "Я лягаю спати десь о пів на одинадцяту."
+  }
+ ],
+ "vocab": [
+  {
+   "fr": "se lever",
+   "en": "to get up",
+   "uk": "вставати"
+  },
+  {
+   "fr": "et demie",
+   "en": "half past",
+   "uk": "пів на (наступну)"
+  },
+  {
+   "fr": "déjeuner",
+   "en": "to have breakfast (Québec; France: prendre le petit-déjeuner)",
+   "uk": "снідати (у Квебеку; у Франції: prendre le petit-déjeuner)"
+  },
+  {
+   "fr": "partir au travail",
+   "en": "to leave for work",
+   "uk": "йти на роботу"
+  },
+  {
+   "fr": "l'autobus (m.)",
+   "en": "bus (Québec; France: le bus)",
+   "uk": "автобус (у Квебеку; у Франції: le bus)"
+  },
+  {
+   "fr": "dîner",
+   "en": "to have lunch (Québec; France: déjeuner)",
+   "uk": "обідати (у Квебеку; у Франції: déjeuner)"
+  },
+  {
+   "fr": "le, la collègue",
+   "en": "colleague",
+   "uk": "колега"
+  },
+  {
+   "fr": "souper",
+   "en": "to have supper (Québec; France: dîner)",
+   "uk": "вечеряти (у Квебеку; у Франції: dîner)"
+  },
+  {
+   "fr": "les devoirs (m.)",
+   "en": "homework",
+   "uk": "домашнє завдання"
+  },
+  {
+   "fr": "se coucher",
+   "en": "to go to bed",
+   "uk": "лягати спати"
+  },
+  {
+   "fr": "vers",
+   "en": "around, at about (a time)",
+   "uk": "близько, десь о"
+  }
+ ]
+}

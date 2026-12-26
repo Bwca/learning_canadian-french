@@ -1,0 +1,99 @@
+{
+ "title": {
+  "en": "Au clair de la lune (traditional song)",
+  "uk": "Au clair de la lune (народна пісня)"
+ },
+ "note": {
+  "en": "An 18th-century lullaby. Pierrot is a clown character; the singer needs his quill and some light to write a note.",
+  "uk": "Колискова XVIII століття. П'єро — персонаж-клоун; співакові треба його перо й вогонь, щоб написати записку."
+ },
+ "lines": [
+  {
+   "fr": "Au clair de la lune,",
+   "en": "By the light of the moon,",
+   "uk": "При світлі місяця,"
+  },
+  {
+   "fr": "Mon ami Pierrot,",
+   "en": "My friend Pierrot,",
+   "uk": "Мій друже П'єро,"
+  },
+  {
+   "fr": "Prête-moi ta plume",
+   "en": "Lend me your quill",
+   "uk": "Позич мені своє перо,"
+  },
+  {
+   "fr": "Pour écrire un mot.",
+   "en": "To write a note.",
+   "uk": "Щоб написати записку."
+  },
+  {
+   "fr": "Ma chandelle est morte,",
+   "en": "My candle has gone out,",
+   "uk": "Моя свічка згасла,"
+  },
+  {
+   "fr": "Je n'ai plus de feu.",
+   "en": "I have no more fire.",
+   "uk": "У мене більше нема вогню."
+  },
+  {
+   "fr": "Ouvre-moi ta porte,",
+   "en": "Open your door to me,",
+   "uk": "Відчини мені двері,"
+  },
+  {
+   "fr": "Pour l'amour de Dieu.",
+   "en": "For the love of God.",
+   "uk": "Заради Бога."
+  }
+ ],
+ "vocab": [
+  {
+   "fr": "au clair de la lune",
+   "en": "by moonlight",
+   "uk": "при світлі місяця"
+  },
+  {
+   "fr": "prêter",
+   "en": "to lend",
+   "uk": "позичати"
+  },
+  {
+   "fr": "la plume",
+   "en": "quill, feather",
+   "uk": "перо"
+  },
+  {
+   "fr": "le mot",
+   "en": "word, short note",
+   "uk": "слово, записка"
+  },
+  {
+   "fr": "la chandelle",
+   "en": "candle",
+   "uk": "свічка"
+  },
+  {
+   "fr": "mort, morte",
+   "en": "dead (here: gone out)",
+   "uk": "мертвий (тут: згасла)"
+  },
+  {
+   "fr": "le feu",
+   "en": "fire",
+   "uk": "вогонь"
+  },
+  {
+   "fr": "ouvrir",
+   "en": "to open",
+   "uk": "відчиняти"
+  },
+  {
+   "fr": "la porte",
+   "en": "door",
+   "uk": "двері"
+  }
+ ]
+}

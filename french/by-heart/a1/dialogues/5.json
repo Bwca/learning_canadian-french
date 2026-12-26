@@ -1,0 +1,115 @@
+{
+ "title": {
+  "en": "At the dépanneur",
+  "uk": "У магазинчику біля дому"
+ },
+ "lines": [
+  {
+   "speaker": "Paul",
+   "fr": "Bonjour!",
+   "en": "Hello!",
+   "uk": "Добрий день!"
+  },
+  {
+   "speaker": "Olena",
+   "fr": "Bonjour! Est-ce que vous avez du lait?",
+   "en": "Hello! Do you have any milk?",
+   "uk": "Добрий день! У вас є молоко?"
+  },
+  {
+   "speaker": "Paul",
+   "fr": "Oui, dans le frigo, au fond, à droite.",
+   "en": "Yes, in the fridge, at the back, on the right.",
+   "uk": "Так, у холодильнику, в глибині, праворуч."
+  },
+  {
+   "speaker": "Olena",
+   "fr": "Merci. Et du pain?",
+   "en": "Thanks. And bread?",
+   "uk": "Дякую. А хліб?"
+  },
+  {
+   "speaker": "Paul",
+   "fr": "Non, désolé, on n'a plus de pain aujourd'hui.",
+   "en": "No, sorry, we're out of bread today.",
+   "uk": "Ні, на жаль, хліба сьогодні вже нема."
+  },
+  {
+   "speaker": "Olena",
+   "fr": "Pas grave. Je prends le lait et une bouteille d'eau.",
+   "en": "No problem. I'll take the milk and a bottle of water.",
+   "uk": "Нічого страшного. Я візьму молоко й пляшку води."
+  },
+  {
+   "speaker": "Paul",
+   "fr": "Ça fait quatre dollars vingt-cinq. Vous voulez un sac?",
+   "en": "That's four twenty-five. Would you like a bag?",
+   "uk": "З вас чотири долари двадцять п'ять. Вам потрібен пакет?"
+  },
+  {
+   "speaker": "Olena",
+   "fr": "Non merci, j'ai mon sac.",
+   "en": "No thanks, I have my bag.",
+   "uk": "Ні, дякую, у мене є своя сумка."
+  },
+  {
+   "speaker": "Paul",
+   "fr": "Parfait. Bonne journée!",
+   "en": "Great. Have a nice day!",
+   "uk": "Чудово. Гарного дня!"
+  },
+  {
+   "speaker": "Olena",
+   "fr": "Merci, vous aussi!",
+   "en": "Thanks, you too!",
+   "uk": "Дякую, і вам!"
+  }
+ ],
+ "vocab": [
+  {
+   "fr": "le dépanneur",
+   "en": "corner store (Québec; France: l'épicerie)",
+   "uk": "магазинчик біля дому (у Квебеку; у Франції: l'épicerie)"
+  },
+  {
+   "fr": "le frigo",
+   "en": "fridge",
+   "uk": "холодильник"
+  },
+  {
+   "fr": "au fond",
+   "en": "at the back",
+   "uk": "в глибині"
+  },
+  {
+   "fr": "à droite",
+   "en": "on the right",
+   "uk": "праворуч"
+  },
+  {
+   "fr": "désolé",
+   "en": "sorry",
+   "uk": "на жаль, перепрошую"
+  },
+  {
+   "fr": "ne… plus de",
+   "en": "no more, out of",
+   "uk": "більше нема"
+  },
+  {
+   "fr": "pas grave",
+   "en": "no problem, never mind",
+   "uk": "нічого страшного"
+  },
+  {
+   "fr": "la bouteille",
+   "en": "bottle",
+   "uk": "пляшка"
+  },
+  {
+   "fr": "le sac",
+   "en": "bag",
+   "uk": "пакет, сумка"
+  }
+ ]
+}

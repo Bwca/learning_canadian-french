@@ -1,0 +1,114 @@
+{
+ "title": {
+  "en": "Why I'm learning French",
+  "uk": "Чому я вчу французьку"
+ },
+ "note": {
+  "en": "Swap in your own name, city and details once you know it — then it's your own text.",
+  "uk": "Коли вивчите, підставте своє ім'я, місто й інші подробиці — і текст стане вашим власним."
+ },
+ "lines": [
+  {
+   "fr": "J'apprends le français pour trois raisons.",
+   "en": "I'm learning French for three reasons.",
+   "uk": "Я вчу французьку з трьох причин."
+  },
+  {
+   "fr": "D'abord, j'habite au Québec, et ici, on parle français.",
+   "en": "First, I live in Québec, and here people speak French.",
+   "uk": "По-перше, я живу в Квебеку, а тут говорять французькою."
+  },
+  {
+   "fr": "Ensuite, je veux trouver un bon emploi.",
+   "en": "Next, I want to find a good job.",
+   "uk": "По-друге, я хочу знайти добру роботу."
+  },
+  {
+   "fr": "En plus, je veux parler avec mes voisins.",
+   "en": "Also, I want to talk with my neighbours.",
+   "uk": "До того ж я хочу розмовляти із сусідами."
+  },
+  {
+   "fr": "C'est difficile, mais j'aime ça.",
+   "en": "It's hard, but I like it.",
+   "uk": "Це складно, але мені подобається."
+  },
+  {
+   "fr": "Chaque jour, j'écoute la radio et je lis un peu.",
+   "en": "Every day, I listen to the radio and read a little.",
+   "uk": "Щодня я слухаю радіо й трохи читаю."
+  },
+  {
+   "fr": "Je fais des erreurs, mais ce n'est pas grave.",
+   "en": "I make mistakes, but it doesn't matter.",
+   "uk": "Я роблю помилки, але це не страшно."
+  },
+  {
+   "fr": "Petit à petit, je fais des progrès!",
+   "en": "Little by little, I'm making progress!",
+   "uk": "Потроху я роблю успіхи!"
+  }
+ ],
+ "vocab": [
+  {
+   "fr": "la raison",
+   "en": "reason",
+   "uk": "причина"
+  },
+  {
+   "fr": "d'abord",
+   "en": "first",
+   "uk": "по-перше, спершу"
+  },
+  {
+   "fr": "on parle français",
+   "en": "people speak French",
+   "uk": "говорять французькою"
+  },
+  {
+   "fr": "ensuite",
+   "en": "next, then",
+   "uk": "потім, по-друге"
+  },
+  {
+   "fr": "l'emploi (m.)",
+   "en": "job",
+   "uk": "робота, посада"
+  },
+  {
+   "fr": "en plus",
+   "en": "also, on top of that",
+   "uk": "до того ж"
+  },
+  {
+   "fr": "le voisin, la voisine",
+   "en": "neighbour",
+   "uk": "сусід, сусідка"
+  },
+  {
+   "fr": "j'aime ça",
+   "en": "I like it",
+   "uk": "мені це подобається"
+  },
+  {
+   "fr": "faire des erreurs",
+   "en": "to make mistakes",
+   "uk": "робити помилки"
+  },
+  {
+   "fr": "ce n'est pas grave",
+   "en": "it doesn't matter, no big deal",
+   "uk": "нічого страшного"
+  },
+  {
+   "fr": "petit à petit",
+   "en": "little by little",
+   "uk": "потроху"
+  },
+  {
+   "fr": "faire des progrès",
+   "en": "to make progress",
+   "uk": "робити успіхи"
+  }
+ ]
+}

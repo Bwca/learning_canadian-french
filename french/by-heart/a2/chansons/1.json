@@ -1,0 +1,149 @@
+{
+ "title": {
+  "en": "Ô Canada (national anthem, French words)",
+  "uk": "Ô Canada (державний гімн, французький текст)"
+ },
+ "note": {
+  "en": "The French words of the anthem (1880). They differ from the English ones and are old-fashioned and poetic; the translation is literal.",
+  "uk": "Французький текст гімну (1880). Він відрізняється від англійського і звучить старомодно й поетично; переклад дослівний."
+ },
+ "lines": [
+  {
+   "fr": "Ô Canada! Terre de nos aïeux,",
+   "en": "O Canada! Land of our ancestors,",
+   "uk": "О Канадо! Земле наших предків,"
+  },
+  {
+   "fr": "Ton front est ceint de fleurons glorieux!",
+   "en": "Your brow is wreathed with glorious flowers!",
+   "uk": "Твоє чоло увінчане славними квітами!"
+  },
+  {
+   "fr": "Car ton bras sait porter l'épée,",
+   "en": "For your arm knows how to wield the sword,",
+   "uk": "Бо твоя рука вміє тримати меч,"
+  },
+  {
+   "fr": "Il sait porter la croix!",
+   "en": "It knows how to carry the cross!",
+   "uk": "Вона вміє нести хрест!"
+  },
+  {
+   "fr": "Ton histoire est une épopée",
+   "en": "Your history is an epic",
+   "uk": "Твоя історія — це епопея"
+  },
+  {
+   "fr": "Des plus brillants exploits.",
+   "en": "Of the most brilliant deeds.",
+   "uk": "Найславетніших звитяг."
+  },
+  {
+   "fr": "Et ta valeur, de foi trempée,",
+   "en": "And your valour, steeped in faith,",
+   "uk": "І твоя доблесть, загартована вірою,"
+  },
+  {
+   "fr": "Protégera nos foyers et nos droits.",
+   "en": "Will protect our homes and our rights.",
+   "uk": "Захистить наші домівки й наші права."
+  },
+  {
+   "fr": "Protégera nos foyers et nos droits.",
+   "en": "Will protect our homes and our rights.",
+   "uk": "Захистить наші домівки й наші права."
+  }
+ ],
+ "vocab": [
+  {
+   "fr": "la terre",
+   "en": "land",
+   "uk": "земля"
+  },
+  {
+   "fr": "les aïeux (m.)",
+   "en": "ancestors",
+   "uk": "предки"
+  },
+  {
+   "fr": "le front",
+   "en": "forehead, brow",
+   "uk": "чоло"
+  },
+  {
+   "fr": "ceint de",
+   "en": "wreathed with",
+   "uk": "увінчаний"
+  },
+  {
+   "fr": "le fleuron",
+   "en": "flower (an ornament)",
+   "uk": "квітка (прикраса)"
+  },
+  {
+   "fr": "glorieux",
+   "en": "glorious",
+   "uk": "славний"
+  },
+  {
+   "fr": "car",
+   "en": "for, because",
+   "uk": "бо"
+  },
+  {
+   "fr": "le bras",
+   "en": "arm",
+   "uk": "рука"
+  },
+  {
+   "fr": "l'épée (f.)",
+   "en": "sword",
+   "uk": "меч"
+  },
+  {
+   "fr": "la croix",
+   "en": "cross",
+   "uk": "хрест"
+  },
+  {
+   "fr": "l'épopée (f.)",
+   "en": "epic",
+   "uk": "епопея"
+  },
+  {
+   "fr": "l'exploit (m.)",
+   "en": "feat, deed",
+   "uk": "подвиг, звитяга"
+  },
+  {
+   "fr": "la valeur",
+   "en": "valour, worth",
+   "uk": "доблесть"
+  },
+  {
+   "fr": "la foi",
+   "en": "faith",
+   "uk": "віра"
+  },
+  {
+   "fr": "trempé",
+   "en": "steeped, tempered",
+   "uk": "загартований"
+  },
+  {
+   "fr": "protéger",
+   "en": "to protect",
+   "uk": "захищати"
+  },
+  {
+   "fr": "le foyer",
+   "en": "home, hearth",
+   "uk": "домівка, вогнище"
+  },
+  {
+   "fr": "le droit",
+   "en": "right",
+   "uk": "право"
+  }
+ ]
+}

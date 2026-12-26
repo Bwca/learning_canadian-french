@@ -1,0 +1,104 @@
+{
+ "title": {
+  "en": "My family",
+  "uk": "Моя родина"
+ },
+ "note": {
+  "en": "Swap in your own name, city and details once you know it — then it's your own text.",
+  "uk": "Коли вивчите, підставте своє ім'я, місто й інші подробиці — і текст стане вашим власним."
+ },
+ "lines": [
+  {
+   "fr": "Nous sommes quatre dans ma famille.",
+   "en": "There are four of us in my family.",
+   "uk": "У моїй родині нас четверо."
+  },
+  {
+   "fr": "Mon mari s'appelle Andriy. Il est ingénieur.",
+   "en": "My husband's name is Andriy. He's an engineer.",
+   "uk": "Мого чоловіка звати Андрій. Він інженер."
+  },
+  {
+   "fr": "Nous avons deux enfants, un garçon et une fille.",
+   "en": "We have two children, a boy and a girl.",
+   "uk": "У нас двоє дітей, хлопчик і дівчинка."
+  },
+  {
+   "fr": "Mon fils a dix ans et ma fille a six ans.",
+   "en": "My son is ten and my daughter is six.",
+   "uk": "Моєму синові десять років, а доньці шість."
+  },
+  {
+   "fr": "Mes parents habitent encore en Ukraine.",
+   "en": "My parents still live in Ukraine.",
+   "uk": "Мої батьки досі живуть в Україні."
+  },
+  {
+   "fr": "Je leur téléphone chaque dimanche.",
+   "en": "I phone them every Sunday.",
+   "uk": "Я телефоную їм щонеділі."
+  },
+  {
+   "fr": "Ma sœur habite à Toronto avec son mari.",
+   "en": "My sister lives in Toronto with her husband.",
+   "uk": "Моя сестра живе в Торонто зі своїм чоловіком."
+  },
+  {
+   "fr": "Elle vient nous voir à Noël.",
+   "en": "She comes to see us at Christmas.",
+   "uk": "Вона приїжджає до нас на Різдво."
+  },
+  {
+   "fr": "J'aime beaucoup ma famille!",
+   "en": "I love my family very much!",
+   "uk": "Я дуже люблю свою родину!"
+  }
+ ],
+ "vocab": [
+  {
+   "fr": "nous sommes quatre",
+   "en": "there are four of us",
+   "uk": "нас четверо"
+  },
+  {
+   "fr": "le mari",
+   "en": "husband",
+   "uk": "чоловік"
+  },
+  {
+   "fr": "l'ingénieur",
+   "en": "engineer",
+   "uk": "інженер"
+  },
+  {
+   "fr": "avoir … ans",
+   "en": "to be … years old",
+   "uk": "мати … років"
+  },
+  {
+   "fr": "encore",
+   "en": "still",
+   "uk": "досі"
+  },
+  {
+   "fr": "téléphoner à",
+   "en": "to phone (someone) — so « leur »",
+   "uk": "телефонувати комусь — тому « leur »"
+  },
+  {
+   "fr": "chaque",
+   "en": "each, every",
+   "uk": "кожен"
+  },
+  {
+   "fr": "venir voir",
+   "en": "to come and see, to visit",
+   "uk": "приїжджати в гості"
+  },
+  {
+   "fr": "Noël",
+   "en": "Christmas",
+   "uk": "Різдво"
+  }
+ ]
+}

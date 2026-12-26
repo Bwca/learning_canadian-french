@@ -1,0 +1,54 @@
+{
+ "title": {
+  "en": "Frère Jacques (traditional song)",
+  "uk": "Frère Jacques (народна пісня)"
+ },
+ "note": {
+  "en": "A round everyone in the French-speaking world knows. « Dormez-vous? » is the old question form with the verb first (today: « Est-ce que vous dormez? »).",
+  "uk": "Пісня-канон, яку знають усі франкомовні. « Dormez-vous? » — старіша форма питання з дієсловом спереду (сьогодні: « Est-ce que vous dormez? »)."
+ },
+ "lines": [
+  {
+   "fr": "Frère Jacques, frère Jacques,",
+   "en": "Brother John, Brother John,",
+   "uk": "Брате Жаку, брате Жаку,"
+  },
+  {
+   "fr": "Dormez-vous? Dormez-vous?",
+   "en": "Are you sleeping? Are you sleeping?",
+   "uk": "Чи ви спите? Чи ви спите?"
+  },
+  {
+   "fr": "Sonnez les matines! Sonnez les matines!",
+   "en": "Ring the morning bells! Ring the morning bells!",
+   "uk": "Дзвоніть на утреню! Дзвоніть на утреню!"
+  },
+  {
+   "fr": "Ding, dang, dong. Ding, dang, dong.",
+   "en": "Ding, dang, dong. Ding, dang, dong.",
+   "uk": "Дінь, дань, дон. Дінь, дань, дон."
+  }
+ ],
+ "vocab": [
+  {
+   "fr": "le frère",
+   "en": "brother (here: a monk)",
+   "uk": "брат (тут: монах)"
+  },
+  {
+   "fr": "dormir",
+   "en": "to sleep",
+   "uk": "спати"
+  },
+  {
+   "fr": "sonner",
+   "en": "to ring",
+   "uk": "дзвонити"
+  },
+  {
+   "fr": "les matines (f.)",
+   "en": "the early-morning prayers",
+   "uk": "утреня"
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "title": {
+  "en": "Meeting a neighbour",
+  "uk": "Знайомство із сусідом"
+ },
+ "lines": [
+  {
+   "speaker": "Marc",
+   "fr": "Bonjour! Vous êtes nouvelle dans l'immeuble?",
+   "en": "Hello! Are you new in the building?",
+   "uk": "Добрий день! Ви нова в цьому будинку?"
+  },
+  {
+   "speaker": "Olena",
+   "fr": "Oui, j'habite au troisième étage depuis lundi.",
+   "en": "Yes, I've been living on the third floor since Monday.",
+   "uk": "Так, я живу на третьому поверсі з понеділка."
+  },
+  {
+   "speaker": "Marc",
+   "fr": "Bienvenue! Moi, c'est Marc. J'habite juste en face.",
+   "en": "Welcome! I'm Marc. I live just across the hall.",
+   "uk": "Ласкаво просимо! Я Марк. Я живу навпроти."
+  },
+  {
+   "speaker": "Olena",
+   "fr": "Enchantée, Marc. Moi, c'est Olena.",
+   "en": "Nice to meet you, Marc. I'm Olena.",
+   "uk": "Приємно познайомитися, Марку. Я Олена."
+  },
+  {
+   "speaker": "Marc",
+   "fr": "Vous venez d'où?",
+   "en": "Where are you from?",
+   "uk": "Звідки ви?"
+  },
+  {
+   "speaker": "Olena",
+   "fr": "Je viens d'Ukraine.",
+   "en": "I'm from Ukraine.",
+   "uk": "Я з України."
+  },
+  {
+   "speaker": "Marc",
+   "fr": "Et vous aimez Montréal?",
+   "en": "And do you like Montréal?",
+   "uk": "І вам подобається Монреаль?"
+  },
+  {
+   "speaker": "Olena",
+   "fr": "Oui, beaucoup! Mais l'hiver est long.",
+   "en": "Yes, a lot! But winter is long.",
+   "uk": "Так, дуже! Але зима довга."
+  },
+  {
+   "speaker": "Marc",
+   "fr": "On s'habitue, vous allez voir!",
+   "en": "You get used to it, you'll see!",
+   "uk": "До цього звикаєш, ось побачите!"
+  },
+  {
+   "speaker": "Olena",
+   "fr": "J'espère! Bonne soirée, Marc.",
+   "en": "I hope so! Have a nice evening, Marc.",
+   "uk": "Сподіваюся! Гарного вечора, Марку."
+  },
+  {
+   "speaker": "Marc",
+   "fr": "Bonne soirée!",
+   "en": "Have a nice evening!",
+   "uk": "Гарного вечора!"
+  }
+ ],
+ "vocab": [
+  {
+   "fr": "nouveau, nouvelle",
+   "en": "new",
+   "uk": "новий, нова"
+  },
+  {
+   "fr": "l'immeuble (m.)",
+   "en": "apartment building",
+   "uk": "багатоквартирний будинок"
+  },
+  {
+   "fr": "l'étage (m.)",
+   "en": "floor",
+   "uk": "поверх"
+  },
+  {
+   "fr": "bienvenue",
+   "en": "welcome",
+   "uk": "ласкаво просимо"
+  },
+  {
+   "fr": "moi, c'est…",
+   "en": "I'm… (introducing yourself)",
+   "uk": "я… (знайомлячись)"
+  },
+  {
+   "fr": "en face",
+   "en": "opposite, across",
+   "uk": "навпроти"
+  },
+  {
+   "fr": "enchanté, enchantée",
+   "en": "nice to meet you (a woman writes enchantée)",
+   "uk": "приємно познайомитися (жінка пише enchantée)"
+  },
+  {
+   "fr": "s'habituer",
+   "en": "to get used to it",
+   "uk": "звикати"
+  },
+  {
+   "fr": "vous allez voir",
+   "en": "you'll see",
+   "uk": "побачите"
+  },
+  {
+   "fr": "espérer",
+   "en": "to hope",
+   "uk": "сподіватися"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "title": {
+  "en": "À la claire fontaine (traditional song)",
+  "uk": "À la claire fontaine (народна пісня)"
+ },
+ "note": {
+  "en": "One of Québec's best-loved folk songs, sung since the days of New France. The past tense here (j'ai trouvé, je me suis baigné) is the passé composé.",
+  "uk": "Одна з найулюбленіших народних пісень Квебеку, її співають ще з часів Нової Франції. Минулий час тут (j'ai trouvé, je me suis baigné) — це passé composé."
+ },
+ "lines": [
+  {
+   "fr": "À la claire fontaine,",
+   "en": "At the clear fountain,",
+   "uk": "Біля чистого джерела,"
+  },
+  {
+   "fr": "M'en allant promener,",
+   "en": "As I went for a walk,",
+   "uk": "Коли я пішов прогулятися,"
+  },
+  {
+   "fr": "J'ai trouvé l'eau si belle",
+   "en": "I found the water so lovely",
+   "uk": "Я побачив, що вода така гарна,"
+  },
+  {
+   "fr": "Que je m'y suis baigné.",
+   "en": "That I went for a swim in it.",
+   "uk": "Що я в ній скупався."
+  },
+  {
+   "fr": "Il y a longtemps que je t'aime,",
+   "en": "I've loved you for so long,",
+   "uk": "Я так давно тебе кохаю,"
+  },
+  {
+   "fr": "Jamais je ne t'oublierai.",
+   "en": "I will never forget you.",
+   "uk": "Ніколи тебе не забуду."
+  },
+  {
+   "fr": "Sous les feuilles d'un chêne,",
+   "en": "Under the leaves of an oak,",
+   "uk": "Під листям дуба"
+  },
+  {
+   "fr": "Je me suis fait sécher.",
+   "en": "I dried myself off.",
+   "uk": "Я обсушився."
+  },
+  {
+   "fr": "Sur la plus haute branche,",
+   "en": "On the highest branch,",
+   "uk": "На найвищій гілці"
+  },
+  {
+   "fr": "Le rossignol chantait.",
+   "en": "The nightingale was singing.",
+   "uk": "Співав соловей."
+  },
+  {
+   "fr": "Il y a longtemps que je t'aime,",
+   "en": "I've loved you for so long,",
+   "uk": "Я так давно тебе кохаю,"
+  },
+  {
+   "fr": "Jamais je ne t'oublierai.",
+   "en": "I will never forget you.",
+   "uk": "Ніколи тебе не забуду."
+  }
+ ],
+ "vocab": [
+  {
+   "fr": "clair, claire",
+   "en": "clear",
+   "uk": "чистий, ясний"
+  },
+  {
+   "fr": "la fontaine",
+   "en": "spring, fountain",
+   "uk": "джерело, фонтан"
+  },
+  {
+   "fr": "s'en aller promener",
+   "en": "to go for a walk (old-fashioned)",
+   "uk": "піти прогулятися (застаріле)"
+  },
+  {
+   "fr": "se baigner",
+   "en": "to bathe, to swim",
+   "uk": "купатися"
+  },
+  {
+   "fr": "il y a longtemps que",
+   "en": "for a long time (and still)",
+   "uk": "вже давно"
+  },
+  {
+   "fr": "aimer",
+   "en": "to love",
+   "uk": "кохати"
+  },
+  {
+   "fr": "ne… jamais",
+   "en": "never",
+   "uk": "ніколи"
+  },
+  {
+   "fr": "oublier",
+   "en": "to forget",
+   "uk": "забувати"
+  },
+  {
+   "fr": "la feuille",
+   "en": "leaf",
+   "uk": "листок"
+  },
+  {
+   "fr": "le chêne",
+   "en": "oak",
+   "uk": "дуб"
+  },
+  {
+   "fr": "sécher",
+   "en": "to dry",
+   "uk": "сушити"
+  },
+  {
+   "fr": "haut, haute",
+   "en": "high",
+   "uk": "високий"
+  },
+  {
+   "fr": "la branche",
+   "en": "branch",
+   "uk": "гілка"
+  },
+  {
+   "fr": "le rossignol",
+   "en": "nightingale",
+   "uk": "соловей"
+  }
+ ]
+}

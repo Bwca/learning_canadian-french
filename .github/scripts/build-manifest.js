@@ -52,6 +52,7 @@ function buildManifest(langDir) {
         gapfill: levelledJson("grammar-exercises/gap-fill"),
         reading: levelledJson("reading-exercises"),
         listening: levelledJson("listening-exercises"),
+        byheart: levelledJson("by-heart"),
     };
 }
 
@@ -61,5 +62,5 @@ for (const lang of languages) {
     const manifest = buildManifest(lang);
     fs.mkdirSync(path.join(outDir, lang), { recursive: true });
     fs.writeFileSync(path.join(outDir, lang, "manifest.json"), JSON.stringify(manifest, null, 2));
-    console.log(`${lang}/manifest.json: ${manifest.vocab.length} vocab groups, ${manifest.drills.length} drill topics, ${manifest.gapfill.length} gap-fill topics, ${manifest.reading.length} reading topics, ${manifest.listening.length} listening topics`);
+    console.log(`${lang}/manifest.json: ${manifest.vocab.length} vocab groups, ${manifest.drills.length} drill topics, ${manifest.gapfill.length} gap-fill topics, ${manifest.reading.length} reading topics, ${manifest.listening.length} listening topics, ${manifest.byheart.length} by-heart topics`);
 }

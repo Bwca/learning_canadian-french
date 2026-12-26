@@ -1,0 +1,108 @@
+{
+ "title": {
+  "en": "Asking the way",
+  "uk": "Як запитати дорогу"
+ },
+ "lines": [
+  {
+   "speaker": "Olena",
+   "fr": "Excusez-moi, monsieur. Où est la station de métro, s'il vous plaît?",
+   "en": "Excuse me, sir. Where is the metro station, please?",
+   "uk": "Перепрошую, пане. Де станція метро, будь ласка?"
+  },
+  {
+   "speaker": "Luc",
+   "fr": "La station Berri-UQAM? C'est tout près.",
+   "en": "Berri-UQAM station? It's very close.",
+   "uk": "Станція Беррі-UQAM? Це зовсім поруч."
+  },
+  {
+   "speaker": "Olena",
+   "fr": "Est-ce que je peux y aller à pied?",
+   "en": "Can I walk there?",
+   "uk": "Туди можна дійти пішки?"
+  },
+  {
+   "speaker": "Luc",
+   "fr": "Oui, oui. Continuez tout droit sur la rue Sainte-Catherine, puis tournez à gauche au deuxième feu.",
+   "en": "Yes, yes. Keep going straight along Sainte-Catherine Street, then turn left at the second light.",
+   "uk": "Так, так. Ідіть прямо вулицею Сент-Катрін, потім поверніть ліворуч на другому світлофорі."
+  },
+  {
+   "speaker": "Olena",
+   "fr": "Tout droit, puis à gauche au deuxième feu. C'est loin?",
+   "en": "Straight on, then left at the second light. Is it far?",
+   "uk": "Прямо, потім ліворуч на другому світлофорі. Це далеко?"
+  },
+  {
+   "speaker": "Luc",
+   "fr": "Non, à peu près cinq minutes à pied.",
+   "en": "No, about five minutes on foot.",
+   "uk": "Ні, десь п'ять хвилин пішки."
+  },
+  {
+   "speaker": "Olena",
+   "fr": "Merci beaucoup!",
+   "en": "Thank you very much!",
+   "uk": "Щиро дякую!"
+  },
+  {
+   "speaker": "Luc",
+   "fr": "Bienvenue!",
+   "en": "You're welcome!",
+   "uk": "Нема за що!"
+  }
+ ],
+ "vocab": [
+  {
+   "fr": "excusez-moi",
+   "en": "excuse me",
+   "uk": "перепрошую"
+  },
+  {
+   "fr": "la station de métro",
+   "en": "metro station",
+   "uk": "станція метро"
+  },
+  {
+   "fr": "tout près",
+   "en": "very close",
+   "uk": "зовсім поруч"
+  },
+  {
+   "fr": "y aller à pied",
+   "en": "to walk there",
+   "uk": "дійти туди пішки"
+  },
+  {
+   "fr": "continuer tout droit",
+   "en": "to keep going straight",
+   "uk": "іти прямо"
+  },
+  {
+   "fr": "tourner à gauche",
+   "en": "to turn left",
+   "uk": "повернути ліворуч"
+  },
+  {
+   "fr": "le feu",
+   "en": "traffic light",
+   "uk": "світлофор"
+  },
+  {
+   "fr": "loin",
+   "en": "far",
+   "uk": "далеко"
+  },
+  {
+   "fr": "à peu près",
+   "en": "about, roughly",
+   "uk": "приблизно"
+  },
+  {
+   "fr": "bienvenue",
+   "en": "you're welcome (Québec; France: de rien)",
+   "uk": "нема за що (у Квебеку; у Франції: de rien)"
+  }
+ ]
+}

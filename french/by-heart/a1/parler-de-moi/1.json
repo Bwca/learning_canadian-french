@@ -1,0 +1,99 @@
+{
+ "title": {
+  "en": "Introducing myself",
+  "uk": "Розповідаю про себе"
+ },
+ "note": {
+  "en": "Swap in your own name, city and details once you know it — then it's your own text.",
+  "uk": "Коли вивчите, підставте своє ім'я, місто й інші подробиці — і текст стане вашим власним."
+ },
+ "lines": [
+  {
+   "fr": "Bonjour! Je m'appelle Olena.",
+   "en": "Hello! My name is Olena.",
+   "uk": "Добрий день! Мене звати Олена."
+  },
+  {
+   "fr": "Je viens d'Ukraine, de Lviv.",
+   "en": "I come from Ukraine, from Lviv.",
+   "uk": "Я з України, зі Львова."
+  },
+  {
+   "fr": "J'habite à Montréal depuis deux ans.",
+   "en": "I've been living in Montréal for two years.",
+   "uk": "Я живу в Монреалі вже два роки."
+  },
+  {
+   "fr": "Je parle ukrainien, anglais et un peu français.",
+   "en": "I speak Ukrainian, English and a little French.",
+   "uk": "Я розмовляю українською, англійською і трохи французькою."
+  },
+  {
+   "fr": "J'apprends le français parce que je veux travailler au Québec.",
+   "en": "I'm learning French because I want to work in Québec.",
+   "uk": "Я вчу французьку, бо хочу працювати в Квебеку."
+  },
+  {
+   "fr": "Je travaille dans un hôpital.",
+   "en": "I work in a hospital.",
+   "uk": "Я працюю в лікарні."
+  },
+  {
+   "fr": "Dans mes temps libres, j'aime lire et marcher dans le parc.",
+   "en": "In my free time, I like reading and walking in the park.",
+   "uk": "У вільний час я люблю читати й гуляти в парку."
+  },
+  {
+   "fr": "Merci, et bonne journée!",
+   "en": "Thank you, and have a nice day!",
+   "uk": "Дякую, і гарного дня!"
+  }
+ ],
+ "vocab": [
+  {
+   "fr": "je m'appelle",
+   "en": "my name is",
+   "uk": "мене звати"
+  },
+  {
+   "fr": "venir de",
+   "en": "to come from",
+   "uk": "бути родом з"
+  },
+  {
+   "fr": "depuis",
+   "en": "for, since (still going on)",
+   "uk": "вже, відтоді як (досі триває)"
+  },
+  {
+   "fr": "un peu",
+   "en": "a little",
+   "uk": "трохи"
+  },
+  {
+   "fr": "parce que",
+   "en": "because",
+   "uk": "тому що"
+  },
+  {
+   "fr": "l'hôpital (m.)",
+   "en": "hospital",
+   "uk": "лікарня"
+  },
+  {
+   "fr": "dans mes temps libres",
+   "en": "in my free time (Québec; France: pendant mon temps libre)",
+   "uk": "у вільний час (у Квебеку; у Франції: pendant mon temps libre)"
+  },
+  {
+   "fr": "marcher",
+   "en": "to walk",
+   "uk": "ходити пішки, гуляти"
+  },
+  {
+   "fr": "bonne journée",
+   "en": "have a nice day",
+   "uk": "гарного дня"
+  }
+ ]
+}
