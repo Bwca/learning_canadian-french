@@ -15,10 +15,10 @@
    "uk": "Клініка Сен-Дені, добрий день!"
   },
   {
-   "speaker": "Olena",
+   "speaker": "Mathieu",
    "fr": "Bonjour, je voudrais prendre un rendez-vous avec le docteur Roy.",
    "en": "Hello, I'd like to make an appointment with Doctor Roy.",
-   "uk": "Добрий день, я хотіла б записатися на прийом до доктора Руа."
+   "uk": "Добрий день, я хотів би записатися на прийом до доктора Руа."
   },
   {
    "speaker": "Julie",
@@ -27,10 +27,10 @@
    "uk": "Так. Як вас звати, будь ласка?"
   },
   {
-   "speaker": "Olena",
-   "fr": "Olena Kovalenko.",
-   "en": "Olena Kovalenko.",
-   "uk": "Олена Коваленко."
+   "speaker": "Mathieu",
+   "fr": "Mathieu Tremblay.",
+   "en": "Mathieu Tremblay.",
+   "uk": "Матьє Трамбле."
   },
   {
    "speaker": "Julie",
@@ -39,7 +39,7 @@
    "uk": "Вівторок о десятій вам підходить?"
   },
   {
-   "speaker": "Olena",
+   "speaker": "Mathieu",
    "fr": "Mardi, je travaille. Est-ce que vous avez quelque chose jeudi?",
    "en": "On Tuesday I work. Do you have anything on Thursday?",
    "uk": "У вівторок я працюю. У вас є щось на четвер?"
@@ -51,7 +51,7 @@
    "uk": "У четвер о чверть на п'яту?"
   },
   {
-   "speaker": "Olena",
+   "speaker": "Mathieu",
    "fr": "Parfait!",
    "en": "Perfect!",
    "uk": "Чудово!"
@@ -63,7 +63,7 @@
    "uk": "Не забудьте картку медичного страхування."
   },
   {
-   "speaker": "Olena",
+   "speaker": "Mathieu",
    "fr": "D'accord. Merci, au revoir!",
    "en": "OK. Thank you, goodbye!",
    "uk": "Добре. Дякую, до побачення!"

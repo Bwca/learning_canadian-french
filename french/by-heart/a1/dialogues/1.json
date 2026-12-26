@@ -15,7 +15,7 @@
    "uk": "Добрий день! Що вам подати?"
   },
   {
-   "speaker": "Olena",
+   "speaker": "Mathieu",
    "fr": "Bonjour! Un café au lait, s'il vous plaît.",
    "en": "Hello! A café au lait, please.",
    "uk": "Добрий день! Каву з молоком, будь ласка."
@@ -27,7 +27,7 @@
    "uk": "Маленьку чи велику?"
   },
   {
-   "speaker": "Olena",
+   "speaker": "Mathieu",
    "fr": "Grand, s'il vous plaît. Et un croissant aussi.",
    "en": "Large, please. And a croissant too.",
    "uk": "Велику, будь ласка. І ще круасан."
@@ -39,7 +39,7 @@
    "uk": "Тут чи з собою?"
   },
   {
-   "speaker": "Olena",
+   "speaker": "Mathieu",
    "fr": "Pour emporter.",
    "en": "To go.",
    "uk": "З собою."
@@ -51,7 +51,7 @@
    "uk": "З вас шість доларів п'ятдесят."
   },
   {
-   "speaker": "Olena",
+   "speaker": "Mathieu",
    "fr": "Je peux payer par carte?",
    "en": "Can I pay by card?",
    "uk": "Можна оплатити карткою?"
@@ -63,7 +63,7 @@
    "uk": "Звісно. Прошу!"
   },
   {
-   "speaker": "Olena",
+   "speaker": "Mathieu",
    "fr": "Merci, bonne journée!",
    "en": "Thanks, have a nice day!",
    "uk": "Дякую, гарного дня!"

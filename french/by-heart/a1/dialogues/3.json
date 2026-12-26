@@ -5,7 +5,7 @@
  },
  "lines": [
   {
-   "speaker": "Olena",
+   "speaker": "Mathieu",
    "fr": "Excusez-moi, monsieur. Où est la station de métro, s'il vous plaît?",
    "en": "Excuse me, sir. Where is the metro station, please?",
    "uk": "Перепрошую, пане. Де станція метро, будь ласка?"
@@ -17,7 +17,7 @@
    "uk": "Станція Беррі-UQAM? Це зовсім поруч."
   },
   {
-   "speaker": "Olena",
+   "speaker": "Mathieu",
    "fr": "Est-ce que je peux y aller à pied?",
    "en": "Can I walk there?",
    "uk": "Туди можна дійти пішки?"
@@ -29,7 +29,7 @@
    "uk": "Так, так. Ідіть прямо вулицею Сент-Катрін, потім поверніть ліворуч на другому світлофорі."
   },
   {
-   "speaker": "Olena",
+   "speaker": "Mathieu",
    "fr": "Tout droit, puis à gauche au deuxième feu. C'est loin?",
    "en": "Straight on, then left at the second light. Is it far?",
    "uk": "Прямо, потім ліворуч на другому світлофорі. Це далеко?"
@@ -41,7 +41,7 @@
    "uk": "Ні, десь п'ять хвилин пішки."
   },
   {
-   "speaker": "Olena",
+   "speaker": "Mathieu",
    "fr": "Merci beaucoup!",
    "en": "Thank you very much!",
    "uk": "Щиро дякую!"

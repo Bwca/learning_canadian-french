@@ -14,9 +14,9 @@
    "uk": "У моїй родині нас четверо."
   },
   {
-   "fr": "Mon mari s'appelle Andriy. Il est ingénieur.",
-   "en": "My husband's name is Andriy. He's an engineer.",
-   "uk": "Мого чоловіка звати Андрій. Він інженер."
+   "fr": "Ma blonde s'appelle Catherine. Elle est ingénieure.",
+   "en": "My partner's name is Catherine. She's an engineer.",
+   "uk": "Мою кохану звати Катрін. Вона інженерка."
   },
   {
    "fr": "Nous avons deux enfants, un garçon et une fille.",
@@ -29,9 +29,9 @@
    "uk": "Моєму синові десять років, а доньці шість."
   },
   {
-   "fr": "Mes parents habitent encore en Ukraine.",
-   "en": "My parents still live in Ukraine.",
-   "uk": "Мої батьки досі живуть в Україні."
+   "fr": "Mes parents habitent encore à Chicoutimi.",
+   "en": "My parents still live in Chicoutimi.",
+   "uk": "Мої батьки досі живуть у Шікутімі."
   },
   {
    "fr": "Je leur téléphone chaque dimanche.",
@@ -39,9 +39,9 @@
    "uk": "Я телефоную їм щонеділі."
   },
   {
-   "fr": "Ma sœur habite à Toronto avec son mari.",
-   "en": "My sister lives in Toronto with her husband.",
-   "uk": "Моя сестра живе в Торонто зі своїм чоловіком."
+   "fr": "Ma sœur habite à Québec avec son chum.",
+   "en": "My sister lives in Québec City with her partner.",
+   "uk": "Моя сестра живе в місті Квебек зі своїм коханим."
   },
   {
    "fr": "Elle vient nous voir à Noël.",
@@ -61,14 +61,14 @@
    "uk": "нас четверо"
   },
   {
-   "fr": "le mari",
-   "en": "husband",
-   "uk": "чоловік"
+   "fr": "la blonde",
+   "en": "girlfriend, partner (Québec)",
+   "uk": "дівчина, кохана (у Квебеку)"
   },
   {
-   "fr": "l'ingénieur",
+   "fr": "l'ingénieur, l'ingénieure",
    "en": "engineer",
-   "uk": "інженер"
+   "uk": "інженер, інженерка"
   },
   {
    "fr": "avoir … ans",
@@ -89,6 +89,16 @@
    "fr": "chaque",
    "en": "each, every",
    "uk": "кожен"
+  },
+  {
+   "fr": "à Québec",
+   "en": "in Québec City (au Québec: in the province)",
+   "uk": "у місті Квебек (au Québec: у провінції)"
+  },
+  {
+   "fr": "le chum",
+   "en": "boyfriend, partner (Québec)",
+   "uk": "хлопець, коханий (у Квебеку)"
   },
   {
    "fr": "venir voir",

@@ -11,7 +11,7 @@
    "uk": "Добрий день!"
   },
   {
-   "speaker": "Olena",
+   "speaker": "Mathieu",
    "fr": "Bonjour! Est-ce que vous avez du lait?",
    "en": "Hello! Do you have any milk?",
    "uk": "Добрий день! У вас є молоко?"
@@ -23,7 +23,7 @@
    "uk": "Так, у холодильнику, в глибині, праворуч."
   },
   {
-   "speaker": "Olena",
+   "speaker": "Mathieu",
    "fr": "Merci. Et du pain?",
    "en": "Thanks. And bread?",
    "uk": "Дякую. А хліб?"
@@ -35,7 +35,7 @@
    "uk": "Ні, на жаль, хліба сьогодні вже нема."
   },
   {
-   "speaker": "Olena",
+   "speaker": "Mathieu",
    "fr": "Pas grave. Je prends le lait et une bouteille d'eau.",
    "en": "No problem. I'll take the milk and a bottle of water.",
    "uk": "Нічого страшного. Я візьму молоко й пляшку води."
@@ -47,7 +47,7 @@
    "uk": "З вас чотири долари двадцять п'ять. Вам потрібен пакет?"
   },
   {
-   "speaker": "Olena",
+   "speaker": "Mathieu",
    "fr": "Non merci, j'ai mon sac.",
    "en": "No thanks, I have my bag.",
    "uk": "Ні, дякую, у мене є своя сумка."
@@ -59,7 +59,7 @@
    "uk": "Чудово. Гарного дня!"
   },
   {
-   "speaker": "Olena",
+   "speaker": "Mathieu",
    "fr": "Merci, vous aussi!",
    "en": "Thanks, you too!",
    "uk": "Дякую, і вам!"

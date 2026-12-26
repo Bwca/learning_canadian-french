@@ -5,67 +5,67 @@
  },
  "lines": [
   {
-   "speaker": "Marc",
-   "fr": "Bonjour! Vous êtes nouvelle dans l'immeuble?",
+   "speaker": "Sophie",
+   "fr": "Bonjour! Vous êtes nouveau dans l'immeuble?",
    "en": "Hello! Are you new in the building?",
-   "uk": "Добрий день! Ви нова в цьому будинку?"
+   "uk": "Добрий день! Ви новенький у цьому будинку?"
   },
   {
-   "speaker": "Olena",
+   "speaker": "Mathieu",
    "fr": "Oui, j'habite au troisième étage depuis lundi.",
    "en": "Yes, I've been living on the third floor since Monday.",
    "uk": "Так, я живу на третьому поверсі з понеділка."
   },
   {
-   "speaker": "Marc",
-   "fr": "Bienvenue! Moi, c'est Marc. J'habite juste en face.",
-   "en": "Welcome! I'm Marc. I live just across the hall.",
-   "uk": "Ласкаво просимо! Я Марк. Я живу навпроти."
+   "speaker": "Sophie",
+   "fr": "Bienvenue! Moi, c'est Sophie. J'habite juste en face.",
+   "en": "Welcome! I'm Sophie. I live just across the hall.",
+   "uk": "Ласкаво просимо! Я Софі. Я живу навпроти."
   },
   {
-   "speaker": "Olena",
-   "fr": "Enchantée, Marc. Moi, c'est Olena.",
-   "en": "Nice to meet you, Marc. I'm Olena.",
-   "uk": "Приємно познайомитися, Марку. Я Олена."
+   "speaker": "Mathieu",
+   "fr": "Enchanté, Sophie. Moi, c'est Mathieu.",
+   "en": "Nice to meet you, Sophie. I'm Mathieu.",
+   "uk": "Приємно познайомитися, Софі. Я Матьє."
   },
   {
-   "speaker": "Marc",
+   "speaker": "Sophie",
    "fr": "Vous venez d'où?",
    "en": "Where are you from?",
    "uk": "Звідки ви?"
   },
   {
-   "speaker": "Olena",
-   "fr": "Je viens d'Ukraine.",
-   "en": "I'm from Ukraine.",
-   "uk": "Я з України."
+   "speaker": "Mathieu",
+   "fr": "Je viens de Chicoutimi.",
+   "en": "I'm from Chicoutimi.",
+   "uk": "Я із Шікутімі."
   },
   {
-   "speaker": "Marc",
+   "speaker": "Sophie",
    "fr": "Et vous aimez Montréal?",
    "en": "And do you like Montréal?",
    "uk": "І вам подобається Монреаль?"
   },
   {
-   "speaker": "Olena",
-   "fr": "Oui, beaucoup! Mais l'hiver est long.",
-   "en": "Yes, a lot! But winter is long.",
-   "uk": "Так, дуже! Але зима довга."
+   "speaker": "Mathieu",
+   "fr": "Oui, beaucoup! Mais c'est grand, et il y a du trafic.",
+   "en": "Yes, a lot! But it's big, and there's a lot of traffic.",
+   "uk": "Так, дуже! Але він великий, і тут багато машин."
   },
   {
-   "speaker": "Marc",
+   "speaker": "Sophie",
    "fr": "On s'habitue, vous allez voir!",
    "en": "You get used to it, you'll see!",
    "uk": "До цього звикаєш, ось побачите!"
   },
   {
-   "speaker": "Olena",
-   "fr": "J'espère! Bonne soirée, Marc.",
-   "en": "I hope so! Have a nice evening, Marc.",
-   "uk": "Сподіваюся! Гарного вечора, Марку."
+   "speaker": "Mathieu",
+   "fr": "J'espère! Bonne soirée, Sophie.",
+   "en": "I hope so! Have a nice evening, Sophie.",
+   "uk": "Сподіваюся! Гарного вечора, Софі."
   },
   {
-   "speaker": "Marc",
+   "speaker": "Sophie",
    "fr": "Bonne soirée!",
    "en": "Have a nice evening!",
    "uk": "Гарного вечора!"
@@ -116,6 +116,11 @@
    "fr": "vous allez voir",
    "en": "you'll see",
    "uk": "побачите"
+  },
+  {
+   "fr": "le trafic",
+   "en": "traffic (Québec; France: la circulation)",
+   "uk": "рух, затори (у Квебеку; у Франції: la circulation)"
   },
   {
    "fr": "espérer",

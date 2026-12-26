@@ -9,14 +9,14 @@
  },
  "lines": [
   {
-   "fr": "Bonjour! Je m'appelle Olena.",
-   "en": "Hello! My name is Olena.",
-   "uk": "Добрий день! Мене звати Олена."
+   "fr": "Bonjour! Je m'appelle Mathieu.",
+   "en": "Hello! My name is Mathieu.",
+   "uk": "Добрий день! Мене звати Матьє."
   },
   {
-   "fr": "Je viens d'Ukraine, de Lviv.",
-   "en": "I come from Ukraine, from Lviv.",
-   "uk": "Я з України, зі Львова."
+   "fr": "Je viens du Québec, de Chicoutimi.",
+   "en": "I come from Québec, from Chicoutimi.",
+   "uk": "Я з Квебеку, із Шікутімі."
   },
   {
    "fr": "J'habite à Montréal depuis deux ans.",
@@ -24,19 +24,19 @@
    "uk": "Я живу в Монреалі вже два роки."
   },
   {
-   "fr": "Je parle ukrainien, anglais et un peu français.",
-   "en": "I speak Ukrainian, English and a little French.",
-   "uk": "Я розмовляю українською, англійською і трохи французькою."
+   "fr": "Je parle français et anglais, et j'apprends l'espagnol.",
+   "en": "I speak French and English, and I'm learning Spanish.",
+   "uk": "Я розмовляю французькою й англійською і вчу іспанську."
   },
   {
-   "fr": "J'apprends le français parce que je veux travailler au Québec.",
-   "en": "I'm learning French because I want to work in Québec.",
-   "uk": "Я вчу французьку, бо хочу працювати в Квебеку."
+   "fr": "J'apprends l'espagnol parce que je veux voyager au Mexique.",
+   "en": "I'm learning Spanish because I want to travel to Mexico.",
+   "uk": "Я вчу іспанську, бо хочу поїхати в Мексику."
   },
   {
-   "fr": "Je travaille dans un hôpital.",
-   "en": "I work in a hospital.",
-   "uk": "Я працюю в лікарні."
+   "fr": "Je travaille dans un hôpital. Je suis infirmier.",
+   "en": "I work in a hospital. I'm a nurse.",
+   "uk": "Я працюю в лікарні. Я медбрат."
   },
   {
    "fr": "Dans mes temps libres, j'aime lire et marcher dans le parc.",
@@ -66,9 +66,14 @@
    "uk": "вже, відтоді як (досі триває)"
   },
   {
-   "fr": "un peu",
-   "en": "a little",
-   "uk": "трохи"
+   "fr": "apprendre",
+   "en": "to learn",
+   "uk": "вчити"
+  },
+  {
+   "fr": "l'espagnol (m.)",
+   "en": "Spanish",
+   "uk": "іспанська мова"
   },
   {
    "fr": "parce que",
@@ -76,9 +81,24 @@
    "uk": "тому що"
   },
   {
+   "fr": "voyager",
+   "en": "to travel",
+   "uk": "подорожувати"
+  },
+  {
+   "fr": "le Mexique",
+   "en": "Mexico",
+   "uk": "Мексика"
+  },
+  {
    "fr": "l'hôpital (m.)",
    "en": "hospital",
    "uk": "лікарня"
+  },
+  {
+   "fr": "l'infirmier, l'infirmière",
+   "en": "nurse",
+   "uk": "медбрат, медсестра"
   },
   {
    "fr": "dans mes temps libres",
