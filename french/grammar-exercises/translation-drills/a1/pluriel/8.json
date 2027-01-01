@@ -9,7 +9,7 @@
       "uk": "Ручки сині.",
       "fr": "Les stylos sont bleus.",
       "vocab": [
-        { "fr": "stylo", "en": "pen", "uk": "ручка" },
+        { "fr": "le stylo", "en": "pen", "uk": "ручка" },
         { "fr": "bleu", "en": "blue", "uk": "синій" }
       ]
     },
@@ -18,7 +18,7 @@
       "uk": "Сукні червоні.",
       "fr": "Les robes sont rouges.",
       "vocab": [
-        { "fr": "robe", "en": "dress", "uk": "сукня" },
+        { "fr": "la robe", "en": "dress", "uk": "сукня" },
         { "fr": "rouge", "en": "red", "uk": "червоний" }
       ]
     },
@@ -27,7 +27,7 @@
       "uk": "Капелюхи чорні.",
       "fr": "Les chapeaux sont noirs.",
       "vocab": [
-        { "fr": "chapeau", "en": "hat", "uk": "капелюх" },
+        { "fr": "le chapeau", "en": "hat", "uk": "капелюх" },
         { "fr": "noir", "en": "black", "uk": "чорний" }
       ]
     },
@@ -36,7 +36,7 @@
       "uk": "Квіти жовті.",
       "fr": "Les fleurs sont jaunes.",
       "vocab": [
-        { "fr": "fleur", "en": "flower", "uk": "квітка" },
+        { "fr": "la fleur", "en": "flower", "uk": "квітка" },
         { "fr": "jaune", "en": "yellow", "uk": "жовтий" }
       ]
     },
@@ -45,7 +45,7 @@
       "uk": "Машини білі.",
       "fr": "Les voitures sont blanches.",
       "vocab": [
-        { "fr": "voiture", "en": "car", "uk": "машина" },
+        { "fr": "la voiture", "en": "car", "uk": "машина" },
         { "fr": "blanche", "en": "white (fem.)", "uk": "біла (жін. р.)" }
       ]
     },
@@ -54,7 +54,7 @@
       "uk": "Черевики коричневі.",
       "fr": "Les chaussures sont marron.",
       "vocab": [
-        { "fr": "chaussure", "en": "shoe", "uk": "черевик, взуття" },
+        { "fr": "la chaussure", "en": "shoe", "uk": "черевик, взуття" },
         { "fr": "marron", "en": "brown (never changes form)", "uk": "коричневий (не змінюється)" }
       ]
     },
@@ -63,7 +63,7 @@
       "uk": "Книжки зелені.",
       "fr": "Les livres sont verts.",
       "vocab": [
-        { "fr": "livre", "en": "book", "uk": "книжка" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" },
         { "fr": "vert", "en": "green", "uk": "зелений" }
       ]
     },
@@ -72,7 +72,7 @@
       "uk": "Сумки помаранчеві.",
       "fr": "Les sacs sont orange.",
       "vocab": [
-        { "fr": "sac", "en": "bag", "uk": "сумка" },
+        { "fr": "le sac", "en": "bag", "uk": "сумка" },
         { "fr": "orange", "en": "orange (never changes form)", "uk": "помаранчевий (не змінюється)" }
       ]
     },
@@ -81,7 +81,7 @@
       "uk": "Куртки сірі.",
       "fr": "Les vestes sont grises.",
       "vocab": [
-        { "fr": "veste", "en": "jacket", "uk": "куртка, піджак" },
+        { "fr": "la veste", "en": "jacket", "uk": "куртка, піджак" },
         { "fr": "grise", "en": "grey (fem.)", "uk": "сіра (жін. р.)" },
         { "fr": "gris", "en": "grey", "uk": "сірий" }
       ]
@@ -91,7 +91,7 @@
       "uk": "Шарфи фіолетові.",
       "fr": "Les foulards sont violets.",
       "vocab": [
-        { "fr": "foulard", "en": "scarf", "uk": "шарф, хустка" },
+        { "fr": "le foulard", "en": "scarf", "uk": "шарф, хустка" },
         { "fr": "violet", "en": "purple", "uk": "фіолетовий" }
       ]
     }

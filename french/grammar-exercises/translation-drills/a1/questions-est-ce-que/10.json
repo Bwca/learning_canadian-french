@@ -17,7 +17,7 @@
       "uk": "У нього є машина?",
       "fr": "Est-ce qu'il a une voiture?",
       "vocab": [
-        { "fr": "voiture", "en": "car", "uk": "машина" }
+        { "fr": "la voiture", "en": "car", "uk": "машина" }
       ]
     },
     {
@@ -26,7 +26,7 @@
       "fr": "Est-ce qu'elle aime le café?",
       "vocab": [
         { "fr": "aimer", "en": "to like", "uk": "любити" },
-        { "fr": "café", "en": "coffee", "uk": "кава" }
+        { "fr": "le café", "en": "coffee", "uk": "кава" }
       ]
     },
     {
@@ -50,7 +50,7 @@
       "uk": "У них (чол.) є діти?",
       "fr": "Est-ce qu'ils ont des enfants?",
       "vocab": [
-        { "fr": "enfant", "en": "child", "uk": "дитина" }
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" }
       ]
     },
     {
@@ -66,7 +66,7 @@
       "uk": "Ви вчитель?",
       "fr": "Est-ce que vous êtes professeur?",
       "vocab": [
-        { "fr": "professeur", "en": "teacher", "uk": "вчитель" }
+        { "fr": "le professeur", "en": "teacher", "uk": "вчитель" }
       ]
     },
     {

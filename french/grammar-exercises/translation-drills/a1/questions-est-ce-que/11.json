@@ -28,7 +28,7 @@
       "fr": "Comment est-ce que tu vas au travail?",
       "vocab": [
         { "fr": "comment", "en": "how", "uk": "як" },
-        { "fr": "travail", "en": "work", "uk": "робота" },
+        { "fr": "le travail", "en": "work", "uk": "робота" },
         { "fr": "aller", "en": "to go", "uk": "іти, їхати" }
       ]
     },
@@ -38,7 +38,7 @@
       "fr": "Comment est-ce qu'elle fait le gâteau?",
       "vocab": [
         { "fr": "faire", "en": "to make", "uk": "робити" },
-        { "fr": "gâteau", "en": "cake", "uk": "торт" }
+        { "fr": "le gâteau", "en": "cake", "uk": "торт" }
       ]
     },
     {

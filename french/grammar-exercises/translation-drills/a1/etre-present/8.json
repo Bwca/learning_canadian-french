@@ -9,7 +9,7 @@
       "uk": "Ручка синя.",
       "fr": "Le stylo est bleu.",
       "vocab": [
-        { "fr": "stylo", "en": "pen", "uk": "ручка" },
+        { "fr": "le stylo", "en": "pen", "uk": "ручка" },
         { "fr": "bleu", "en": "blue", "uk": "синій" }
       ]
     },
@@ -18,7 +18,7 @@
       "uk": "Сумка коричнева.",
       "fr": "Le sac est marron.",
       "vocab": [
-        { "fr": "sac", "en": "bag", "uk": "сумка" },
+        { "fr": "le sac", "en": "bag", "uk": "сумка" },
         { "fr": "marron", "en": "brown", "uk": "коричневий" }
       ]
     },
@@ -27,7 +27,7 @@
       "uk": "Черевики білі.",
       "fr": "Les chaussures sont blanches.",
       "vocab": [
-        { "fr": "chaussure", "en": "shoe", "uk": "черевик, взуття" },
+        { "fr": "la chaussure", "en": "shoe", "uk": "черевик, взуття" },
         { "fr": "blanche", "en": "white (fem.)", "uk": "білий (жін. р.)" }
       ]
     },
@@ -36,7 +36,7 @@
       "uk": "Машина сіра.",
       "fr": "La voiture est grise.",
       "vocab": [
-        { "fr": "voiture", "en": "car", "uk": "машина" },
+        { "fr": "la voiture", "en": "car", "uk": "машина" },
         { "fr": "grise", "en": "grey (fem.)", "uk": "сіра (жін. р.)" }
       ]
     },
@@ -45,7 +45,7 @@
       "uk": "Квіти жовті.",
       "fr": "Les fleurs sont jaunes.",
       "vocab": [
-        { "fr": "fleur", "en": "flower", "uk": "квітка" },
+        { "fr": "la fleur", "en": "flower", "uk": "квітка" },
         { "fr": "jaune", "en": "yellow", "uk": "жовтий" }
       ]
     },
@@ -54,7 +54,7 @@
       "uk": "Куртка чорна.",
       "fr": "La veste est noire.",
       "vocab": [
-        { "fr": "veste", "en": "jacket", "uk": "куртка, піджак" },
+        { "fr": "la veste", "en": "jacket", "uk": "куртка, піджак" },
         { "fr": "noire", "en": "black (fem.)", "uk": "чорна (жін. р.)" }
       ]
     },
@@ -63,7 +63,7 @@
       "uk": "Стіл помаранчевий.",
       "fr": "La table est orange.",
       "vocab": [
-        { "fr": "table", "en": "table", "uk": "стіл" },
+        { "fr": "la table", "en": "table", "uk": "стіл" },
         { "fr": "orange", "en": "orange", "uk": "помаранчевий" }
       ]
     },
@@ -72,7 +72,7 @@
       "uk": "Книжки фіолетові.",
       "fr": "Les livres sont violets.",
       "vocab": [
-        { "fr": "livre", "en": "book", "uk": "книжка" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" },
         { "fr": "violet", "en": "purple", "uk": "фіолетовий" }
       ]
     },
@@ -81,7 +81,7 @@
       "uk": "Будинок рожевий.",
       "fr": "La maison est rose.",
       "vocab": [
-        { "fr": "maison", "en": "house", "uk": "будинок" },
+        { "fr": "la maison", "en": "house", "uk": "будинок" },
         { "fr": "rose", "en": "pink", "uk": "рожевий" }
       ]
     },
@@ -90,7 +90,7 @@
       "uk": "Капелюх зелений.",
       "fr": "Le chapeau est vert.",
       "vocab": [
-        { "fr": "chapeau", "en": "hat", "uk": "капелюх" },
+        { "fr": "le chapeau", "en": "hat", "uk": "капелюх" },
         { "fr": "vert", "en": "green", "uk": "зелений" }
       ]
     }

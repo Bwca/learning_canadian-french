@@ -9,8 +9,8 @@
       "uk": "На столі немає хліба.",
       "fr": "Il n'y a pas de pain sur la table.",
       "vocab": [
-        { "fr": "pain", "en": "bread", "uk": "хліб" },
-        { "fr": "table", "en": "table", "uk": "стіл" }
+        { "fr": "le pain", "en": "bread", "uk": "хліб" },
+        { "fr": "la table", "en": "table", "uk": "стіл" }
       ]
     },
     {
@@ -18,8 +18,8 @@
       "uk": "У холодильнику немає молока.",
       "fr": "Il n'y a pas de lait dans le frigo.",
       "vocab": [
-        { "fr": "lait", "en": "milk", "uk": "молоко" },
-        { "fr": "frigo", "en": "fridge", "uk": "холодильник" }
+        { "fr": "le lait", "en": "milk", "uk": "молоко" },
+        { "fr": "le frigo", "en": "fridge", "uk": "холодильник" }
       ]
     },
     {
@@ -27,8 +27,8 @@
       "uk": "У банці немає варення.",
       "fr": "Il n'y a pas de confiture dans le pot.",
       "vocab": [
-        { "fr": "confiture", "en": "jam", "uk": "варення, джем" },
-        { "fr": "pot", "en": "jar", "uk": "банка" }
+        { "fr": "la confiture", "en": "jam", "uk": "варення, джем" },
+        { "fr": "le pot", "en": "jar", "uk": "банка" }
       ]
     },
     {
@@ -36,8 +36,8 @@
       "uk": "У каві немає цукру.",
       "fr": "Il n'y a pas de sucre dans le café.",
       "vocab": [
-        { "fr": "sucre", "en": "sugar", "uk": "цукор" },
-        { "fr": "café", "en": "coffee", "uk": "кава" }
+        { "fr": "le sucre", "en": "sugar", "uk": "цукор" },
+        { "fr": "le café", "en": "coffee", "uk": "кава" }
       ]
     },
     {
@@ -45,8 +45,8 @@
       "uk": "На кухні немає сиру.",
       "fr": "Il n'y a pas de fromage dans la cuisine.",
       "vocab": [
-        { "fr": "fromage", "en": "cheese", "uk": "сир" },
-        { "fr": "cuisine", "en": "kitchen", "uk": "кухня" }
+        { "fr": "le fromage", "en": "cheese", "uk": "сир" },
+        { "fr": "la cuisine", "en": "kitchen", "uk": "кухня" }
       ]
     },
     {
@@ -54,8 +54,8 @@
       "uk": "У пляшці немає води.",
       "fr": "Il n'y a pas d'eau dans la bouteille.",
       "vocab": [
-        { "fr": "eau", "en": "water", "uk": "вода" },
-        { "fr": "bouteille", "en": "bottle", "uk": "пляшка" }
+        { "fr": "l'eau (f.)", "en": "water", "uk": "вода" },
+        { "fr": "la bouteille", "en": "bottle", "uk": "пляшка" }
       ]
     },
     {
@@ -63,8 +63,8 @@
       "uk": "На хлібі немає масла.",
       "fr": "Il n'y a pas de beurre sur le pain.",
       "vocab": [
-        { "fr": "beurre", "en": "butter", "uk": "масло (вершкове)" },
-        { "fr": "pain", "en": "bread", "uk": "хліб" }
+        { "fr": "le beurre", "en": "butter", "uk": "масло (вершкове)" },
+        { "fr": "le pain", "en": "bread", "uk": "хліб" }
       ]
     },
     {
@@ -72,8 +72,8 @@
       "uk": "У мисці немає супу.",
       "fr": "Il n'y a pas de soupe dans le bol.",
       "vocab": [
-        { "fr": "soupe", "en": "soup", "uk": "суп" },
-        { "fr": "bol", "en": "bowl", "uk": "миска" }
+        { "fr": "la soupe", "en": "soup", "uk": "суп" },
+        { "fr": "le bol", "en": "bowl", "uk": "миска" }
       ]
     },
     {
@@ -81,8 +81,8 @@
       "uk": "У чашці немає чаю.",
       "fr": "Il n'y a pas de thé dans la tasse.",
       "vocab": [
-        { "fr": "thé", "en": "tea", "uk": "чай" },
-        { "fr": "tasse", "en": "cup", "uk": "чашка" }
+        { "fr": "le thé", "en": "tea", "uk": "чай" },
+        { "fr": "la tasse", "en": "cup", "uk": "чашка" }
       ]
     },
     {
@@ -90,8 +90,8 @@
       "uk": "У сендвічі немає м'яса.",
       "fr": "Il n'y a pas de viande dans le sandwich.",
       "vocab": [
-        { "fr": "viande", "en": "meat", "uk": "м'ясо" },
-        { "fr": "sandwich", "en": "sandwich", "uk": "сендвіч" }
+        { "fr": "la viande", "en": "meat", "uk": "м'ясо" },
+        { "fr": "le sandwich", "en": "sandwich", "uk": "сендвіч" }
       ]
     }
   ]

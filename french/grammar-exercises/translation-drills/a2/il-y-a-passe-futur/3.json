@@ -10,7 +10,7 @@
       "fr": "Il y aura du vent demain.",
       "vocab": [
         { "fr": "il y aura", "en": "there will be", "uk": "il y aura = буде" },
-        { "fr": "vent", "en": "wind", "uk": "вітер" },
+        { "fr": "le vent", "en": "wind", "uk": "вітер" },
         { "fr": "demain", "en": "tomorrow", "uk": "завтра" }
       ]
     },
@@ -29,7 +29,7 @@
       "uk": "У суботу буде вечірка.",
       "fr": "Il y aura une fête samedi.",
       "vocab": [
-        { "fr": "fête", "en": "party", "uk": "вечірка, свято" },
+        { "fr": "la fête", "en": "party", "uk": "вечірка, свято" },
         { "fr": "avoir (futur: il aura)", "en": "will have", "uk": "матиме" }
       ]
     },
@@ -38,7 +38,7 @@
       "uk": "Цих вихідних буде сонячно. (у Квебеку)",
       "fr": "Il y aura du soleil en fin de semaine.",
       "vocab": [
-        { "fr": "soleil", "en": "sun", "uk": "сонце" },
+        { "fr": "le soleil", "en": "sun", "uk": "сонце" },
         { "fr": "en fin de semaine", "en": "this weekend (Québec)", "uk": "на вихідних (у Квебеку)" },
         { "fr": "avoir (futur: il aura)", "en": "will have", "uk": "матиме" }
       ]
@@ -78,7 +78,7 @@
       "uk": "У п'ятницю буде контрольна.",
       "fr": "Il y aura un examen vendredi.",
       "vocab": [
-        { "fr": "examen", "en": "test, exam", "uk": "контрольна, іспит" },
+        { "fr": "l'examen (m.)", "en": "test, exam", "uk": "контрольна, іспит" },
         { "fr": "avoir (futur: il aura)", "en": "will have", "uk": "матиме" }
       ]
     },
@@ -87,7 +87,7 @@
       "uk": "Сьогодні ввечері буде туман.",
       "fr": "Il y aura du brouillard ce soir.",
       "vocab": [
-        { "fr": "brouillard", "en": "fog", "uk": "туман" },
+        { "fr": "le brouillard", "en": "fog", "uk": "туман" },
         { "fr": "avoir (futur: il aura)", "en": "will have", "uk": "матиме" },
         { "fr": "le soir", "en": "evening", "uk": "вечір" }
       ]
@@ -98,7 +98,7 @@
       "fr": "Il y aura assez de nourriture pour tout le monde.",
       "vocab": [
         { "fr": "assez de", "en": "enough", "uk": "досить" },
-        { "fr": "nourriture", "en": "food", "uk": "їжа" },
+        { "fr": "la nourriture", "en": "food", "uk": "їжа" },
         { "fr": "tout le monde", "en": "everyone", "uk": "усі" },
         { "fr": "avoir (futur: il aura)", "en": "will have", "uk": "матиме" }
       ]

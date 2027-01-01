@@ -9,7 +9,7 @@
       "uk": "Неподалік є банк.",
       "fr": "Il y a une banque près d'ici.",
       "vocab": [
-        { "fr": "banque", "en": "bank", "uk": "банк" },
+        { "fr": "la banque", "en": "bank", "uk": "банк" },
         { "fr": "ici", "en": "here", "uk": "тут" },
         { "fr": "près de", "en": "near", "uk": "біля, поблизу" }
       ]
@@ -19,8 +19,8 @@
       "uk": "У місті є парк.",
       "fr": "Il y a un parc dans la ville.",
       "vocab": [
-        { "fr": "parc", "en": "park", "uk": "парк" },
-        { "fr": "ville", "en": "city", "uk": "місто" }
+        { "fr": "le parc", "en": "park", "uk": "парк" },
+        { "fr": "la ville", "en": "city", "uk": "місто" }
       ]
     },
     {
@@ -28,8 +28,8 @@
       "uk": "У центрі міста багато магазинів.",
       "fr": "Il y a beaucoup de magasins au centre-ville.",
       "vocab": [
-        { "fr": "centre-ville", "en": "downtown", "uk": "центр міста" },
-        { "fr": "magasin", "en": "store / shop", "uk": "магазин" },
+        { "fr": "le centre-ville", "en": "downtown", "uk": "центр міста" },
+        { "fr": "le magasin", "en": "store / shop", "uk": "магазин" },
         { "fr": "beaucoup", "en": "a lot, much", "uk": "багато" }
       ]
     },
@@ -38,9 +38,9 @@
       "uk": "Поруч зі школою є лікарня.",
       "fr": "Il y a un hôpital à côté de l'école.",
       "vocab": [
-        { "fr": "hôpital", "en": "hospital", "uk": "лікарня" },
+        { "fr": "l'hôpital (m.)", "en": "hospital", "uk": "лікарня" },
         { "fr": "à côté de", "en": "next to", "uk": "поруч із" },
-        { "fr": "école", "en": "school", "uk": "школа" }
+        { "fr": "l'école (f.)", "en": "school", "uk": "школа" }
       ]
     },
     {
@@ -48,8 +48,8 @@
       "uk": "Перед музеєм є вокзал.",
       "fr": "Il y a une gare devant le musée.",
       "vocab": [
-        { "fr": "gare", "en": "station", "uk": "вокзал" },
-        { "fr": "musée", "en": "museum", "uk": "музей" }
+        { "fr": "la gare", "en": "station", "uk": "вокзал" },
+        { "fr": "le musée", "en": "museum", "uk": "музей" }
       ]
     },
     {
@@ -57,7 +57,7 @@
       "uk": "На цій вулиці є ресторани.",
       "fr": "Il y a des restaurants dans cette rue.",
       "vocab": [
-        { "fr": "rue", "en": "street", "uk": "вулиця" },
+        { "fr": "la rue", "en": "street", "uk": "вулиця" },
         { "fr": "le restaurant", "en": "restaurant", "uk": "ресторан" }
       ]
     },
@@ -66,9 +66,9 @@
       "uk": "За бібліотекою є церква.",
       "fr": "Il y a une église derrière la bibliothèque.",
       "vocab": [
-        { "fr": "église", "en": "church", "uk": "церква" },
+        { "fr": "l'église (f.)", "en": "church", "uk": "церква" },
         { "fr": "derrière", "en": "behind", "uk": "за, позаду" },
-        { "fr": "bibliothèque", "en": "library", "uk": "бібліотека" }
+        { "fr": "la bibliothèque", "en": "library", "uk": "бібліотека" }
       ]
     },
     {
@@ -77,7 +77,7 @@
       "fr": "Il y a un marché le samedi.",
       "vocab": [
         { "fr": "samedi", "en": "Saturday", "uk": "субота" },
-        { "fr": "marché", "en": "market", "uk": "ринок" }
+        { "fr": "le marché", "en": "market", "uk": "ринок" }
       ]
     },
     {
@@ -85,8 +85,8 @@
       "uk": "На площі є туристи.",
       "fr": "Il y a des touristes sur la place.",
       "vocab": [
-        { "fr": "touriste", "en": "tourist", "uk": "турист" },
-        { "fr": "place", "en": "square", "uk": "площа" }
+        { "fr": "le, la touriste", "en": "tourist", "uk": "турист" },
+        { "fr": "la place", "en": "square", "uk": "площа" }
       ]
     },
     {
@@ -94,8 +94,8 @@
       "uk": "Через річку є міст.",
       "fr": "Il y a un pont sur la rivière.",
       "vocab": [
-        { "fr": "pont", "en": "bridge", "uk": "міст" },
-        { "fr": "rivière", "en": "river", "uk": "річка" }
+        { "fr": "le pont", "en": "bridge", "uk": "міст" },
+        { "fr": "la rivière", "en": "river", "uk": "річка" }
       ]
     }
   ]

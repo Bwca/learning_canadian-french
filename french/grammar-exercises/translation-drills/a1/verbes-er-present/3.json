@@ -37,7 +37,7 @@
       "fr": "Ils ne regardent pas les nouvelles.",
       "vocab": [
         { "fr": "regarder", "en": "to watch", "uk": "дивитися" },
-        { "fr": "nouvelles", "en": "news", "uk": "новини" }
+        { "fr": "les nouvelles (f.)", "en": "news", "uk": "новини" }
       ]
     },
     {
@@ -46,7 +46,7 @@
       "fr": "Est-ce qu'elle patine sur la rivière?",
       "vocab": [
         { "fr": "patiner", "en": "to skate", "uk": "кататися на ковзанах" },
-        { "fr": "rivière", "en": "river", "uk": "річка" }
+        { "fr": "la rivière", "en": "river", "uk": "річка" }
       ]
     },
     {
@@ -55,7 +55,7 @@
       "fr": "Vous jasez avec les voisins.",
       "vocab": [
         { "fr": "jaser", "en": "to chat (Québec)", "uk": "балакати, теревенити (у Квебеку)" },
-        { "fr": "voisin", "en": "neighbour", "uk": "сусід" }
+        { "fr": "le voisin", "en": "neighbour", "uk": "сусід" }
       ]
     },
     {
@@ -64,7 +64,7 @@
       "fr": "Il n'écoute pas le professeur.",
       "vocab": [
         { "fr": "écouter", "en": "to listen to", "uk": "слухати" },
-        { "fr": "professeur", "en": "teacher", "uk": "вчитель" }
+        { "fr": "le professeur", "en": "teacher", "uk": "вчитель" }
       ]
     },
     {

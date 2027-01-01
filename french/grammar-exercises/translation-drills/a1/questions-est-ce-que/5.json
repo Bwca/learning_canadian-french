@@ -9,7 +9,7 @@
       "uk": "Він лікар?",
       "fr": "Est-ce qu'il est médecin?",
       "vocab": [
-        { "fr": "médecin", "en": "doctor", "uk": "лікар" }
+        { "fr": "le médecin", "en": "doctor", "uk": "лікар" }
       ]
     },
     {
@@ -17,7 +17,7 @@
       "uk": "Вона медсестра?",
       "fr": "Est-ce qu'elle est infirmière?",
       "vocab": [
-        { "fr": "infirmière", "en": "nurse", "uk": "медсестра" }
+        { "fr": "l'infirmière (f.)", "en": "nurse", "uk": "медсестра" }
       ]
     },
     {
@@ -25,7 +25,7 @@
       "uk": "Ти студент?",
       "fr": "Est-ce que tu es étudiant?",
       "vocab": [
-        { "fr": "étudiant", "en": "student", "uk": "студент" }
+        { "fr": "l'étudiant (m.)", "en": "student", "uk": "студент" }
       ]
     },
     {
@@ -33,7 +33,7 @@
       "uk": "Ми друзі?",
       "fr": "Est-ce que nous sommes amis?",
       "vocab": [
-        { "fr": "ami", "en": "friend", "uk": "друг" }
+        { "fr": "l'ami (m.)", "en": "friend", "uk": "друг" }
       ]
     },
     {
@@ -41,7 +41,7 @@
       "uk": "Ви вчитель?",
       "fr": "Est-ce que vous êtes professeur?",
       "vocab": [
-        { "fr": "professeur", "en": "teacher", "uk": "вчитель" }
+        { "fr": "le professeur", "en": "teacher", "uk": "вчитель" }
       ]
     },
     {
@@ -49,7 +49,7 @@
       "uk": "Вони (чол.) кухарі?",
       "fr": "Est-ce qu'ils sont cuisiniers?",
       "vocab": [
-        { "fr": "cuisinier", "en": "cook", "uk": "кухар" }
+        { "fr": "le cuisinier", "en": "cook", "uk": "кухар" }
       ]
     },
     {
@@ -57,7 +57,7 @@
       "uk": "Він інженер?",
       "fr": "Est-ce qu'il est ingénieur?",
       "vocab": [
-        { "fr": "ingénieur", "en": "engineer", "uk": "інженер" }
+        { "fr": "l'ingénieur (m.)", "en": "engineer", "uk": "інженер" }
       ]
     },
     {
@@ -65,7 +65,7 @@
       "uk": "Вони (жін.) художниці?",
       "fr": "Est-ce qu'elles sont artistes?",
       "vocab": [
-        { "fr": "artiste", "en": "artist", "uk": "митець, художник" }
+        { "fr": "l'artiste (m./f.)", "en": "artist", "uk": "митець, художник" }
       ]
     },
     {
@@ -81,7 +81,7 @@
       "uk": "Ти лікар?",
       "fr": "Est-ce que tu es médecin?",
       "vocab": [
-        { "fr": "médecin", "en": "doctor", "uk": "лікар" }
+        { "fr": "le médecin", "en": "doctor", "uk": "лікар" }
       ]
     }
   ]

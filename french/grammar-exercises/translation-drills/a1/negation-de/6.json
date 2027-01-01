@@ -9,7 +9,7 @@
       "uk": "У мене немає олівця.",
       "fr": "Je n'ai pas de crayon.",
       "vocab": [
-        { "fr": "crayon", "en": "pencil", "uk": "олівець" }
+        { "fr": "le crayon", "en": "pencil", "uk": "олівець" }
       ]
     },
     {
@@ -17,7 +17,7 @@
       "uk": "Сьогодні немає снігу.",
       "fr": "Il n'y a pas de neige aujourd'hui.",
       "vocab": [
-        { "fr": "neige", "en": "snow", "uk": "сніг" },
+        { "fr": "la neige", "en": "snow", "uk": "сніг" },
         { "fr": "aujourd'hui", "en": "today", "uk": "сьогодні" }
       ]
     },
@@ -26,7 +26,7 @@
       "uk": "У нас немає машини.",
       "fr": "Nous n'avons pas de voiture.",
       "vocab": [
-        { "fr": "voiture", "en": "car", "uk": "машина" }
+        { "fr": "la voiture", "en": "car", "uk": "машина" }
       ]
     },
     {
@@ -34,8 +34,8 @@
       "uk": "У сумці немає хліба.",
       "fr": "Il n'y a pas de pain dans le sac.",
       "vocab": [
-        { "fr": "pain", "en": "bread", "uk": "хліб" },
-        { "fr": "sac", "en": "bag", "uk": "сумка" }
+        { "fr": "le pain", "en": "bread", "uk": "хліб" },
+        { "fr": "le sac", "en": "bag", "uk": "сумка" }
       ]
     },
     {
@@ -43,7 +43,7 @@
       "uk": "У неї немає ключа.",
       "fr": "Elle n'a pas de clé.",
       "vocab": [
-        { "fr": "clé", "en": "key", "uk": "ключ" }
+        { "fr": "la clé", "en": "key", "uk": "ключ" }
       ]
     },
     {
@@ -51,8 +51,8 @@
       "uk": "У чашці немає молока.",
       "fr": "Il n'y a pas de lait dans la tasse.",
       "vocab": [
-        { "fr": "lait", "en": "milk", "uk": "молоко" },
-        { "fr": "tasse", "en": "cup", "uk": "чашка" }
+        { "fr": "le lait", "en": "milk", "uk": "молоко" },
+        { "fr": "la tasse", "en": "cup", "uk": "чашка" }
       ]
     },
     {
@@ -60,7 +60,7 @@
       "uk": "У вас немає стільця.",
       "fr": "Vous n'avez pas de chaise.",
       "vocab": [
-        { "fr": "chaise", "en": "chair", "uk": "стілець" }
+        { "fr": "la chaise", "en": "chair", "uk": "стілець" }
       ]
     },
     {
@@ -68,8 +68,8 @@
       "uk": "У чаї немає цукру.",
       "fr": "Il n'y a pas de sucre dans le thé.",
       "vocab": [
-        { "fr": "sucre", "en": "sugar", "uk": "цукор" },
-        { "fr": "thé", "en": "tea", "uk": "чай" }
+        { "fr": "le sucre", "en": "sugar", "uk": "цукор" },
+        { "fr": "le thé", "en": "tea", "uk": "чай" }
       ]
     },
     {
@@ -77,7 +77,7 @@
       "uk": "У них (чол.) немає книжки.",
       "fr": "Ils n'ont pas de livre.",
       "vocab": [
-        { "fr": "livre", "en": "book", "uk": "книжка" }
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {
@@ -85,8 +85,8 @@
       "uk": "На столі немає варення.",
       "fr": "Il n'y a pas de confiture sur la table.",
       "vocab": [
-        { "fr": "confiture", "en": "jam", "uk": "варення, джем" },
-        { "fr": "table", "en": "table", "uk": "стіл" }
+        { "fr": "la confiture", "en": "jam", "uk": "варення, джем" },
+        { "fr": "la table", "en": "table", "uk": "стіл" }
       ]
     }
   ]

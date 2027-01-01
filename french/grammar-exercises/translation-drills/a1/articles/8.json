@@ -9,7 +9,7 @@
       "uk": "Сонце яскраве.",
       "fr": "Le soleil est brillant.",
       "vocab": [
-        { "fr": "soleil", "en": "sun", "uk": "сонце" },
+        { "fr": "le soleil", "en": "sun", "uk": "сонце" },
         { "fr": "brillant", "en": "bright", "uk": "яскравий" }
       ]
     },
@@ -18,7 +18,7 @@
       "uk": "Сьогодні ввечері місяць повний.",
       "fr": "La lune est pleine ce soir.",
       "vocab": [
-        { "fr": "lune", "en": "moon", "uk": "місяць (на небі)" },
+        { "fr": "la lune", "en": "moon", "uk": "місяць (на небі)" },
         { "fr": "pleine", "en": "full (fem.)", "uk": "повна (жін. р.)" },
         { "fr": "ce soir", "en": "tonight", "uk": "сьогодні ввечері" }
       ]
@@ -28,7 +28,7 @@
       "uk": "Зорі гарні.",
       "fr": "Les étoiles sont belles.",
       "vocab": [
-        { "fr": "étoile", "en": "star", "uk": "зоря, зірка" },
+        { "fr": "l'étoile (f.)", "en": "star", "uk": "зоря, зірка" },
         { "fr": "belle", "en": "beautiful (fem.)", "uk": "гарна (жін. р.)" }
       ]
     },
@@ -37,7 +37,7 @@
       "uk": "Дощ холодний.",
       "fr": "La pluie est froide.",
       "vocab": [
-        { "fr": "pluie", "en": "rain", "uk": "дощ" },
+        { "fr": "la pluie", "en": "rain", "uk": "дощ" },
         { "fr": "froide", "en": "cold (fem.)", "uk": "холодна (жін. р.)" }
       ]
     },
@@ -46,7 +46,7 @@
       "uk": "Вітер сильний.",
       "fr": "Le vent est fort.",
       "vocab": [
-        { "fr": "vent", "en": "wind", "uk": "вітер" },
+        { "fr": "le vent", "en": "wind", "uk": "вітер" },
         { "fr": "fort", "en": "strong", "uk": "сильний" }
       ]
     },
@@ -55,7 +55,7 @@
       "uk": "Сніг білий.",
       "fr": "La neige est blanche.",
       "vocab": [
-        { "fr": "neige", "en": "snow", "uk": "сніг" },
+        { "fr": "la neige", "en": "snow", "uk": "сніг" },
         { "fr": "blanche", "en": "white (fem.)", "uk": "біла (жін. р.)" }
       ]
     },
@@ -64,7 +64,7 @@
       "uk": "Сьогодні небо сіре.",
       "fr": "Le ciel est gris aujourd'hui.",
       "vocab": [
-        { "fr": "ciel", "en": "sky", "uk": "небо" },
+        { "fr": "le ciel", "en": "sky", "uk": "небо" },
         { "fr": "gris", "en": "grey", "uk": "сірий" },
         { "fr": "aujourd'hui", "en": "today", "uk": "сьогодні" }
       ]
@@ -74,7 +74,7 @@
       "uk": "Море спокійне.",
       "fr": "La mer est calme.",
       "vocab": [
-        { "fr": "mer", "en": "sea", "uk": "море" },
+        { "fr": "la mer", "en": "sea", "uk": "море" },
         { "fr": "calme", "en": "calm", "uk": "спокійний" }
       ]
     },
@@ -83,7 +83,7 @@
       "uk": "Гора висока.",
       "fr": "La montagne est haute.",
       "vocab": [
-        { "fr": "montagne", "en": "mountain", "uk": "гора" },
+        { "fr": "la montagne", "en": "mountain", "uk": "гора" },
         { "fr": "haute", "en": "high (fem.)", "uk": "висока (жін. р.)" }
       ]
     },
@@ -92,7 +92,7 @@
       "uk": "Ліс зелений.",
       "fr": "La forêt est verte.",
       "vocab": [
-        { "fr": "forêt", "en": "forest", "uk": "ліс" },
+        { "fr": "la forêt", "en": "forest", "uk": "ліс" },
         { "fr": "verte", "en": "green (fem.)", "uk": "зелена (жін. р.)" }
       ]
     }

@@ -9,7 +9,7 @@
       "uk": "У мене є капелюх.",
       "fr": "J'ai un chapeau.",
       "vocab": [
-        { "fr": "chapeau", "en": "hat", "uk": "капелюх" }
+        { "fr": "le chapeau", "en": "hat", "uk": "капелюх" }
       ]
     },
     {
@@ -17,7 +17,7 @@
       "uk": "У неї є сукня.",
       "fr": "Elle a une robe.",
       "vocab": [
-        { "fr": "robe", "en": "dress", "uk": "сукня" }
+        { "fr": "la robe", "en": "dress", "uk": "сукня" }
       ]
     },
     {
@@ -25,7 +25,7 @@
       "uk": "У нього є рукавички.",
       "fr": "Il a des gants.",
       "vocab": [
-        { "fr": "gant", "en": "glove", "uk": "рукавичка" }
+        { "fr": "le gant", "en": "glove", "uk": "рукавичка" }
       ]
     },
     {
@@ -33,7 +33,7 @@
       "uk": "У нас є куртка.",
       "fr": "Nous avons une veste.",
       "vocab": [
-        { "fr": "veste", "en": "jacket", "uk": "куртка" }
+        { "fr": "la veste", "en": "jacket", "uk": "куртка" }
       ]
     },
     {
@@ -41,7 +41,7 @@
       "uk": "У тебе є черевики.",
       "fr": "Tu as des chaussures.",
       "vocab": [
-        { "fr": "chaussure", "en": "shoe", "uk": "взуття, черевик" }
+        { "fr": "la chaussure", "en": "shoe", "uk": "взуття, черевик" }
       ]
     },
     {
@@ -49,7 +49,7 @@
       "uk": "У них (жін.) є шарфи.",
       "fr": "Elles ont des foulards.",
       "vocab": [
-        { "fr": "foulard", "en": "scarf", "uk": "шарф" }
+        { "fr": "le foulard", "en": "scarf", "uk": "шарф" }
       ]
     },
     {
@@ -57,7 +57,7 @@
       "uk": "У мене є сорочка.",
       "fr": "J'ai une chemise.",
       "vocab": [
-        { "fr": "chemise", "en": "shirt", "uk": "сорочка" }
+        { "fr": "la chemise", "en": "shirt", "uk": "сорочка" }
       ]
     },
     {
@@ -65,7 +65,7 @@
       "uk": "У вас є чоботи.",
       "fr": "Vous avez des bottes.",
       "vocab": [
-        { "fr": "botte", "en": "boot", "uk": "чобіт" }
+        { "fr": "la botte", "en": "boot", "uk": "чобіт" }
       ]
     },
     {
@@ -73,7 +73,7 @@
       "uk": "У нього є пасок.",
       "fr": "Il a une ceinture.",
       "vocab": [
-        { "fr": "ceinture", "en": "belt", "uk": "пасок" }
+        { "fr": "la ceinture", "en": "belt", "uk": "пасок" }
       ]
     },
     {
@@ -81,7 +81,7 @@
       "uk": "У них (чол.) є капелюхи.",
       "fr": "Ils ont des chapeaux.",
       "vocab": [
-        { "fr": "chapeau", "en": "hat", "uk": "капелюх" }
+        { "fr": "le chapeau", "en": "hat", "uk": "капелюх" }
       ]
     }
   ]

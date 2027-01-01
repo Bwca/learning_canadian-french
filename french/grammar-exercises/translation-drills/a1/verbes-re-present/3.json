@@ -19,7 +19,7 @@
       "fr": "Est-ce que tu vends ton vélo?",
       "vocab": [
         { "fr": "vendre", "en": "to sell", "uk": "продавати" },
-        { "fr": "vélo", "en": "bike", "uk": "велосипед" }
+        { "fr": "le vélo", "en": "bike", "uk": "велосипед" }
       ]
     },
     {
@@ -45,7 +45,7 @@
       "fr": "Elles ne répondent pas au courriel.",
       "vocab": [
         { "fr": "répondre à", "en": "to answer", "uk": "відповідати (на щось)" },
-        { "fr": "courriel", "en": "email (Québec)", "uk": "електронний лист (у Квебеку)" }
+        { "fr": "le courriel", "en": "email (Québec)", "uk": "електронний лист (у Квебеку)" }
       ]
     },
     {
@@ -54,7 +54,7 @@
       "fr": "Est-ce que la glace fond en avril?",
       "vocab": [
         { "fr": "fondre", "en": "to melt", "uk": "танути" },
-        { "fr": "glace", "en": "ice", "uk": "лід" }
+        { "fr": "la glace", "en": "ice", "uk": "лід" }
       ]
     },
     {
@@ -63,7 +63,7 @@
       "fr": "Nous n'interrompons pas la réunion.",
       "vocab": [
         { "fr": "interrompre", "en": "to interrupt", "uk": "перебивати, переривати" },
-        { "fr": "réunion", "en": "meeting", "uk": "нарада, збори" }
+        { "fr": "la réunion", "en": "meeting", "uk": "нарада, збори" }
       ]
     },
     {
@@ -81,7 +81,7 @@
       "fr": "Je ne descends pas au sous-sol.",
       "vocab": [
         { "fr": "descendre", "en": "to go down", "uk": "спускатися" },
-        { "fr": "sous-sol", "en": "basement", "uk": "підвал" }
+        { "fr": "le sous-sol", "en": "basement", "uk": "підвал" }
       ]
     },
     {

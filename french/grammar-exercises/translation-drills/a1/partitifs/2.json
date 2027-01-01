@@ -10,8 +10,8 @@
       "fr": "Il y a du pain sur la table.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "pain", "en": "bread", "uk": "хліб" },
-        { "fr": "table", "en": "table", "uk": "стіл" }
+        { "fr": "le pain", "en": "bread", "uk": "хліб" },
+        { "fr": "la table", "en": "table", "uk": "стіл" }
       ]
     },
     {
@@ -20,8 +20,8 @@
       "fr": "Il y a de la confiture dans le réfrigérateur.",
       "vocab": [
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "confiture", "en": "jam", "uk": "варення, джем" },
-        { "fr": "réfrigérateur", "en": "fridge", "uk": "холодильник" }
+        { "fr": "la confiture", "en": "jam", "uk": "варення, джем" },
+        { "fr": "le réfrigérateur", "en": "fridge", "uk": "холодильник" }
       ]
     },
     {
@@ -30,8 +30,8 @@
       "fr": "Il y a de l'eau dans la bouteille.",
       "vocab": [
         { "fr": "de l'", "en": "some (before vowel/mute h)", "uk": "трохи (перед голосною або німим h)" },
-        { "fr": "eau", "en": "water", "uk": "вода" },
-        { "fr": "bouteille", "en": "bottle", "uk": "пляшка" }
+        { "fr": "l'eau (f.)", "en": "water", "uk": "вода" },
+        { "fr": "la bouteille", "en": "bottle", "uk": "пляшка" }
       ]
     },
     {
@@ -40,8 +40,8 @@
       "fr": "Il y a du lait dans le verre.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "lait", "en": "milk", "uk": "молоко" },
-        { "fr": "verre", "en": "glass", "uk": "склянка" }
+        { "fr": "le lait", "en": "milk", "uk": "молоко" },
+        { "fr": "le verre", "en": "glass", "uk": "склянка" }
       ]
     },
     {
@@ -50,8 +50,8 @@
       "fr": "Il y a de la soupe dans la casserole.",
       "vocab": [
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "soupe", "en": "soup", "uk": "суп" },
-        { "fr": "casserole", "en": "pot", "uk": "каструля" }
+        { "fr": "la soupe", "en": "soup", "uk": "суп" },
+        { "fr": "la casserole", "en": "pot", "uk": "каструля" }
       ]
     },
     {
@@ -60,8 +60,8 @@
       "fr": "Il y a du fromage dans le frigo.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "fromage", "en": "cheese", "uk": "сир" },
-        { "fr": "frigo", "en": "fridge (informal)", "uk": "холодильник (розм.)" }
+        { "fr": "le fromage", "en": "cheese", "uk": "сир" },
+        { "fr": "le frigo", "en": "fridge (informal)", "uk": "холодильник (розм.)" }
       ]
     },
     {
@@ -70,8 +70,8 @@
       "fr": "Il y a de l'huile sur la table.",
       "vocab": [
         { "fr": "de l'", "en": "some (before vowel/mute h)", "uk": "трохи (перед голосною або німим h)" },
-        { "fr": "huile", "en": "oil", "uk": "олія" },
-        { "fr": "table", "en": "table", "uk": "стіл" }
+        { "fr": "l'huile (f.)", "en": "oil", "uk": "олія" },
+        { "fr": "la table", "en": "table", "uk": "стіл" }
       ]
     },
     {
@@ -80,8 +80,8 @@
       "fr": "Il y a du sucre dans le bol.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "sucre", "en": "sugar", "uk": "цукор" },
-        { "fr": "bol", "en": "bowl", "uk": "миска" }
+        { "fr": "le sucre", "en": "sugar", "uk": "цукор" },
+        { "fr": "le bol", "en": "bowl", "uk": "миска" }
       ]
     },
     {
@@ -90,8 +90,8 @@
       "fr": "Il y a de la viande dans l'assiette.",
       "vocab": [
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "viande", "en": "meat", "uk": "м'ясо" },
-        { "fr": "assiette", "en": "plate", "uk": "тарілка" }
+        { "fr": "la viande", "en": "meat", "uk": "м'ясо" },
+        { "fr": "l'assiette (f.)", "en": "plate", "uk": "тарілка" }
       ]
     },
     {
@@ -100,8 +100,8 @@
       "fr": "Il y a du jus dans le pichet.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "jus", "en": "juice", "uk": "сік" },
-        { "fr": "pichet", "en": "pitcher", "uk": "глечик" }
+        { "fr": "le jus", "en": "juice", "uk": "сік" },
+        { "fr": "le pichet", "en": "pitcher", "uk": "глечик" }
       ]
     }
   ]

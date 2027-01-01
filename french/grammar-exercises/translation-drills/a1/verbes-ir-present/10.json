@@ -36,7 +36,7 @@
       "fr": "Où est-ce que l'avion atterrit?",
       "vocab": [
         { "fr": "atterrir", "en": "to land", "uk": "приземлятися" },
-        { "fr": "avion", "en": "plane", "uk": "літак" }
+        { "fr": "l'avion (m.)", "en": "plane", "uk": "літак" }
       ]
     },
     {
@@ -54,7 +54,7 @@
       "fr": "Est-ce que vous remplissez le formulaire?",
       "vocab": [
         { "fr": "remplir", "en": "to fill (out)", "uk": "заповнювати" },
-        { "fr": "formulaire", "en": "form", "uk": "бланк, анкета" }
+        { "fr": "le formulaire", "en": "form", "uk": "бланк, анкета" }
       ]
     },
     {
@@ -71,7 +71,7 @@
       "fr": "Est-ce que les feuilles jaunissent en septembre?",
       "vocab": [
         { "fr": "jaunir", "en": "to turn yellow", "uk": "жовтіти" },
-        { "fr": "feuille", "en": "leaf", "uk": "листок" }
+        { "fr": "la feuille", "en": "leaf", "uk": "листок" }
       ]
     },
     {
@@ -80,7 +80,7 @@
       "fr": "Elle ne réfléchit pas au problème.",
       "vocab": [
         { "fr": "réfléchir à", "en": "to think about", "uk": "обмірковувати, думати про" },
-        { "fr": "problème", "en": "problem", "uk": "проблема" }
+        { "fr": "le problème", "en": "problem", "uk": "проблема" }
       ]
     },
     {
@@ -90,7 +90,7 @@
       "vocab": [
         { "fr": "grandir", "en": "to grow (up)", "uk": "рости, дорослішати" },
         { "fr": "vite", "en": "fast", "uk": "швидко" },
-        { "fr": "l'enfant", "en": "child", "uk": "дитина" }
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" }
       ]
     }
   ]

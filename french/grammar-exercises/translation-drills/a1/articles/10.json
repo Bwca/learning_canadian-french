@@ -9,7 +9,7 @@
       "uk": "У мене є машина, і (ця) машина червона.",
       "fr": "J'ai une voiture et la voiture est rouge.",
       "vocab": [
-        { "fr": "voiture", "en": "car", "uk": "машина" },
+        { "fr": "la voiture", "en": "car", "uk": "машина" },
         { "fr": "rouge", "en": "red", "uk": "червоний" }
       ]
     },
@@ -18,7 +18,7 @@
       "uk": "У неї є капелюх, і (цей) капелюх синій.",
       "fr": "Elle a un chapeau et le chapeau est bleu.",
       "vocab": [
-        { "fr": "chapeau", "en": "hat", "uk": "капелюх" },
+        { "fr": "le chapeau", "en": "hat", "uk": "капелюх" },
         { "fr": "bleu", "en": "blue", "uk": "синій" }
       ]
     },
@@ -28,7 +28,7 @@
       "fr": "Nous aimons les montagnes.",
       "vocab": [
         { "fr": "aimer", "en": "to like / to love", "uk": "любити" },
-        { "fr": "montagne", "en": "mountain", "uk": "гора" }
+        { "fr": "la montagne", "en": "mountain", "uk": "гора" }
       ]
     },
     {
@@ -36,7 +36,7 @@
       "uk": "У нього є ідея, і (ця) ідея добра.",
       "fr": "Il a une idée et l'idée est bonne.",
       "vocab": [
-        { "fr": "idée", "en": "idea", "uk": "ідея" },
+        { "fr": "l'idée (f.)", "en": "idea", "uk": "ідея" },
         { "fr": "bonne", "en": "good (fem.)", "uk": "добра (жін. р.)" }
       ]
     },
@@ -45,7 +45,7 @@
       "uk": "У них (жін.) є квіти, і (ці) квіти гарні.",
       "fr": "Elles ont des fleurs et les fleurs sont belles.",
       "vocab": [
-        { "fr": "fleur", "en": "flower", "uk": "квітка" },
+        { "fr": "la fleur", "en": "flower", "uk": "квітка" },
         { "fr": "belle", "en": "beautiful (fem.)", "uk": "гарна (жін. р.)" }
       ]
     },
@@ -55,7 +55,7 @@
       "fr": "J'aime la neige.",
       "vocab": [
         { "fr": "aimer", "en": "to like / to love", "uk": "любити" },
-        { "fr": "neige", "en": "snow", "uk": "сніг" }
+        { "fr": "la neige", "en": "snow", "uk": "сніг" }
       ]
     },
     {
@@ -63,7 +63,7 @@
       "uk": "У тебе є собака, і (цей) собака великий.",
       "fr": "Tu as un chien et le chien est grand.",
       "vocab": [
-        { "fr": "chien", "en": "dog", "uk": "собака" },
+        { "fr": "le chien", "en": "dog", "uk": "собака" },
         { "fr": "grand", "en": "big / tall", "uk": "великий / високий" }
       ]
     },
@@ -72,8 +72,8 @@
       "uk": "У дітей є книжки, і (ці) книжки нові.",
       "fr": "Les enfants ont des livres et les livres sont nouveaux.",
       "vocab": [
-        { "fr": "enfant", "en": "child", "uk": "дитина" },
-        { "fr": "livre", "en": "book", "uk": "книжка" },
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" },
         { "fr": "nouveau", "en": "new (masc.)", "uk": "новий (чол. р.)" }
       ]
     },
@@ -82,7 +82,7 @@
       "uk": "Ми на кухні, і (ця) кухня чиста.",
       "fr": "Nous sommes dans la cuisine et la cuisine est propre.",
       "vocab": [
-        { "fr": "cuisine", "en": "kitchen", "uk": "кухня" },
+        { "fr": "la cuisine", "en": "kitchen", "uk": "кухня" },
         { "fr": "propre", "en": "clean", "uk": "чистий" }
       ]
     },
@@ -92,7 +92,7 @@
       "fr": "Il aime la mer.",
       "vocab": [
         { "fr": "aimer", "en": "to like / to love", "uk": "любити" },
-        { "fr": "mer", "en": "sea", "uk": "море" }
+        { "fr": "la mer", "en": "sea", "uk": "море" }
       ]
     }
   ]

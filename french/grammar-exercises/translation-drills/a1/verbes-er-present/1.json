@@ -27,7 +27,7 @@
       "fr": "Il travaille à l'hôpital.",
       "vocab": [
         { "fr": "travailler", "en": "to work", "uk": "працювати" },
-        { "fr": "hôpital", "en": "hospital", "uk": "лікарня" }
+        { "fr": "l'hôpital (m.)", "en": "hospital", "uk": "лікарня" }
       ]
     },
     {
@@ -72,7 +72,7 @@
       "fr": "Elle étudie au cégep.",
       "vocab": [
         { "fr": "étudier", "en": "to study", "uk": "навчатися, вивчати" },
-        { "fr": "cégep", "en": "cégep (Québec college)", "uk": "сежеп (коледж у Квебеку)" }
+        { "fr": "le cégep", "en": "cégep (Québec college)", "uk": "сежеп (коледж у Квебеку)" }
       ]
     },
     {
@@ -81,7 +81,7 @@
       "fr": "Je danse avec ma blonde.",
       "vocab": [
         { "fr": "danser", "en": "to dance", "uk": "танцювати" },
-        { "fr": "blonde", "en": "girlfriend (Québec)", "uk": "дівчина, кохана (у Квебеку)" }
+        { "fr": "la blonde", "en": "girlfriend (Québec)", "uk": "дівчина, кохана (у Квебеку)" }
       ]
     },
     {
@@ -90,7 +90,7 @@
       "fr": "Il aime la neige.",
       "vocab": [
         { "fr": "aimer", "en": "to like / to love", "uk": "любити, подобатися" },
-        { "fr": "neige", "en": "snow", "uk": "сніг" }
+        { "fr": "la neige", "en": "snow", "uk": "сніг" }
       ]
     }
   ]

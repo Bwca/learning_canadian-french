@@ -19,7 +19,7 @@
       "fr": "Est-ce que tu choisis le chandail rouge?",
       "vocab": [
         { "fr": "choisir", "en": "to choose", "uk": "вибирати" },
-        { "fr": "chandail", "en": "sweater (Québec)", "uk": "светр (у Квебеку)" },
+        { "fr": "le chandail", "en": "sweater (Québec)", "uk": "светр (у Квебеку)" },
         { "fr": "rouge", "en": "red", "uk": "червоний" }
       ]
     },
@@ -37,7 +37,7 @@
       "fr": "Est-ce qu'ils obéissent au professeur?",
       "vocab": [
         { "fr": "obéir à", "en": "to obey", "uk": "слухатися, коритися" },
-        { "fr": "professeur", "en": "teacher", "uk": "вчитель" }
+        { "fr": "le professeur", "en": "teacher", "uk": "вчитель" }
       ]
     },
     {
@@ -54,7 +54,7 @@
       "fr": "Est-ce que l'avion atterrit à Montréal?",
       "vocab": [
         { "fr": "atterrir", "en": "to land", "uk": "приземлятися" },
-        { "fr": "avion", "en": "plane", "uk": "літак" }
+        { "fr": "l'avion (m.)", "en": "plane", "uk": "літак" }
       ]
     },
     {
@@ -63,7 +63,7 @@
       "fr": "Vous ne remplissez pas la bouteille.",
       "vocab": [
         { "fr": "remplir", "en": "to fill", "uk": "наповнювати" },
-        { "fr": "bouteille", "en": "bottle", "uk": "пляшка" }
+        { "fr": "la bouteille", "en": "bottle", "uk": "пляшка" }
       ]
     },
     {

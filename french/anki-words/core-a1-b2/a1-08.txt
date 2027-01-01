@@ -41,7 +41,7 @@ ensemble	together	[sound:together-ensemble.webm]	/ɑ̃sɑ̃bl/	разом
 le mec	the guy (slang)	[sound:the-guy-slang.webm]	/lə mɛk/	хлопець, тип (сленг)
 la face	the face / the side (en face de = opposite)	[sound:the-face-the-side-en-face-de-opposite.webm]	/la fas/	обличчя / бік (en face de = навпроти)
 nouveau / nouvelle	new	[sound:new.webm]	/nuvo, nuvɛl/	новий / нова
-les cheveux	the hair	[sound:the-hair.webm]	/le ʃəvø/	волосся
+les cheveux (m.)	the hair	[sound:the-hair.webm]	/le ʃəvø/	волосся
 offrir	to offer / to give (a gift)	[sound:to-offer-to-give-a-gift.webm]	/ɔfʁiʁ/	пропонувати / дарувати
 le mari	the husband	[sound:the-husband.webm]	/lə maʁi/	чоловік (у шлюбі)
 cacher	to hide	[sound:to-hide.webm]	/kaʃe/	ховати

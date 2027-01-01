@@ -9,7 +9,7 @@
       "uk": "У мене дві ручки.",
       "fr": "J'ai deux stylos.",
       "vocab": [
-        { "fr": "stylo", "en": "pen", "uk": "ручка" }
+        { "fr": "le stylo", "en": "pen", "uk": "ручка" }
       ]
     },
     {
@@ -17,7 +17,7 @@
       "uk": "У неї три зошити.",
       "fr": "Elle a trois cahiers.",
       "vocab": [
-        { "fr": "cahier", "en": "notebook", "uk": "зошит" }
+        { "fr": "le cahier", "en": "notebook", "uk": "зошит" }
       ]
     },
     {
@@ -25,7 +25,7 @@
       "uk": "У нас чотири стільці.",
       "fr": "Nous avons quatre chaises.",
       "vocab": [
-        { "fr": "chaise", "en": "chair", "uk": "стілець" }
+        { "fr": "la chaise", "en": "chair", "uk": "стілець" }
       ]
     },
     {
@@ -33,7 +33,7 @@
       "uk": "У нього п'ять ключів.",
       "fr": "Il a cinq clés.",
       "vocab": [
-        { "fr": "clé", "en": "key", "uk": "ключ" }
+        { "fr": "la clé", "en": "key", "uk": "ключ" }
       ]
     },
     {
@@ -51,7 +51,7 @@
       "fr": "Ils ont sept téléphones.",
       "vocab": [
         { "fr": "sept", "en": "seven", "uk": "сім" },
-        { "fr": "téléphone", "en": "phone", "uk": "телефон" }
+        { "fr": "le téléphone", "en": "phone", "uk": "телефон" }
       ]
     },
     {
@@ -69,7 +69,7 @@
       "fr": "Nous avons neuf assiettes.",
       "vocab": [
         { "fr": "neuf", "en": "nine", "uk": "дев'ять" },
-        { "fr": "assiette", "en": "plate", "uk": "тарілка" }
+        { "fr": "l'assiette (f.)", "en": "plate", "uk": "тарілка" }
       ]
     },
     {
@@ -77,7 +77,7 @@
       "uk": "У неї десять квітів.",
       "fr": "Elle a dix fleurs.",
       "vocab": [
-        { "fr": "fleur", "en": "flower", "uk": "квітка" }
+        { "fr": "la fleur", "en": "flower", "uk": "квітка" }
       ]
     },
     {
@@ -85,7 +85,7 @@
       "uk": "У них (жін.) дві сумки.",
       "fr": "Elles ont deux sacs.",
       "vocab": [
-        { "fr": "sac", "en": "bag", "uk": "сумка" }
+        { "fr": "le sac", "en": "bag", "uk": "сумка" }
       ]
     }
   ]

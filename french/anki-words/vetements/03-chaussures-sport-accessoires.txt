@@ -3,7 +3,7 @@ des tennis / un tennis	tennis shoes (Québec: des espadrilles)	[sound:tennis-sho
 des sandales / une sandale	sandals / a sandal	[sound:sandals-a-sandal.webm]	/de sɑ̃dal, yn sɑ̃dal/	сандалі / сандаля
 des bottes / une botte	boots / a boot	[sound:boots-a-boot.webm]	/de bɔt, yn bɔt/	чоботи / чобіт
 des baskets / un basket	sneakers, high-tops (Québec: des espadrilles)	[sound:sneakers-high-tops-quebec-des-espadrilles.webm]	/de baskɛt, œ̃ baskɛt/	кросівки (у Квебеку: des espadrilles)
-les vêtements de sport	sportswear	[sound:sportswear.webm]	/le vɛtmɑ̃ də spɔʁ/	спортивний одяг
+les vêtements de sport (m.)	sportswear	[sound:sportswear.webm]	/le vɛtmɑ̃ də spɔʁ/	спортивний одяг
 un tee-shirt	a T-shirt	[sound:a-t-shirt.webm]	/œ̃ tiʃœʁt/	футболка
 un short	shorts	[sound:shorts.webm]	/œ̃ ʃɔʁt/	шорти
 un sweat	a sweatshirt (Québec: un coton ouaté)	[sound:a-sweatshirt-quebec-un-coton-ouate.webm]	/œ̃ swɛt/	світшот (у Квебеку: un coton ouaté)
@@ -12,5 +12,5 @@ un maillot de bain	a swimsuit (Québec: un costume de bain)	[sound:a-swimsuit-qu
 les accessoires (m.)	accessories	[sound:accessories.webm]	/lez‿aksɛswaʁ/	аксесуари
 une ceinture	a belt	[sound:a-belt.webm]	/yn sɛ̃tyʁ/	пасок
 des lunettes (f.)	glasses	[sound:glasses.webm]	/de lynɛt/	окуляри
-des lunettes de soleil	sunglasses	[sound:sunglasses.webm]	/de lynɛt də sɔlɛj/	сонцезахисні окуляри
+des lunettes de soleil (f.)	sunglasses	[sound:sunglasses.webm]	/de lynɛt də sɔlɛj/	сонцезахисні окуляри
 je vais mettre des lunettes de soleil	I'm going to put on sunglasses	[sound:i-m-going-to-put-on-sunglasses.webm]	/ʒə vɛ mɛtʁ de lynɛt də sɔlɛj/	я вдягну сонцезахисні окуляри

@@ -66,7 +66,7 @@
       "uk": "Діти спокійні.",
       "fr": "Les enfants sont calmes.",
       "vocab": [
-        { "fr": "enfant", "en": "child", "uk": "дитина" },
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" },
         { "fr": "calme", "en": "calm", "uk": "спокійний" }
       ]
     },
@@ -75,7 +75,7 @@
       "uk": "Дідусь і бабуся пишаються.",
       "fr": "Les grands-parents sont fiers.",
       "vocab": [
-        { "fr": "grands-parents", "en": "grandparents", "uk": "дідусь і бабуся" },
+        { "fr": "les grands-parents (m.)", "en": "grandparents", "uk": "дідусь і бабуся" },
         { "fr": "fier", "en": "proud", "uk": "гордий" }
       ]
     },

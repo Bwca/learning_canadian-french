@@ -10,7 +10,7 @@
       "fr": "Le premier jour.",
       "vocab": [
         { "fr": "premier", "en": "first", "uk": "перший" },
-        { "fr": "jour", "en": "day", "uk": "день" }
+        { "fr": "le jour", "en": "day", "uk": "день" }
       ]
     },
     {
@@ -19,7 +19,7 @@
       "fr": "La première semaine.",
       "vocab": [
         { "fr": "première", "en": "first (fem.)", "uk": "перша (жін. р.)" },
-        { "fr": "semaine", "en": "week", "uk": "тиждень" }
+        { "fr": "la semaine", "en": "week", "uk": "тиждень" }
       ]
     },
     {
@@ -28,7 +28,7 @@
       "fr": "Le dernier train.",
       "vocab": [
         { "fr": "dernier", "en": "last", "uk": "останній" },
-        { "fr": "train", "en": "train", "uk": "потяг" }
+        { "fr": "le train", "en": "train", "uk": "потяг" }
       ]
     },
     {
@@ -37,7 +37,7 @@
       "fr": "La dernière fois.",
       "vocab": [
         { "fr": "dernière", "en": "last (fem.)", "uk": "остання (жін. р.)" },
-        { "fr": "fois", "en": "time (occurrence)", "uk": "раз" }
+        { "fr": "la fois", "en": "time (occurrence)", "uk": "раз" }
       ]
     },
     {
@@ -90,7 +90,7 @@
       "uk": "Мова іноземна.",
       "fr": "La langue est étrangère.",
       "vocab": [
-        { "fr": "langue", "en": "language", "uk": "мова" },
+        { "fr": "la langue", "en": "language", "uk": "мова" },
         { "fr": "étrangère", "en": "foreign (fem.)", "uk": "іноземна (жін. р.)" }
       ]
     }

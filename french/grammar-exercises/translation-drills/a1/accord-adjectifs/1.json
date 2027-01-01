@@ -9,7 +9,7 @@
       "uk": "Сумка велика.",
       "fr": "Le sac est grand.",
       "vocab": [
-        { "fr": "sac", "en": "bag", "uk": "сумка" },
+        { "fr": "le sac", "en": "bag", "uk": "сумка" },
         { "fr": "grand", "en": "big / tall", "uk": "великий / високий" }
       ]
     },
@@ -63,7 +63,7 @@
       "uk": "Чоловік задоволений.",
       "fr": "L'homme est content.",
       "vocab": [
-        { "fr": "homme", "en": "man", "uk": "чоловік, людина" },
+        { "fr": "l'homme (m.)", "en": "man", "uk": "чоловік, людина" },
         { "fr": "content", "en": "happy", "uk": "задоволений, радий" }
       ]
     },

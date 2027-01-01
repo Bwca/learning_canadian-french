@@ -41,7 +41,7 @@
       "uk": "Ви вчитель?",
       "fr": "Est-ce que vous êtes professeur?",
       "vocab": [
-        { "fr": "professeur", "en": "teacher", "uk": "вчитель" }
+        { "fr": "le professeur", "en": "teacher", "uk": "вчитель" }
       ]
     },
     {
@@ -49,7 +49,7 @@
       "uk": "Вони (чол.) студенти?",
       "fr": "Est-ce qu'ils sont étudiants?",
       "vocab": [
-        { "fr": "étudiant", "en": "student", "uk": "студент" }
+        { "fr": "l'étudiant (m.)", "en": "student", "uk": "студент" }
       ]
     },
     {
@@ -73,7 +73,7 @@
       "uk": "Двері відчинені?",
       "fr": "Est-ce que la porte est ouverte?",
       "vocab": [
-        { "fr": "porte", "en": "door", "uk": "двері" },
+        { "fr": "la porte", "en": "door", "uk": "двері" },
         { "fr": "ouverte", "en": "open (fem.)", "uk": "відчинена (жін. р.)" }
       ]
     },

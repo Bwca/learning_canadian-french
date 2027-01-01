@@ -27,7 +27,7 @@
       "fr": "Est-ce qu'elle regarde la télévision?",
       "vocab": [
         { "fr": "regarder", "en": "to watch", "uk": "дивитися" },
-        { "fr": "télévision", "en": "television", "uk": "телевізор, телебачення" }
+        { "fr": "la télévision", "en": "television", "uk": "телевізор, телебачення" }
       ]
     },
     {
@@ -54,7 +54,7 @@
       "fr": "Est-ce qu'ils regardent des films?",
       "vocab": [
         { "fr": "regarder", "en": "to watch", "uk": "дивитися" },
-        { "fr": "film", "en": "movie", "uk": "фільм" }
+        { "fr": "le film", "en": "movie", "uk": "фільм" }
       ]
     },
     {
@@ -80,7 +80,7 @@
       "fr": "Est-ce qu'elles regardent les nouvelles?",
       "vocab": [
         { "fr": "regarder", "en": "to watch", "uk": "дивитися" },
-        { "fr": "les nouvelles", "en": "the news", "uk": "новини" }
+        { "fr": "les nouvelles (f.)", "en": "the news", "uk": "новини" }
       ]
     },
     {

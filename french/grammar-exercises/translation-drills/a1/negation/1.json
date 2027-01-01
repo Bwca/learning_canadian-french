@@ -25,7 +25,7 @@
       "uk": "Він не лікар.",
       "fr": "Il n'est pas médecin.",
       "vocab": [
-        { "fr": "médecin", "en": "doctor", "uk": "лікар" }
+        { "fr": "le médecin", "en": "doctor", "uk": "лікар" }
       ]
     },
     {
@@ -81,7 +81,7 @@
       "uk": "Ми не сусіди.",
       "fr": "Nous ne sommes pas voisins.",
       "vocab": [
-        { "fr": "voisin", "en": "neighbour", "uk": "сусід" }
+        { "fr": "le voisin", "en": "neighbour", "uk": "сусід" }
       ]
     }
   ]

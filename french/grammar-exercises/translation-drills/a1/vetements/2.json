@@ -49,7 +49,7 @@
    "fr": "Les chapeaux sont à gauche.",
    "vocab": [
     {
-     "fr": "des chapeaux",
+     "fr": "des chapeaux (m.)",
      "en": "hats (-eau becomes -eaux)",
      "uk": "капелюхи (-eau стає -eaux)"
     },
@@ -93,7 +93,7 @@
    "fr": "Les manteaux coûtent deux cents dollars.",
    "vocab": [
     {
-     "fr": "des manteaux",
+     "fr": "des manteaux (m.)",
      "en": "coats (-eau becomes -eaux)",
      "uk": "пальта (-eau стає -eaux)"
     },
@@ -196,12 +196,12 @@
      "uk": "потребувати"
     },
     {
-     "fr": "des chaussettes",
+     "fr": "des chaussettes (f.)",
      "en": "socks (Québec: des bas)",
      "uk": "шкарпетки (у Квебеку: des bas)"
     },
     {
-     "fr": "des collants",
+     "fr": "des collants (m.)",
      "en": "tights, pantyhose",
      "uk": "колготки"
     }

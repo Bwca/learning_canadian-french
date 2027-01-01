@@ -9,7 +9,7 @@
       "uk": "Книжки нові.",
       "fr": "Les livres sont nouveaux.",
       "vocab": [
-        { "fr": "livre", "en": "book", "uk": "книжка" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" },
         { "fr": "nouveau / nouveaux", "en": "new", "uk": "новий / нові (чол. р. мн.)" }
       ]
     },
@@ -18,7 +18,7 @@
       "uk": "Машини червоні.",
       "fr": "Les voitures sont rouges.",
       "vocab": [
-        { "fr": "voiture", "en": "car", "uk": "машина" },
+        { "fr": "la voiture", "en": "car", "uk": "машина" },
         { "fr": "rouge", "en": "red", "uk": "червоний" }
       ]
     },
@@ -27,7 +27,7 @@
       "uk": "Черевики чорні.",
       "fr": "Les chaussures sont noires.",
       "vocab": [
-        { "fr": "chaussure", "en": "shoe", "uk": "черевик, взуття" },
+        { "fr": "la chaussure", "en": "shoe", "uk": "черевик, взуття" },
         { "fr": "noir", "en": "black", "uk": "чорний" }
       ]
     },
@@ -36,7 +36,7 @@
       "uk": "Вікна відчинені.",
       "fr": "Les fenêtres sont ouvertes.",
       "vocab": [
-        { "fr": "fenêtre", "en": "window", "uk": "вікно" },
+        { "fr": "la fenêtre", "en": "window", "uk": "вікно" },
         { "fr": "ouverte", "en": "open (fem.)", "uk": "відчинений (жін. р.)" },
         { "fr": "ouvert", "en": "open", "uk": "відчинений, відкритий" }
       ]
@@ -46,7 +46,7 @@
       "uk": "Друзі добрі.",
       "fr": "Les amis sont gentils.",
       "vocab": [
-        { "fr": "ami", "en": "friend", "uk": "друг" },
+        { "fr": "l'ami (m.)", "en": "friend", "uk": "друг" },
         { "fr": "gentil", "en": "kind", "uk": "добрий" }
       ]
     },
@@ -64,7 +64,7 @@
       "uk": "Стільці маленькі.",
       "fr": "Les chaises sont petites.",
       "vocab": [
-        { "fr": "chaise", "en": "chair", "uk": "стілець" },
+        { "fr": "la chaise", "en": "chair", "uk": "стілець" },
         { "fr": "petite", "en": "small (fem.)", "uk": "маленький (жін. р.)" },
         { "fr": "petit", "en": "small, little", "uk": "малий, маленький" }
       ]
@@ -74,7 +74,7 @@
       "uk": "Студенти готові.",
       "fr": "Les étudiants sont prêts.",
       "vocab": [
-        { "fr": "étudiant", "en": "student", "uk": "студент" },
+        { "fr": "l'étudiant (m.)", "en": "student", "uk": "студент" },
         { "fr": "prêt", "en": "ready", "uk": "готовий" }
       ]
     },
@@ -83,7 +83,7 @@
       "uk": "Яблука зелені.",
       "fr": "Les pommes sont vertes.",
       "vocab": [
-        { "fr": "pomme", "en": "apple", "uk": "яблуко" },
+        { "fr": "la pomme", "en": "apple", "uk": "яблуко" },
         { "fr": "vert", "en": "green", "uk": "зелений" }
       ]
     },
@@ -92,7 +92,7 @@
       "uk": "Столи круглі.",
       "fr": "Les tables sont rondes.",
       "vocab": [
-        { "fr": "table", "en": "table", "uk": "стіл" },
+        { "fr": "la table", "en": "table", "uk": "стіл" },
         { "fr": "ronde", "en": "round (fem.)", "uk": "круглий (жін. р.)" },
         { "fr": "rond", "en": "round", "uk": "круглий" }
       ]

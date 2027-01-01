@@ -10,7 +10,7 @@
       "fr": "Nous choisissons un film.",
       "vocab": [
         { "fr": "choisir", "en": "to choose", "uk": "вибирати" },
-        { "fr": "film", "en": "movie", "uk": "фільм" }
+        { "fr": "le film", "en": "movie", "uk": "фільм" }
       ]
     },
     {
@@ -28,7 +28,7 @@
       "fr": "Nous remplissons la glacière.",
       "vocab": [
         { "fr": "remplir", "en": "to fill", "uk": "наповнювати" },
-        { "fr": "glacière", "en": "cooler", "uk": "сумка-холодильник" }
+        { "fr": "la glacière", "en": "cooler", "uk": "сумка-холодильник" }
       ]
     },
     {
@@ -55,7 +55,7 @@
       "fr": "Vous bâtissez un chalet.",
       "vocab": [
         { "fr": "bâtir", "en": "to build", "uk": "будувати" },
-        { "fr": "chalet", "en": "cottage (Québec)", "uk": "дача, будиночок за містом (у Квебеку)" }
+        { "fr": "le chalet", "en": "cottage (Québec)", "uk": "дача, будиночок за містом (у Квебеку)" }
       ]
     },
     {
@@ -64,7 +64,7 @@
       "fr": "Nous applaudissons le chanteur.",
       "vocab": [
         { "fr": "applaudir", "en": "to applaud", "uk": "аплодувати" },
-        { "fr": "chanteur", "en": "singer", "uk": "співак" }
+        { "fr": "le chanteur", "en": "singer", "uk": "співак" }
       ]
     },
     {
@@ -82,7 +82,7 @@
       "fr": "Nous ralentissons dans la neige.",
       "vocab": [
         { "fr": "ralentir", "en": "to slow down", "uk": "сповільнюватися, пригальмовувати" },
-        { "fr": "neige", "en": "snow", "uk": "сніг" }
+        { "fr": "la neige", "en": "snow", "uk": "сніг" }
       ]
     },
     {
@@ -91,7 +91,7 @@
       "fr": "Vous obéissez aux règles.",
       "vocab": [
         { "fr": "obéir à", "en": "to obey", "uk": "слухатися, коритися" },
-        { "fr": "règle", "en": "rule", "uk": "правило" }
+        { "fr": "la règle", "en": "rule", "uk": "правило" }
       ]
     }
   ]

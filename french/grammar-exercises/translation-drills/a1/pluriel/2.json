@@ -9,7 +9,7 @@
       "uk": "У неї є торт.",
       "fr": "Elle a un gâteau.",
       "vocab": [
-        { "fr": "gâteau", "en": "cake", "uk": "торт, тістечко" }
+        { "fr": "le gâteau", "en": "cake", "uk": "торт, тістечко" }
       ]
     },
     {
@@ -17,7 +17,7 @@
       "uk": "У неї три торти.",
       "fr": "Elle a trois gâteaux.",
       "vocab": [
-        { "fr": "gâteaux", "en": "cakes", "uk": "торти, тістечка" }
+        { "fr": "les gâteaux (m.)", "en": "cakes", "uk": "торти, тістечка" }
       ]
     },
     {
@@ -25,7 +25,7 @@
       "uk": "У нього є гра.",
       "fr": "Il a un jeu.",
       "vocab": [
-        { "fr": "jeu", "en": "game", "uk": "гра" }
+        { "fr": "le jeu", "en": "game", "uk": "гра" }
       ]
     },
     {
@@ -33,7 +33,7 @@
       "uk": "У нього багато ігор.",
       "fr": "Il a beaucoup de jeux.",
       "vocab": [
-        { "fr": "jeux", "en": "games", "uk": "ігри" },
+        { "fr": "les jeux (m.)", "en": "games", "uk": "ігри" },
         { "fr": "beaucoup de", "en": "a lot of", "uk": "багато" }
       ]
     },
@@ -42,7 +42,7 @@
       "uk": "Тварина велика.",
       "fr": "L'animal est grand.",
       "vocab": [
-        { "fr": "animal", "en": "animal", "uk": "тварина" },
+        { "fr": "l'animal (m.)", "en": "animal", "uk": "тварина" },
         { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
@@ -51,7 +51,7 @@
       "uk": "Тварини великі.",
       "fr": "Les animaux sont grands.",
       "vocab": [
-        { "fr": "animaux", "en": "animals", "uk": "тварини" },
+        { "fr": "les animaux (m.)", "en": "animals", "uk": "тварини" },
         { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
@@ -60,7 +60,7 @@
       "uk": "У мене є газета.",
       "fr": "J'ai un journal.",
       "vocab": [
-        { "fr": "journal", "en": "newspaper", "uk": "газета" }
+        { "fr": "le journal", "en": "newspaper", "uk": "газета" }
       ]
     },
     {
@@ -68,7 +68,7 @@
       "uk": "У мене дві газети.",
       "fr": "J'ai deux journaux.",
       "vocab": [
-        { "fr": "journaux", "en": "newspapers", "uk": "газети" }
+        { "fr": "les journaux (m.)", "en": "newspapers", "uk": "газети" }
       ]
     },
     {
@@ -76,7 +76,7 @@
       "uk": "Замок гарний.",
       "fr": "Le château est beau.",
       "vocab": [
-        { "fr": "château", "en": "castle", "uk": "замок" },
+        { "fr": "le château", "en": "castle", "uk": "замок" },
         { "fr": "beau", "en": "beautiful", "uk": "гарний" }
       ]
     },
@@ -85,7 +85,7 @@
       "uk": "Замки гарні.",
       "fr": "Les châteaux sont beaux.",
       "vocab": [
-        { "fr": "châteaux", "en": "castles", "uk": "замки" },
+        { "fr": "les châteaux (m.)", "en": "castles", "uk": "замки" },
         { "fr": "beaux", "en": "beautiful (masc. plural)", "uk": "гарні (чол. р. мн.)" }
       ]
     }

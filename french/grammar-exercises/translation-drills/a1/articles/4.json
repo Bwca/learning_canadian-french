@@ -10,7 +10,7 @@
       "fr": "Nous sommes au restaurant.",
       "vocab": [
         { "fr": "au", "en": "to/at the (à + le)", "uk": "au = у, до (à + le)" },
-        { "fr": "restaurant", "en": "restaurant", "uk": "ресторан" }
+        { "fr": "le restaurant", "en": "restaurant", "uk": "ресторан" }
       ]
     },
     {
@@ -19,7 +19,7 @@
       "fr": "Il est au parc.",
       "vocab": [
         { "fr": "au", "en": "to/at the (à + le)", "uk": "au = у, до (à + le)" },
-        { "fr": "parc", "en": "park", "uk": "парк" }
+        { "fr": "le parc", "en": "park", "uk": "парк" }
       ]
     },
     {
@@ -27,7 +27,7 @@
       "uk": "Вони (чол.) в кіно.",
       "fr": "Ils sont au cinéma.",
       "vocab": [
-        { "fr": "cinéma", "en": "movies / cinema", "uk": "кіно, кінотеатр" }
+        { "fr": "le cinéma", "en": "movies / cinema", "uk": "кіно, кінотеатр" }
       ]
     },
     {
@@ -35,9 +35,9 @@
       "uk": "Колір неба синій.",
       "fr": "La couleur du ciel est bleue.",
       "vocab": [
-        { "fr": "couleur", "en": "color", "uk": "колір" },
+        { "fr": "la couleur", "en": "color", "uk": "колір" },
         { "fr": "du", "en": "of the (de + le)", "uk": "du = (de + le)" },
-        { "fr": "ciel", "en": "sky", "uk": "небо" },
+        { "fr": "le ciel", "en": "sky", "uk": "небо" },
         { "fr": "bleu", "en": "blue", "uk": "синій, блакитний" }
       ]
     },
@@ -46,9 +46,9 @@
       "uk": "Імена студентів тут.",
       "fr": "Les noms des étudiants sont ici.",
       "vocab": [
-        { "fr": "nom", "en": "name", "uk": "ім'я" },
+        { "fr": "le nom", "en": "name", "uk": "ім'я" },
         { "fr": "des", "en": "of the (de + les)", "uk": "des = (de + les)" },
-        { "fr": "étudiant", "en": "student", "uk": "студент" },
+        { "fr": "l'étudiant (m.)", "en": "student", "uk": "студент" },
         { "fr": "ici", "en": "here", "uk": "тут" }
       ]
     },
@@ -57,7 +57,7 @@
       "uk": "Я на ринку.",
       "fr": "Je suis au marché.",
       "vocab": [
-        { "fr": "marché", "en": "market", "uk": "ринок" }
+        { "fr": "le marché", "en": "market", "uk": "ринок" }
       ]
     },
     {
@@ -65,9 +65,9 @@
       "uk": "Ключі від машини на столі.",
       "fr": "Les clés de la voiture sont sur la table.",
       "vocab": [
-        { "fr": "clé", "en": "key", "uk": "ключ" },
-        { "fr": "voiture", "en": "car", "uk": "машина" },
-        { "fr": "table", "en": "table", "uk": "стіл" }
+        { "fr": "la clé", "en": "key", "uk": "ключ" },
+        { "fr": "la voiture", "en": "car", "uk": "машина" },
+        { "fr": "la table", "en": "table", "uk": "стіл" }
       ]
     },
     {
@@ -75,7 +75,7 @@
       "uk": "Ми в музеї.",
       "fr": "Nous sommes au musée.",
       "vocab": [
-        { "fr": "musée", "en": "museum", "uk": "музей" }
+        { "fr": "le musée", "en": "museum", "uk": "музей" }
       ]
     },
     {
@@ -83,7 +83,7 @@
       "uk": "Вона в бібліотеці.",
       "fr": "Elle est à la bibliothèque.",
       "vocab": [
-        { "fr": "bibliothèque", "en": "library", "uk": "бібліотека" }
+        { "fr": "la bibliothèque", "en": "library", "uk": "бібліотека" }
       ]
     },
     {
@@ -92,8 +92,8 @@
       "fr": "Les enfants sont aux toilettes.",
       "vocab": [
         { "fr": "aux", "en": "at/to the (à + les)", "uk": "aux = у, до (à + les)" },
-        { "fr": "enfant", "en": "child", "uk": "дитина" },
-        { "fr": "toilettes", "en": "bathroom/toilet", "uk": "туалет" }
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" },
+        { "fr": "les toilettes (f.)", "en": "bathroom/toilet", "uk": "туалет" }
       ]
     }
   ]

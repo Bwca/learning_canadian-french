@@ -9,7 +9,7 @@
       "uk": "У мене є дядько.",
       "fr": "J'ai un oncle.",
       "vocab": [
-        { "fr": "oncle", "en": "uncle", "uk": "дядько" }
+        { "fr": "l'oncle (m.)", "en": "uncle", "uk": "дядько" }
       ]
     },
     {
@@ -17,7 +17,7 @@
       "uk": "У неї є тітка.",
       "fr": "Elle a une tante.",
       "vocab": [
-        { "fr": "tante", "en": "aunt", "uk": "тітка" }
+        { "fr": "la tante", "en": "aunt", "uk": "тітка" }
       ]
     },
     {
@@ -25,7 +25,7 @@
       "uk": "У нього є племінниця.",
       "fr": "Il a une nièce.",
       "vocab": [
-        { "fr": "nièce", "en": "niece", "uk": "племінниця" }
+        { "fr": "la nièce", "en": "niece", "uk": "племінниця" }
       ]
     },
     {
@@ -33,7 +33,7 @@
       "uk": "У нас є дідусь і бабуся.",
       "fr": "Nous avons des grands-parents.",
       "vocab": [
-        { "fr": "grands-parents", "en": "grandparents", "uk": "дідусь і бабуся" }
+        { "fr": "les grands-parents (m.)", "en": "grandparents", "uk": "дідусь і бабуся" }
       ]
     },
     {
@@ -41,7 +41,7 @@
       "uk": "У тебе є вітчим.",
       "fr": "Tu as un beau-père.",
       "vocab": [
-        { "fr": "beau-père", "en": "stepfather/father-in-law", "uk": "вітчим / свекор, тесть" }
+        { "fr": "le beau-père", "en": "stepfather/father-in-law", "uk": "вітчим / свекор, тесть" }
       ]
     },
     {
@@ -49,7 +49,7 @@
       "uk": "У них (жін.) є мачуха.",
       "fr": "Elles ont une belle-mère.",
       "vocab": [
-        { "fr": "belle-mère", "en": "stepmother/mother-in-law", "uk": "мачуха / свекруха, теща" }
+        { "fr": "la belle-mère", "en": "stepmother/mother-in-law", "uk": "мачуха / свекруха, теща" }
       ]
     },
     {
@@ -57,7 +57,7 @@
       "uk": "У мене є близнюки.",
       "fr": "J'ai des jumeaux.",
       "vocab": [
-        { "fr": "jumeaux", "en": "twins", "uk": "близнюки" }
+        { "fr": "les jumeaux (m.)", "en": "twins", "uk": "близнюки" }
       ]
     },
     {
@@ -65,7 +65,7 @@
       "uk": "У неї є зведений брат.",
       "fr": "Elle a un demi-frère.",
       "vocab": [
-        { "fr": "demi-frère", "en": "half-brother", "uk": "зведений брат" }
+        { "fr": "le demi-frère", "en": "half-brother", "uk": "зведений брат" }
       ]
     },
     {
@@ -82,7 +82,7 @@
       "fr": "Il a une grande famille.",
       "vocab": [
         { "fr": "grande", "en": "big (fem.)", "uk": "велика (жін. р.)" },
-        { "fr": "famille", "en": "family", "uk": "родина" }
+        { "fr": "la famille", "en": "family", "uk": "родина" }
       ]
     }
   ]

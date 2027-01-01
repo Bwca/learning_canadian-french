@@ -9,7 +9,7 @@
       "uk": "У мене є ручки.",
       "fr": "J'ai des stylos.",
       "vocab": [
-        { "fr": "stylo", "en": "pen", "uk": "ручка" }
+        { "fr": "le stylo", "en": "pen", "uk": "ручка" }
       ]
     },
     {
@@ -17,7 +17,7 @@
       "uk": "У неї є ключі.",
       "fr": "Elle a des clés.",
       "vocab": [
-        { "fr": "clé", "en": "key", "uk": "ключ" }
+        { "fr": "la clé", "en": "key", "uk": "ключ" }
       ]
     },
     {
@@ -25,7 +25,7 @@
       "uk": "У нас є парасольки.",
       "fr": "Nous avons des parapluies.",
       "vocab": [
-        { "fr": "parapluie", "en": "umbrella", "uk": "парасолька" }
+        { "fr": "le parapluie", "en": "umbrella", "uk": "парасолька" }
       ]
     },
     {
@@ -33,7 +33,7 @@
       "uk": "У нього є зошити.",
       "fr": "Il a des cahiers.",
       "vocab": [
-        { "fr": "cahier", "en": "notebook", "uk": "зошит" }
+        { "fr": "le cahier", "en": "notebook", "uk": "зошит" }
       ]
     },
     {
@@ -41,7 +41,7 @@
       "uk": "У них (чол.) є телефони.",
       "fr": "Ils ont des téléphones.",
       "vocab": [
-        { "fr": "téléphone", "en": "phone", "uk": "телефон" }
+        { "fr": "le téléphone", "en": "phone", "uk": "телефон" }
       ]
     },
     {
@@ -49,7 +49,7 @@
       "uk": "У тебе є олівці.",
       "fr": "Tu as des crayons.",
       "vocab": [
-        { "fr": "crayon", "en": "pencil", "uk": "олівець" }
+        { "fr": "le crayon", "en": "pencil", "uk": "олівець" }
       ]
     },
     {
@@ -57,7 +57,7 @@
       "uk": "У мене є сумки.",
       "fr": "J'ai des sacs.",
       "vocab": [
-        { "fr": "sac", "en": "bag", "uk": "сумка" }
+        { "fr": "le sac", "en": "bag", "uk": "сумка" }
       ]
     },
     {
@@ -65,7 +65,7 @@
       "uk": "У вас є комп'ютери.",
       "fr": "Vous avez des ordinateurs.",
       "vocab": [
-        { "fr": "ordinateur", "en": "computer", "uk": "комп'ютер" }
+        { "fr": "l'ordinateur (m.)", "en": "computer", "uk": "комп'ютер" }
       ]
     },
     {
@@ -73,7 +73,7 @@
       "uk": "У нас є стільці.",
       "fr": "Nous avons des chaises.",
       "vocab": [
-        { "fr": "chaise", "en": "chair", "uk": "стілець" }
+        { "fr": "la chaise", "en": "chair", "uk": "стілець" }
       ]
     },
     {
@@ -81,7 +81,7 @@
       "uk": "У неї є рослини.",
       "fr": "Elle a des plantes.",
       "vocab": [
-        { "fr": "plante", "en": "plant", "uk": "рослина" }
+        { "fr": "la plante", "en": "plant", "uk": "рослина" }
       ]
     }
   ]

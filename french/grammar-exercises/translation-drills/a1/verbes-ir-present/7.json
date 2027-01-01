@@ -10,7 +10,7 @@
       "fr": "Je remplis le bain.",
       "vocab": [
         { "fr": "remplir", "en": "to fill", "uk": "наповнювати" },
-        { "fr": "bain", "en": "bath / bathtub", "uk": "ванна" }
+        { "fr": "le bain", "en": "bath / bathtub", "uk": "ванна" }
       ]
     },
     {
@@ -19,7 +19,7 @@
       "fr": "Tu salis le plancher.",
       "vocab": [
         { "fr": "salir", "en": "to get (something) dirty", "uk": "бруднити" },
-        { "fr": "plancher", "en": "floor (Québec)", "uk": "підлога (у Квебеку)" }
+        { "fr": "le plancher", "en": "floor (Québec)", "uk": "підлога (у Квебеку)" }
       ]
     },
     {
@@ -28,7 +28,7 @@
       "fr": "Il nourrit les oiseaux.",
       "vocab": [
         { "fr": "nourrir", "en": "to feed", "uk": "годувати" },
-        { "fr": "oiseau", "en": "bird", "uk": "птах" }
+        { "fr": "l'oiseau (m.)", "en": "bird", "uk": "птах" }
       ]
     },
     {
@@ -37,7 +37,7 @@
       "fr": "Elle choisit une robe.",
       "vocab": [
         { "fr": "choisir", "en": "to choose", "uk": "вибирати" },
-        { "fr": "robe", "en": "dress", "uk": "сукня" }
+        { "fr": "la robe", "en": "dress", "uk": "сукня" }
       ]
     },
     {
@@ -46,7 +46,7 @@
       "fr": "Nous avertissons les voisins.",
       "vocab": [
         { "fr": "avertir", "en": "to warn", "uk": "попереджати" },
-        { "fr": "voisin", "en": "neighbour", "uk": "сусід" }
+        { "fr": "le voisin", "en": "neighbour", "uk": "сусід" }
       ]
     },
     {
@@ -55,7 +55,7 @@
       "fr": "Vous ralentissez sur l'autoroute.",
       "vocab": [
         { "fr": "ralentir", "en": "to slow down", "uk": "сповільнюватися, пригальмовувати" },
-        { "fr": "autoroute", "en": "highway", "uk": "автомагістраль, шосе" }
+        { "fr": "l'autoroute (f.)", "en": "highway", "uk": "автомагістраль, шосе" }
       ]
     },
     {
@@ -74,7 +74,7 @@
       "fr": "Elles finissent le casse-tête.",
       "vocab": [
         { "fr": "finir", "en": "to finish", "uk": "закінчувати" },
-        { "fr": "casse-tête", "en": "puzzle", "uk": "пазл, головоломка" }
+        { "fr": "le casse-tête", "en": "puzzle", "uk": "пазл, головоломка" }
       ]
     },
     {
@@ -83,7 +83,7 @@
       "fr": "Le chien salit le tapis.",
       "vocab": [
         { "fr": "salir", "en": "to get (something) dirty", "uk": "бруднити" },
-        { "fr": "tapis", "en": "carpet", "uk": "килим" },
+        { "fr": "le tapis", "en": "carpet", "uk": "килим" },
         { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     },
@@ -93,7 +93,7 @@
       "fr": "Je finis la vaisselle.",
       "vocab": [
         { "fr": "finir", "en": "to finish", "uk": "закінчувати" },
-        { "fr": "vaisselle", "en": "dishes", "uk": "посуд" }
+        { "fr": "la vaisselle", "en": "dishes", "uk": "посуд" }
       ]
     }
   ]

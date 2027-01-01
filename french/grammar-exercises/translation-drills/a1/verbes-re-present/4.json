@@ -10,7 +10,7 @@
       "fr": "Le boulanger vend du pain.",
       "vocab": [
         { "fr": "vendre", "en": "to sell", "uk": "продавати" },
-        { "fr": "boulanger", "en": "baker", "uk": "пекар" },
+        { "fr": "le boulanger", "en": "baker", "uk": "пекар" },
         { "fr": "le pain", "en": "bread", "uk": "хліб" }
       ]
     },
@@ -20,7 +20,7 @@
       "fr": "Les boulangers vendent des croissants.",
       "vocab": [
         { "fr": "vendre", "en": "to sell", "uk": "продавати" },
-        { "fr": "boulanger", "en": "baker", "uk": "пекар" },
+        { "fr": "le boulanger", "en": "baker", "uk": "пекар" },
         { "fr": "le croissant", "en": "croissant", "uk": "круасан" }
       ]
     },
@@ -30,8 +30,8 @@
       "fr": "L'enfant perd une dent.",
       "vocab": [
         { "fr": "perdre", "en": "to lose", "uk": "губити, втрачати" },
-        { "fr": "dent", "en": "tooth", "uk": "зуб" },
-        { "fr": "l'enfant", "en": "child", "uk": "дитина" }
+        { "fr": "la dent", "en": "tooth", "uk": "зуб" },
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" }
       ]
     },
     {
@@ -49,7 +49,7 @@
       "fr": "Elle entend un bruit.",
       "vocab": [
         { "fr": "entendre", "en": "to hear", "uk": "чути" },
-        { "fr": "bruit", "en": "noise", "uk": "шум" }
+        { "fr": "le bruit", "en": "noise", "uk": "шум" }
       ]
     },
     {
@@ -58,7 +58,7 @@
       "fr": "Elles entendent le tonnerre.",
       "vocab": [
         { "fr": "entendre", "en": "to hear", "uk": "чути" },
-        { "fr": "tonnerre", "en": "thunder", "uk": "грім" }
+        { "fr": "le tonnerre", "en": "thunder", "uk": "грім" }
       ]
     },
     {
@@ -67,7 +67,7 @@
       "fr": "Il attend à la porte.",
       "vocab": [
         { "fr": "attendre", "en": "to wait (for)", "uk": "чекати" },
-        { "fr": "porte", "en": "door", "uk": "двері" }
+        { "fr": "la porte", "en": "door", "uk": "двері" }
       ]
     },
     {
@@ -85,7 +85,7 @@
       "fr": "Le chien mord l'os.",
       "vocab": [
         { "fr": "mordre", "en": "to bite", "uk": "кусати, гризти" },
-        { "fr": "os", "en": "bone", "uk": "кістка" },
+        { "fr": "l'os (m.)", "en": "bone", "uk": "кістка" },
         { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     },
@@ -95,7 +95,7 @@
       "fr": "Les chiens mordent la balle.",
       "vocab": [
         { "fr": "mordre", "en": "to bite", "uk": "кусати, гризти" },
-        { "fr": "balle", "en": "ball", "uk": "м'яч" },
+        { "fr": "la balle", "en": "ball", "uk": "м'яч" },
         { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     }

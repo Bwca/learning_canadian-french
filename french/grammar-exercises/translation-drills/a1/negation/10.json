@@ -17,7 +17,7 @@
       "uk": "У нього немає машини.",
       "fr": "Il n'a pas de voiture.",
       "vocab": [
-        { "fr": "voiture", "en": "car", "uk": "машина" }
+        { "fr": "la voiture", "en": "car", "uk": "машина" }
       ]
     },
     {
@@ -25,7 +25,7 @@
       "uk": "Ми не любимо холод.",
       "fr": "Nous n'aimons pas le froid.",
       "vocab": [
-        { "fr": "froid", "en": "cold (noun)", "uk": "холод" },
+        { "fr": "le froid", "en": "cold (noun)", "uk": "холод" },
         { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     },
@@ -50,7 +50,7 @@
       "uk": "Я не маю часу.",
       "fr": "Je n'ai pas le temps.",
       "vocab": [
-        { "fr": "temps", "en": "time", "uk": "час" }
+        { "fr": "le temps", "en": "time", "uk": "час" }
       ]
     },
     {
@@ -75,7 +75,7 @@
       "uk": "У неї немає брата.",
       "fr": "Elle n'a pas de frère.",
       "vocab": [
-        { "fr": "frère", "en": "brother", "uk": "брат" }
+        { "fr": "le frère", "en": "brother", "uk": "брат" }
       ]
     },
     {
@@ -83,7 +83,7 @@
       "uk": "Будинок не маленький.",
       "fr": "La maison n'est pas petite.",
       "vocab": [
-        { "fr": "maison", "en": "house", "uk": "будинок" },
+        { "fr": "la maison", "en": "house", "uk": "будинок" },
         { "fr": "petit", "en": "small", "uk": "маленький" }
       ]
     }

@@ -10,7 +10,7 @@
       "fr": "Est-ce que tu aimes le café?",
       "vocab": [
         { "fr": "aimer", "en": "to like", "uk": "любити" },
-        { "fr": "café", "en": "coffee", "uk": "кава" }
+        { "fr": "le café", "en": "coffee", "uk": "кава" }
       ]
     },
     {
@@ -19,7 +19,7 @@
       "fr": "Est-ce qu'il aime le chocolat?",
       "vocab": [
         { "fr": "aimer", "en": "to like", "uk": "любити" },
-        { "fr": "chocolat", "en": "chocolate", "uk": "шоколад" }
+        { "fr": "le chocolat", "en": "chocolate", "uk": "шоколад" }
       ]
     },
     {
@@ -28,7 +28,7 @@
       "fr": "Est-ce qu'elle aime la musique?",
       "vocab": [
         { "fr": "aimer", "en": "to like", "uk": "любити" },
-        { "fr": "musique", "en": "music", "uk": "музика" }
+        { "fr": "la musique", "en": "music", "uk": "музика" }
       ]
     },
     {
@@ -37,7 +37,7 @@
       "fr": "Est-ce que nous aimons la neige?",
       "vocab": [
         { "fr": "aimer", "en": "to like", "uk": "любити" },
-        { "fr": "neige", "en": "snow", "uk": "сніг" }
+        { "fr": "la neige", "en": "snow", "uk": "сніг" }
       ]
     },
     {
@@ -46,7 +46,7 @@
       "fr": "Est-ce que vous aimez le thé?",
       "vocab": [
         { "fr": "aimer", "en": "to like", "uk": "любити" },
-        { "fr": "thé", "en": "tea", "uk": "чай" }
+        { "fr": "le thé", "en": "tea", "uk": "чай" }
       ]
     },
     {
@@ -55,7 +55,7 @@
       "fr": "Est-ce qu'ils aiment les animaux?",
       "vocab": [
         { "fr": "aimer", "en": "to like", "uk": "любити" },
-        { "fr": "animal", "en": "animal", "uk": "тварина" }
+        { "fr": "l'animal (m.)", "en": "animal", "uk": "тварина" }
       ]
     },
     {
@@ -64,7 +64,7 @@
       "fr": "Est-ce qu'elles aiment la pluie?",
       "vocab": [
         { "fr": "aimer", "en": "to like", "uk": "любити" },
-        { "fr": "pluie", "en": "rain", "uk": "дощ" }
+        { "fr": "la pluie", "en": "rain", "uk": "дощ" }
       ]
     },
     {
@@ -73,7 +73,7 @@
       "fr": "Est-ce qu'il aime la ville?",
       "vocab": [
         { "fr": "aimer", "en": "to like", "uk": "любити" },
-        { "fr": "ville", "en": "city", "uk": "місто" }
+        { "fr": "la ville", "en": "city", "uk": "місто" }
       ]
     },
     {
@@ -82,7 +82,7 @@
       "fr": "Est-ce que tu aimes l'hiver?",
       "vocab": [
         { "fr": "aimer", "en": "to like", "uk": "любити" },
-        { "fr": "hiver", "en": "winter", "uk": "зима" }
+        { "fr": "l'hiver (m.)", "en": "winter", "uk": "зима" }
       ]
     },
     {
@@ -91,7 +91,7 @@
       "fr": "Est-ce qu'elle aime les légumes?",
       "vocab": [
         { "fr": "aimer", "en": "to like", "uk": "любити" },
-        { "fr": "légume", "en": "vegetable", "uk": "овоч" }
+        { "fr": "le légume", "en": "vegetable", "uk": "овоч" }
       ]
     }
   ]

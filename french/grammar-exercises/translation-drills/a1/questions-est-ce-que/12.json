@@ -9,7 +9,7 @@
       "uk": "У тебе є брат? (лише інтонація)",
       "fr": "Tu as un frère?",
       "vocab": [
-        { "fr": "frère", "en": "brother", "uk": "брат" }
+        { "fr": "le frère", "en": "brother", "uk": "брат" }
       ]
     },
     {
@@ -53,7 +53,7 @@
       "uk": "Ти любиш яблука? (у Квебеку, з -tu)",
       "fr": "Tu aimes-tu les pommes?",
       "vocab": [
-        { "fr": "pomme", "en": "apple", "uk": "яблуко" },
+        { "fr": "la pomme", "en": "apple", "uk": "яблуко" },
         { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     },

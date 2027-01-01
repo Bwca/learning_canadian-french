@@ -10,7 +10,7 @@
       "fr": "J'ai besoin d'un café.",
       "vocab": [
         { "fr": "avoir besoin de", "en": "to need", "uk": "потребувати" },
-        { "fr": "café", "en": "coffee", "uk": "кава" }
+        { "fr": "le café", "en": "coffee", "uk": "кава" }
       ]
     },
     {
@@ -35,7 +35,7 @@
       "uk": "У тебе є час.",
       "fr": "Tu as le temps.",
       "vocab": [
-        { "fr": "temps", "en": "time", "uk": "час" }
+        { "fr": "le temps", "en": "time", "uk": "час" }
       ]
     },
     {
@@ -44,7 +44,7 @@
       "fr": "Elle a mal à la tête.",
       "vocab": [
         { "fr": "avoir mal à", "en": "to have pain in", "uk": "боліти (щось у когось)" },
-        { "fr": "tête", "en": "head", "uk": "голова" }
+        { "fr": "la tête", "en": "head", "uk": "голова" }
       ]
     },
     {
@@ -69,7 +69,7 @@
       "fr": "Il a besoin d'un livre.",
       "vocab": [
         { "fr": "avoir besoin de", "en": "to need", "uk": "потребувати" },
-        { "fr": "livre", "en": "book", "uk": "книжка" }
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {
@@ -86,7 +86,7 @@
       "uk": "У неї болить живіт.",
       "fr": "Elle a mal au ventre.",
       "vocab": [
-        { "fr": "ventre", "en": "stomach", "uk": "живіт" },
+        { "fr": "le ventre", "en": "stomach", "uk": "живіт" },
         { "fr": "avoir mal à", "en": "to have a pain in, to hurt", "uk": "боліти" }
       ]
     }

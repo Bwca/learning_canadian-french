@@ -9,7 +9,7 @@
       "uk": "У кімнаті три стільці.",
       "fr": "Il y a trois chaises dans la chambre.",
       "vocab": [
-        { "fr": "chambre", "en": "room/bedroom", "uk": "кімната / спальня" },
+        { "fr": "la chambre", "en": "room/bedroom", "uk": "кімната / спальня" },
         { "fr": "la chaise", "en": "chair", "uk": "стілець" }
       ]
     },
@@ -18,8 +18,8 @@
       "uk": "На кухні одне вікно.",
       "fr": "Il y a une fenêtre dans la cuisine.",
       "vocab": [
-        { "fr": "fenêtre", "en": "window", "uk": "вікно" },
-        { "fr": "cuisine", "en": "kitchen", "uk": "кухня" }
+        { "fr": "la fenêtre", "en": "window", "uk": "вікно" },
+        { "fr": "la cuisine", "en": "kitchen", "uk": "кухня" }
       ]
     },
     {
@@ -27,7 +27,7 @@
       "uk": "На ринку багато людей.",
       "fr": "Il y a beaucoup de monde au marché.",
       "vocab": [
-        { "fr": "monde", "en": "people/crowd", "uk": "люди, натовп" },
+        { "fr": "le monde", "en": "people/crowd", "uk": "люди, натовп" },
         { "fr": "beaucoup de", "en": "a lot of", "uk": "багато" },
         { "fr": "le marché", "en": "market", "uk": "ринок" }
       ]
@@ -37,8 +37,8 @@
       "uk": "У саду два коти.",
       "fr": "Il y a deux chats dans le jardin.",
       "vocab": [
-        { "fr": "chat", "en": "cat", "uk": "кіт" },
-        { "fr": "jardin", "en": "garden", "uk": "сад" }
+        { "fr": "le chat", "en": "cat", "uk": "кіт" },
+        { "fr": "le jardin", "en": "garden", "uk": "сад" }
       ]
     },
     {
@@ -46,7 +46,7 @@
       "uk": "На полиці п'ять книжок.",
       "fr": "Il y a cinq livres sur l'étagère.",
       "vocab": [
-        { "fr": "étagère", "en": "shelf", "uk": "полиця" },
+        { "fr": "l'étagère (f.)", "en": "shelf", "uk": "полиця" },
         { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
@@ -55,7 +55,7 @@
       "uk": "У класі кілька студентів.",
       "fr": "Il y a plusieurs étudiants dans la salle de classe.",
       "vocab": [
-        { "fr": "étudiant", "en": "student", "uk": "студент" },
+        { "fr": "l'étudiant (m.)", "en": "student", "uk": "студент" },
         { "fr": "plusieurs", "en": "several", "uk": "кілька" },
         { "fr": "salle de classe", "en": "classroom", "uk": "клас (кімната)" }
       ]
@@ -65,8 +65,8 @@
       "uk": "У залі один вчитель.",
       "fr": "Il y a un professeur dans la salle.",
       "vocab": [
-        { "fr": "salle", "en": "room", "uk": "зала, кімната" },
-        { "fr": "professeur", "en": "teacher", "uk": "вчитель" }
+        { "fr": "la salle", "en": "room", "uk": "зала, кімната" },
+        { "fr": "le professeur", "en": "teacher", "uk": "вчитель" }
       ]
     },
     {
@@ -74,8 +74,8 @@
       "uk": "У ресторані десять столів.",
       "fr": "Il y a dix tables au restaurant.",
       "vocab": [
-        { "fr": "table", "en": "table", "uk": "стіл" },
-        { "fr": "restaurant", "en": "restaurant", "uk": "ресторан" }
+        { "fr": "la table", "en": "table", "uk": "стіл" },
+        { "fr": "le restaurant", "en": "restaurant", "uk": "ресторан" }
       ]
     },
     {
@@ -83,8 +83,8 @@
       "uk": "У кошику кілька яблук.",
       "fr": "Il y a quelques pommes dans le panier.",
       "vocab": [
-        { "fr": "pomme", "en": "apple", "uk": "яблуко" },
-        { "fr": "panier", "en": "basket", "uk": "кошик" },
+        { "fr": "la pomme", "en": "apple", "uk": "яблуко" },
+        { "fr": "le panier", "en": "basket", "uk": "кошик" },
         { "fr": "quelques", "en": "a few / some", "uk": "кілька, трохи" }
       ]
     },
@@ -93,9 +93,9 @@
       "uk": "У місті забагато машин.",
       "fr": "Il y a trop de voitures dans la ville.",
       "vocab": [
-        { "fr": "ville", "en": "city", "uk": "місто" },
+        { "fr": "la ville", "en": "city", "uk": "місто" },
         { "fr": "trop de", "en": "too much / too many", "uk": "забагато" },
-        { "fr": "voiture", "en": "car", "uk": "машина" }
+        { "fr": "la voiture", "en": "car", "uk": "машина" }
       ]
     }
   ]

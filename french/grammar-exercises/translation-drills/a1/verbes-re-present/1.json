@@ -10,7 +10,7 @@
       "fr": "Je vends mon auto.",
       "vocab": [
         { "fr": "vendre", "en": "to sell", "uk": "продавати" },
-        { "fr": "auto", "en": "car", "uk": "машина" }
+        { "fr": "l'auto (f.)", "en": "car", "uk": "машина" }
       ]
     },
     {
@@ -19,7 +19,7 @@
       "fr": "Tu perds tes clés.",
       "vocab": [
         { "fr": "perdre", "en": "to lose", "uk": "губити, втрачати" },
-        { "fr": "clé", "en": "key", "uk": "ключ" }
+        { "fr": "la clé", "en": "key", "uk": "ключ" }
       ]
     },
     {
@@ -46,7 +46,7 @@
       "fr": "J'attends l'autobus.",
       "vocab": [
         { "fr": "attendre", "en": "to wait for", "uk": "чекати (на когось/щось)" },
-        { "fr": "autobus", "en": "bus", "uk": "автобус" }
+        { "fr": "l'autobus (m.)", "en": "bus", "uk": "автобус" }
       ]
     },
     {
@@ -64,7 +64,7 @@
       "fr": "Il descend l'escalier.",
       "vocab": [
         { "fr": "descendre", "en": "to go down", "uk": "спускатися" },
-        { "fr": "escalier", "en": "stairs", "uk": "сходи" }
+        { "fr": "l'escalier (m.)", "en": "stairs", "uk": "сходи" }
       ]
     },
     {
@@ -73,7 +73,7 @@
       "fr": "Elle interrompt le professeur.",
       "vocab": [
         { "fr": "interrompre", "en": "to interrupt (il/elle interrompt)", "uk": "перебивати (il/elle interrompt)" },
-        { "fr": "professeur", "en": "teacher", "uk": "вчитель" }
+        { "fr": "le professeur", "en": "teacher", "uk": "вчитель" }
       ]
     },
     {
@@ -82,7 +82,7 @@
       "fr": "La neige fond.",
       "vocab": [
         { "fr": "fondre", "en": "to melt", "uk": "танути" },
-        { "fr": "neige", "en": "snow", "uk": "сніг" }
+        { "fr": "la neige", "en": "snow", "uk": "сніг" }
       ]
     },
     {
@@ -91,7 +91,7 @@
       "fr": "Je rends visite à ma grand-mère.",
       "vocab": [
         { "fr": "rendre visite à", "en": "to visit (a person)", "uk": "відвідувати (когось)" },
-        { "fr": "grand-mère", "en": "grandmother", "uk": "бабуся" }
+        { "fr": "la grand-mère", "en": "grandmother", "uk": "бабуся" }
       ]
     }
   ]

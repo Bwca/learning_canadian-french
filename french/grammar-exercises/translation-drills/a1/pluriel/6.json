@@ -9,7 +9,7 @@
       "uk": "У мене один брат і дві сестри.",
       "fr": "J'ai un frère et deux sœurs.",
       "vocab": [
-        { "fr": "frère", "en": "brother", "uk": "брат" },
+        { "fr": "le frère", "en": "brother", "uk": "брат" },
         { "fr": "sœur", "en": "sister", "uk": "сестра" }
       ]
     },
@@ -18,7 +18,7 @@
       "uk": "Діти задоволені.",
       "fr": "Les enfants sont contents.",
       "vocab": [
-        { "fr": "enfant", "en": "child", "uk": "дитина" },
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" },
         { "fr": "content", "en": "happy", "uk": "задоволений, радий" }
       ]
     },
@@ -36,8 +36,8 @@
       "uk": "У мене два коти й собака.",
       "fr": "J'ai deux chats et un chien.",
       "vocab": [
-        { "fr": "chat", "en": "cat", "uk": "кіт" },
-        { "fr": "chien", "en": "dog", "uk": "собака" }
+        { "fr": "le chat", "en": "cat", "uk": "кіт" },
+        { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     },
     {
@@ -45,8 +45,8 @@
       "uk": "Книжки на столі.",
       "fr": "Les livres sont sur la table.",
       "vocab": [
-        { "fr": "livre", "en": "book", "uk": "книжка" },
-        { "fr": "table", "en": "table", "uk": "стіл" }
+        { "fr": "le livre", "en": "book", "uk": "книжка" },
+        { "fr": "la table", "en": "table", "uk": "стіл" }
       ]
     },
     {
@@ -55,7 +55,7 @@
       "fr": "Nous avons beaucoup de jeux.",
       "vocab": [
         { "fr": "beaucoup de", "en": "a lot of / many", "uk": "багато" },
-        { "fr": "jeu", "en": "game", "uk": "гра" }
+        { "fr": "le jeu", "en": "game", "uk": "гра" }
       ]
     },
     {
@@ -63,7 +63,7 @@
       "uk": "Батьки добрі.",
       "fr": "Les parents sont gentils.",
       "vocab": [
-        { "fr": "parents", "en": "parents", "uk": "батьки" },
+        { "fr": "les parents (m.)", "en": "parents", "uk": "батьки" },
         { "fr": "gentil, gentille", "en": "kind, nice", "uk": "милий, добрий" }
       ]
     },
@@ -72,7 +72,7 @@
       "uk": "У нього нові черевики.",
       "fr": "Il a des chaussures neuves.",
       "vocab": [
-        { "fr": "chaussure", "en": "shoe", "uk": "черевик, взуття" },
+        { "fr": "la chaussure", "en": "shoe", "uk": "черевик, взуття" },
         { "fr": "neuves", "en": "new (fem. pl.)", "uk": "нові (жін. р. мн.)" }
       ]
     },
@@ -82,7 +82,7 @@
       "fr": "J'ai beaucoup d'amis.",
       "vocab": [
         { "fr": "beaucoup de", "en": "a lot of / many", "uk": "багато" },
-        { "fr": "ami", "en": "friend", "uk": "друг" }
+        { "fr": "l'ami (m.)", "en": "friend", "uk": "друг" }
       ]
     },
     {
@@ -90,7 +90,7 @@
       "uk": "Квіти гарні.",
       "fr": "Les fleurs sont belles.",
       "vocab": [
-        { "fr": "fleur", "en": "flower", "uk": "квітка" },
+        { "fr": "la fleur", "en": "flower", "uk": "квітка" },
         { "fr": "belle", "en": "beautiful (fem.)", "uk": "гарна (жін. р.)" }
       ]
     }

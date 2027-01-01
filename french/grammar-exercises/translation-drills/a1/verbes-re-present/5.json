@@ -10,8 +10,8 @@
       "fr": "Le fermier vend des fraises.",
       "vocab": [
         { "fr": "vendre", "en": "to sell", "uk": "продавати" },
-        { "fr": "fermier", "en": "farmer", "uk": "фермер" },
-        { "fr": "fraise", "en": "strawberry", "uk": "полуниця" }
+        { "fr": "le fermier", "en": "farmer", "uk": "фермер" },
+        { "fr": "la fraise", "en": "strawberry", "uk": "полуниця" }
       ]
     },
     {
@@ -29,7 +29,7 @@
       "fr": "La caissière rend la monnaie.",
       "vocab": [
         { "fr": "rendre", "en": "to give back", "uk": "повертати, віддавати" },
-        { "fr": "monnaie", "en": "change (coins)", "uk": "решта, дрібні гроші" },
+        { "fr": "la monnaie", "en": "change (coins)", "uk": "решта, дрібні гроші" },
         { "fr": "la caissière, le caissier", "en": "cashier", "uk": "касирка, касир" }
       ]
     },
@@ -49,7 +49,7 @@
       "vocab": [
         { "fr": "vendre", "en": "to sell", "uk": "продавати" },
         { "fr": "vieux", "en": "old", "uk": "старий" },
-        { "fr": "vélo", "en": "bike", "uk": "велосипед" }
+        { "fr": "le vélo", "en": "bike", "uk": "велосипед" }
       ]
     },
     {
@@ -58,7 +58,7 @@
       "fr": "Vous répondez au commis.",
       "vocab": [
         { "fr": "répondre à", "en": "to answer", "uk": "відповідати (на щось)" },
-        { "fr": "commis", "en": "clerk (store employee)", "uk": "продавець (працівник крамниці)" }
+        { "fr": "le commis", "en": "clerk (store employee)", "uk": "продавець (працівник крамниці)" }
       ]
     },
     {
@@ -67,7 +67,7 @@
       "fr": "Ils revendent des billets.",
       "vocab": [
         { "fr": "revendre", "en": "to resell", "uk": "перепродувати" },
-        { "fr": "billet", "en": "ticket", "uk": "квиток" }
+        { "fr": "le billet", "en": "ticket", "uk": "квиток" }
       ]
     },
     {
@@ -76,7 +76,7 @@
       "fr": "Elles attendent les soldes.",
       "vocab": [
         { "fr": "attendre", "en": "to wait for", "uk": "чекати (на когось/щось)" },
-        { "fr": "soldes", "en": "sales", "uk": "розпродаж" }
+        { "fr": "les soldes (m.)", "en": "sales", "uk": "розпродаж" }
       ]
     },
     {
@@ -85,7 +85,7 @@
       "fr": "Le dépanneur vend du lait.",
       "vocab": [
         { "fr": "vendre", "en": "to sell", "uk": "продавати" },
-        { "fr": "dépanneur", "en": "convenience store (Québec)", "uk": "крамниця біля дому, «депаннер» (у Квебеку)" },
+        { "fr": "le dépanneur", "en": "convenience store (Québec)", "uk": "крамниця біля дому, «депаннер» (у Квебеку)" },
         { "fr": "le lait", "en": "milk", "uk": "молоко" }
       ]
     },
@@ -95,7 +95,7 @@
       "fr": "Je n'entends pas le prix.",
       "vocab": [
         { "fr": "entendre", "en": "to hear", "uk": "чути" },
-        { "fr": "prix", "en": "price", "uk": "ціна" }
+        { "fr": "le prix", "en": "price", "uk": "ціна" }
       ]
     }
   ]

@@ -9,7 +9,7 @@
       "uk": "Сонячно.",
       "fr": "Il y a du soleil.",
       "vocab": [
-        { "fr": "soleil", "en": "sun", "uk": "сонце" }
+        { "fr": "le soleil", "en": "sun", "uk": "сонце" }
       ]
     },
     {
@@ -17,7 +17,7 @@
       "uk": "Вітряно.",
       "fr": "Il y a du vent.",
       "vocab": [
-        { "fr": "vent", "en": "wind", "uk": "вітер" }
+        { "fr": "le vent", "en": "wind", "uk": "вітер" }
       ]
     },
     {
@@ -25,7 +25,7 @@
       "uk": "Сьогодні вранці туман.",
       "fr": "Il y a du brouillard ce matin.",
       "vocab": [
-        { "fr": "brouillard", "en": "fog", "uk": "туман" },
+        { "fr": "le brouillard", "en": "fog", "uk": "туман" },
         { "fr": "le matin", "en": "morning", "uk": "ранок" }
       ]
     },
@@ -34,7 +34,7 @@
       "uk": "Сьогодні хмарно.",
       "fr": "Il y a des nuages aujourd'hui.",
       "vocab": [
-        { "fr": "nuage", "en": "cloud", "uk": "хмара" },
+        { "fr": "le nuage", "en": "cloud", "uk": "хмара" },
         { "fr": "aujourd'hui", "en": "today", "uk": "сьогодні" }
       ]
     },
@@ -43,7 +43,7 @@
       "uk": "Сьогодні ввечері гроза.",
       "fr": "Il y a un orage ce soir.",
       "vocab": [
-        { "fr": "orage", "en": "storm", "uk": "гроза" },
+        { "fr": "l'orage (m.)", "en": "storm", "uk": "гроза" },
         { "fr": "le soir", "en": "evening", "uk": "вечір" }
       ]
     },
@@ -52,8 +52,8 @@
       "uk": "Восени багато дощу.",
       "fr": "Il y a beaucoup de pluie en automne.",
       "vocab": [
-        { "fr": "automne", "en": "autumn/fall", "uk": "осінь" },
-        { "fr": "pluie", "en": "rain", "uk": "дощ" },
+        { "fr": "l'automne (m.)", "en": "autumn/fall", "uk": "осінь" },
+        { "fr": "la pluie", "en": "rain", "uk": "дощ" },
         { "fr": "beaucoup", "en": "a lot, much", "uk": "багато" }
       ]
     },
@@ -62,8 +62,8 @@
       "uk": "Взимку багато снігу.",
       "fr": "Il y a beaucoup de neige en hiver.",
       "vocab": [
-        { "fr": "hiver", "en": "winter", "uk": "зима" },
-        { "fr": "neige", "en": "snow", "uk": "сніг" },
+        { "fr": "l'hiver (m.)", "en": "winter", "uk": "зима" },
+        { "fr": "la neige", "en": "snow", "uk": "сніг" },
         { "fr": "beaucoup", "en": "a lot, much", "uk": "багато" }
       ]
     },
@@ -72,7 +72,7 @@
       "uk": "Сьогодні дуже сонячно.",
       "fr": "Il y a beaucoup de soleil aujourd'hui.",
       "vocab": [
-        { "fr": "soleil", "en": "sun", "uk": "сонце" },
+        { "fr": "le soleil", "en": "sun", "uk": "сонце" },
         { "fr": "beaucoup", "en": "a lot, much", "uk": "багато" },
         { "fr": "aujourd'hui", "en": "today", "uk": "сьогодні" }
       ]
@@ -82,8 +82,8 @@
       "uk": "На дорозі ожеледиця.",
       "fr": "Il y a du verglas sur la route.",
       "vocab": [
-        { "fr": "verglas", "en": "black ice", "uk": "ожеледиця" },
-        { "fr": "route", "en": "road", "uk": "дорога" }
+        { "fr": "le verglas", "en": "black ice", "uk": "ожеледиця" },
+        { "fr": "la route", "en": "road", "uk": "дорога" }
       ]
     },
     {
@@ -92,7 +92,7 @@
       "fr": "Il y a un peu de vent.",
       "vocab": [
         { "fr": "un peu de", "en": "a little", "uk": "трохи" },
-        { "fr": "vent", "en": "wind", "uk": "вітер" }
+        { "fr": "le vent", "en": "wind", "uk": "вітер" }
       ]
     }
   ]

@@ -10,7 +10,7 @@
       "fr": "Les feuilles jaunissent en octobre.",
       "vocab": [
         { "fr": "jaunir", "en": "to turn yellow", "uk": "жовтіти" },
-        { "fr": "feuille", "en": "leaf", "uk": "листок" }
+        { "fr": "la feuille", "en": "leaf", "uk": "листок" }
       ]
     },
     {
@@ -19,7 +19,7 @@
       "fr": "L'érable rougit.",
       "vocab": [
         { "fr": "rougir", "en": "to turn red / to blush", "uk": "червоніти" },
-        { "fr": "érable", "en": "maple (tree)", "uk": "клен" }
+        { "fr": "l'érable (m.)", "en": "maple (tree)", "uk": "клен" }
       ]
     },
     {
@@ -28,7 +28,7 @@
       "fr": "Les fleurs fleurissent en mai.",
       "vocab": [
         { "fr": "fleurir", "en": "to bloom", "uk": "цвісти, розквітати" },
-        { "fr": "fleur", "en": "flower", "uk": "квітка" }
+        { "fr": "la fleur", "en": "flower", "uk": "квітка" }
       ]
     },
     {
@@ -37,7 +37,7 @@
       "fr": "Les pommes mûrissent en septembre.",
       "vocab": [
         { "fr": "mûrir", "en": "to ripen", "uk": "достигати" },
-        { "fr": "pomme", "en": "apple", "uk": "яблуко" }
+        { "fr": "la pomme", "en": "apple", "uk": "яблуко" }
       ]
     },
     {
@@ -46,7 +46,7 @@
       "fr": "L'arbre grandit lentement.",
       "vocab": [
         { "fr": "grandir", "en": "to grow (up)", "uk": "рости, дорослішати" },
-        { "fr": "arbre", "en": "tree", "uk": "дерево" },
+        { "fr": "l'arbre (m.)", "en": "tree", "uk": "дерево" },
         { "fr": "lentement", "en": "slowly", "uk": "повільно" }
       ]
     },
@@ -56,7 +56,7 @@
       "fr": "L'eau refroidit.",
       "vocab": [
         { "fr": "refroidir", "en": "to cool down", "uk": "холонути, охолоджуватися" },
-        { "fr": "eau", "en": "water", "uk": "вода" }
+        { "fr": "l'eau (f.)", "en": "water", "uk": "вода" }
       ]
     },
     {
@@ -65,7 +65,7 @@
       "fr": "Les jours raccourcissent en novembre.",
       "vocab": [
         { "fr": "raccourcir", "en": "to get shorter", "uk": "коротшати" },
-        { "fr": "jour", "en": "day", "uk": "день" }
+        { "fr": "le jour", "en": "day", "uk": "день" }
       ]
     },
     {
@@ -74,8 +74,8 @@
       "fr": "Les fermiers nourrissent les vaches.",
       "vocab": [
         { "fr": "nourrir", "en": "to feed", "uk": "годувати" },
-        { "fr": "fermier", "en": "farmer", "uk": "фермер" },
-        { "fr": "vache", "en": "cow", "uk": "корова" }
+        { "fr": "le fermier", "en": "farmer", "uk": "фермер" },
+        { "fr": "la vache", "en": "cow", "uk": "корова" }
       ]
     },
     {
@@ -84,7 +84,7 @@
       "fr": "Le jardin fleurit en juin.",
       "vocab": [
         { "fr": "fleurir", "en": "to bloom", "uk": "цвісти, розквітати" },
-        { "fr": "jardin", "en": "garden", "uk": "сад" }
+        { "fr": "le jardin", "en": "garden", "uk": "сад" }
       ]
     },
     {
@@ -93,7 +93,7 @@
       "fr": "L'ours grossit à l'automne.",
       "vocab": [
         { "fr": "grossir", "en": "to gain weight", "uk": "гладшати, набирати вагу" },
-        { "fr": "ours", "en": "bear", "uk": "ведмідь" },
+        { "fr": "l'ours (m.)", "en": "bear", "uk": "ведмідь" },
         { "fr": "à l'automne", "en": "in the fall", "uk": "восени" }
       ]
     }

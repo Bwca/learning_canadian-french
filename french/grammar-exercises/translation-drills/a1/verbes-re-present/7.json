@@ -10,7 +10,7 @@
       "fr": "Je tonds le gazon le samedi.",
       "vocab": [
         { "fr": "tondre", "en": "to mow", "uk": "косити, стригти" },
-        { "fr": "gazon", "en": "lawn", "uk": "газон" },
+        { "fr": "le gazon", "en": "lawn", "uk": "газон" },
         { "fr": "le samedi", "en": "on Saturdays", "uk": "по суботах" }
       ]
     },
@@ -20,7 +20,7 @@
       "fr": "Tu étends le linge.",
       "vocab": [
         { "fr": "étendre", "en": "to hang (laundry) / to spread", "uk": "розвішувати (білизну) / розстилати" },
-        { "fr": "linge", "en": "laundry", "uk": "білизна" }
+        { "fr": "le linge", "en": "laundry", "uk": "білизна" }
       ]
     },
     {
@@ -30,7 +30,7 @@
       "vocab": [
         { "fr": "défendre", "en": "to forbid / to defend", "uk": "забороняти / захищати" },
         { "fr": "jeux vidéo", "en": "video games", "uk": "відеоігри" },
-        { "fr": "papa", "en": "dad", "uk": "тато" }
+        { "fr": "le papa", "en": "dad", "uk": "тато" }
       ]
     },
     {
@@ -39,7 +39,7 @@
       "fr": "Elle rend visite à tante Julie.",
       "vocab": [
         { "fr": "rendre visite à", "en": "to visit (a person)", "uk": "відвідувати (когось)" },
-        { "fr": "tante", "en": "aunt", "uk": "тітка" }
+        { "fr": "la tante", "en": "aunt", "uk": "тітка" }
       ]
     },
     {
@@ -48,7 +48,7 @@
       "fr": "Nous attendons grand-maman.",
       "vocab": [
         { "fr": "attendre", "en": "to wait for", "uk": "чекати (на когось/щось)" },
-        { "fr": "grand-maman", "en": "grandma", "uk": "бабуся" }
+        { "fr": "la grand-maman", "en": "grandma", "uk": "бабуся" }
       ]
     },
     {
@@ -86,7 +86,7 @@
       "fr": "Ça dépend de la météo.",
       "vocab": [
         { "fr": "dépendre de", "en": "to depend on", "uk": "залежати від" },
-        { "fr": "météo", "en": "weather (forecast)", "uk": "погода, прогноз погоди" }
+        { "fr": "la météo", "en": "weather (forecast)", "uk": "погода, прогноз погоди" }
       ]
     },
     {
@@ -95,8 +95,8 @@
       "fr": "Les enfants rendent les jouets.",
       "vocab": [
         { "fr": "rendre", "en": "to give back", "uk": "повертати, віддавати" },
-        { "fr": "jouet", "en": "toy", "uk": "іграшка" },
-        { "fr": "l'enfant", "en": "child", "uk": "дитина" }
+        { "fr": "le jouet", "en": "toy", "uk": "іграшка" },
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" }
       ]
     }
   ]

@@ -25,7 +25,7 @@
       "uk": "Я не люблю чай.",
       "fr": "Je n'aime pas le thé.",
       "vocab": [
-        { "fr": "thé", "en": "tea", "uk": "чай" },
+        { "fr": "le thé", "en": "tea", "uk": "чай" },
         { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     },
@@ -34,7 +34,7 @@
       "uk": "Ми не любимо каву.",
       "fr": "Nous n'aimons pas le café.",
       "vocab": [
-        { "fr": "café", "en": "coffee", "uk": "кава" },
+        { "fr": "le café", "en": "coffee", "uk": "кава" },
         { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     },
@@ -52,7 +52,7 @@
       "fr": "Je n'ai pas beaucoup d'amis.",
       "vocab": [
         { "fr": "beaucoup de", "en": "a lot of", "uk": "багато" },
-        { "fr": "ami", "en": "friend", "uk": "друг" }
+        { "fr": "l'ami (m.)", "en": "friend", "uk": "друг" }
       ]
     },
     {
@@ -68,7 +68,7 @@
       "uk": "У них (жін.) немає машини.",
       "fr": "Elles n'ont pas de voiture.",
       "vocab": [
-        { "fr": "voiture", "en": "car", "uk": "машина" }
+        { "fr": "la voiture", "en": "car", "uk": "машина" }
       ]
     },
     {
@@ -85,7 +85,7 @@
       "uk": "Він не любить чай.",
       "fr": "Il n'aime pas le thé.",
       "vocab": [
-        { "fr": "thé", "en": "tea", "uk": "чай" },
+        { "fr": "le thé", "en": "tea", "uk": "чай" },
         { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     }

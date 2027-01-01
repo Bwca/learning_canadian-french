@@ -11,8 +11,8 @@
       "vocab": [
         { "fr": "il y a", "en": "there is / there are", "uk": "є (там є)" },
         { "fr": "dans", "en": "in", "uk": "в, у" },
-        { "fr": "chat", "en": "cat", "uk": "кіт" },
-        { "fr": "jardin", "en": "garden", "uk": "сад" }
+        { "fr": "le chat", "en": "cat", "uk": "кіт" },
+        { "fr": "le jardin", "en": "garden", "uk": "сад" }
       ]
     },
     {
@@ -21,8 +21,8 @@
       "fr": "Il y a un livre sur la table.",
       "vocab": [
         { "fr": "sur", "en": "on", "uk": "на" },
-        { "fr": "livre", "en": "book", "uk": "книжка" },
-        { "fr": "table", "en": "table", "uk": "стіл" }
+        { "fr": "le livre", "en": "book", "uk": "книжка" },
+        { "fr": "la table", "en": "table", "uk": "стіл" }
       ]
     },
     {
@@ -31,8 +31,8 @@
       "fr": "Il y a une voiture devant la maison.",
       "vocab": [
         { "fr": "devant", "en": "in front of", "uk": "перед" },
-        { "fr": "voiture", "en": "car", "uk": "машина" },
-        { "fr": "maison", "en": "house", "uk": "будинок" }
+        { "fr": "la voiture", "en": "car", "uk": "машина" },
+        { "fr": "la maison", "en": "house", "uk": "будинок" }
       ]
     },
     {
@@ -40,8 +40,8 @@
       "uk": "У кошику є яблука.",
       "fr": "Il y a des pommes dans le panier.",
       "vocab": [
-        { "fr": "panier", "en": "basket", "uk": "кошик" },
-        { "fr": "pomme", "en": "apple", "uk": "яблуко" }
+        { "fr": "le panier", "en": "basket", "uk": "кошик" },
+        { "fr": "la pomme", "en": "apple", "uk": "яблуко" }
       ]
     },
     {
@@ -50,7 +50,7 @@
       "fr": "Il y a un étudiant dans la salle de classe.",
       "vocab": [
         { "fr": "salle de classe", "en": "classroom", "uk": "клас (кімната)" },
-        { "fr": "étudiant", "en": "student", "uk": "студент" }
+        { "fr": "l'étudiant (m.)", "en": "student", "uk": "студент" }
       ]
     },
     {
@@ -58,8 +58,8 @@
       "uk": "У парку є діти.",
       "fr": "Il y a des enfants dans le parc.",
       "vocab": [
-        { "fr": "parc", "en": "park", "uk": "парк" },
-        { "fr": "enfant", "en": "child", "uk": "дитина" }
+        { "fr": "le parc", "en": "park", "uk": "парк" },
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" }
       ]
     },
     {
@@ -67,8 +67,8 @@
       "uk": "У машині є сумка.",
       "fr": "Il y a un sac dans la voiture.",
       "vocab": [
-        { "fr": "sac", "en": "bag", "uk": "сумка" },
-        { "fr": "voiture", "en": "car", "uk": "машина" }
+        { "fr": "le sac", "en": "bag", "uk": "сумка" },
+        { "fr": "la voiture", "en": "car", "uk": "машина" }
       ]
     },
     {
@@ -77,7 +77,7 @@
       "fr": "Il y a des œufs dans le frigo.",
       "vocab": [
         { "fr": "œuf", "en": "egg", "uk": "яйце" },
-        { "fr": "frigo", "en": "fridge", "uk": "холодильник" }
+        { "fr": "le frigo", "en": "fridge", "uk": "холодильник" }
       ]
     },
     {
@@ -85,8 +85,8 @@
       "uk": "У бібліотеці є книжки.",
       "fr": "Il y a des livres à la bibliothèque.",
       "vocab": [
-        { "fr": "bibliothèque", "en": "library", "uk": "бібліотека" },
-        { "fr": "livre", "en": "book", "uk": "книжка" }
+        { "fr": "la bibliothèque", "en": "library", "uk": "бібліотека" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {
@@ -94,8 +94,8 @@
       "uk": "На дереві є пташка.",
       "fr": "Il y a un oiseau dans l'arbre.",
       "vocab": [
-        { "fr": "oiseau", "en": "bird", "uk": "птах" },
-        { "fr": "arbre", "en": "tree", "uk": "дерево" }
+        { "fr": "l'oiseau (m.)", "en": "bird", "uk": "птах" },
+        { "fr": "l'arbre (m.)", "en": "tree", "uk": "дерево" }
       ]
     }
   ]

@@ -10,7 +10,7 @@
       "fr": "J'ai l'habitude de regarder la télé.",
       "vocab": [
         { "fr": "avoir l'habitude de", "en": "to be used to", "uk": "мати звичку" },
-        { "fr": "télé", "en": "TV", "uk": "телевізор" },
+        { "fr": "la télé", "en": "TV", "uk": "телевізор" },
         { "fr": "regarder", "en": "to watch, to look at", "uk": "дивитися" }
       ]
     },
@@ -71,7 +71,7 @@
       "uk": "Вони (чол.) терпіти не можуть снігу.",
       "fr": "Ils ont horreur de la neige.",
       "vocab": [
-        { "fr": "neige", "en": "snow", "uk": "сніг" },
+        { "fr": "la neige", "en": "snow", "uk": "сніг" },
         { "fr": "avoir horreur de", "en": "to hate, to loathe", "uk": "терпіти не могти" }
       ]
     },

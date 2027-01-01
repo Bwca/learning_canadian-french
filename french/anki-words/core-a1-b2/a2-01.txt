@@ -38,7 +38,7 @@ le général	the general (army)	[sound:the-general-army.webm]	/lə ʒeneʁal/	г
 le gars	the guy (Québec: un gars)	[sound:the-guy-quebec-un-gars.webm]	/lə ɡa/	хлопець (у Квебеку: un gars)
 remettre	to put back / to hand in / to postpone	[sound:to-put-back-to-hand-in-to-postpone.webm]	/ʁəmɛtʁ/	повертати на місце / здавати / відкладати
 le doigt	the finger	[sound:the-finger.webm]	/lə dwa/	палець
-les parents	the parents / the relatives	[sound:the-parents-the-relatives.webm]	/le paʁɑ̃/	батьки / родичі
+les parents (m.)	the parents / the relatives	[sound:the-parents-the-relatives.webm]	/le paʁɑ̃/	батьки / родичі
 le papier	the paper	[sound:the-paper-le-papier.webm]	/lə papje/	папір
 le docteur	the doctor	[sound:the-doctor-le-docteur.webm]	/lə dɔktœʁ/	лікар
 l'épaule (f.)	the shoulder	[sound:the-shoulder.webm]	/lepol/	плече

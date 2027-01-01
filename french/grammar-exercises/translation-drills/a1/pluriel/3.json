@@ -9,7 +9,7 @@
       "uk": "У мене є чорний кіт.",
       "fr": "J'ai un chat noir.",
       "vocab": [
-        { "fr": "chat", "en": "cat", "uk": "кіт" },
+        { "fr": "le chat", "en": "cat", "uk": "кіт" },
         { "fr": "noir", "en": "black", "uk": "чорний" }
       ]
     },
@@ -18,7 +18,7 @@
       "uk": "У мене два чорні коти.",
       "fr": "J'ai deux chats noirs.",
       "vocab": [
-        { "fr": "chat", "en": "cat", "uk": "кіт" },
+        { "fr": "le chat", "en": "cat", "uk": "кіт" },
         { "fr": "noir", "en": "black", "uk": "чорний" }
       ]
     },
@@ -27,7 +27,7 @@
       "uk": "У неї є біла сукня.",
       "fr": "Elle a une robe blanche.",
       "vocab": [
-        { "fr": "robe", "en": "dress", "uk": "сукня" },
+        { "fr": "la robe", "en": "dress", "uk": "сукня" },
         { "fr": "blanche", "en": "white (fem.)", "uk": "біла (жін. р.)" }
       ]
     },
@@ -36,7 +36,7 @@
       "uk": "У неї три білі сукні.",
       "fr": "Elle a trois robes blanches.",
       "vocab": [
-        { "fr": "robe", "en": "dress", "uk": "сукня" },
+        { "fr": "la robe", "en": "dress", "uk": "сукня" },
         { "fr": "blanche", "en": "white (fem.)", "uk": "біла (жін. р.)" }
       ]
     },
@@ -45,7 +45,7 @@
       "uk": "Хлопчик високий.",
       "fr": "Le garçon est grand.",
       "vocab": [
-        { "fr": "garçon", "en": "boy", "uk": "хлопчик" },
+        { "fr": "le garçon", "en": "boy", "uk": "хлопчик" },
         { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
@@ -54,7 +54,7 @@
       "uk": "Хлопчики високі.",
       "fr": "Les garçons sont grands.",
       "vocab": [
-        { "fr": "garçon", "en": "boy", "uk": "хлопчик" },
+        { "fr": "le garçon", "en": "boy", "uk": "хлопчик" },
         { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
@@ -81,7 +81,7 @@
       "uk": "Яблуко зелене.",
       "fr": "La pomme est verte.",
       "vocab": [
-        { "fr": "pomme", "en": "apple", "uk": "яблуко" },
+        { "fr": "la pomme", "en": "apple", "uk": "яблуко" },
         { "fr": "verte", "en": "green (fem.)", "uk": "зелений (жін. р.)" }
       ]
     },
@@ -90,7 +90,7 @@
       "uk": "Яблука зелені.",
       "fr": "Les pommes sont vertes.",
       "vocab": [
-        { "fr": "pomme", "en": "apple", "uk": "яблуко" },
+        { "fr": "la pomme", "en": "apple", "uk": "яблуко" },
         { "fr": "verte", "en": "green (fem.)", "uk": "зелений (жін. р.)" },
         { "fr": "vert", "en": "green", "uk": "зелений" }
       ]

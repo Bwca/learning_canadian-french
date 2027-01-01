@@ -9,7 +9,7 @@
       "uk": "У мене немає хліба.",
       "fr": "Je n'ai pas de pain.",
       "vocab": [
-        { "fr": "pain", "en": "bread", "uk": "хліб" }
+        { "fr": "le pain", "en": "bread", "uk": "хліб" }
       ]
     },
     {
@@ -17,7 +17,7 @@
       "uk": "Сьогодні немає снігу.",
       "fr": "Il n'y a pas de neige aujourd'hui.",
       "vocab": [
-        { "fr": "neige", "en": "snow", "uk": "сніг" },
+        { "fr": "la neige", "en": "snow", "uk": "сніг" },
         { "fr": "aujourd'hui", "en": "today", "uk": "сьогодні" }
       ]
     },
@@ -27,7 +27,7 @@
       "fr": "Tu ne manges pas de viande.",
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
-        { "fr": "viande", "en": "meat", "uk": "м'ясо" }
+        { "fr": "la viande", "en": "meat", "uk": "м'ясо" }
       ]
     },
     {
@@ -36,7 +36,7 @@
       "fr": "Nous n'aimons pas le café.",
       "vocab": [
         { "fr": "aimer", "en": "to like / to love", "uk": "любити" },
-        { "fr": "café", "en": "coffee", "uk": "кава" }
+        { "fr": "le café", "en": "coffee", "uk": "кава" }
       ]
     },
     {
@@ -44,7 +44,7 @@
       "uk": "У неї немає ключа.",
       "fr": "Elle n'a pas de clé.",
       "vocab": [
-        { "fr": "clé", "en": "key", "uk": "ключ" }
+        { "fr": "la clé", "en": "key", "uk": "ключ" }
       ]
     },
     {
@@ -52,8 +52,8 @@
       "uk": "У спальні немає стільця.",
       "fr": "Il n'y a pas de chaise dans la chambre.",
       "vocab": [
-        { "fr": "chaise", "en": "chair", "uk": "стілець" },
-        { "fr": "chambre", "en": "bedroom", "uk": "спальня" }
+        { "fr": "la chaise", "en": "chair", "uk": "стілець" },
+        { "fr": "la chambre", "en": "bedroom", "uk": "спальня" }
       ]
     },
     {
@@ -61,7 +61,7 @@
       "uk": "У вас немає машини.",
       "fr": "Vous n'avez pas de voiture.",
       "vocab": [
-        { "fr": "voiture", "en": "car", "uk": "машина" }
+        { "fr": "la voiture", "en": "car", "uk": "машина" }
       ]
     },
     {
@@ -69,7 +69,7 @@
       "uk": "У них (чол.) немає собаки.",
       "fr": "Ils n'ont pas de chien.",
       "vocab": [
-        { "fr": "chien", "en": "dog", "uk": "собака" }
+        { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     },
     {
@@ -77,8 +77,8 @@
       "uk": "У чаї немає цукру.",
       "fr": "Il n'y a pas de sucre dans le thé.",
       "vocab": [
-        { "fr": "sucre", "en": "sugar", "uk": "цукор" },
-        { "fr": "thé", "en": "tea", "uk": "чай" }
+        { "fr": "le sucre", "en": "sugar", "uk": "цукор" },
+        { "fr": "le thé", "en": "tea", "uk": "чай" }
       ]
     },
     {
@@ -87,7 +87,7 @@
       "fr": "Je ne mange pas de poisson.",
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
-        { "fr": "poisson", "en": "fish", "uk": "риба" }
+        { "fr": "le poisson", "en": "fish", "uk": "риба" }
       ]
     }
   ]

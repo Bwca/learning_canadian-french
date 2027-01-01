@@ -44,7 +44,7 @@
       "fr": "Nous remplissons le formulaire.",
       "vocab": [
         { "fr": "remplir", "en": "to fill (out)", "uk": "заповнювати" },
-        { "fr": "formulaire", "en": "form", "uk": "бланк, анкета" }
+        { "fr": "le formulaire", "en": "form", "uk": "бланк, анкета" }
       ]
     },
     {
@@ -63,7 +63,7 @@
       "fr": "Les étudiants applaudissent.",
       "vocab": [
         { "fr": "applaudir", "en": "to applaud", "uk": "аплодувати" },
-        { "fr": "étudiant", "en": "student", "uk": "студент" }
+        { "fr": "l'étudiant (m.)", "en": "student", "uk": "студент" }
       ]
     },
     {
@@ -72,7 +72,7 @@
       "fr": "Nous réfléchissons au problème.",
       "vocab": [
         { "fr": "réfléchir à", "en": "to think about", "uk": "обмірковувати, думати про" },
-        { "fr": "problème", "en": "problem", "uk": "проблема" }
+        { "fr": "le problème", "en": "problem", "uk": "проблема" }
       ]
     },
     {

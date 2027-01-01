@@ -9,7 +9,7 @@
       "uk": "У мене немає ручки.",
       "fr": "Je n'ai pas de stylo.",
       "vocab": [
-        { "fr": "stylo", "en": "pen", "uk": "ручка" }
+        { "fr": "le stylo", "en": "pen", "uk": "ручка" }
       ]
     },
     {
@@ -17,7 +17,7 @@
       "uk": "У тебе немає олівця.",
       "fr": "Tu n'as pas de crayon.",
       "vocab": [
-        { "fr": "crayon", "en": "pencil", "uk": "олівець" }
+        { "fr": "le crayon", "en": "pencil", "uk": "олівець" }
       ]
     },
     {
@@ -25,7 +25,7 @@
       "uk": "У нього немає ключа.",
       "fr": "Il n'a pas de clé.",
       "vocab": [
-        { "fr": "clé", "en": "key", "uk": "ключ" }
+        { "fr": "la clé", "en": "key", "uk": "ключ" }
       ]
     },
     {
@@ -33,7 +33,7 @@
       "uk": "У неї немає стільця.",
       "fr": "Elle n'a pas de chaise.",
       "vocab": [
-        { "fr": "chaise", "en": "chair", "uk": "стілець" }
+        { "fr": "la chaise", "en": "chair", "uk": "стілець" }
       ]
     },
     {
@@ -41,7 +41,7 @@
       "uk": "У нас немає машини.",
       "fr": "Nous n'avons pas de voiture.",
       "vocab": [
-        { "fr": "voiture", "en": "car", "uk": "машина" }
+        { "fr": "la voiture", "en": "car", "uk": "машина" }
       ]
     },
     {
@@ -49,7 +49,7 @@
       "uk": "У вас немає сумки.",
       "fr": "Vous n'avez pas de sac.",
       "vocab": [
-        { "fr": "sac", "en": "bag", "uk": "сумка" }
+        { "fr": "le sac", "en": "bag", "uk": "сумка" }
       ]
     },
     {
@@ -57,7 +57,7 @@
       "uk": "У них (чол.) немає книжки.",
       "fr": "Ils n'ont pas de livre.",
       "vocab": [
-        { "fr": "livre", "en": "book", "uk": "книжка" }
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {
@@ -65,7 +65,7 @@
       "uk": "У них (жін.) немає столу.",
       "fr": "Elles n'ont pas de table.",
       "vocab": [
-        { "fr": "table", "en": "table", "uk": "стіл" }
+        { "fr": "la table", "en": "table", "uk": "стіл" }
       ]
     },
     {
@@ -73,7 +73,7 @@
       "uk": "У мене немає телефону.",
       "fr": "Je n'ai pas de téléphone.",
       "vocab": [
-        { "fr": "téléphone", "en": "phone", "uk": "телефон" }
+        { "fr": "le téléphone", "en": "phone", "uk": "телефон" }
       ]
     },
     {
@@ -81,7 +81,7 @@
       "uk": "У тебе немає годинника.",
       "fr": "Tu n'as pas de montre.",
       "vocab": [
-        { "fr": "montre", "en": "watch", "uk": "наручний годинник" }
+        { "fr": "la montre", "en": "watch", "uk": "наручний годинник" }
       ]
     }
   ]

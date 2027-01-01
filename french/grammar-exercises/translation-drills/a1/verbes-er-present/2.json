@@ -46,7 +46,7 @@
       "fr": "Nous écoutons le professeur.",
       "vocab": [
         { "fr": "écouter", "en": "to listen to", "uk": "слухати" },
-        { "fr": "professeur", "en": "teacher", "uk": "вчитель" }
+        { "fr": "le professeur", "en": "teacher", "uk": "вчитель" }
       ]
     },
     {
@@ -55,7 +55,7 @@
       "fr": "Vous jouez aux cartes.",
       "vocab": [
         { "fr": "jouer à", "en": "to play (a sport or game)", "uk": "грати в (спорт чи гру)" },
-        { "fr": "cartes", "en": "cards", "uk": "карти" }
+        { "fr": "les cartes (f.)", "en": "cards", "uk": "карти" }
       ]
     },
     {
@@ -64,7 +64,7 @@
       "fr": "Ils regardent la partie.",
       "vocab": [
         { "fr": "regarder", "en": "to watch", "uk": "дивитися" },
-        { "fr": "partie", "en": "game (match)", "uk": "гра, матч" }
+        { "fr": "la partie", "en": "game (match)", "uk": "гра, матч" }
       ]
     },
     {
@@ -82,7 +82,7 @@
       "fr": "Elles dansent à la fête.",
       "vocab": [
         { "fr": "danser", "en": "to dance", "uk": "танцювати" },
-        { "fr": "fête", "en": "party", "uk": "свято, вечірка" }
+        { "fr": "la fête", "en": "party", "uk": "свято, вечірка" }
       ]
     },
     {
@@ -91,7 +91,7 @@
       "fr": "Nous aimons l'hiver.",
       "vocab": [
         { "fr": "aimer", "en": "to like / to love", "uk": "любити, подобатися" },
-        { "fr": "hiver", "en": "winter", "uk": "зима" }
+        { "fr": "l'hiver (m.)", "en": "winter", "uk": "зима" }
       ]
     }
   ]

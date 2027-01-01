@@ -19,7 +19,7 @@
       "fr": "Est-ce que tu entends la pluie?",
       "vocab": [
         { "fr": "entendre", "en": "to hear", "uk": "чути" },
-        { "fr": "pluie", "en": "rain", "uk": "дощ" }
+        { "fr": "la pluie", "en": "rain", "uk": "дощ" }
       ]
     },
     {
@@ -44,7 +44,7 @@
       "fr": "Est-ce que vous attendez le médecin?",
       "vocab": [
         { "fr": "attendre", "en": "to wait for", "uk": "чекати (на когось/щось)" },
-        { "fr": "médecin", "en": "doctor", "uk": "лікар" }
+        { "fr": "le médecin", "en": "doctor", "uk": "лікар" }
       ]
     },
     {
@@ -61,7 +61,7 @@
       "fr": "Est-ce que la neige fond en mars?",
       "vocab": [
         { "fr": "fondre", "en": "to melt", "uk": "танути" },
-        { "fr": "neige", "en": "snow", "uk": "сніг" }
+        { "fr": "la neige", "en": "snow", "uk": "сніг" }
       ]
     },
     {
@@ -70,7 +70,7 @@
       "fr": "Elles ne perdent pas la partie.",
       "vocab": [
         { "fr": "perdre", "en": "to lose", "uk": "губити, втрачати, програвати" },
-        { "fr": "partie", "en": "game (match)", "uk": "гра, матч" }
+        { "fr": "la partie", "en": "game (match)", "uk": "гра, матч" }
       ]
     },
     {
@@ -80,7 +80,7 @@
       "vocab": [
         { "fr": "rendre", "en": "to give back", "uk": "повертати, віддавати" },
         { "fr": "caissière", "en": "cashier (fem.)", "uk": "касирка" },
-        { "fr": "monnaie", "en": "change (coins)", "uk": "решта, дрібні гроші" }
+        { "fr": "la monnaie", "en": "change (coins)", "uk": "решта, дрібні гроші" }
       ]
     },
     {

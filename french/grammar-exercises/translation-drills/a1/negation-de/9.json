@@ -9,7 +9,7 @@
       "uk": "У мене немає собаки.",
       "fr": "Je n'ai pas de chien.",
       "vocab": [
-        { "fr": "chien", "en": "dog", "uk": "собака" }
+        { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     },
     {
@@ -17,7 +17,7 @@
       "uk": "У тебе немає кота.",
       "fr": "Tu n'as pas de chat.",
       "vocab": [
-        { "fr": "chat", "en": "cat", "uk": "кіт" }
+        { "fr": "le chat", "en": "cat", "uk": "кіт" }
       ]
     },
     {
@@ -25,7 +25,7 @@
       "uk": "У нього немає машини.",
       "fr": "Il n'a pas de voiture.",
       "vocab": [
-        { "fr": "voiture", "en": "car", "uk": "машина" }
+        { "fr": "la voiture", "en": "car", "uk": "машина" }
       ]
     },
     {
@@ -33,7 +33,7 @@
       "uk": "У неї немає будинку.",
       "fr": "Elle n'a pas de maison.",
       "vocab": [
-        { "fr": "maison", "en": "house", "uk": "будинок" }
+        { "fr": "la maison", "en": "house", "uk": "будинок" }
       ]
     },
     {
@@ -41,7 +41,7 @@
       "uk": "У нас немає саду.",
       "fr": "Nous n'avons pas de jardin.",
       "vocab": [
-        { "fr": "jardin", "en": "garden", "uk": "сад" }
+        { "fr": "le jardin", "en": "garden", "uk": "сад" }
       ]
     },
     {
@@ -49,7 +49,7 @@
       "uk": "У вас немає велосипеда.",
       "fr": "Vous n'avez pas de vélo.",
       "vocab": [
-        { "fr": "vélo", "en": "bike", "uk": "велосипед" }
+        { "fr": "le vélo", "en": "bike", "uk": "велосипед" }
       ]
     },
     {
@@ -57,7 +57,7 @@
       "uk": "У них (чол.) немає коня.",
       "fr": "Ils n'ont pas de cheval.",
       "vocab": [
-        { "fr": "cheval", "en": "horse", "uk": "кінь" }
+        { "fr": "le cheval", "en": "horse", "uk": "кінь" }
       ]
     },
     {
@@ -65,7 +65,7 @@
       "uk": "У них (жін.) немає пташки.",
       "fr": "Elles n'ont pas d'oiseau.",
       "vocab": [
-        { "fr": "oiseau", "en": "bird", "uk": "птах" }
+        { "fr": "l'oiseau (m.)", "en": "bird", "uk": "птах" }
       ]
     },
     {
@@ -73,8 +73,8 @@
       "uk": "У саду немає собаки.",
       "fr": "Il n'y a pas de chien dans le jardin.",
       "vocab": [
-        { "fr": "chien", "en": "dog", "uk": "собака" },
-        { "fr": "jardin", "en": "garden", "uk": "сад" }
+        { "fr": "le chien", "en": "dog", "uk": "собака" },
+        { "fr": "le jardin", "en": "garden", "uk": "сад" }
       ]
     },
     {
@@ -82,8 +82,8 @@
       "uk": "У будинку немає кота.",
       "fr": "Il n'y a pas de chat dans la maison.",
       "vocab": [
-        { "fr": "chat", "en": "cat", "uk": "кіт" },
-        { "fr": "maison", "en": "house", "uk": "будинок" }
+        { "fr": "le chat", "en": "cat", "uk": "кіт" },
+        { "fr": "la maison", "en": "house", "uk": "будинок" }
       ]
     }
   ]

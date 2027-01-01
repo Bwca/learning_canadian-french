@@ -106,7 +106,7 @@
         { "fr": "tout / toute / tous / toutes", "en": "all / every / whole", "uk": "весь / вся / всі / цілий" },
         { "fr": "donc", "en": "so / therefore", "uk": "отже, тож" },
         { "fr": "pouvoir", "en": "can", "uk": "могти" },
-        { "fr": "l'enfant", "en": "child", "uk": "дитина" },
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" },
         { "fr": "manger", "en": "to eat", "uk": "їсти" }
       ]
     }

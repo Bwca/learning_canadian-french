@@ -9,8 +9,8 @@
       "uk": "На стільці є кіт.",
       "fr": "Il y a un chat sur la chaise.",
       "vocab": [
-        { "fr": "chat", "en": "cat", "uk": "кіт" },
-        { "fr": "chaise", "en": "chair", "uk": "стілець" }
+        { "fr": "le chat", "en": "cat", "uk": "кіт" },
+        { "fr": "la chaise", "en": "chair", "uk": "стілець" }
       ]
     },
     {
@@ -18,8 +18,8 @@
       "uk": "На столі три книжки.",
       "fr": "Il y a trois livres sur la table.",
       "vocab": [
-        { "fr": "livre", "en": "book", "uk": "книжка" },
-        { "fr": "table", "en": "table", "uk": "стіл" }
+        { "fr": "le livre", "en": "book", "uk": "книжка" },
+        { "fr": "la table", "en": "table", "uk": "стіл" }
       ]
     },
     {
@@ -27,8 +27,8 @@
       "uk": "Біля школи є банк.",
       "fr": "Il y a une banque près de l'école.",
       "vocab": [
-        { "fr": "banque", "en": "bank", "uk": "банк" },
-        { "fr": "école", "en": "school", "uk": "школа" },
+        { "fr": "la banque", "en": "bank", "uk": "банк" },
+        { "fr": "l'école (f.)", "en": "school", "uk": "школа" },
         { "fr": "près de", "en": "near", "uk": "біля, поблизу" }
       ]
     },
@@ -37,8 +37,8 @@
       "uk": "У холодильнику є молоко.",
       "fr": "Il y a du lait dans le frigo.",
       "vocab": [
-        { "fr": "lait", "en": "milk", "uk": "молоко" },
-        { "fr": "frigo", "en": "fridge", "uk": "холодильник" }
+        { "fr": "le lait", "en": "milk", "uk": "молоко" },
+        { "fr": "le frigo", "en": "fridge", "uk": "холодильник" }
       ]
     },
     {
@@ -46,8 +46,8 @@
       "uk": "У саду є квіти.",
       "fr": "Il y a des fleurs dans le jardin.",
       "vocab": [
-        { "fr": "fleur", "en": "flower", "uk": "квітка" },
-        { "fr": "jardin", "en": "garden", "uk": "сад" }
+        { "fr": "la fleur", "en": "flower", "uk": "квітка" },
+        { "fr": "le jardin", "en": "garden", "uk": "сад" }
       ]
     },
     {
@@ -55,7 +55,7 @@
       "uk": "Сьогодні багато сонця.",
       "fr": "Il y a beaucoup de soleil aujourd'hui.",
       "vocab": [
-        { "fr": "soleil", "en": "sun", "uk": "сонце" },
+        { "fr": "le soleil", "en": "sun", "uk": "сонце" },
         { "fr": "beaucoup", "en": "a lot, much", "uk": "багато" },
         { "fr": "aujourd'hui", "en": "today", "uk": "сьогодні" }
       ]
@@ -65,7 +65,7 @@
       "uk": "На ринку багато людей.",
       "fr": "Il y a beaucoup de monde au marché.",
       "vocab": [
-        { "fr": "monde", "en": "people / crowd", "uk": "люди, натовп" },
+        { "fr": "le monde", "en": "people / crowd", "uk": "люди, натовп" },
         { "fr": "beaucoup", "en": "a lot, much", "uk": "багато" },
         { "fr": "le marché", "en": "market", "uk": "ринок" }
       ]
@@ -75,8 +75,8 @@
       "uk": "Біля музею є парк.",
       "fr": "Il y a un parc près du musée.",
       "vocab": [
-        { "fr": "parc", "en": "park", "uk": "парк" },
-        { "fr": "musée", "en": "museum", "uk": "музей" },
+        { "fr": "le parc", "en": "park", "uk": "парк" },
+        { "fr": "le musée", "en": "museum", "uk": "музей" },
         { "fr": "près de", "en": "near", "uk": "біля, поблизу" }
       ]
     },
@@ -85,8 +85,8 @@
       "uk": "У кімнаті два стільці.",
       "fr": "Il y a deux chaises dans la chambre.",
       "vocab": [
-        { "fr": "chaise", "en": "chair", "uk": "стілець" },
-        { "fr": "chambre", "en": "room/bedroom", "uk": "кімната / спальня" }
+        { "fr": "la chaise", "en": "chair", "uk": "стілець" },
+        { "fr": "la chambre", "en": "room/bedroom", "uk": "кімната / спальня" }
       ]
     },
     {
@@ -94,8 +94,8 @@
       "uk": "У саду є собака.",
       "fr": "Il y a un chien dans le jardin.",
       "vocab": [
-        { "fr": "chien", "en": "dog", "uk": "собака" },
-        { "fr": "jardin", "en": "garden", "uk": "сад" }
+        { "fr": "le chien", "en": "dog", "uk": "собака" },
+        { "fr": "le jardin", "en": "garden", "uk": "сад" }
       ]
     }
   ]

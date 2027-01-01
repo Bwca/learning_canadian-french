@@ -24,7 +24,7 @@ le pain	bread	[sound:bread.webm]	/lə pɛ̃/	хліб
 les céréales (f.)	cereal	[sound:cereal.webm]	/le seʁeal/	пластівці
 la confiture	jam	[sound:jam.webm]	/la kɔ̃fityʁ/	варення, джем
 un œuf	an egg	[sound:an-egg.webm]	/œ̃n œf/	яйце
-des œufs sur le plat	fried eggs	[sound:fried-eggs.webm]	/dez ø syʁ lə pla/	яєчня
+des œufs sur le plat (m.)	fried eggs	[sound:fried-eggs.webm]	/dez ø syʁ lə pla/	яєчня
 le beurre	butter	[sound:butter.webm]	/lə bœʁ/	вершкове масло
 la margarine	margarine	[sound:margarine.webm]	/la maʁɡaʁin/	маргарин
 le sel	salt	[sound:salt.webm]	/lə sɛl/	сіль

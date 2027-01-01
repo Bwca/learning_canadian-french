@@ -10,7 +10,7 @@
       "fr": "J'ai du pain.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "pain", "en": "bread", "uk": "хліб" }
+        { "fr": "le pain", "en": "bread", "uk": "хліб" }
       ]
     },
     {
@@ -19,7 +19,7 @@
       "fr": "Tu as de la confiture.",
       "vocab": [
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "confiture", "en": "jam", "uk": "варення, джем" }
+        { "fr": "la confiture", "en": "jam", "uk": "варення, джем" }
       ]
     },
     {
@@ -28,7 +28,7 @@
       "fr": "Il a de l'eau.",
       "vocab": [
         { "fr": "de l'", "en": "some (before vowel/mute h)", "uk": "трохи (перед голосною або німим h)" },
-        { "fr": "eau", "en": "water", "uk": "вода" }
+        { "fr": "l'eau (f.)", "en": "water", "uk": "вода" }
       ]
     },
     {
@@ -37,7 +37,7 @@
       "fr": "Elle a du lait.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "lait", "en": "milk", "uk": "молоко" }
+        { "fr": "le lait", "en": "milk", "uk": "молоко" }
       ]
     },
     {
@@ -46,7 +46,7 @@
       "fr": "Nous avons de la soupe.",
       "vocab": [
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "soupe", "en": "soup", "uk": "суп" }
+        { "fr": "la soupe", "en": "soup", "uk": "суп" }
       ]
     },
     {
@@ -55,7 +55,7 @@
       "fr": "Vous avez du fromage.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "fromage", "en": "cheese", "uk": "сир" }
+        { "fr": "le fromage", "en": "cheese", "uk": "сир" }
       ]
     },
     {
@@ -64,7 +64,7 @@
       "fr": "Ils ont de l'huile.",
       "vocab": [
         { "fr": "de l'", "en": "some (before vowel/mute h)", "uk": "трохи (перед голосною або німим h)" },
-        { "fr": "huile", "en": "oil", "uk": "олія" }
+        { "fr": "l'huile (f.)", "en": "oil", "uk": "олія" }
       ]
     },
     {
@@ -73,7 +73,7 @@
       "fr": "Elles ont du sucre.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "sucre", "en": "sugar", "uk": "цукор" }
+        { "fr": "le sucre", "en": "sugar", "uk": "цукор" }
       ]
     },
     {
@@ -82,7 +82,7 @@
       "fr": "J'ai de la viande.",
       "vocab": [
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "viande", "en": "meat", "uk": "м'ясо" }
+        { "fr": "la viande", "en": "meat", "uk": "м'ясо" }
       ]
     },
     {
@@ -91,7 +91,7 @@
       "fr": "Tu as de l'avoine.",
       "vocab": [
         { "fr": "de l'", "en": "some (before vowel/mute h)", "uk": "трохи (перед голосною або німим h)" },
-        { "fr": "avoine", "en": "oats", "uk": "овес, вівсяні пластівці" }
+        { "fr": "l'avoine (f.)", "en": "oats", "uk": "овес, вівсяні пластівці" }
       ]
     }
   ]

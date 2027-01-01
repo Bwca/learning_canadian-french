@@ -28,7 +28,7 @@
       "fr": "Ils perdent la partie.",
       "vocab": [
         { "fr": "perdre", "en": "to lose", "uk": "губити, втрачати, програвати" },
-        { "fr": "partie", "en": "game (match)", "uk": "гра, матч" }
+        { "fr": "la partie", "en": "game (match)", "uk": "гра, матч" }
       ]
     },
     {
@@ -46,7 +46,7 @@
       "fr": "Nous entendons les oiseaux.",
       "vocab": [
         { "fr": "entendre", "en": "to hear", "uk": "чути" },
-        { "fr": "oiseau", "en": "bird", "uk": "птах" }
+        { "fr": "l'oiseau (m.)", "en": "bird", "uk": "птах" }
       ]
     },
     {
@@ -55,7 +55,7 @@
       "fr": "Vous descendez au sous-sol.",
       "vocab": [
         { "fr": "descendre", "en": "to go down", "uk": "спускатися" },
-        { "fr": "sous-sol", "en": "basement", "uk": "підвал" }
+        { "fr": "le sous-sol", "en": "basement", "uk": "підвал" }
       ]
     },
     {
@@ -73,7 +73,7 @@
       "fr": "Nous tondons le gazon.",
       "vocab": [
         { "fr": "tondre", "en": "to mow", "uk": "косити, стригти" },
-        { "fr": "gazon", "en": "lawn", "uk": "газон" }
+        { "fr": "le gazon", "en": "lawn", "uk": "газон" }
       ]
     },
     {
@@ -82,7 +82,7 @@
       "fr": "Ils rendent l'argent.",
       "vocab": [
         { "fr": "rendre", "en": "to give back", "uk": "повертати, віддавати" },
-        { "fr": "argent", "en": "money", "uk": "гроші" }
+        { "fr": "l'argent (m.)", "en": "money", "uk": "гроші" }
       ]
     },
     {
@@ -91,8 +91,8 @@
       "fr": "Les enfants rendent visite aux voisins.",
       "vocab": [
         { "fr": "rendre visite à", "en": "to visit (a person)", "uk": "відвідувати (когось)" },
-        { "fr": "voisin", "en": "neighbour", "uk": "сусід" },
-        { "fr": "l'enfant", "en": "child", "uk": "дитина" }
+        { "fr": "le voisin", "en": "neighbour", "uk": "сусід" },
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" }
       ]
     }
   ]

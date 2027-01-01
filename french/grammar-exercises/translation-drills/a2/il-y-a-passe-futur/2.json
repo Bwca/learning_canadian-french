@@ -11,7 +11,7 @@
       "vocab": [
         { "fr": "il y a eu", "en": "there was / there have been (event)", "uk": "il y a eu = був / сталося (подія)" },
         { "fr": "nombreux / nombreuses", "en": "many", "uk": "численний (численна)" },
-        { "fr": "manifestation", "en": "demonstration", "uk": "демонстрація" },
+        { "fr": "la manifestation", "en": "demonstration", "uk": "демонстрація" },
         { "fr": "l'année (f.)", "en": "year", "uk": "рік" },
         { "fr": "dernier, dernière", "en": "last", "uk": "останній" }
       ]
@@ -21,7 +21,7 @@
       "uk": "На автомагістралі сталася аварія.",
       "fr": "Il y a eu un accident sur l'autoroute.",
       "vocab": [
-        { "fr": "autoroute", "en": "highway", "uk": "автомагістраль" },
+        { "fr": "l'autoroute (f.)", "en": "highway", "uk": "автомагістраль" },
         { "fr": "avoir (j'ai eu)", "en": "had", "uk": "мав" },
         { "fr": "l'accident (m.)", "en": "accident", "uk": "аварія, нещасний випадок" }
       ]
@@ -31,7 +31,7 @@
       "uk": "Учора ввечері була буря.",
       "fr": "Il y a eu une tempête hier soir.",
       "vocab": [
-        { "fr": "tempête", "en": "storm", "uk": "буря" },
+        { "fr": "la tempête", "en": "storm", "uk": "буря" },
         { "fr": "hier soir", "en": "last night", "uk": "учора ввечері" },
         { "fr": "avoir (j'ai eu)", "en": "had", "uk": "мав" }
       ]
@@ -50,7 +50,7 @@
       "uk": "Цієї зими випало багато снігу.",
       "fr": "Il y a eu beaucoup de neige cet hiver.",
       "vocab": [
-        { "fr": "hiver", "en": "winter", "uk": "зима" },
+        { "fr": "l'hiver (m.)", "en": "winter", "uk": "зима" },
         { "fr": "avoir (j'ai eu)", "en": "had", "uk": "мав" },
         { "fr": "beaucoup", "en": "a lot, much", "uk": "багато" },
         { "fr": "la neige, neiger", "en": "snow, to snow", "uk": "сніг, іде сніг" }
@@ -61,8 +61,8 @@
       "uk": "У центрі міста сталася пожежа.",
       "fr": "Il y a eu un incendie au centre-ville.",
       "vocab": [
-        { "fr": "incendie", "en": "fire (blaze)", "uk": "пожежа" },
-        { "fr": "centre-ville", "en": "downtown", "uk": "центр міста" },
+        { "fr": "l'incendie (m.)", "en": "fire (blaze)", "uk": "пожежа" },
+        { "fr": "le centre-ville", "en": "downtown", "uk": "центр міста" },
         { "fr": "avoir (j'ai eu)", "en": "had", "uk": "мав" }
       ]
     },
@@ -71,7 +71,7 @@
       "uk": "Сьогодні вранці були збори? (з est-ce que)",
       "fr": "Est-ce qu'il y a eu une réunion ce matin?",
       "vocab": [
-        { "fr": "réunion", "en": "meeting", "uk": "збори, нарада" },
+        { "fr": "la réunion", "en": "meeting", "uk": "збори, нарада" },
         { "fr": "avoir (j'ai eu)", "en": "had", "uk": "мав" },
         { "fr": "le matin", "en": "morning", "uk": "ранок" }
       ]
@@ -100,7 +100,7 @@
       "uk": "Відбулося багато змін.",
       "fr": "Il y a eu beaucoup de changements.",
       "vocab": [
-        { "fr": "changement", "en": "change", "uk": "зміна" },
+        { "fr": "le changement", "en": "change", "uk": "зміна" },
         { "fr": "avoir (j'ai eu)", "en": "had", "uk": "мав" },
         { "fr": "beaucoup", "en": "a lot, much", "uk": "багато" }
       ]

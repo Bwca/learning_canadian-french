@@ -49,7 +49,7 @@
       "uk": "Батькові п'ятдесят років.",
       "fr": "Le père a cinquante ans.",
       "vocab": [
-        { "fr": "père", "en": "father", "uk": "батько" },
+        { "fr": "le père", "en": "father", "uk": "батько" },
         { "fr": "cinquante", "en": "fifty", "uk": "п'ятдесят" },
         { "fr": "an", "en": "year", "uk": "рік" },
         { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
@@ -60,7 +60,7 @@
       "uk": "Матері сорок п'ять років.",
       "fr": "La mère a quarante-cinq ans.",
       "vocab": [
-        { "fr": "mère", "en": "mother", "uk": "мати" },
+        { "fr": "la mère", "en": "mother", "uk": "мати" },
         { "fr": "quarante-cinq", "en": "forty-five", "uk": "сорок п'ять" },
         { "fr": "an", "en": "year", "uk": "рік" },
         { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
@@ -99,7 +99,7 @@
       "uk": "Дідусеві сімдесят років.",
       "fr": "Le grand-père a soixante-dix ans.",
       "vocab": [
-        { "fr": "grand-père", "en": "grandfather", "uk": "дідусь" },
+        { "fr": "le grand-père", "en": "grandfather", "uk": "дідусь" },
         { "fr": "soixante-dix", "en": "seventy", "uk": "сімдесят" },
         { "fr": "an", "en": "year", "uk": "рік" },
         { "fr": "l'an (m.)", "en": "year", "uk": "рік" }

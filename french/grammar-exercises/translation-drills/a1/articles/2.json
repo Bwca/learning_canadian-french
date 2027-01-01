@@ -9,7 +9,7 @@
       "uk": "Сонце жовте.",
       "fr": "Le soleil est jaune.",
       "vocab": [
-        { "fr": "soleil", "en": "sun", "uk": "сонце" },
+        { "fr": "le soleil", "en": "sun", "uk": "сонце" },
         { "fr": "jaune", "en": "yellow", "uk": "жовтий" }
       ]
     },
@@ -18,7 +18,7 @@
       "uk": "Місяць сьогодні ввечері гарний.",
       "fr": "La lune est belle ce soir.",
       "vocab": [
-        { "fr": "lune", "en": "moon", "uk": "місяць (на небі)" },
+        { "fr": "la lune", "en": "moon", "uk": "місяць (на небі)" },
         { "fr": "ce soir", "en": "tonight", "uk": "сьогодні ввечері" },
         { "fr": "beau, belle", "en": "beautiful, nice", "uk": "гарний, гарна" }
       ]
@@ -28,8 +28,8 @@
       "uk": "Діти в школі.",
       "fr": "Les enfants sont à l'école.",
       "vocab": [
-        { "fr": "enfant", "en": "child", "uk": "дитина" },
-        { "fr": "école", "en": "school", "uk": "школа" }
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" },
+        { "fr": "l'école (f.)", "en": "school", "uk": "школа" }
       ]
     },
     {
@@ -37,7 +37,7 @@
       "uk": "Вода холодна.",
       "fr": "L'eau est froide.",
       "vocab": [
-        { "fr": "eau", "en": "water", "uk": "вода" },
+        { "fr": "l'eau (f.)", "en": "water", "uk": "вода" },
         { "fr": "froide", "en": "cold (fem.)", "uk": "холодна (жін. р.)" }
       ]
     },
@@ -47,7 +47,7 @@
       "fr": "J'aime le chocolat.",
       "vocab": [
         { "fr": "aimer", "en": "to like / to love", "uk": "любити" },
-        { "fr": "chocolat", "en": "chocolate", "uk": "шоколад" }
+        { "fr": "le chocolat", "en": "chocolate", "uk": "шоколад" }
       ]
     },
     {
@@ -56,7 +56,7 @@
       "fr": "Il aime le café.",
       "vocab": [
         { "fr": "aimer", "en": "to like / to love", "uk": "любити" },
-        { "fr": "café", "en": "coffee", "uk": "кава" }
+        { "fr": "le café", "en": "coffee", "uk": "кава" }
       ]
     },
     {
@@ -65,7 +65,7 @@
       "fr": "Nous aimons les animaux.",
       "vocab": [
         { "fr": "aimer", "en": "to like / to love", "uk": "любити" },
-        { "fr": "animal", "en": "animal", "uk": "тварина" }
+        { "fr": "l'animal (m.)", "en": "animal", "uk": "тварина" }
       ]
     },
     {
@@ -74,7 +74,7 @@
       "fr": "Elle aime la musique.",
       "vocab": [
         { "fr": "aimer", "en": "to like / to love", "uk": "любити" },
-        { "fr": "musique", "en": "music", "uk": "музика" }
+        { "fr": "la musique", "en": "music", "uk": "музика" }
       ]
     },
     {
@@ -83,7 +83,7 @@
       "fr": "Ils aiment le thé.",
       "vocab": [
         { "fr": "aimer", "en": "to like / to love", "uk": "любити" },
-        { "fr": "thé", "en": "tea", "uk": "чай" }
+        { "fr": "le thé", "en": "tea", "uk": "чай" }
       ]
     },
     {
@@ -91,7 +91,7 @@
       "uk": "Квіти гарні.",
       "fr": "Les fleurs sont belles.",
       "vocab": [
-        { "fr": "fleur", "en": "flower", "uk": "квітка" },
+        { "fr": "la fleur", "en": "flower", "uk": "квітка" },
         { "fr": "belle", "en": "beautiful (fem.)", "uk": "гарна (жін. р.)" }
       ]
     }

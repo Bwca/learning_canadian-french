@@ -10,7 +10,7 @@
       "fr": "Je ne mange pas de viande.",
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
-        { "fr": "viande", "en": "meat", "uk": "м'ясо" }
+        { "fr": "la viande", "en": "meat", "uk": "м'ясо" }
       ]
     },
     {
@@ -19,7 +19,7 @@
       "fr": "Tu ne manges pas de poisson.",
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
-        { "fr": "poisson", "en": "fish", "uk": "риба" }
+        { "fr": "le poisson", "en": "fish", "uk": "риба" }
       ]
     },
     {
@@ -28,7 +28,7 @@
       "fr": "Il ne mange pas de légumes.",
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
-        { "fr": "légume", "en": "vegetable", "uk": "овоч" }
+        { "fr": "le légume", "en": "vegetable", "uk": "овоч" }
       ]
     },
     {
@@ -37,7 +37,7 @@
       "fr": "Elle ne mange pas de fromage.",
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
-        { "fr": "fromage", "en": "cheese", "uk": "сир" }
+        { "fr": "le fromage", "en": "cheese", "uk": "сир" }
       ]
     },
     {
@@ -46,7 +46,7 @@
       "fr": "Nous ne mangeons pas de viande rouge.",
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
-        { "fr": "viande", "en": "meat", "uk": "м'ясо" },
+        { "fr": "la viande", "en": "meat", "uk": "м'ясо" },
         { "fr": "rouge", "en": "red", "uk": "червоний" }
       ]
     },
@@ -56,7 +56,7 @@
       "fr": "Vous ne mangez pas de sucre.",
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
-        { "fr": "sucre", "en": "sugar", "uk": "цукор" }
+        { "fr": "le sucre", "en": "sugar", "uk": "цукор" }
       ]
     },
     {
@@ -65,7 +65,7 @@
       "fr": "Ils ne mangent pas de pain.",
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
-        { "fr": "pain", "en": "bread", "uk": "хліб" }
+        { "fr": "le pain", "en": "bread", "uk": "хліб" }
       ]
     },
     {
@@ -74,7 +74,7 @@
       "fr": "Elles ne mangent pas de riz.",
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
-        { "fr": "riz", "en": "rice", "uk": "рис" }
+        { "fr": "le riz", "en": "rice", "uk": "рис" }
       ]
     },
     {
@@ -83,7 +83,7 @@
       "fr": "Je ne mange pas de dessert.",
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
-        { "fr": "dessert", "en": "dessert", "uk": "десерт" }
+        { "fr": "le dessert", "en": "dessert", "uk": "десерт" }
       ]
     },
     {
@@ -92,7 +92,7 @@
       "fr": "Tu ne manges pas de fruits.",
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
-        { "fr": "fruit", "en": "fruit", "uk": "фрукт" }
+        { "fr": "le fruit", "en": "fruit", "uk": "фрукт" }
       ]
     }
   ]

@@ -10,7 +10,7 @@
       "fr": "Vos enfants sont contents.",
       "vocab": [
         { "fr": "vos", "en": "your (formal/plural)", "uk": "ваші (мн.)" },
-        { "fr": "enfant", "en": "child", "uk": "дитина" },
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" },
         { "fr": "content", "en": "happy, glad", "uk": "задоволений, радий" }
       ]
     },
@@ -20,7 +20,7 @@
       "fr": "Votre maison est grande.",
       "vocab": [
         { "fr": "votre", "en": "your (formal, singular)", "uk": "ваш (одн.)" },
-        { "fr": "maison", "en": "house", "uk": "будинок" },
+        { "fr": "la maison", "en": "house", "uk": "будинок" },
         { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
@@ -30,7 +30,7 @@
       "fr": "Votre voiture est neuve.",
       "vocab": [
         { "fr": "votre", "en": "your (formal, singular)", "uk": "ваш (одн.)" },
-        { "fr": "voiture", "en": "car", "uk": "машина" },
+        { "fr": "la voiture", "en": "car", "uk": "машина" },
         { "fr": "neuf, neuve", "en": "new (brand new)", "uk": "новий" }
       ]
     },
@@ -40,7 +40,7 @@
       "fr": "Vos amies sont gentilles.",
       "vocab": [
         { "fr": "vos", "en": "your (formal/plural)", "uk": "ваші (мн.)" },
-        { "fr": "ami", "en": "friend", "uk": "друг" },
+        { "fr": "l'ami (m.)", "en": "friend", "uk": "друг" },
         { "fr": "gentil, gentille", "en": "kind, nice", "uk": "милий, добрий" }
       ]
     },
@@ -50,7 +50,7 @@
       "fr": "Votre chien est gentil.",
       "vocab": [
         { "fr": "votre", "en": "your (formal, singular)", "uk": "ваш (одн.)" },
-        { "fr": "chien", "en": "dog", "uk": "собака" },
+        { "fr": "le chien", "en": "dog", "uk": "собака" },
         { "fr": "gentil, gentille", "en": "kind, nice", "uk": "милий, добрий" }
       ]
     },
@@ -60,7 +60,7 @@
       "fr": "Vos clés sont ici.",
       "vocab": [
         { "fr": "vos", "en": "your (formal/plural)", "uk": "ваші (мн.)" },
-        { "fr": "clé", "en": "key", "uk": "ключ" },
+        { "fr": "la clé", "en": "key", "uk": "ключ" },
         { "fr": "ici", "en": "here", "uk": "тут" }
       ]
     },
@@ -70,7 +70,7 @@
       "fr": "Votre professeur est strict.",
       "vocab": [
         { "fr": "votre", "en": "your (formal, singular)", "uk": "ваш (одн.)" },
-        { "fr": "professeur", "en": "teacher", "uk": "вчитель" },
+        { "fr": "le professeur", "en": "teacher", "uk": "вчитель" },
         { "fr": "strict", "en": "strict", "uk": "суворий" }
       ]
     },
@@ -80,7 +80,7 @@
       "fr": "Vos parents sont grands.",
       "vocab": [
         { "fr": "vos", "en": "your (formal/plural)", "uk": "ваші (мн.)" },
-        { "fr": "parents", "en": "parents", "uk": "батьки" },
+        { "fr": "les parents (m.)", "en": "parents", "uk": "батьки" },
         { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
@@ -90,7 +90,7 @@
       "fr": "Votre jardin est beau.",
       "vocab": [
         { "fr": "votre", "en": "your (formal, singular)", "uk": "ваш (одн.)" },
-        { "fr": "jardin", "en": "garden", "uk": "сад" },
+        { "fr": "le jardin", "en": "garden", "uk": "сад" },
         { "fr": "beau, belle", "en": "beautiful, nice", "uk": "гарний, гарна" }
       ]
     },
@@ -100,7 +100,7 @@
       "fr": "Vos livres sont nouveaux.",
       "vocab": [
         { "fr": "vos", "en": "your (formal/plural)", "uk": "ваші (мн.)" },
-        { "fr": "livre", "en": "book", "uk": "книжка" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" },
         { "fr": "nouveau, nouvelle", "en": "new", "uk": "новий" }
       ]
     }

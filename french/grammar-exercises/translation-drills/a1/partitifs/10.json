@@ -10,9 +10,9 @@
       "fr": "J'ai du pain et de la confiture.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "pain", "en": "bread", "uk": "хліб" },
+        { "fr": "le pain", "en": "bread", "uk": "хліб" },
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "confiture", "en": "jam", "uk": "варення, джем" }
+        { "fr": "la confiture", "en": "jam", "uk": "варення, джем" }
       ]
     },
     {
@@ -21,9 +21,9 @@
       "fr": "Il y a de la neige et du vent.",
       "vocab": [
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "neige", "en": "snow", "uk": "сніг" },
+        { "fr": "la neige", "en": "snow", "uk": "сніг" },
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "vent", "en": "wind", "uk": "вітер" }
+        { "fr": "le vent", "en": "wind", "uk": "вітер" }
       ]
     },
     {
@@ -33,7 +33,7 @@
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "soupe", "en": "soup", "uk": "суп" }
+        { "fr": "la soupe", "en": "soup", "uk": "суп" }
       ]
     },
     {
@@ -42,7 +42,7 @@
       "fr": "Est-ce qu'il y a de l'eau?",
       "vocab": [
         { "fr": "de l'", "en": "some/any (before vowel/mute h)", "uk": "якийсь, трохи (перед голосною або німим h)" },
-        { "fr": "eau", "en": "water", "uk": "вода" }
+        { "fr": "l'eau (f.)", "en": "water", "uk": "вода" }
       ]
     },
     {
@@ -51,7 +51,7 @@
       "fr": "Elle a de l'argent.",
       "vocab": [
         { "fr": "de l'", "en": "some (before vowel/mute h)", "uk": "трохи (перед голосною або німим h)" },
-        { "fr": "argent", "en": "money", "uk": "гроші" }
+        { "fr": "l'argent (m.)", "en": "money", "uk": "гроші" }
       ]
     },
     {
@@ -60,8 +60,8 @@
       "fr": "Nous avons du riz et des légumes.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "riz", "en": "rice", "uk": "рис" },
-        { "fr": "légume", "en": "vegetable", "uk": "овоч" }
+        { "fr": "le riz", "en": "rice", "uk": "рис" },
+        { "fr": "le légume", "en": "vegetable", "uk": "овоч" }
       ]
     },
     {
@@ -70,8 +70,8 @@
       "fr": "Vous avez du café et du thé.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "café", "en": "coffee", "uk": "кава" },
-        { "fr": "thé", "en": "tea", "uk": "чай" }
+        { "fr": "le café", "en": "coffee", "uk": "кава" },
+        { "fr": "le thé", "en": "tea", "uk": "чай" }
       ]
     },
     {
@@ -81,7 +81,7 @@
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "poisson", "en": "fish", "uk": "риба" }
+        { "fr": "le poisson", "en": "fish", "uk": "риба" }
       ]
     },
     {
@@ -90,7 +90,7 @@
       "fr": "Est-ce que tu as de l'huile?",
       "vocab": [
         { "fr": "de l'", "en": "some/any (before vowel/mute h)", "uk": "якийсь, трохи (перед голосною або німим h)" },
-        { "fr": "huile", "en": "oil", "uk": "олія" }
+        { "fr": "l'huile (f.)", "en": "oil", "uk": "олія" }
       ]
     },
     {
@@ -99,7 +99,7 @@
       "fr": "Il y a du soleil aujourd'hui.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "soleil", "en": "sun", "uk": "сонце" },
+        { "fr": "le soleil", "en": "sun", "uk": "сонце" },
         { "fr": "aujourd'hui", "en": "today", "uk": "сьогодні" }
       ]
     }

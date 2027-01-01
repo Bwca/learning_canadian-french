@@ -374,7 +374,7 @@
             });
 
             list.querySelectorAll(".vocab-hints .tag").forEach(tag => {
-                tag.addEventListener("click", () => speak(tag.dataset.fr, "fr-CA"));
+                tag.addEventListener("click", () => speak(tag.dataset.fr.replace(/\s*\([^)]*\)/g, ""), "fr-CA"));
             });
 
             list.querySelectorAll(".exercise-box").forEach(box => {

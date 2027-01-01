@@ -9,7 +9,7 @@
       "uk": "У мене є кролик.",
       "fr": "J'ai un lapin.",
       "vocab": [
-        { "fr": "lapin", "en": "rabbit", "uk": "кролик" }
+        { "fr": "le lapin", "en": "rabbit", "uk": "кролик" }
       ]
     },
     {
@@ -17,7 +17,7 @@
       "uk": "У неї є пташка.",
       "fr": "Elle a un oiseau.",
       "vocab": [
-        { "fr": "oiseau", "en": "bird", "uk": "птах" }
+        { "fr": "l'oiseau (m.)", "en": "bird", "uk": "птах" }
       ]
     },
     {
@@ -25,7 +25,7 @@
       "uk": "У нього є рибка.",
       "fr": "Il a un poisson.",
       "vocab": [
-        { "fr": "poisson", "en": "fish", "uk": "риба" }
+        { "fr": "le poisson", "en": "fish", "uk": "риба" }
       ]
     },
     {
@@ -33,7 +33,7 @@
       "uk": "У нас є кінь.",
       "fr": "Nous avons un cheval.",
       "vocab": [
-        { "fr": "cheval", "en": "horse", "uk": "кінь" }
+        { "fr": "le cheval", "en": "horse", "uk": "кінь" }
       ]
     },
     {
@@ -41,7 +41,7 @@
       "uk": "У тебе є черепаха.",
       "fr": "Tu as une tortue.",
       "vocab": [
-        { "fr": "tortue", "en": "turtle", "uk": "черепаха" }
+        { "fr": "la tortue", "en": "turtle", "uk": "черепаха" }
       ]
     },
     {
@@ -49,7 +49,7 @@
       "uk": "У них (чол.) двоє собак.",
       "fr": "Ils ont deux chiens.",
       "vocab": [
-        { "fr": "chien", "en": "dog", "uk": "собака" }
+        { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     },
     {
@@ -57,7 +57,7 @@
       "uk": "У мене три коти.",
       "fr": "J'ai trois chats.",
       "vocab": [
-        { "fr": "chat", "en": "cat", "uk": "кіт" }
+        { "fr": "le chat", "en": "cat", "uk": "кіт" }
       ]
     },
     {
@@ -65,7 +65,7 @@
       "uk": "У вас є хом'як.",
       "fr": "Vous avez un hamster.",
       "vocab": [
-        { "fr": "hamster", "en": "hamster", "uk": "хом'як" }
+        { "fr": "le hamster", "en": "hamster", "uk": "хом'як" }
       ]
     },
     {
@@ -73,7 +73,7 @@
       "uk": "У неї є змія.",
       "fr": "Elle a un serpent.",
       "vocab": [
-        { "fr": "serpent", "en": "snake", "uk": "змія" }
+        { "fr": "le serpent", "en": "snake", "uk": "змія" }
       ]
     },
     {
@@ -81,7 +81,7 @@
       "uk": "У нас є кури.",
       "fr": "Nous avons des poules.",
       "vocab": [
-        { "fr": "poule", "en": "chicken/hen", "uk": "курка" }
+        { "fr": "la poule", "en": "chicken/hen", "uk": "курка" }
       ]
     }
   ]

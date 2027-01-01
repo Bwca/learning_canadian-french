@@ -9,7 +9,7 @@
       "uk": "Я студент, і я задоволений.",
       "fr": "Je suis étudiant et je suis content.",
       "vocab": [
-        { "fr": "étudiant", "en": "student", "uk": "студент" },
+        { "fr": "l'étudiant (m.)", "en": "student", "uk": "студент" },
         { "fr": "content", "en": "happy", "uk": "задоволений, радий" }
       ]
     },
@@ -35,7 +35,7 @@
       "uk": "Діти втомлені.",
       "fr": "Les enfants sont fatigués.",
       "vocab": [
-        { "fr": "enfant", "en": "child", "uk": "дитина" },
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" },
         { "fr": "fatigué", "en": "tired", "uk": "втомлений" }
       ]
     },
@@ -44,7 +44,7 @@
       "uk": "Він лікар, і він зайнятий.",
       "fr": "Il est médecin et il est occupé.",
       "vocab": [
-        { "fr": "médecin", "en": "doctor", "uk": "лікар" },
+        { "fr": "le médecin", "en": "doctor", "uk": "лікар" },
         { "fr": "occupé", "en": "busy", "uk": "зайнятий" }
       ]
     },
@@ -53,10 +53,10 @@
       "uk": "Книжки нові, і вони на столі.",
       "fr": "Les livres sont nouveaux et ils sont sur la table.",
       "vocab": [
-        { "fr": "livre", "en": "book", "uk": "книжка" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" },
         { "fr": "nouveau / nouveaux", "en": "new", "uk": "новий / нові (чол. р. мн.)" },
         { "fr": "sur", "en": "on", "uk": "на" },
-        { "fr": "table", "en": "table", "uk": "стіл" }
+        { "fr": "la table", "en": "table", "uk": "стіл" }
       ]
     },
     {
@@ -82,7 +82,7 @@
       "uk": "Вони (жін.) медсестри.",
       "fr": "Elles sont infirmières.",
       "vocab": [
-        { "fr": "infirmière", "en": "nurse", "uk": "медсестра" }
+        { "fr": "l'infirmière (f.)", "en": "nurse", "uk": "медсестра" }
       ]
     },
     {
@@ -90,9 +90,9 @@
       "uk": "Кіт під столом.",
       "fr": "Le chat est sous la table.",
       "vocab": [
-        { "fr": "chat", "en": "cat", "uk": "кіт" },
+        { "fr": "le chat", "en": "cat", "uk": "кіт" },
         { "fr": "sous", "en": "under", "uk": "під" },
-        { "fr": "table", "en": "table", "uk": "стіл" }
+        { "fr": "la table", "en": "table", "uk": "стіл" }
       ]
     }
   ]

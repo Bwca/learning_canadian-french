@@ -9,8 +9,8 @@
       "uk": "У мене є собака й кіт.",
       "fr": "J'ai un chien et un chat.",
       "vocab": [
-        { "fr": "chien", "en": "dog", "uk": "собака" },
-        { "fr": "chat", "en": "cat", "uk": "кіт" }
+        { "fr": "le chien", "en": "dog", "uk": "собака" },
+        { "fr": "le chat", "en": "cat", "uk": "кіт" }
       ]
     },
     {
@@ -29,7 +29,7 @@
       "fr": "Nous avons une grande maison.",
       "vocab": [
         { "fr": "grande", "en": "big (fem.)", "uk": "велика (жін. р.)" },
-        { "fr": "maison", "en": "house", "uk": "будинок" }
+        { "fr": "la maison", "en": "house", "uk": "будинок" }
       ]
     },
     {
@@ -46,7 +46,7 @@
       "uk": "У тебе три брати.",
       "fr": "Tu as trois frères.",
       "vocab": [
-        { "fr": "frère", "en": "brother", "uk": "брат" }
+        { "fr": "le frère", "en": "brother", "uk": "брат" }
       ]
     },
     {
@@ -55,7 +55,7 @@
       "fr": "Ils ont une nouvelle voiture.",
       "vocab": [
         { "fr": "nouvelle", "en": "new (fem.)", "uk": "нова (жін. р.)" },
-        { "fr": "voiture", "en": "car", "uk": "машина" }
+        { "fr": "la voiture", "en": "car", "uk": "машина" }
       ]
     },
     {
@@ -71,8 +71,8 @@
       "uk": "У неї є зошит і ручка.",
       "fr": "Elle a un cahier et un stylo.",
       "vocab": [
-        { "fr": "cahier", "en": "notebook", "uk": "зошит" },
-        { "fr": "stylo", "en": "pen", "uk": "ручка" }
+        { "fr": "le cahier", "en": "notebook", "uk": "зошит" },
+        { "fr": "le stylo", "en": "pen", "uk": "ручка" }
       ]
     },
     {
@@ -90,8 +90,8 @@
       "uk": "У нього є кролик і черепаха.",
       "fr": "Il a un lapin et une tortue.",
       "vocab": [
-        { "fr": "lapin", "en": "rabbit", "uk": "кролик" },
-        { "fr": "tortue", "en": "turtle", "uk": "черепаха" }
+        { "fr": "le lapin", "en": "rabbit", "uk": "кролик" },
+        { "fr": "la tortue", "en": "turtle", "uk": "черепаха" }
       ]
     }
   ]

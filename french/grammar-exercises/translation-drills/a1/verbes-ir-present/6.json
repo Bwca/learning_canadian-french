@@ -19,7 +19,7 @@
       "fr": "Tu finis le rapport.",
       "vocab": [
         { "fr": "finir", "en": "to finish", "uk": "закінчувати" },
-        { "fr": "rapport", "en": "report", "uk": "звіт" }
+        { "fr": "le rapport", "en": "report", "uk": "звіт" }
       ]
     },
     {
@@ -28,8 +28,8 @@
       "fr": "Le patron choisit le candidat.",
       "vocab": [
         { "fr": "choisir", "en": "to choose", "uk": "вибирати" },
-        { "fr": "patron", "en": "boss", "uk": "начальник" },
-        { "fr": "candidat", "en": "candidate", "uk": "кандидат" }
+        { "fr": "le patron", "en": "boss", "uk": "начальник" },
+        { "fr": "le candidat", "en": "candidate", "uk": "кандидат" }
       ]
     },
     {
@@ -47,7 +47,7 @@
       "fr": "Nous réfléchissons au projet.",
       "vocab": [
         { "fr": "réfléchir à", "en": "to think about", "uk": "обмірковувати, думати про" },
-        { "fr": "projet", "en": "project", "uk": "проєкт" }
+        { "fr": "le projet", "en": "project", "uk": "проєкт" }
       ]
     },
     {
@@ -83,7 +83,7 @@
       "fr": "L'entreprise bâtit une école.",
       "vocab": [
         { "fr": "bâtir", "en": "to build", "uk": "будувати" },
-        { "fr": "entreprise", "en": "company", "uk": "компанія, підприємство" },
+        { "fr": "l'entreprise (f.)", "en": "company", "uk": "компанія, підприємство" },
         { "fr": "l'école (f.)", "en": "school", "uk": "школа" }
       ]
     },
@@ -93,7 +93,7 @@
       "fr": "Les élèves applaudissent l'enseignante.",
       "vocab": [
         { "fr": "applaudir", "en": "to applaud", "uk": "аплодувати" },
-        { "fr": "élève", "en": "student (pupil)", "uk": "учень" },
+        { "fr": "l'élève (m./f.)", "en": "student (pupil)", "uk": "учень" },
         { "fr": "enseignante", "en": "teacher (fem.)", "uk": "вчителька" }
       ]
     }

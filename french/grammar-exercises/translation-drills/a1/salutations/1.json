@@ -45,7 +45,7 @@
       "uk": "Моє ім'я — Софі Трамбле. (з nom)",
       "fr": "Mon nom est Sophie Tremblay.",
       "vocab": [
-        { "fr": "nom", "en": "name", "uk": "ім'я" }
+        { "fr": "le nom", "en": "name", "uk": "ім'я" }
       ]
     },
     {

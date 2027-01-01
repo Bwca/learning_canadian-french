@@ -52,7 +52,7 @@
       "fr": "Vous brunissez à la plage.",
       "vocab": [
         { "fr": "brunir", "en": "to tan", "uk": "засмагати" },
-        { "fr": "plage", "en": "beach", "uk": "пляж" }
+        { "fr": "la plage", "en": "beach", "uk": "пляж" }
       ]
     },
     {
@@ -62,7 +62,7 @@
       "vocab": [
         { "fr": "grandir", "en": "to grow (up)", "uk": "рости, дорослішати" },
         { "fr": "vite", "en": "fast", "uk": "швидко" },
-        { "fr": "l'enfant", "en": "child", "uk": "дитина" }
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" }
       ]
     },
     {
@@ -79,7 +79,7 @@
       "fr": "Le médecin guérit le patient.",
       "vocab": [
         { "fr": "guérir", "en": "to heal / to cure", "uk": "лікувати, виліковувати" },
-        { "fr": "médecin", "en": "doctor", "uk": "лікар" },
+        { "fr": "le médecin", "en": "doctor", "uk": "лікар" },
         { "fr": "patient", "en": "patient", "uk": "терплячий" }
       ]
     },
@@ -89,7 +89,7 @@
       "fr": "Grand-papa rajeunit!",
       "vocab": [
         { "fr": "rajeunir", "en": "to get younger", "uk": "молодшати" },
-        { "fr": "grand-papa", "en": "grandpa", "uk": "дідусь" }
+        { "fr": "le grand-papa", "en": "grandpa", "uk": "дідусь" }
       ]
     }
   ]

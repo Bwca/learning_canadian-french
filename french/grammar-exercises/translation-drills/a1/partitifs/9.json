@@ -10,7 +10,7 @@
       "fr": "J'ai du jambon.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "jambon", "en": "ham", "uk": "шинка" }
+        { "fr": "le jambon", "en": "ham", "uk": "шинка" }
       ]
     },
     {
@@ -19,7 +19,7 @@
       "fr": "Tu as de la salade.",
       "vocab": [
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "salade", "en": "salad", "uk": "салат" }
+        { "fr": "la salade", "en": "salad", "uk": "салат" }
       ]
     },
     {
@@ -28,7 +28,7 @@
       "fr": "Il a du poisson.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "poisson", "en": "fish", "uk": "риба" }
+        { "fr": "le poisson", "en": "fish", "uk": "риба" }
       ]
     },
     {
@@ -37,7 +37,7 @@
       "fr": "Elle a du riz.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "riz", "en": "rice", "uk": "рис" }
+        { "fr": "le riz", "en": "rice", "uk": "рис" }
       ]
     },
     {
@@ -46,7 +46,7 @@
       "fr": "Nous avons de la confiture.",
       "vocab": [
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "confiture", "en": "jam", "uk": "варення, джем" }
+        { "fr": "la confiture", "en": "jam", "uk": "варення, джем" }
       ]
     },
     {
@@ -55,7 +55,7 @@
       "fr": "Vous avez du beurre.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "beurre", "en": "butter", "uk": "масло (вершкове)" }
+        { "fr": "le beurre", "en": "butter", "uk": "масло (вершкове)" }
       ]
     },
     {
@@ -64,7 +64,7 @@
       "fr": "Ils ont de la moutarde.",
       "vocab": [
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "moutarde", "en": "mustard", "uk": "гірчиця" }
+        { "fr": "la moutarde", "en": "mustard", "uk": "гірчиця" }
       ]
     },
     {
@@ -73,7 +73,7 @@
       "fr": "Elles ont du ketchup.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "ketchup", "en": "ketchup", "uk": "кетчуп" }
+        { "fr": "le ketchup", "en": "ketchup", "uk": "кетчуп" }
       ]
     },
     {
@@ -82,8 +82,8 @@
       "fr": "J'ai du café et du thé.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "café", "en": "coffee", "uk": "кава" },
-        { "fr": "thé", "en": "tea", "uk": "чай" }
+        { "fr": "le café", "en": "coffee", "uk": "кава" },
+        { "fr": "le thé", "en": "tea", "uk": "чай" }
       ]
     },
     {
@@ -92,7 +92,7 @@
       "fr": "Tu as du chocolat.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "chocolat", "en": "chocolate", "uk": "шоколад" }
+        { "fr": "le chocolat", "en": "chocolate", "uk": "шоколад" }
       ]
     }
   ]

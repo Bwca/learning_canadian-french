@@ -9,7 +9,7 @@ orange	orange (colour)	[sound:orange-colour.webm]	/ɔʁɑ̃ʒ/	помаранч�
 le demi / la demie	the half (et demie = half past)	[sound:the-half-et-demie-half-past.webm]	/lə dəmi, la dəmi/	половина (et demie = і пів, пів на)
 les maths (f.)	math	[sound:math.webm]	/le mat/	математика
 la balade	the stroll / the walk	[sound:the-stroll-the-walk.webm]	/la balad/	прогулянка
-les grands-parents	the grandparents	[sound:the-grandparents-les-grands-parents.webm]	/le ɡʁɑ̃paʁɑ̃/	дідусь і бабуся
+les grands-parents (m.)	the grandparents	[sound:the-grandparents-les-grands-parents.webm]	/le ɡʁɑ̃paʁɑ̃/	дідусь і бабуся
 obligatoire	mandatory / compulsory	[sound:mandatory-compulsory.webm]	/ɔbliɡatwaʁ/	обов'язковий
 l'environnement (m.)	the environment	[sound:the-environment.webm]	/lɑ̃viʁɔnəmɑ̃/	довкілля
 l'apéritif (m.)	the aperitif / the pre-dinner drink	[sound:the-aperitif-the-pre-dinner-drink.webm]	/lapeʁitif/	аперитив

@@ -90,7 +90,7 @@
       "uk": "Історія давня.",
       "fr": "L'histoire est ancienne.",
       "vocab": [
-        { "fr": "histoire", "en": "story", "uk": "історія" },
+        { "fr": "l'histoire (f.)", "en": "story", "uk": "історія" },
         { "fr": "ancienne", "en": "old / former (fem.)", "uk": "старовинна / колишня (жін. р.)" }
       ]
     }

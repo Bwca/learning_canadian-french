@@ -9,7 +9,7 @@
       "uk": "У мене є кіт.",
       "fr": "J'ai un chat.",
       "vocab": [
-        { "fr": "chat", "en": "cat", "uk": "кіт" }
+        { "fr": "le chat", "en": "cat", "uk": "кіт" }
       ]
     },
     {
@@ -17,8 +17,8 @@
       "uk": "Кіт (цей) на стільці.",
       "fr": "Le chat est sur la chaise.",
       "vocab": [
-        { "fr": "chat", "en": "cat", "uk": "кіт" },
-        { "fr": "chaise", "en": "chair", "uk": "стілець" }
+        { "fr": "le chat", "en": "cat", "uk": "кіт" },
+        { "fr": "la chaise", "en": "chair", "uk": "стілець" }
       ]
     },
     {
@@ -26,7 +26,7 @@
       "uk": "У нього є книжка.",
       "fr": "Il a un livre.",
       "vocab": [
-        { "fr": "livre", "en": "book", "uk": "книжка" }
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {
@@ -34,7 +34,7 @@
       "uk": "Книжка (ця) цікава.",
       "fr": "Le livre est intéressant.",
       "vocab": [
-        { "fr": "livre", "en": "book", "uk": "книжка" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" },
         { "fr": "intéressant", "en": "interesting", "uk": "цікавий" }
       ]
     },
@@ -43,7 +43,7 @@
       "uk": "У неї є ідея.",
       "fr": "Elle a une idée.",
       "vocab": [
-        { "fr": "idée", "en": "idea", "uk": "ідея" }
+        { "fr": "l'idée (f.)", "en": "idea", "uk": "ідея" }
       ]
     },
     {
@@ -51,7 +51,7 @@
       "uk": "Ідея (ця) добра.",
       "fr": "L'idée est bonne.",
       "vocab": [
-        { "fr": "idée", "en": "idea", "uk": "ідея" },
+        { "fr": "l'idée (f.)", "en": "idea", "uk": "ідея" },
         { "fr": "bonne", "en": "good (fem.)", "uk": "добра (жін. р.)" }
       ]
     },
@@ -60,7 +60,7 @@
       "uk": "У нас є будинок.",
       "fr": "Nous avons une maison.",
       "vocab": [
-        { "fr": "maison", "en": "house", "uk": "будинок" }
+        { "fr": "la maison", "en": "house", "uk": "будинок" }
       ]
     },
     {
@@ -68,7 +68,7 @@
       "uk": "Будинок (цей) великий.",
       "fr": "La maison est grande.",
       "vocab": [
-        { "fr": "maison", "en": "house", "uk": "будинок" },
+        { "fr": "la maison", "en": "house", "uk": "будинок" },
         { "fr": "grande", "en": "big (fem.)", "uk": "велика (жін. р.)" }
       ]
     },

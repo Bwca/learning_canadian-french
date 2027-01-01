@@ -11,7 +11,7 @@
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "pain", "en": "bread", "uk": "хліб" }
+        { "fr": "le pain", "en": "bread", "uk": "хліб" }
       ]
     },
     {
@@ -21,7 +21,7 @@
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "soupe", "en": "soup", "uk": "суп" }
+        { "fr": "la soupe", "en": "soup", "uk": "суп" }
       ]
     },
     {
@@ -31,7 +31,7 @@
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "fromage", "en": "cheese", "uk": "сир" }
+        { "fr": "le fromage", "en": "cheese", "uk": "сир" }
       ]
     },
     {
@@ -41,7 +41,7 @@
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "viande", "en": "meat", "uk": "м'ясо" }
+        { "fr": "la viande", "en": "meat", "uk": "м'ясо" }
       ]
     },
     {
@@ -51,7 +51,7 @@
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "riz", "en": "rice", "uk": "рис" }
+        { "fr": "le riz", "en": "rice", "uk": "рис" }
       ]
     },
     {
@@ -61,7 +61,7 @@
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "salade", "en": "salad", "uk": "салат" }
+        { "fr": "la salade", "en": "salad", "uk": "салат" }
       ]
     },
     {
@@ -71,7 +71,7 @@
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "poisson", "en": "fish", "uk": "риба" }
+        { "fr": "le poisson", "en": "fish", "uk": "риба" }
       ]
     },
     {
@@ -81,7 +81,7 @@
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "confiture", "en": "jam", "uk": "варення, джем" }
+        { "fr": "la confiture", "en": "jam", "uk": "варення, джем" }
       ]
     },
     {
@@ -91,7 +91,7 @@
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
         { "fr": "de l'", "en": "some (before vowel/mute h)", "uk": "трохи (перед голосною або німим h)" },
-        { "fr": "ananas", "en": "pineapple", "uk": "ананас" }
+        { "fr": "l'ananas (m.)", "en": "pineapple", "uk": "ананас" }
       ]
     },
     {
@@ -101,7 +101,7 @@
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "chocolat", "en": "chocolate", "uk": "шоколад" }
+        { "fr": "le chocolat", "en": "chocolate", "uk": "шоколад" }
       ]
     }
   ]

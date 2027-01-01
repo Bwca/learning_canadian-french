@@ -26,7 +26,7 @@
       "uk": "Сьогодні сонячно.",
       "fr": "Il y a du soleil aujourd'hui.",
       "vocab": [
-        { "fr": "soleil", "en": "sun", "uk": "сонце" },
+        { "fr": "le soleil", "en": "sun", "uk": "сонце" },
         { "fr": "aujourd'hui", "en": "today", "uk": "сьогодні" }
       ]
     },
@@ -35,7 +35,7 @@
       "uk": "На столі завжди лежали виделки.",
       "fr": "Il y avait toujours des fourchettes sur la table.",
       "vocab": [
-        { "fr": "fourchette", "en": "fork", "uk": "виделка" },
+        { "fr": "la fourchette", "en": "fork", "uk": "виделка" },
         { "fr": "avoir (imparfait: il avait)", "en": "had, there was", "uk": "мав, було" },
         { "fr": "toujours", "en": "always, still", "uk": "завжди, досі" },
         { "fr": "la table", "en": "table", "uk": "стіл" }
@@ -58,7 +58,7 @@
       "fr": "Il y aura trente élèves dans la classe.",
       "vocab": [
         { "fr": "avoir (futur: il aura)", "en": "will have", "uk": "матиме" },
-        { "fr": "l'élève", "en": "student, pupil", "uk": "учень" },
+        { "fr": "l'élève (m./f.)", "en": "student, pupil", "uk": "учень" },
         { "fr": "la classe", "en": "class, classroom", "uk": "клас" }
       ]
     },

@@ -81,7 +81,7 @@
       "uk": "Ми не маємо часу.",
       "fr": "Nous n'avons pas le temps.",
       "vocab": [
-        { "fr": "temps", "en": "time", "uk": "час" }
+        { "fr": "le temps", "en": "time", "uk": "час" }
       ]
     }
   ]

@@ -52,7 +52,7 @@
       "fr": "Nous rendons visite aux grands-parents le dimanche.",
       "vocab": [
         { "fr": "rendre visite à", "en": "to visit (a person)", "uk": "відвідувати (когось)" },
-        { "fr": "grands-parents", "en": "grandparents", "uk": "дідусь і бабуся" },
+        { "fr": "les grands-parents (m.)", "en": "grandparents", "uk": "дідусь і бабуся" },
         { "fr": "le dimanche", "en": "on Sundays", "uk": "по неділях" }
       ]
     },
@@ -86,7 +86,7 @@
       "fr": "J'attends mon tour.",
       "vocab": [
         { "fr": "attendre", "en": "to wait (for)", "uk": "чекати" },
-        { "fr": "tour", "en": "turn", "uk": "черга" }
+        { "fr": "le tour", "en": "turn", "uk": "черга" }
       ]
     }
   ]

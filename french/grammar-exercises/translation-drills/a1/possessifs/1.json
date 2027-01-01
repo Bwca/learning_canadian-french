@@ -10,7 +10,7 @@
       "fr": "Mon frère est grand.",
       "vocab": [
         { "fr": "mon", "en": "my (masc. singular)", "uk": "мій (чол. р., одн.)" },
-        { "fr": "frère", "en": "brother", "uk": "брат" },
+        { "fr": "le frère", "en": "brother", "uk": "брат" },
         { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     },
@@ -30,7 +30,7 @@
       "fr": "Mon père a cinquante ans.",
       "vocab": [
         { "fr": "mon", "en": "my (masc. singular)", "uk": "мій (чол. р., одн.)" },
-        { "fr": "père", "en": "father", "uk": "батько" },
+        { "fr": "le père", "en": "father", "uk": "батько" },
         { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
@@ -40,7 +40,7 @@
       "fr": "Ma mère a quarante-cinq ans.",
       "vocab": [
         { "fr": "ma", "en": "my (fem. singular)", "uk": "моя (жін. р., одн.)" },
-        { "fr": "mère", "en": "mother", "uk": "мати" },
+        { "fr": "la mère", "en": "mother", "uk": "мати" },
         { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
@@ -50,9 +50,9 @@
       "fr": "Mes clés sont dans mon sac.",
       "vocab": [
         { "fr": "mes", "en": "my (plural)", "uk": "мої (мн.)" },
-        { "fr": "clé", "en": "key", "uk": "ключ" },
+        { "fr": "la clé", "en": "key", "uk": "ключ" },
         { "fr": "mon", "en": "my (masc. singular)", "uk": "мій (чол. р., одн.)" },
-        { "fr": "sac", "en": "bag", "uk": "сумка" }
+        { "fr": "le sac", "en": "bag", "uk": "сумка" }
       ]
     },
     {
@@ -61,7 +61,7 @@
       "fr": "Mes parents sont gentils.",
       "vocab": [
         { "fr": "mes", "en": "my (plural)", "uk": "мої (мн.)" },
-        { "fr": "parents", "en": "parents", "uk": "батьки" },
+        { "fr": "les parents (m.)", "en": "parents", "uk": "батьки" },
         { "fr": "gentil, gentille", "en": "kind, nice", "uk": "милий, добрий" }
       ]
     },
@@ -81,7 +81,7 @@
       "fr": "Mes chaussures sont noires.",
       "vocab": [
         { "fr": "mes", "en": "my (plural)", "uk": "мої (мн.)" },
-        { "fr": "chaussure", "en": "shoe", "uk": "черевик, взуття" },
+        { "fr": "la chaussure", "en": "shoe", "uk": "черевик, взуття" },
         { "fr": "noir", "en": "black", "uk": "чорний" }
       ]
     },
@@ -91,7 +91,7 @@
       "fr": "Mes parents sont haïtiens.",
       "vocab": [
         { "fr": "mes", "en": "my (plural)", "uk": "мої (мн.)" },
-        { "fr": "parents", "en": "parents", "uk": "батьки" },
+        { "fr": "les parents (m.)", "en": "parents", "uk": "батьки" },
         { "fr": "haïtien", "en": "Haitian", "uk": "гаїтянин, гаїтянський" }
       ]
     },
@@ -101,7 +101,7 @@
       "fr": "Mon chien est grand.",
       "vocab": [
         { "fr": "mon", "en": "my (masc. singular)", "uk": "мій (чол. р., одн.)" },
-        { "fr": "chien", "en": "dog", "uk": "собака" },
+        { "fr": "le chien", "en": "dog", "uk": "собака" },
         { "fr": "grand", "en": "big, tall", "uk": "великий, високий" }
       ]
     }

@@ -10,7 +10,7 @@
       "fr": "Le livre est sur la table.",
       "vocab": [
         { "fr": "sur", "en": "on", "uk": "на" },
-        { "fr": "table", "en": "table", "uk": "стіл" },
+        { "fr": "la table", "en": "table", "uk": "стіл" },
         { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
@@ -19,9 +19,9 @@
       "uk": "Ключі в сумці.",
       "fr": "Les clés sont dans le sac.",
       "vocab": [
-        { "fr": "clé", "en": "key", "uk": "ключ" },
+        { "fr": "la clé", "en": "key", "uk": "ключ" },
         { "fr": "dans", "en": "in", "uk": "в, у" },
-        { "fr": "sac", "en": "bag", "uk": "сумка" }
+        { "fr": "le sac", "en": "bag", "uk": "сумка" }
       ]
     },
     {
@@ -29,7 +29,7 @@
       "uk": "Ми в ресторані.",
       "fr": "Nous sommes au restaurant.",
       "vocab": [
-        { "fr": "restaurant", "en": "restaurant", "uk": "ресторан" }
+        { "fr": "le restaurant", "en": "restaurant", "uk": "ресторан" }
       ]
     },
     {
@@ -37,7 +37,7 @@
       "uk": "Вона в школі.",
       "fr": "Elle est à l'école.",
       "vocab": [
-        { "fr": "école", "en": "school", "uk": "школа" }
+        { "fr": "l'école (f.)", "en": "school", "uk": "школа" }
       ]
     },
     {
@@ -45,7 +45,7 @@
       "uk": "Вони (чол.) на роботі.",
       "fr": "Ils sont au travail.",
       "vocab": [
-        { "fr": "travail", "en": "work", "uk": "робота" }
+        { "fr": "le travail", "en": "work", "uk": "робота" }
       ]
     },
     {
@@ -53,9 +53,9 @@
       "uk": "Кіт під ліжком.",
       "fr": "Le chat est sous le lit.",
       "vocab": [
-        { "fr": "chat", "en": "cat", "uk": "кіт" },
+        { "fr": "le chat", "en": "cat", "uk": "кіт" },
         { "fr": "sous", "en": "under", "uk": "під" },
-        { "fr": "lit", "en": "bed", "uk": "ліжко" }
+        { "fr": "le lit", "en": "bed", "uk": "ліжко" }
       ]
     },
     {
@@ -71,7 +71,7 @@
       "uk": "Банк неподалік.",
       "fr": "La banque est près d'ici.",
       "vocab": [
-        { "fr": "banque", "en": "bank", "uk": "банк" },
+        { "fr": "la banque", "en": "bank", "uk": "банк" },
         { "fr": "près d'ici", "en": "near here", "uk": "неподалік" }
       ]
     },
@@ -80,9 +80,9 @@
       "uk": "Діти в саду.",
       "fr": "Les enfants sont dans le jardin.",
       "vocab": [
-        { "fr": "enfant", "en": "child", "uk": "дитина" },
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" },
         { "fr": "dans", "en": "in", "uk": "в, у" },
-        { "fr": "jardin", "en": "garden", "uk": "сад" }
+        { "fr": "le jardin", "en": "garden", "uk": "сад" }
       ]
     },
     {
@@ -90,7 +90,7 @@
       "uk": "Магазин далеко звідси.",
       "fr": "Le magasin est loin d'ici.",
       "vocab": [
-        { "fr": "magasin", "en": "store", "uk": "магазин" },
+        { "fr": "le magasin", "en": "store", "uk": "магазин" },
         { "fr": "loin d'ici", "en": "far from here", "uk": "далеко звідси" }
       ]
     }

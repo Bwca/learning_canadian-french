@@ -37,7 +37,7 @@
       "fr": "Elle n'aime pas la pluie.",
       "vocab": [
         { "fr": "aimer", "en": "to like / to love", "uk": "любити, подобатися" },
-        { "fr": "pluie", "en": "rain", "uk": "дощ" }
+        { "fr": "la pluie", "en": "rain", "uk": "дощ" }
       ]
     },
     {
@@ -80,7 +80,7 @@
       "fr": "Je n'oublie pas les clés.",
       "vocab": [
         { "fr": "oublier", "en": "to forget", "uk": "забувати" },
-        { "fr": "clé", "en": "key", "uk": "ключ" }
+        { "fr": "la clé", "en": "key", "uk": "ключ" }
       ]
     },
     {
@@ -90,7 +90,7 @@
       "vocab": [
         { "fr": "texter", "en": "to text (Québec)", "uk": "писати повідомлення (у Квебеку)" },
         { "fr": "pendant", "en": "during", "uk": "під час" },
-        { "fr": "cours", "en": "class", "uk": "урок, заняття" },
+        { "fr": "le cours", "en": "class", "uk": "урок, заняття" },
         { "fr": "le texte", "en": "text", "uk": "текст" }
       ]
     }

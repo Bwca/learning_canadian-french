@@ -14,7 +14,7 @@ un jus de raisin	a grape juice	[sound:a-grape-juice.webm]	/œ̃ ʒy də ʁɛzɛ�
 un jus de tomate	a tomato juice	[sound:a-tomato-juice.webm]	/œ̃ ʒy də tɔmat/	томатний сік
 un jus de pamplemousse	a grapefruit juice	[sound:a-grapefruit-juice.webm]	/œ̃ ʒy də pɑ̃pləmus/	грейпфрутовий сік
 l'eau (f.)	water	[sound:water-restaurant.webm]	/lo/	вода
-l'eau minérale	mineral water	[sound:mineral-water.webm]	/lo mineʁal/	мінеральна вода
+l'eau minérale (f.)	mineral water	[sound:mineral-water.webm]	/lo mineʁal/	мінеральна вода
 le lait	milk	[sound:milk.webm]	/lə lɛ/	молоко
 un verre d'eau	a glass of water	[sound:a-glass-of-water.webm]	/œ̃ vɛʁ do/	склянка води
 une tasse de thé	a cup of tea	[sound:a-cup-of-tea.webm]	/yn tas də te/	чашка чаю

@@ -59,7 +59,7 @@
       "fr": "Je dois y aller, bonne journée!",
       "vocab": [
         { "fr": "je dois y aller", "en": "I have to go (there)", "uk": "мені треба йти (туди)" },
-        { "fr": "journée", "en": "day", "uk": "день" },
+        { "fr": "la journée", "en": "day", "uk": "день" },
         { "fr": "bon, bonne", "en": "good", "uk": "добрий, смачний" }
       ]
     },
@@ -68,7 +68,7 @@
       "uk": "Гарного вечора!",
       "fr": "Bonne soirée!",
       "vocab": [
-        { "fr": "soirée", "en": "evening", "uk": "вечір" },
+        { "fr": "la soirée", "en": "evening", "uk": "вечір" },
         { "fr": "bon, bonne", "en": "good", "uk": "добрий, смачний" }
       ]
     },
@@ -77,9 +77,9 @@
       "uk": "На добраніч, мамо.",
       "fr": "Bonne nuit, maman.",
       "vocab": [
-        { "fr": "nuit", "en": "night", "uk": "ніч" },
+        { "fr": "la nuit", "en": "night", "uk": "ніч" },
         { "fr": "bon, bonne", "en": "good", "uk": "добрий, смачний" },
-        { "fr": "maman", "en": "mom", "uk": "мама" }
+        { "fr": "la maman", "en": "mom", "uk": "мама" }
       ]
     },
     {

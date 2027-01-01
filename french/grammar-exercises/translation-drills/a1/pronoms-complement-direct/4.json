@@ -81,7 +81,7 @@
      "uk": "викладач"
     },
     {
-     "fr": "l'élève",
+     "fr": "l'élève (m./f.)",
      "en": "student, pupil",
      "uk": "учень"
     },
@@ -125,7 +125,7 @@
      "uk": "будити"
     },
     {
-     "fr": "l'enfant",
+     "fr": "l'enfant (m./f.)",
      "en": "child",
      "uk": "дитина"
     }
@@ -188,7 +188,7 @@
    "fr": "Vos grands-parents? Vous les voyez souvent?",
    "vocab": [
     {
-     "fr": "les grands-parents",
+     "fr": "les grands-parents (m.)",
      "en": "grandparents",
      "uk": "дідусь і бабуся"
     },

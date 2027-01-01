@@ -11,7 +11,7 @@
       "vocab": [
         { "fr": "vivre", "en": "to live", "uk": "жити" },
         { "fr": "depuis", "en": "since / for (time)", "uk": "з (якогось часу) / протягом" },
-        { "fr": "les gens", "en": "people", "uk": "люди" },
+        { "fr": "les gens (m.)", "en": "people", "uk": "люди" },
         { "fr": "gentil / gentille", "en": "nice, kind", "uk": "добрий, приязний" },
         { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
@@ -89,7 +89,7 @@
       "vocab": [
         { "fr": "jouer", "en": "to play", "uk": "грати" },
         { "fr": "devant", "en": "in front of", "uk": "перед" },
-        { "fr": "l'enfant", "en": "child", "uk": "дитина" },
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" },
         { "fr": "la maison", "en": "house, home", "uk": "будинок, дім" }
       ]
     },

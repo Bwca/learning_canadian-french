@@ -9,8 +9,8 @@
       "uk": "Кіт у саду.",
       "fr": "Le chat est dans le jardin.",
       "vocab": [
-        { "fr": "chat", "en": "cat", "uk": "кіт" },
-        { "fr": "jardin", "en": "garden", "uk": "сад" }
+        { "fr": "le chat", "en": "cat", "uk": "кіт" },
+        { "fr": "le jardin", "en": "garden", "uk": "сад" }
       ]
     },
     {
@@ -18,7 +18,7 @@
       "uk": "Кіт чорний.",
       "fr": "Le chat est noir.",
       "vocab": [
-        { "fr": "chat", "en": "cat", "uk": "кіт" },
+        { "fr": "le chat", "en": "cat", "uk": "кіт" },
         { "fr": "noir", "en": "black", "uk": "чорний" }
       ]
     },
@@ -28,7 +28,7 @@
       "fr": "J'aime le chocolat.",
       "vocab": [
         { "fr": "aimer", "en": "to like / to love", "uk": "любити" },
-        { "fr": "chocolat", "en": "chocolate", "uk": "шоколад" }
+        { "fr": "le chocolat", "en": "chocolate", "uk": "шоколад" }
       ]
     },
     {
@@ -36,7 +36,7 @@
       "uk": "У мене є машина.",
       "fr": "J'ai une voiture.",
       "vocab": [
-        { "fr": "voiture", "en": "car", "uk": "машина" }
+        { "fr": "la voiture", "en": "car", "uk": "машина" }
       ]
     },
     {
@@ -45,7 +45,7 @@
       "fr": "Nous sommes au restaurant.",
       "vocab": [
         { "fr": "au", "en": "to/at the (à + le)", "uk": "au = у, до (à + le)" },
-        { "fr": "restaurant", "en": "restaurant", "uk": "ресторан" }
+        { "fr": "le restaurant", "en": "restaurant", "uk": "ресторан" }
       ]
     },
     {
@@ -54,7 +54,7 @@
       "fr": "J'ai des œufs dans le panier.",
       "vocab": [
         { "fr": "œuf", "en": "egg", "uk": "яйце" },
-        { "fr": "panier", "en": "basket", "uk": "кошик" }
+        { "fr": "le panier", "en": "basket", "uk": "кошик" }
       ]
     },
     {
@@ -62,8 +62,8 @@
       "uk": "Діти в школі.",
       "fr": "Les enfants sont à l'école.",
       "vocab": [
-        { "fr": "enfant", "en": "child", "uk": "дитина" },
-        { "fr": "école", "en": "school", "uk": "школа" }
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" },
+        { "fr": "l'école (f.)", "en": "school", "uk": "школа" }
       ]
     },
     {
@@ -88,8 +88,8 @@
       "uk": "У нас є кіт і собака.",
       "fr": "Nous avons un chat et un chien.",
       "vocab": [
-        { "fr": "chat", "en": "cat", "uk": "кіт" },
-        { "fr": "chien", "en": "dog", "uk": "собака" }
+        { "fr": "le chat", "en": "cat", "uk": "кіт" },
+        { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     }
   ]

@@ -10,7 +10,7 @@
       "fr": "J'ai besoin d'aide.",
       "vocab": [
         { "fr": "avoir besoin de", "en": "to need", "uk": "потребувати" },
-        { "fr": "aide", "en": "help", "uk": "допомога" }
+        { "fr": "l'aide (f.)", "en": "help", "uk": "допомога" }
       ]
     },
     {
@@ -18,7 +18,7 @@
       "uk": "Нам потрібна машина.",
       "fr": "Nous avons besoin d'une voiture.",
       "vocab": [
-        { "fr": "voiture", "en": "car", "uk": "машина, автомобіль" },
+        { "fr": "la voiture", "en": "car", "uk": "машина, автомобіль" },
         { "fr": "avoir besoin de", "en": "to need", "uk": "потребувати" }
       ]
     },
@@ -64,7 +64,7 @@
       "fr": "Est-ce que tu as le goût d'aller au cinéma?",
       "vocab": [
         { "fr": "avoir le goût de", "en": "to feel like (Québec)", "uk": "хотіти (у Квебеку)" },
-        { "fr": "cinéma", "en": "movies", "uk": "кіно" },
+        { "fr": "le cinéma", "en": "movies", "uk": "кіно" },
         { "fr": "aller", "en": "to go", "uk": "іти, їхати" }
       ]
     },
@@ -94,7 +94,7 @@
       "vocab": [
         { "fr": "jouer", "en": "to play", "uk": "гратися" },
         { "fr": "dehors", "en": "outside", "uk": "надворі, надвір" },
-        { "fr": "l'enfant", "en": "child", "uk": "дитина" },
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" },
         { "fr": "avoir hâte de", "en": "to look forward to", "uk": "з нетерпінням чекати" }
       ]
     }

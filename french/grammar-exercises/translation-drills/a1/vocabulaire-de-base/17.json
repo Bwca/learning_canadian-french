@@ -22,7 +22,7 @@
       "vocab": [
         { "fr": "le papa", "en": "dad", "uk": "тато" },
         { "fr": "coucher", "en": "to put to bed (se coucher = to go to bed)", "uk": "вкладати спати (se coucher = лягати спати)" },
-        { "fr": "l'enfant", "en": "child", "uk": "дитина" },
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" },
         { "fr": "puis", "en": "then", "uk": "потім" }
       ]
     },
@@ -98,7 +98,7 @@
         { "fr": "le vieux / la vieille", "en": "the old man / the old woman", "uk": "старий / стара (людина)" },
         { "fr": "sourire", "en": "to smile", "uk": "усміхатися" },
         { "fr": "le parc", "en": "the park", "uk": "парк" },
-        { "fr": "l'enfant", "en": "child", "uk": "дитина" }
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" }
       ]
     },
     {

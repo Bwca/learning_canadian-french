@@ -9,7 +9,7 @@
       "uk": "У класі є вчитель.",
       "fr": "Il y a un professeur dans la salle de classe.",
       "vocab": [
-        { "fr": "professeur", "en": "teacher", "uk": "вчитель" },
+        { "fr": "le professeur", "en": "teacher", "uk": "вчитель" },
         { "fr": "salle de classe", "en": "classroom", "uk": "клас (кімната)" }
       ]
     },
@@ -18,7 +18,7 @@
       "uk": "У залі є парти.",
       "fr": "Il y a des bureaux dans la salle.",
       "vocab": [
-        { "fr": "bureau", "en": "desk", "uk": "парта, письмовий стіл" },
+        { "fr": "le bureau", "en": "desk", "uk": "парта, письмовий стіл" },
         { "fr": "la salle", "en": "room, hall", "uk": "зала, кімната" }
       ]
     },
@@ -27,7 +27,7 @@
       "uk": "Попереду є дошка.",
       "fr": "Il y a un tableau devant.",
       "vocab": [
-        { "fr": "tableau", "en": "board", "uk": "дошка" }
+        { "fr": "le tableau", "en": "board", "uk": "дошка" }
       ]
     },
     {
@@ -35,8 +35,8 @@
       "uk": "У сумці є книжки.",
       "fr": "Il y a des livres dans le sac.",
       "vocab": [
-        { "fr": "livre", "en": "book", "uk": "книжка" },
-        { "fr": "sac", "en": "bag", "uk": "сумка" }
+        { "fr": "le livre", "en": "book", "uk": "книжка" },
+        { "fr": "le sac", "en": "bag", "uk": "сумка" }
       ]
     },
     {
@@ -44,8 +44,8 @@
       "uk": "У школі є бібліотека.",
       "fr": "Il y a une bibliothèque à l'école.",
       "vocab": [
-        { "fr": "bibliothèque", "en": "library", "uk": "бібліотека" },
-        { "fr": "école", "en": "school", "uk": "школа" }
+        { "fr": "la bibliothèque", "en": "library", "uk": "бібліотека" },
+        { "fr": "l'école (f.)", "en": "school", "uk": "школа" }
       ]
     },
     {
@@ -53,7 +53,7 @@
       "uk": "У коридорі багато студентів.",
       "fr": "Il y a beaucoup d'étudiants dans le couloir.",
       "vocab": [
-        { "fr": "couloir", "en": "hallway", "uk": "коридор" },
+        { "fr": "le couloir", "en": "hallway", "uk": "коридор" },
         { "fr": "beaucoup", "en": "a lot, much", "uk": "багато" },
         { "fr": "l'étudiant, l'étudiante", "en": "student", "uk": "студент" }
       ]
@@ -63,7 +63,7 @@
       "uk": "У класі є комп'ютер.",
       "fr": "Il y a un ordinateur dans la salle de classe.",
       "vocab": [
-        { "fr": "ordinateur", "en": "computer", "uk": "комп'ютер" },
+        { "fr": "l'ordinateur (m.)", "en": "computer", "uk": "комп'ютер" },
         { "fr": "salle de classe", "en": "classroom", "uk": "клас (кімната)" }
       ]
     },
@@ -72,8 +72,8 @@
       "uk": "На парті є олівці.",
       "fr": "Il y a des crayons sur le bureau.",
       "vocab": [
-        { "fr": "crayon", "en": "pencil", "uk": "олівець" },
-        { "fr": "bureau", "en": "desk", "uk": "парта, письмовий стіл" }
+        { "fr": "le crayon", "en": "pencil", "uk": "олівець" },
+        { "fr": "le bureau", "en": "desk", "uk": "парта, письмовий стіл" }
       ]
     },
     {
@@ -81,8 +81,8 @@
       "uk": "На стіні є годинник.",
       "fr": "Il y a une horloge sur le mur.",
       "vocab": [
-        { "fr": "horloge", "en": "clock", "uk": "годинник (настінний)" },
-        { "fr": "mur", "en": "wall", "uk": "стіна" }
+        { "fr": "l'horloge (f.)", "en": "clock", "uk": "годинник (настінний)" },
+        { "fr": "le mur", "en": "wall", "uk": "стіна" }
       ]
     },
     {
@@ -91,8 +91,8 @@
       "fr": "Il y a des chaises autour de la table.",
       "vocab": [
         { "fr": "autour de", "en": "around", "uk": "навколо" },
-        { "fr": "chaise", "en": "chair", "uk": "стілець" },
-        { "fr": "table", "en": "table", "uk": "стіл" }
+        { "fr": "la chaise", "en": "chair", "uk": "стілець" },
+        { "fr": "la table", "en": "table", "uk": "стіл" }
       ]
     }
   ]

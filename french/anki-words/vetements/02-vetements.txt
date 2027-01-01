@@ -2,11 +2,11 @@ pour hommes	for men	[sound:for-men.webm]	/puʁ ɔm/	для чоловіків
 pour femmes	for women	[sound:for-women.webm]	/puʁ fam/	для жінок
 pour hommes et femmes	for men and women	[sound:for-men-and-women.webm]	/puʁ ɔm e fam/	для чоловіків і жінок
 un chapeau	a hat	[sound:a-hat.webm]	/œ̃ ʃapo/	капелюх
-des chapeaux	hats (-eau becomes -eaux)	[sound:hats-eau-becomes-eaux.webm]	/de ʃapo/	капелюхи (-eau стає -eaux)
+des chapeaux (m.)	hats (-eau becomes -eaux)	[sound:hats-eau-becomes-eaux.webm]	/de ʃapo/	капелюхи (-eau стає -eaux)
 une casquette	a cap	[sound:a-cap.webm]	/yn kaskɛt/	кепка
 un blouson	a jacket (short, casual)	[sound:a-jacket-short-casual.webm]	/œ̃ bluzɔ̃/	куртка
 un manteau	a coat	[sound:a-coat.webm]	/œ̃ mɑ̃to/	пальто
-des manteaux	coats (-eau becomes -eaux)	[sound:coats-eau-becomes-eaux.webm]	/de mɑ̃to/	пальта (-eau стає -eaux)
+des manteaux (m.)	coats (-eau becomes -eaux)	[sound:coats-eau-becomes-eaux.webm]	/de mɑ̃to/	пальта (-eau стає -eaux)
 une veste	a jacket, a blazer	[sound:a-jacket-a-blazer.webm]	/yn vɛst/	піджак, жакет
 un pull	a sweater (Québec: un chandail)	[sound:a-sweater-quebec-un-chandail.webm]	/œ̃ pyl/	светр (у Квебеку: un chandail)
 un imper / un imperméable	a raincoat	[sound:a-raincoat.webm]	/œ̃n‿ɛ̃pɛʁ, œ̃n‿ɛ̃pɛʁmeabl/	плащ, дощовик

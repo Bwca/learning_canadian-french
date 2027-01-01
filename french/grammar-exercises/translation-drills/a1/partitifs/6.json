@@ -10,7 +10,7 @@
       "fr": "Il y a du vent.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "vent", "en": "wind", "uk": "вітер" }
+        { "fr": "le vent", "en": "wind", "uk": "вітер" }
       ]
     },
     {
@@ -19,7 +19,7 @@
       "fr": "Il y a du soleil.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "soleil", "en": "sun", "uk": "сонце" }
+        { "fr": "le soleil", "en": "sun", "uk": "сонце" }
       ]
     },
     {
@@ -28,7 +28,7 @@
       "fr": "Il y a de la pluie.",
       "vocab": [
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "pluie", "en": "rain", "uk": "дощ" }
+        { "fr": "la pluie", "en": "rain", "uk": "дощ" }
       ]
     },
     {
@@ -37,7 +37,7 @@
       "fr": "Il y a de la neige.",
       "vocab": [
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "neige", "en": "snow", "uk": "сніг" }
+        { "fr": "la neige", "en": "snow", "uk": "сніг" }
       ]
     },
     {
@@ -46,7 +46,7 @@
       "fr": "Il y a du brouillard.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "brouillard", "en": "fog", "uk": "туман" }
+        { "fr": "le brouillard", "en": "fog", "uk": "туман" }
       ]
     },
     {
@@ -55,9 +55,9 @@
       "fr": "Il y a du vent et de la pluie.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "vent", "en": "wind", "uk": "вітер" },
+        { "fr": "le vent", "en": "wind", "uk": "вітер" },
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "pluie", "en": "rain", "uk": "дощ" }
+        { "fr": "la pluie", "en": "rain", "uk": "дощ" }
       ]
     },
     {
@@ -66,8 +66,8 @@
       "fr": "Il y a de la glace sur la route.",
       "vocab": [
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "glace", "en": "ice", "uk": "лід" },
-        { "fr": "route", "en": "road", "uk": "дорога" }
+        { "fr": "la glace", "en": "ice", "uk": "лід" },
+        { "fr": "la route", "en": "road", "uk": "дорога" }
       ]
     },
     {
@@ -76,7 +76,7 @@
       "fr": "Il y a du tonnerre.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "tonnerre", "en": "thunder", "uk": "грім" }
+        { "fr": "le tonnerre", "en": "thunder", "uk": "грім" }
       ]
     },
     {
@@ -85,7 +85,7 @@
       "fr": "Il y a de la grêle.",
       "vocab": [
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "grêle", "en": "hail", "uk": "град" }
+        { "fr": "la grêle", "en": "hail", "uk": "град" }
       ]
     },
     {
@@ -94,8 +94,8 @@
       "fr": "Il y a du soleil et du vent.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "soleil", "en": "sun", "uk": "сонце" },
-        { "fr": "vent", "en": "wind", "uk": "вітер" }
+        { "fr": "le soleil", "en": "sun", "uk": "сонце" },
+        { "fr": "le vent", "en": "wind", "uk": "вітер" }
       ]
     }
   ]

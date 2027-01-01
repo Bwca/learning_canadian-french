@@ -22,6 +22,6 @@ jouer au volley	to play volleyball	[sound:to-play-volleyball.webm]	/ʒwe o vɔl�
 jouer au foot	to play soccer (Québec: jouer au soccer)	[sound:to-play-soccer-quebec-jouer-au-soccer.webm]	/ʒwe o fut/	грати у футбол (у Квебеку: jouer au soccer)
 nager	to swim	[sound:to-swim.webm]	/naʒe/	плавати
 un cadeau	a present, a gift	[sound:a-present-a-gift.webm]	/œ̃ kado/	подарунок
-des cadeaux	presents (-eau becomes -eaux)	[sound:presents-eau-becomes-eaux.webm]	/de kado/	подарунки (-eau стає -eaux)
+des cadeaux (m.)	presents (-eau becomes -eaux)	[sound:presents-eau-becomes-eaux.webm]	/de kado/	подарунки (-eau стає -eaux)
 joyeux anniversaire !	happy birthday!	[sound:happy-birthday.webm]	/ʒwajøz‿anivɛʁsɛʁ/	з днем народження!
 mon meilleur ami / ma meilleure amie	my best friend (masc. / fem.)	[sound:my-best-friend-masc-fem.webm]	/mɔ̃ mɛjœʁ‿ami, ma mɛjœʁ‿ami/	мій найкращий друг / моя найкраща подруга

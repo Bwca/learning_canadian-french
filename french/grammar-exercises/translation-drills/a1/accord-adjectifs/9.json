@@ -28,7 +28,7 @@
       "fr": "Elle a de nouvelles idées.",
       "vocab": [
         { "fr": "nouvelles", "en": "new (fem. plural)", "uk": "нові (жін. р. мн.)" },
-        { "fr": "idées", "en": "ideas", "uk": "ідеї" }
+        { "fr": "les idées (f.)", "en": "ideas", "uk": "ідеї" }
       ]
     },
     {
@@ -54,7 +54,7 @@
       "uk": "Це чудовий фільм.",
       "fr": "C'est un film génial.",
       "vocab": [
-        { "fr": "film", "en": "movie", "uk": "фільм" },
+        { "fr": "le film", "en": "movie", "uk": "фільм" },
         { "fr": "génial", "en": "awesome / great", "uk": "чудовий, класний" }
       ]
     },
@@ -91,7 +91,7 @@
       "fr": "J'ai de beaux yeux.",
       "vocab": [
         { "fr": "beaux", "en": "beautiful (masc. plural)", "uk": "гарні (чол. р. мн.)" },
-        { "fr": "yeux", "en": "eyes", "uk": "очі" }
+        { "fr": "les yeux (m.)", "en": "eyes", "uk": "очі" }
       ]
     }
   ]

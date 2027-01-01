@@ -41,7 +41,7 @@ le chocolat	the chocolate	[sound:the-chocolate.webm]	/lə ʃɔkɔla/	шокол�
 directement	directly	[sound:directly.webm]	/diʁɛktəmɑ̃/	прямо, безпосередньо
 le / la journaliste	the journalist	[sound:the-journalist.webm]	/lə, la ʒuʁnalist/	журналіст / журналістка
 célèbre	famous	[sound:famous.webm]	/selɛbʁ/	відомий
-les félicitations	congratulations	[sound:congratulations.webm]	/le felisitasjɔ̃/	вітання, поздоровлення
+les félicitations (f.)	congratulations	[sound:congratulations.webm]	/le felisitasjɔ̃/	вітання, поздоровлення
 le sommet	the summit / the top	[sound:the-summit-the-top.webm]	/lə sɔmɛ/	вершина
 le sucre	the sugar	[sound:the-sugar.webm]	/lə sykʁ/	цукор
 juin (m.)	June	[sound:june.webm]	/ʒɥɛ̃/	червень

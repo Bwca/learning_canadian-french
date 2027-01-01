@@ -25,7 +25,7 @@
       "uk": "Банк неподалік?",
       "fr": "Est-ce que la banque est près d'ici?",
       "vocab": [
-        { "fr": "banque", "en": "bank", "uk": "банк" },
+        { "fr": "la banque", "en": "bank", "uk": "банк" },
         { "fr": "près d'ici", "en": "near here", "uk": "неподалік" }
       ]
     },
@@ -50,7 +50,7 @@
       "uk": "У тебе є брат?",
       "fr": "Est-ce que tu as un frère?",
       "vocab": [
-        { "fr": "frère", "en": "brother", "uk": "брат" }
+        { "fr": "le frère", "en": "brother", "uk": "брат" }
       ]
     },
     {
@@ -58,7 +58,7 @@
       "uk": "У нього є машина?",
       "fr": "Est-ce qu'il a une voiture?",
       "vocab": [
-        { "fr": "voiture", "en": "car", "uk": "машина" }
+        { "fr": "la voiture", "en": "car", "uk": "машина" }
       ]
     },
     {
@@ -74,7 +74,7 @@
       "uk": "У них (чол.) є діти?",
       "fr": "Est-ce qu'ils ont des enfants?",
       "vocab": [
-        { "fr": "enfant", "en": "child", "uk": "дитина" }
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" }
       ]
     },
     {
@@ -82,7 +82,7 @@
       "uk": "У них (жін.) є машина?",
       "fr": "Est-ce qu'elles ont une voiture?",
       "vocab": [
-        { "fr": "voiture", "en": "car", "uk": "машина" }
+        { "fr": "la voiture", "en": "car", "uk": "машина" }
       ]
     }
   ]

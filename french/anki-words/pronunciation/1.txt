@@ -18,7 +18,7 @@ la ceinture	the belt	[sound:the-belt.webm]	/la sɛ̃tyʁ/	пояс, ремінь
 plein / pleine	full	[sound:full.webm]	/plɛ̃, plɛn/	повний / повна
 la peinture	the painting / paint	[sound:the-painting-paint.webm]	/la pɛ̃tyʁ/	картина / фарба
 éteindre	to switch off	[sound:to-switch-off.webm]	/etɛ̃dʁ/	вимикати, гасити
-les Jeux olympiques	the Olympic Games	[sound:the-olympic-games.webm]	/le ʒø zɔlɛ̃pik/	Олімпійські ігри
+les Jeux olympiques (m.)	the Olympic Games	[sound:the-olympic-games.webm]	/le ʒø zɔlɛ̃pik/	Олімпійські ігри
 synthétique	synthetic	[sound:synthetic.webm]	/sɛ̃tetik/	синтетичний
 la symphonie	the symphony	[sound:the-symphony.webm]	/la sɛ̃fɔni/	симфонія
 le bébé	the baby (always masculine)	[sound:the-baby-always-masculine.webm]	/lə bebe/	немовля (завжди чол. р.)

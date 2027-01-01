@@ -9,7 +9,7 @@
       "uk": "Я студент.",
       "fr": "Je suis étudiant.",
       "vocab": [
-        { "fr": "étudiant", "en": "student", "uk": "студент" }
+        { "fr": "l'étudiant (m.)", "en": "student", "uk": "студент" }
       ]
     },
     {
@@ -17,7 +17,7 @@
       "uk": "Ти вчитель.",
       "fr": "Tu es professeur.",
       "vocab": [
-        { "fr": "professeur", "en": "teacher", "uk": "вчитель" }
+        { "fr": "le professeur", "en": "teacher", "uk": "вчитель" }
       ]
     },
     {
@@ -25,7 +25,7 @@
       "uk": "Він лікар.",
       "fr": "Il est médecin.",
       "vocab": [
-        { "fr": "médecin", "en": "doctor", "uk": "лікар" }
+        { "fr": "le médecin", "en": "doctor", "uk": "лікар" }
       ]
     },
     {
@@ -33,7 +33,7 @@
       "uk": "Вона медсестра.",
       "fr": "Elle est infirmière.",
       "vocab": [
-        { "fr": "infirmière", "en": "nurse", "uk": "медсестра" }
+        { "fr": "l'infirmière (f.)", "en": "nurse", "uk": "медсестра" }
       ]
     },
     {
@@ -41,7 +41,7 @@
       "uk": "Ми друзі.",
       "fr": "Nous sommes amis.",
       "vocab": [
-        { "fr": "ami", "en": "friend", "uk": "друг" }
+        { "fr": "l'ami (m.)", "en": "friend", "uk": "друг" }
       ]
     },
     {
@@ -49,7 +49,7 @@
       "uk": "Ви сусіди.",
       "fr": "Vous êtes voisins.",
       "vocab": [
-        { "fr": "voisin", "en": "neighbour", "uk": "сусід" }
+        { "fr": "le voisin", "en": "neighbour", "uk": "сусід" }
       ]
     },
     {
@@ -57,7 +57,7 @@
       "uk": "Вони (чол.) кухарі.",
       "fr": "Ils sont cuisiniers.",
       "vocab": [
-        { "fr": "cuisinier", "en": "cook", "uk": "кухар" }
+        { "fr": "le cuisinier", "en": "cook", "uk": "кухар" }
       ]
     },
     {
@@ -65,7 +65,7 @@
       "uk": "Вони (жін.) художниці.",
       "fr": "Elles sont artistes.",
       "vocab": [
-        { "fr": "artiste", "en": "artist", "uk": "митець, художник" }
+        { "fr": "l'artiste (m./f.)", "en": "artist", "uk": "митець, художник" }
       ]
     },
     {
@@ -81,7 +81,7 @@
       "uk": "Ви інженери.",
       "fr": "Vous êtes ingénieurs.",
       "vocab": [
-        { "fr": "ingénieur", "en": "engineer", "uk": "інженер" }
+        { "fr": "l'ingénieur (m.)", "en": "engineer", "uk": "інженер" }
       ]
     }
   ]

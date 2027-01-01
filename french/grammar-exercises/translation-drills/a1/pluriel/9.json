@@ -9,7 +9,7 @@
       "uk": "У мене є прикраса.",
       "fr": "J'ai un bijou.",
       "vocab": [
-        { "fr": "bijou", "en": "jewel", "uk": "прикраса, коштовність" }
+        { "fr": "le bijou", "en": "jewel", "uk": "прикраса, коштовність" }
       ]
     },
     {
@@ -17,7 +17,7 @@
       "uk": "У мене дві прикраси.",
       "fr": "J'ai deux bijoux.",
       "vocab": [
-        { "fr": "bijoux", "en": "jewels (irregular plural)", "uk": "прикраси (неправильна множина)" }
+        { "fr": "les bijoux (m.)", "en": "jewels (irregular plural)", "uk": "прикраси (неправильна множина)" }
       ]
     },
     {
@@ -25,7 +25,7 @@
       "uk": "У неї є капустина.",
       "fr": "Elle a un chou.",
       "vocab": [
-        { "fr": "chou", "en": "cabbage", "uk": "капуста, качан" }
+        { "fr": "le chou", "en": "cabbage", "uk": "капуста, качан" }
       ]
     },
     {
@@ -33,7 +33,7 @@
       "uk": "У неї три качани капусти.",
       "fr": "Elle a trois choux.",
       "vocab": [
-        { "fr": "choux", "en": "cabbages", "uk": "качани капусти" }
+        { "fr": "les choux (m.)", "en": "cabbages", "uk": "качани капусти" }
       ]
     },
     {
@@ -49,8 +49,8 @@
       "uk": "Сова на дереві.",
       "fr": "Le hibou est dans l'arbre.",
       "vocab": [
-        { "fr": "hibou", "en": "owl", "uk": "сова" },
-        { "fr": "arbre", "en": "tree", "uk": "дерево" }
+        { "fr": "le hibou", "en": "owl", "uk": "сова" },
+        { "fr": "l'arbre (m.)", "en": "tree", "uk": "дерево" }
       ]
     },
     {
@@ -58,7 +58,7 @@
       "uk": "Сови в лісі.",
       "fr": "Les hiboux sont dans la forêt.",
       "vocab": [
-        { "fr": "hiboux", "en": "owls (irregular plural)", "uk": "сови (неправильна множина)" },
+        { "fr": "les hiboux (m.)", "en": "owls (irregular plural)", "uk": "сови (неправильна множина)" },
         { "fr": "la forêt", "en": "forest", "uk": "ліс" }
       ]
     },
@@ -67,8 +67,8 @@
       "uk": "У мене в черевику камінець.",
       "fr": "J'ai un caillou dans la chaussure.",
       "vocab": [
-        { "fr": "caillou", "en": "pebble", "uk": "камінець" },
-        { "fr": "chaussure", "en": "shoe", "uk": "черевик, взуття" }
+        { "fr": "le caillou", "en": "pebble", "uk": "камінець" },
+        { "fr": "la chaussure", "en": "shoe", "uk": "черевик, взуття" }
       ]
     },
     {
@@ -76,8 +76,8 @@
       "uk": "Камінці на стежці.",
       "fr": "Les cailloux sont sur le chemin.",
       "vocab": [
-        { "fr": "cailloux", "en": "pebbles (irregular plural)", "uk": "камінці (неправильна множина)" },
-        { "fr": "chemin", "en": "path", "uk": "стежка" }
+        { "fr": "les cailloux (m.)", "en": "pebbles (irregular plural)", "uk": "камінці (неправильна множина)" },
+        { "fr": "le chemin", "en": "path", "uk": "стежка" }
       ]
     },
     {
@@ -85,7 +85,7 @@
       "uk": "Качани капусти зелені.",
       "fr": "Les choux sont verts.",
       "vocab": [
-        { "fr": "choux", "en": "cabbages", "uk": "качани капусти" },
+        { "fr": "les choux (m.)", "en": "cabbages", "uk": "качани капусти" },
         { "fr": "vert", "en": "green", "uk": "зелений" }
       ]
     }

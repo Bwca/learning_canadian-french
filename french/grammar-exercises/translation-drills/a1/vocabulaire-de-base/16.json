@@ -35,7 +35,7 @@
         { "fr": "compter", "en": "to count", "uk": "рахувати" },
         { "fr": "le professeur", "en": "the teacher", "uk": "учитель" },
         { "fr": "donner", "en": "to give", "uk": "давати" },
-        { "fr": "l'enfant", "en": "child", "uk": "дитина" }
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" }
       ]
     },
     {
@@ -110,7 +110,7 @@
       "uk": "У мого брата довге волосся, і він ніколи не програє партії.",
       "fr": "Mon frère a les cheveux longs et il ne perd jamais une partie.",
       "vocab": [
-        { "fr": "les cheveux", "en": "the hair", "uk": "волосся" },
+        { "fr": "les cheveux (m.)", "en": "the hair", "uk": "волосся" },
         { "fr": "la partie", "en": "the part / the game (match)", "uk": "частина / гра, матч" },
         { "fr": "perdre", "en": "to lose", "uk": "програвати" },
         { "fr": "le frère", "en": "brother", "uk": "брат" },

@@ -27,7 +27,7 @@
       "fr": "Elle ne regarde pas la télévision.",
       "vocab": [
         { "fr": "regarder", "en": "to watch", "uk": "дивитися" },
-        { "fr": "télévision", "en": "television", "uk": "телевізор, телебачення" }
+        { "fr": "la télévision", "en": "television", "uk": "телевізор, телебачення" }
       ]
     },
     {
@@ -44,7 +44,7 @@
       "fr": "Tu ne parles pas français.",
       "vocab": [
         { "fr": "parler", "en": "to speak", "uk": "говорити" },
-        { "fr": "français", "en": "French (language)", "uk": "французька (мова)" }
+        { "fr": "le français", "en": "French (language)", "uk": "французька (мова)" }
       ]
     },
     {
@@ -52,7 +52,7 @@
       "uk": "Вони (чол.) не дивляться фільмів.",
       "fr": "Ils ne regardent pas de films.",
       "vocab": [
-        { "fr": "film", "en": "movie", "uk": "фільм" },
+        { "fr": "le film", "en": "movie", "uk": "фільм" },
         { "fr": "regarder", "en": "to watch, to look at", "uk": "дивитися" }
       ]
     },
@@ -79,7 +79,7 @@
       "fr": "Elle ne regarde pas les nouvelles.",
       "vocab": [
         { "fr": "regarder", "en": "to watch", "uk": "дивитися" },
-        { "fr": "nouvelles", "en": "news", "uk": "новини" }
+        { "fr": "les nouvelles (f.)", "en": "news", "uk": "новини" }
       ]
     },
     {

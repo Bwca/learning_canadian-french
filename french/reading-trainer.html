@@ -457,7 +457,7 @@
                 .map(v => `<button type="button" class="tag is-light" data-fr="${escapeHtml(v.fr)}">🔊 <span lang="fr">${escapeHtml(v.fr)}</span> — <span ${contentAttrs(v)}></span></button>`)
                 .join("");
             document.querySelectorAll("#vocab .tag").forEach(tag => {
-                tag.addEventListener("click", () => speak(tag.dataset.fr, "fr-CA"));
+                tag.addEventListener("click", () => speak(tag.dataset.fr.replace(/\s*\([^)]*\)/g, ""), "fr-CA"));
             });
 
             applyTranslations(document.getElementById("readingView"));

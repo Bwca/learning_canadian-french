@@ -9,7 +9,7 @@
       "uk": "У мене є зошит.",
       "fr": "J'ai un cahier.",
       "vocab": [
-        { "fr": "cahier", "en": "notebook", "uk": "зошит" }
+        { "fr": "le cahier", "en": "notebook", "uk": "зошит" }
       ]
     },
     {
@@ -17,7 +17,7 @@
       "uk": "У тебе є олівець.",
       "fr": "Tu as un crayon.",
       "vocab": [
-        { "fr": "crayon", "en": "pencil", "uk": "олівець" }
+        { "fr": "le crayon", "en": "pencil", "uk": "олівець" }
       ]
     },
     {
@@ -33,7 +33,7 @@
       "uk": "У неї є гумка.",
       "fr": "Elle a une gomme.",
       "vocab": [
-        { "fr": "gomme", "en": "eraser", "uk": "гумка" }
+        { "fr": "la gomme", "en": "eraser", "uk": "гумка" }
       ]
     },
     {
@@ -41,7 +41,7 @@
       "uk": "У нас є лінійка.",
       "fr": "Nous avons une règle.",
       "vocab": [
-        { "fr": "règle", "en": "ruler", "uk": "лінійка" }
+        { "fr": "la règle", "en": "ruler", "uk": "лінійка" }
       ]
     },
     {
@@ -49,7 +49,7 @@
       "uk": "У вас є словник.",
       "fr": "Vous avez un dictionnaire.",
       "vocab": [
-        { "fr": "dictionnaire", "en": "dictionary", "uk": "словник" }
+        { "fr": "le dictionnaire", "en": "dictionary", "uk": "словник" }
       ]
     },
     {
@@ -57,7 +57,7 @@
       "uk": "У них (чол.) є підручники.",
       "fr": "Ils ont des manuels.",
       "vocab": [
-        { "fr": "manuel", "en": "textbook", "uk": "підручник" }
+        { "fr": "le manuel", "en": "textbook", "uk": "підручник" }
       ]
     },
     {
@@ -65,7 +65,7 @@
       "uk": "У них (жін.) є калькулятори.",
       "fr": "Elles ont des calculatrices.",
       "vocab": [
-        { "fr": "calculatrice", "en": "calculator", "uk": "калькулятор" }
+        { "fr": "la calculatrice", "en": "calculator", "uk": "калькулятор" }
       ]
     },
     {
@@ -73,7 +73,7 @@
       "uk": "У мене є ручка.",
       "fr": "J'ai un stylo.",
       "vocab": [
-        { "fr": "stylo", "en": "pen", "uk": "ручка" }
+        { "fr": "le stylo", "en": "pen", "uk": "ручка" }
       ]
     },
     {
@@ -81,7 +81,7 @@
       "uk": "У нього є маркери.",
       "fr": "Il a des marqueurs.",
       "vocab": [
-        { "fr": "marqueur", "en": "marker", "uk": "маркер" }
+        { "fr": "le marqueur", "en": "marker", "uk": "маркер" }
       ]
     }
   ]

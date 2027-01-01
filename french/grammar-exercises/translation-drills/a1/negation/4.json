@@ -9,7 +9,7 @@
       "uk": "Я не люблю каву.",
       "fr": "Je n'aime pas le café.",
       "vocab": [
-        { "fr": "café", "en": "coffee", "uk": "кава" },
+        { "fr": "le café", "en": "coffee", "uk": "кава" },
         { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     },
@@ -18,7 +18,7 @@
       "uk": "Він не любить дощ.",
       "fr": "Il n'aime pas la pluie.",
       "vocab": [
-        { "fr": "pluie", "en": "rain", "uk": "дощ" },
+        { "fr": "la pluie", "en": "rain", "uk": "дощ" },
         { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     },
@@ -27,7 +27,7 @@
       "uk": "Ми не любимо холод.",
       "fr": "Nous n'aimons pas le froid.",
       "vocab": [
-        { "fr": "froid", "en": "cold (noun)", "uk": "холод" },
+        { "fr": "le froid", "en": "cold (noun)", "uk": "холод" },
         { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     },
@@ -36,7 +36,7 @@
       "uk": "Вона не любить змій.",
       "fr": "Elle n'aime pas les serpents.",
       "vocab": [
-        { "fr": "serpent", "en": "snake", "uk": "змія" },
+        { "fr": "le serpent", "en": "snake", "uk": "змія" },
         { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     },
@@ -45,7 +45,7 @@
       "uk": "Ти не любиш овочі.",
       "fr": "Tu n'aimes pas les légumes.",
       "vocab": [
-        { "fr": "légume", "en": "vegetable", "uk": "овоч" },
+        { "fr": "le légume", "en": "vegetable", "uk": "овоч" },
         { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     },
@@ -54,7 +54,7 @@
       "uk": "Вони (чол.) не люблять місто.",
       "fr": "Ils n'aiment pas la ville.",
       "vocab": [
-        { "fr": "ville", "en": "city", "uk": "місто" },
+        { "fr": "la ville", "en": "city", "uk": "місто" },
         { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     },
@@ -63,7 +63,7 @@
       "uk": "Я не люблю зиму.",
       "fr": "Je n'aime pas l'hiver.",
       "vocab": [
-        { "fr": "hiver", "en": "winter", "uk": "зима" },
+        { "fr": "l'hiver (m.)", "en": "winter", "uk": "зима" },
         { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     },
@@ -72,7 +72,7 @@
       "uk": "Ви не любите шум.",
       "fr": "Vous n'aimez pas le bruit.",
       "vocab": [
-        { "fr": "bruit", "en": "noise", "uk": "шум" },
+        { "fr": "le bruit", "en": "noise", "uk": "шум" },
         { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     },
@@ -81,7 +81,7 @@
       "uk": "Вона не любить павуків.",
       "fr": "Elle n'aime pas les araignées.",
       "vocab": [
-        { "fr": "araignée", "en": "spider", "uk": "павук" },
+        { "fr": "l'araignée (f.)", "en": "spider", "uk": "павук" },
         { "fr": "aimer", "en": "to like, to love", "uk": "любити, подобатися" }
       ]
     },

@@ -9,8 +9,8 @@
       "uk": "У спальні немає столу.",
       "fr": "Il n'y a pas de table dans la chambre.",
       "vocab": [
-        { "fr": "table", "en": "table", "uk": "стіл" },
-        { "fr": "chambre", "en": "bedroom", "uk": "спальня" }
+        { "fr": "la table", "en": "table", "uk": "стіл" },
+        { "fr": "la chambre", "en": "bedroom", "uk": "спальня" }
       ]
     },
     {
@@ -18,8 +18,8 @@
       "uk": "На кухні немає стільця.",
       "fr": "Il n'y a pas de chaise dans la cuisine.",
       "vocab": [
-        { "fr": "chaise", "en": "chair", "uk": "стілець" },
-        { "fr": "cuisine", "en": "kitchen", "uk": "кухня" }
+        { "fr": "la chaise", "en": "chair", "uk": "стілець" },
+        { "fr": "la cuisine", "en": "kitchen", "uk": "кухня" }
       ]
     },
     {
@@ -27,8 +27,8 @@
       "uk": "У вітальні немає ліжка.",
       "fr": "Il n'y a pas de lit dans le salon.",
       "vocab": [
-        { "fr": "lit", "en": "bed", "uk": "ліжко" },
-        { "fr": "salon", "en": "living room", "uk": "вітальня" }
+        { "fr": "le lit", "en": "bed", "uk": "ліжко" },
+        { "fr": "le salon", "en": "living room", "uk": "вітальня" }
       ]
     },
     {
@@ -36,7 +36,7 @@
       "uk": "У ванній кімнаті немає вікна.",
       "fr": "Il n'y a pas de fenêtre dans la salle de bain.",
       "vocab": [
-        { "fr": "fenêtre", "en": "window", "uk": "вікно" },
+        { "fr": "la fenêtre", "en": "window", "uk": "вікно" },
         { "fr": "salle de bain", "en": "bathroom", "uk": "ванна кімната" }
       ]
     },
@@ -45,8 +45,8 @@
       "uk": "У гаражі немає дверей.",
       "fr": "Il n'y a pas de porte dans le garage.",
       "vocab": [
-        { "fr": "porte", "en": "door", "uk": "двері" },
-        { "fr": "garage", "en": "garage", "uk": "гараж" }
+        { "fr": "la porte", "en": "door", "uk": "двері" },
+        { "fr": "le garage", "en": "garage", "uk": "гараж" }
       ]
     },
     {
@@ -54,8 +54,8 @@
       "uk": "У спальні немає дзеркала.",
       "fr": "Il n'y a pas de miroir dans la chambre.",
       "vocab": [
-        { "fr": "miroir", "en": "mirror", "uk": "дзеркало" },
-        { "fr": "chambre", "en": "bedroom", "uk": "спальня" }
+        { "fr": "le miroir", "en": "mirror", "uk": "дзеркало" },
+        { "fr": "la chambre", "en": "bedroom", "uk": "спальня" }
       ]
     },
     {
@@ -63,8 +63,8 @@
       "uk": "На письмовому столі немає лампи.",
       "fr": "Il n'y a pas de lampe sur le bureau.",
       "vocab": [
-        { "fr": "lampe", "en": "lamp", "uk": "лампа" },
-        { "fr": "bureau", "en": "desk", "uk": "письмовий стіл" }
+        { "fr": "la lampe", "en": "lamp", "uk": "лампа" },
+        { "fr": "le bureau", "en": "desk", "uk": "письмовий стіл" }
       ]
     },
     {
@@ -72,8 +72,8 @@
       "uk": "У коридорі немає шафи.",
       "fr": "Il n'y a pas d'armoire dans le couloir.",
       "vocab": [
-        { "fr": "armoire", "en": "cupboard", "uk": "шафа" },
-        { "fr": "couloir", "en": "hallway", "uk": "коридор" }
+        { "fr": "l'armoire (f.)", "en": "cupboard", "uk": "шафа" },
+        { "fr": "le couloir", "en": "hallway", "uk": "коридор" }
       ]
     },
     {
@@ -81,8 +81,8 @@
       "uk": "У вітальні немає килима.",
       "fr": "Il n'y a pas de tapis dans le salon.",
       "vocab": [
-        { "fr": "tapis", "en": "rug", "uk": "килим" },
-        { "fr": "salon", "en": "living room", "uk": "вітальня" }
+        { "fr": "le tapis", "en": "rug", "uk": "килим" },
+        { "fr": "le salon", "en": "living room", "uk": "вітальня" }
       ]
     },
     {
@@ -90,8 +90,8 @@
       "uk": "На кухні немає годинника.",
       "fr": "Il n'y a pas d'horloge dans la cuisine.",
       "vocab": [
-        { "fr": "horloge", "en": "clock", "uk": "годинник (настінний)" },
-        { "fr": "cuisine", "en": "kitchen", "uk": "кухня" }
+        { "fr": "l'horloge (f.)", "en": "clock", "uk": "годинник (настінний)" },
+        { "fr": "la cuisine", "en": "kitchen", "uk": "кухня" }
       ]
     }
   ]

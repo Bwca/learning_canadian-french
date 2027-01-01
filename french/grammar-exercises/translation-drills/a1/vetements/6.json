@@ -15,7 +15,7 @@
      "uk": "з днем народження!"
     },
     {
-     "fr": "grand-maman",
+     "fr": "la grand-maman",
      "en": "grandma (Québec)",
      "uk": "бабуся (у Квебеку)"
     }
@@ -206,7 +206,7 @@
    "fr": "Les cadeaux sont sur la table.",
    "vocab": [
     {
-     "fr": "des cadeaux",
+     "fr": "des cadeaux (m.)",
      "en": "presents (-eau becomes -eaux)",
      "uk": "подарунки (-eau стає -eaux)"
     },

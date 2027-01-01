@@ -9,7 +9,7 @@
       "uk": "У мене є син.",
       "fr": "J'ai un fils.",
       "vocab": [
-        { "fr": "fils", "en": "son (same spelling in plural)", "uk": "син (однаково в множині)" }
+        { "fr": "le fils", "en": "son (same spelling in plural)", "uk": "син (однаково в множині)" }
       ]
     },
     {
@@ -17,7 +17,7 @@
       "uk": "У мене двоє синів.",
       "fr": "J'ai deux fils.",
       "vocab": [
-        { "fr": "fils", "en": "son (same spelling in plural)", "uk": "син (однаково в множині)" }
+        { "fr": "le fils", "en": "son (same spelling in plural)", "uk": "син (однаково в множині)" }
       ]
     },
     {
@@ -43,7 +43,7 @@
       "uk": "У мене є автобус.",
       "fr": "J'ai un bus.",
       "vocab": [
-        { "fr": "bus", "en": "bus (same spelling in plural)", "uk": "автобус (однаково в множині)" }
+        { "fr": "le bus", "en": "bus (same spelling in plural)", "uk": "автобус (однаково в множині)" }
       ]
     },
     {
@@ -51,7 +51,7 @@
       "uk": "У мене два автобуси.",
       "fr": "J'ai deux bus.",
       "vocab": [
-        { "fr": "bus", "en": "bus (same spelling in plural)", "uk": "автобус (однаково в множині)" }
+        { "fr": "le bus", "en": "bus (same spelling in plural)", "uk": "автобус (однаково в множині)" }
       ]
     },
     {
@@ -59,7 +59,7 @@
       "uk": "У нас є одна страва.",
       "fr": "Nous avons un repas.",
       "vocab": [
-        { "fr": "repas", "en": "meal (same spelling in plural)", "uk": "їжа, прийом їжі (однаково в множині)" }
+        { "fr": "le repas", "en": "meal (same spelling in plural)", "uk": "їжа, прийом їжі (однаково в множині)" }
       ]
     },
     {
@@ -67,7 +67,7 @@
       "uk": "У нас три прийоми їжі.",
       "fr": "Nous avons trois repas.",
       "vocab": [
-        { "fr": "repas", "en": "meal (same spelling in plural)", "uk": "їжа, прийом їжі (однаково в множині)" }
+        { "fr": "le repas", "en": "meal (same spelling in plural)", "uk": "їжа, прийом їжі (однаково в множині)" }
       ]
     },
     {
@@ -75,7 +75,7 @@
       "uk": "Ціна висока.",
       "fr": "Le prix est élevé.",
       "vocab": [
-        { "fr": "prix", "en": "price (same spelling in plural)", "uk": "ціна (однаково в множині)" },
+        { "fr": "le prix", "en": "price (same spelling in plural)", "uk": "ціна (однаково в множині)" },
         { "fr": "élevé", "en": "high", "uk": "високий" }
       ]
     },
@@ -84,7 +84,7 @@
       "uk": "Ціни високі.",
       "fr": "Les prix sont élevés.",
       "vocab": [
-        { "fr": "prix", "en": "price (same spelling in plural)", "uk": "ціна (однаково в множині)" },
+        { "fr": "le prix", "en": "price (same spelling in plural)", "uk": "ціна (однаково в множині)" },
         { "fr": "élevé", "en": "high", "uk": "високий" },
         { "fr": "élever", "en": "to raise", "uk": "виховувати" }
       ]

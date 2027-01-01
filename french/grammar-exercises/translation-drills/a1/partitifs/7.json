@@ -9,7 +9,7 @@
       "uk": "У мене є яблука.",
       "fr": "J'ai des pommes.",
       "vocab": [
-        { "fr": "pomme", "en": "apple", "uk": "яблуко" }
+        { "fr": "la pomme", "en": "apple", "uk": "яблуко" }
       ]
     },
     {
@@ -18,7 +18,7 @@
       "fr": "J'ai du jus.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "jus", "en": "juice", "uk": "сік" }
+        { "fr": "le jus", "en": "juice", "uk": "сік" }
       ]
     },
     {
@@ -26,7 +26,7 @@
       "uk": "У тебе є банани.",
       "fr": "Tu as des bananes.",
       "vocab": [
-        { "fr": "banane", "en": "banana", "uk": "банан" }
+        { "fr": "la banane", "en": "banana", "uk": "банан" }
       ]
     },
     {
@@ -35,7 +35,7 @@
       "fr": "Tu as de la confiture.",
       "vocab": [
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "confiture", "en": "jam", "uk": "варення, джем" }
+        { "fr": "la confiture", "en": "jam", "uk": "варення, джем" }
       ]
     },
     {
@@ -52,7 +52,7 @@
       "fr": "Il a du lait.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "lait", "en": "milk", "uk": "молоко" }
+        { "fr": "le lait", "en": "milk", "uk": "молоко" }
       ]
     },
     {
@@ -60,7 +60,7 @@
       "uk": "У нас є овочі.",
       "fr": "Nous avons des légumes.",
       "vocab": [
-        { "fr": "légume", "en": "vegetable", "uk": "овоч" }
+        { "fr": "le légume", "en": "vegetable", "uk": "овоч" }
       ]
     },
     {
@@ -69,7 +69,7 @@
       "fr": "Nous avons de la viande.",
       "vocab": [
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "viande", "en": "meat", "uk": "м'ясо" }
+        { "fr": "la viande", "en": "meat", "uk": "м'ясо" }
       ]
     },
     {
@@ -77,9 +77,9 @@
       "uk": "У них (жін.) є фрукти й вода.",
       "fr": "Elles ont des fruits et de l'eau.",
       "vocab": [
-        { "fr": "fruit", "en": "fruit", "uk": "фрукт" },
+        { "fr": "le fruit", "en": "fruit", "uk": "фрукт" },
         { "fr": "de l'", "en": "some (before vowel/mute h)", "uk": "трохи (перед голосною або німим h)" },
-        { "fr": "eau", "en": "water", "uk": "вода" }
+        { "fr": "l'eau (f.)", "en": "water", "uk": "вода" }
       ]
     },
     {
@@ -87,9 +87,9 @@
       "uk": "У вас є тістечка й кава.",
       "fr": "Vous avez des gâteaux et du café.",
       "vocab": [
-        { "fr": "gâteau", "en": "cake", "uk": "тістечко, торт" },
+        { "fr": "le gâteau", "en": "cake", "uk": "тістечко, торт" },
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "café", "en": "coffee", "uk": "кава" }
+        { "fr": "le café", "en": "coffee", "uk": "кава" }
       ]
     }
   ]

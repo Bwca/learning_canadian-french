@@ -10,9 +10,9 @@
       "fr": "J'ai du fromage et de la confiture.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "fromage", "en": "cheese", "uk": "сир" },
+        { "fr": "le fromage", "en": "cheese", "uk": "сир" },
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "confiture", "en": "jam", "uk": "варення, джем" }
+        { "fr": "la confiture", "en": "jam", "uk": "варення, джем" }
       ]
     },
     {
@@ -21,9 +21,9 @@
       "fr": "Il y a du beurre et de la moutarde.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "beurre", "en": "butter", "uk": "масло (вершкове)" },
+        { "fr": "le beurre", "en": "butter", "uk": "масло (вершкове)" },
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "moutarde", "en": "mustard", "uk": "гірчиця" }
+        { "fr": "la moutarde", "en": "mustard", "uk": "гірчиця" }
       ]
     },
     {
@@ -32,9 +32,9 @@
       "fr": "Tu as du riz et de la salade.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "riz", "en": "rice", "uk": "рис" },
+        { "fr": "le riz", "en": "rice", "uk": "рис" },
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "salade", "en": "salad", "uk": "салат" }
+        { "fr": "la salade", "en": "salad", "uk": "салат" }
       ]
     },
     {
@@ -43,9 +43,9 @@
       "fr": "Elle a du poisson et de la viande.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "poisson", "en": "fish", "uk": "риба" },
+        { "fr": "le poisson", "en": "fish", "uk": "риба" },
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "viande", "en": "meat", "uk": "м'ясо" }
+        { "fr": "la viande", "en": "meat", "uk": "м'ясо" }
       ]
     },
     {
@@ -54,9 +54,9 @@
       "fr": "Il y a du sucre et de la farine.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "sucre", "en": "sugar", "uk": "цукор" },
+        { "fr": "le sucre", "en": "sugar", "uk": "цукор" },
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "farine", "en": "flour", "uk": "борошно" }
+        { "fr": "la farine", "en": "flour", "uk": "борошно" }
       ]
     },
     {
@@ -65,9 +65,9 @@
       "fr": "Nous avons du café et de la crème.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "café", "en": "coffee", "uk": "кава" },
+        { "fr": "le café", "en": "coffee", "uk": "кава" },
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "crème", "en": "cream", "uk": "вершки" }
+        { "fr": "la crème", "en": "cream", "uk": "вершки" }
       ]
     },
     {
@@ -76,9 +76,9 @@
       "fr": "Vous avez du thé et de la glace.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "thé", "en": "tea", "uk": "чай" },
+        { "fr": "le thé", "en": "tea", "uk": "чай" },
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "glace", "en": "ice cream", "uk": "морозиво" }
+        { "fr": "la glace", "en": "ice cream", "uk": "морозиво" }
       ]
     },
     {
@@ -87,9 +87,9 @@
       "fr": "Ils ont du pain et de la confiture.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "pain", "en": "bread", "uk": "хліб" },
+        { "fr": "le pain", "en": "bread", "uk": "хліб" },
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "confiture", "en": "jam", "uk": "варення, джем" }
+        { "fr": "la confiture", "en": "jam", "uk": "варення, джем" }
       ]
     },
     {
@@ -98,9 +98,9 @@
       "fr": "Elles ont du lait et de la farine.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "lait", "en": "milk", "uk": "молоко" },
+        { "fr": "le lait", "en": "milk", "uk": "молоко" },
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "farine", "en": "flour", "uk": "борошно" }
+        { "fr": "la farine", "en": "flour", "uk": "борошно" }
       ]
     },
     {
@@ -109,9 +109,9 @@
       "fr": "J'ai du chocolat et de la glace.",
       "vocab": [
         { "fr": "du", "en": "some (masc.)", "uk": "трохи (чол. р.)" },
-        { "fr": "chocolat", "en": "chocolate", "uk": "шоколад" },
+        { "fr": "le chocolat", "en": "chocolate", "uk": "шоколад" },
         { "fr": "de la", "en": "some (fem.)", "uk": "трохи (жін. р.)" },
-        { "fr": "glace", "en": "ice cream", "uk": "морозиво" }
+        { "fr": "la glace", "en": "ice cream", "uk": "морозиво" }
       ]
     }
   ]

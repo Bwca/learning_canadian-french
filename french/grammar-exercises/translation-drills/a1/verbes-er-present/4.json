@@ -28,7 +28,7 @@
       "fr": "J'aide mon frère.",
       "vocab": [
         { "fr": "aider", "en": "to help", "uk": "допомагати" },
-        { "fr": "frère", "en": "brother", "uk": "брат" }
+        { "fr": "le frère", "en": "brother", "uk": "брат" }
       ]
     },
     {
@@ -37,7 +37,7 @@
       "fr": "Nous invitons les voisins.",
       "vocab": [
         { "fr": "inviter", "en": "to invite", "uk": "запрошувати" },
-        { "fr": "voisin", "en": "neighbour", "uk": "сусід" }
+        { "fr": "le voisin", "en": "neighbour", "uk": "сусід" }
       ]
     },
     {
@@ -46,7 +46,7 @@
       "fr": "Vous utilisez l'ordinateur.",
       "vocab": [
         { "fr": "utiliser", "en": "to use", "uk": "користуватися, використовувати" },
-        { "fr": "ordinateur", "en": "computer", "uk": "комп'ютер" }
+        { "fr": "l'ordinateur (m.)", "en": "computer", "uk": "комп'ютер" }
       ]
     },
     {
@@ -73,7 +73,7 @@
       "fr": "J'écoute les nouvelles.",
       "vocab": [
         { "fr": "écouter", "en": "to listen to", "uk": "слухати" },
-        { "fr": "nouvelles", "en": "news", "uk": "новини" }
+        { "fr": "les nouvelles (f.)", "en": "news", "uk": "новини" }
       ]
     },
     {
@@ -82,7 +82,7 @@
       "fr": "J'habite sur la rue Sainte-Catherine.",
       "vocab": [
         { "fr": "habiter", "en": "to live", "uk": "жити, мешкати" },
-        { "fr": "rue", "en": "street", "uk": "вулиця" }
+        { "fr": "la rue", "en": "street", "uk": "вулиця" }
       ]
     },
     {
@@ -91,7 +91,7 @@
       "fr": "J'étudie à la bibliothèque.",
       "vocab": [
         { "fr": "étudier", "en": "to study", "uk": "навчатися, вивчати" },
-        { "fr": "bibliothèque", "en": "library", "uk": "бібліотека" }
+        { "fr": "la bibliothèque", "en": "library", "uk": "бібліотека" }
       ]
     }
   ]

@@ -9,8 +9,8 @@
       "uk": "У холодильнику є молоко.",
       "fr": "Il y a du lait dans le frigo.",
       "vocab": [
-        { "fr": "lait", "en": "milk", "uk": "молоко" },
-        { "fr": "frigo", "en": "fridge", "uk": "холодильник" }
+        { "fr": "le lait", "en": "milk", "uk": "молоко" },
+        { "fr": "le frigo", "en": "fridge", "uk": "холодильник" }
       ]
     },
     {
@@ -18,8 +18,8 @@
       "uk": "На столі є хліб.",
       "fr": "Il y a du pain sur la table.",
       "vocab": [
-        { "fr": "pain", "en": "bread", "uk": "хліб" },
-        { "fr": "table", "en": "table", "uk": "стіл" }
+        { "fr": "le pain", "en": "bread", "uk": "хліб" },
+        { "fr": "la table", "en": "table", "uk": "стіл" }
       ]
     },
     {
@@ -28,7 +28,7 @@
       "fr": "Il y a des œufs dans le panier.",
       "vocab": [
         { "fr": "œuf", "en": "egg", "uk": "яйце" },
-        { "fr": "panier", "en": "basket", "uk": "кошик" }
+        { "fr": "le panier", "en": "basket", "uk": "кошик" }
       ]
     },
     {
@@ -36,8 +36,8 @@
       "uk": "У холодильнику є сир.",
       "fr": "Il y a du fromage dans le frigo.",
       "vocab": [
-        { "fr": "fromage", "en": "cheese", "uk": "сир" },
-        { "fr": "frigo", "en": "fridge", "uk": "холодильник" }
+        { "fr": "le fromage", "en": "cheese", "uk": "сир" },
+        { "fr": "le frigo", "en": "fridge", "uk": "холодильник" }
       ]
     },
     {
@@ -45,8 +45,8 @@
       "uk": "На кухні є кава.",
       "fr": "Il y a du café dans la cuisine.",
       "vocab": [
-        { "fr": "café", "en": "coffee", "uk": "кава" },
-        { "fr": "cuisine", "en": "kitchen", "uk": "кухня" }
+        { "fr": "le café", "en": "coffee", "uk": "кава" },
+        { "fr": "la cuisine", "en": "kitchen", "uk": "кухня" }
       ]
     },
     {
@@ -54,8 +54,8 @@
       "uk": "На стільниці є яблука.",
       "fr": "Il y a des pommes sur le comptoir.",
       "vocab": [
-        { "fr": "comptoir", "en": "counter", "uk": "стільниця (на кухні)" },
-        { "fr": "pomme", "en": "apple", "uk": "яблуко" }
+        { "fr": "le comptoir", "en": "counter", "uk": "стільниця (на кухні)" },
+        { "fr": "la pomme", "en": "apple", "uk": "яблуко" }
       ]
     },
     {
@@ -63,8 +63,8 @@
       "uk": "У склянці є вода.",
       "fr": "Il y a de l'eau dans le verre.",
       "vocab": [
-        { "fr": "verre", "en": "glass", "uk": "склянка" },
-        { "fr": "eau", "en": "water", "uk": "вода" }
+        { "fr": "le verre", "en": "glass", "uk": "склянка" },
+        { "fr": "l'eau (f.)", "en": "water", "uk": "вода" }
       ]
     },
     {
@@ -72,8 +72,8 @@
       "uk": "На столі є торт.",
       "fr": "Il y a un gâteau sur la table.",
       "vocab": [
-        { "fr": "gâteau", "en": "cake", "uk": "торт" },
-        { "fr": "table", "en": "table", "uk": "стіл" }
+        { "fr": "le gâteau", "en": "cake", "uk": "торт" },
+        { "fr": "la table", "en": "table", "uk": "стіл" }
       ]
     },
     {
@@ -81,8 +81,8 @@
       "uk": "У шафі є тарілки.",
       "fr": "Il y a des assiettes dans l'armoire.",
       "vocab": [
-        { "fr": "assiette", "en": "plate", "uk": "тарілка" },
-        { "fr": "armoire", "en": "cupboard", "uk": "шафа" }
+        { "fr": "l'assiette (f.)", "en": "plate", "uk": "тарілка" },
+        { "fr": "l'armoire (f.)", "en": "cupboard", "uk": "шафа" }
       ]
     },
     {
@@ -90,8 +90,8 @@
       "uk": "У мисці є цукор.",
       "fr": "Il y a du sucre dans le bol.",
       "vocab": [
-        { "fr": "sucre", "en": "sugar", "uk": "цукор" },
-        { "fr": "bol", "en": "bowl", "uk": "миска" }
+        { "fr": "le sucre", "en": "sugar", "uk": "цукор" },
+        { "fr": "le bol", "en": "bowl", "uk": "миска" }
       ]
     }
   ]

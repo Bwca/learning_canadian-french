@@ -9,7 +9,7 @@
       "uk": "У мене немає кави.",
       "fr": "Je n'ai pas de café.",
       "vocab": [
-        { "fr": "café", "en": "coffee", "uk": "кава" }
+        { "fr": "le café", "en": "coffee", "uk": "кава" }
       ]
     },
     {
@@ -18,7 +18,7 @@
       "fr": "Je n'aime pas le café.",
       "vocab": [
         { "fr": "aimer", "en": "to like / to love", "uk": "любити" },
-        { "fr": "café", "en": "coffee", "uk": "кава" }
+        { "fr": "le café", "en": "coffee", "uk": "кава" }
       ]
     },
     {
@@ -26,8 +26,8 @@
       "uk": "У чашці немає чаю.",
       "fr": "Il n'y a pas de thé dans la tasse.",
       "vocab": [
-        { "fr": "thé", "en": "tea", "uk": "чай" },
-        { "fr": "tasse", "en": "cup", "uk": "чашка" }
+        { "fr": "le thé", "en": "tea", "uk": "чай" },
+        { "fr": "la tasse", "en": "cup", "uk": "чашка" }
       ]
     },
     {
@@ -36,7 +36,7 @@
       "fr": "Elle n'aime pas le thé.",
       "vocab": [
         { "fr": "aimer", "en": "to like / to love", "uk": "любити" },
-        { "fr": "thé", "en": "tea", "uk": "чай" }
+        { "fr": "le thé", "en": "tea", "uk": "чай" }
       ]
     },
     {
@@ -44,7 +44,7 @@
       "uk": "У нас немає шоколаду.",
       "fr": "Nous n'avons pas de chocolat.",
       "vocab": [
-        { "fr": "chocolat", "en": "chocolate", "uk": "шоколад" }
+        { "fr": "le chocolat", "en": "chocolate", "uk": "шоколад" }
       ]
     },
     {
@@ -53,7 +53,7 @@
       "fr": "Nous n'aimons pas le chocolat noir.",
       "vocab": [
         { "fr": "aimer", "en": "to like / to love", "uk": "любити" },
-        { "fr": "chocolat", "en": "chocolate", "uk": "шоколад" },
+        { "fr": "le chocolat", "en": "chocolate", "uk": "шоколад" },
         { "fr": "noir", "en": "black / dark", "uk": "чорний" }
       ]
     },
@@ -62,8 +62,8 @@
       "uk": "У холодильнику немає сиру.",
       "fr": "Il n'y a pas de fromage dans le frigo.",
       "vocab": [
-        { "fr": "fromage", "en": "cheese", "uk": "сир" },
-        { "fr": "frigo", "en": "fridge", "uk": "холодильник" }
+        { "fr": "le fromage", "en": "cheese", "uk": "сир" },
+        { "fr": "le frigo", "en": "fridge", "uk": "холодильник" }
       ]
     },
     {
@@ -72,7 +72,7 @@
       "fr": "Vous n'aimez pas le fromage.",
       "vocab": [
         { "fr": "aimer", "en": "to like / to love", "uk": "любити" },
-        { "fr": "fromage", "en": "cheese", "uk": "сир" }
+        { "fr": "le fromage", "en": "cheese", "uk": "сир" }
       ]
     },
     {
@@ -80,7 +80,7 @@
       "uk": "У них (чол.) немає м'яса.",
       "fr": "Ils n'ont pas de viande.",
       "vocab": [
-        { "fr": "viande", "en": "meat", "uk": "м'ясо" }
+        { "fr": "la viande", "en": "meat", "uk": "м'ясо" }
       ]
     },
     {
@@ -89,7 +89,7 @@
       "fr": "Ils n'aiment pas la viande.",
       "vocab": [
         { "fr": "aimer", "en": "to like / to love", "uk": "любити" },
-        { "fr": "viande", "en": "meat", "uk": "м'ясо" }
+        { "fr": "la viande", "en": "meat", "uk": "м'ясо" }
       ]
     }
   ]

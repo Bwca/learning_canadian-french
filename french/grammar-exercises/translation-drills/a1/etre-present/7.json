@@ -19,7 +19,7 @@
       "fr": "Qui est le professeur?",
       "vocab": [
         { "fr": "qui", "en": "who", "uk": "хто" },
-        { "fr": "professeur", "en": "teacher", "uk": "вчитель" }
+        { "fr": "le professeur", "en": "teacher", "uk": "вчитель" }
       ]
     },
     {
@@ -28,7 +28,7 @@
       "fr": "Où sont les chaussures?",
       "vocab": [
         { "fr": "où", "en": "where", "uk": "де" },
-        { "fr": "chaussure", "en": "shoe", "uk": "черевик, взуття" }
+        { "fr": "la chaussure", "en": "shoe", "uk": "черевик, взуття" }
       ]
     },
     {
@@ -37,7 +37,7 @@
       "fr": "Comment est le temps aujourd'hui?",
       "vocab": [
         { "fr": "comment", "en": "how", "uk": "як, який" },
-        { "fr": "temps", "en": "weather", "uk": "погода" },
+        { "fr": "le temps", "en": "weather", "uk": "погода" },
         { "fr": "aujourd'hui", "en": "today", "uk": "сьогодні" }
       ]
     },
@@ -47,7 +47,7 @@
       "fr": "Qui est à la porte?",
       "vocab": [
         { "fr": "qui", "en": "who", "uk": "хто" },
-        { "fr": "porte", "en": "door", "uk": "двері" }
+        { "fr": "la porte", "en": "door", "uk": "двері" }
       ]
     },
     {
@@ -56,7 +56,7 @@
       "fr": "Où est la gare?",
       "vocab": [
         { "fr": "où", "en": "where", "uk": "де" },
-        { "fr": "gare", "en": "station", "uk": "вокзал" }
+        { "fr": "la gare", "en": "station", "uk": "вокзал" }
       ]
     },
     {
@@ -74,7 +74,7 @@
       "fr": "Où sont les enfants?",
       "vocab": [
         { "fr": "où", "en": "where", "uk": "де" },
-        { "fr": "enfant", "en": "child", "uk": "дитина" }
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" }
       ]
     },
     {
@@ -83,7 +83,7 @@
       "fr": "Comment est le professeur?",
       "vocab": [
         { "fr": "comment", "en": "how", "uk": "як, який" },
-        { "fr": "professeur", "en": "teacher", "uk": "вчитель" }
+        { "fr": "le professeur", "en": "teacher", "uk": "вчитель" }
       ]
     },
     {
@@ -92,7 +92,7 @@
       "fr": "Où est la voiture?",
       "vocab": [
         { "fr": "où", "en": "where", "uk": "де" },
-        { "fr": "voiture", "en": "car", "uk": "машина" }
+        { "fr": "la voiture", "en": "car", "uk": "машина" }
       ]
     }
   ]

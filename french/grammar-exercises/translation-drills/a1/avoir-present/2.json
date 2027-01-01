@@ -9,7 +9,7 @@
       "uk": "У мене є брат.",
       "fr": "J'ai un frère.",
       "vocab": [
-        { "fr": "frère", "en": "brother", "uk": "брат" }
+        { "fr": "le frère", "en": "brother", "uk": "брат" }
       ]
     },
     {
@@ -25,7 +25,7 @@
       "uk": "У нього двоє дітей.",
       "fr": "Il a deux enfants.",
       "vocab": [
-        { "fr": "enfant", "en": "child", "uk": "дитина" }
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" }
       ]
     },
     {
@@ -33,7 +33,7 @@
       "uk": "У нас велика родина.",
       "fr": "Nous avons une grande famille.",
       "vocab": [
-        { "fr": "famille", "en": "family", "uk": "родина" },
+        { "fr": "la famille", "en": "family", "uk": "родина" },
         { "fr": "grande", "en": "big (fem.)", "uk": "велика (жін. р.)" }
       ]
     },
@@ -50,7 +50,7 @@
       "uk": "У них (жін.) є бабуся.",
       "fr": "Elles ont une grand-mère.",
       "vocab": [
-        { "fr": "grand-mère", "en": "grandmother", "uk": "бабуся" }
+        { "fr": "la grand-mère", "en": "grandmother", "uk": "бабуся" }
       ]
     },
     {
@@ -58,7 +58,7 @@
       "uk": "У неї є чоловік.",
       "fr": "Elle a un mari.",
       "vocab": [
-        { "fr": "mari", "en": "husband", "uk": "чоловік (у шлюбі)" }
+        { "fr": "le mari", "en": "husband", "uk": "чоловік (у шлюбі)" }
       ]
     },
     {
@@ -66,7 +66,7 @@
       "uk": "У нього є дружина.",
       "fr": "Il a une femme.",
       "vocab": [
-        { "fr": "femme", "en": "wife / woman", "uk": "дружина / жінка" }
+        { "fr": "la femme", "en": "wife / woman", "uk": "дружина / жінка" }
       ]
     },
     {
@@ -74,7 +74,7 @@
       "uk": "У вас три доньки.",
       "fr": "Vous avez trois filles.",
       "vocab": [
-        { "fr": "fille", "en": "daughter / girl", "uk": "донька / дівчинка" }
+        { "fr": "la fille", "en": "daughter / girl", "uk": "донька / дівчинка" }
       ]
     },
     {
@@ -82,7 +82,7 @@
       "uk": "У неї є племінник.",
       "fr": "Elle a un neveu.",
       "vocab": [
-        { "fr": "neveu", "en": "nephew", "uk": "племінник" }
+        { "fr": "le neveu", "en": "nephew", "uk": "племінник" }
       ]
     }
   ]

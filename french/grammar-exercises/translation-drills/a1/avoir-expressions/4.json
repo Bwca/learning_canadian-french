@@ -10,7 +10,7 @@
       "fr": "J'ai mal à la tête.",
       "vocab": [
         { "fr": "avoir mal à", "en": "to have a pain in", "uk": "боліти (щось у когось)" },
-        { "fr": "tête", "en": "head", "uk": "голова" }
+        { "fr": "la tête", "en": "head", "uk": "голова" }
       ]
     },
     {
@@ -18,7 +18,7 @@
       "uk": "У нього болять зуби.",
       "fr": "Il a mal aux dents.",
       "vocab": [
-        { "fr": "dent", "en": "tooth", "uk": "зуб" },
+        { "fr": "la dent", "en": "tooth", "uk": "зуб" },
         { "fr": "avoir mal à", "en": "to have a pain in, to hurt", "uk": "боліти" }
       ]
     },
@@ -27,7 +27,7 @@
       "uk": "У неї болить спина.",
       "fr": "Elle a mal au dos.",
       "vocab": [
-        { "fr": "dos", "en": "back", "uk": "спина" },
+        { "fr": "le dos", "en": "back", "uk": "спина" },
         { "fr": "avoir mal à", "en": "to have a pain in, to hurt", "uk": "боліти" }
       ]
     },
@@ -80,7 +80,7 @@
       "uk": "У мене болять ноги.",
       "fr": "J'ai mal aux pieds.",
       "vocab": [
-        { "fr": "pied", "en": "foot", "uk": "стопа, нога" },
+        { "fr": "le pied", "en": "foot", "uk": "стопа, нога" },
         { "fr": "avoir mal à", "en": "to have a pain in, to hurt", "uk": "боліти" }
       ]
     },
@@ -89,7 +89,7 @@
       "uk": "У вас болить живіт?",
       "fr": "Est-ce que vous avez mal au ventre?",
       "vocab": [
-        { "fr": "ventre", "en": "stomach", "uk": "живіт" },
+        { "fr": "le ventre", "en": "stomach", "uk": "живіт" },
         { "fr": "avoir mal à", "en": "to have a pain in, to hurt", "uk": "боліти" }
       ]
     }

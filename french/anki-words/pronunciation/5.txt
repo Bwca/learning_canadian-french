@@ -27,16 +27,16 @@ le gant	the glove	[sound:the-glove.webm]	/lə ɡɑ̃/	рукавичка
 gentil / gentille	kind / nice	[sound:kind-nice.webm]	/ʒɑ̃ti, ʒɑ̃tij/	добрий / добра, милий
 grand / grande	big / tall (size)	[sound:big-tall-size.webm]	/ɡʁɑ̃, ɡʁɑ̃d/	великий / високий (про розмір)
 la grand-mère	the grandmother	[sound:the-grandmother.webm]	/la ɡʁɑ̃mɛʁ/	бабуся
-les grands-parents	the grandparents	[sound:the-grandparents.webm]	/le ɡʁɑ̃paʁɑ̃/	дідусь і бабуся
+les grands-parents (m.)	the grandparents	[sound:the-grandparents.webm]	/le ɡʁɑ̃paʁɑ̃/	дідусь і бабуся
 janvier	January	[sound:january.webm]	/ʒɑ̃vje/	січень
 l'orange (f.)	the orange	[sound:the-orange.webm]	/lɔʁɑ̃ʒ/	апельсин
 la lampe	the lamp	[sound:the-lamp.webm]	/la lɑ̃p/	лампа
-les Laurentides	the Laurentians (Québec)	[sound:the-laurentians-quebec.webm]	/le lɔʁɑ̃tid/	Лаврентійські гори (у Квебеку)
+les Laurentides (f.)	the Laurentians (Québec)	[sound:the-laurentians-quebec.webm]	/le lɔʁɑ̃tid/	Лаврентійські гори (у Квебеку)
 lentement	slowly	[sound:slowly.webm]	/lɑ̃tmɑ̃/	повільно
 maman	mom	[sound:mom.webm]	/mamɑ̃/	мама
 le moment	the moment	[sound:the-moment.webm]	/lə mɔmɑ̃/	мить, момент
 le pantalon	the pants / trousers	[sound:the-pants-trousers.webm]	/lə pɑ̃talɔ̃/	штани
-les parents	the parents	[sound:the-parents.webm]	/le paʁɑ̃/	батьки
+les parents (m.)	the parents	[sound:the-parents.webm]	/le paʁɑ̃/	батьки
 patient / patiente	patient	[sound:patient.webm]	/pasjɑ̃, pasjɑ̃t/	терплячий / терпляча
 le printemps	spring	[sound:spring.webm]	/lə pʁɛ̃tɑ̃/	весна
 quand	when	[sound:when.webm]	/kɑ̃/	коли

@@ -10,7 +10,7 @@
       "fr": "Est-ce que tu as du pain?",
       "vocab": [
         { "fr": "du", "en": "some/any (masc.)", "uk": "якийсь, трохи (чол. р.)" },
-        { "fr": "pain", "en": "bread", "uk": "хліб" }
+        { "fr": "le pain", "en": "bread", "uk": "хліб" }
       ]
     },
     {
@@ -19,7 +19,7 @@
       "fr": "Est-ce qu'il y a de la neige?",
       "vocab": [
         { "fr": "de la", "en": "some/any (fem.)", "uk": "якийсь, трохи (жін. р.)" },
-        { "fr": "neige", "en": "snow", "uk": "сніг" }
+        { "fr": "la neige", "en": "snow", "uk": "сніг" }
       ]
     },
     {
@@ -28,7 +28,7 @@
       "fr": "Est-ce que vous avez de l'eau?",
       "vocab": [
         { "fr": "de l'", "en": "some/any (before vowel/mute h)", "uk": "якийсь, трохи (перед голосною або німим h)" },
-        { "fr": "eau", "en": "water", "uk": "вода" }
+        { "fr": "l'eau (f.)", "en": "water", "uk": "вода" }
       ]
     },
     {
@@ -37,7 +37,7 @@
       "fr": "Est-ce qu'elle a du fromage?",
       "vocab": [
         { "fr": "du", "en": "some/any (masc.)", "uk": "якийсь, трохи (чол. р.)" },
-        { "fr": "fromage", "en": "cheese", "uk": "сир" }
+        { "fr": "le fromage", "en": "cheese", "uk": "сир" }
       ]
     },
     {
@@ -46,7 +46,7 @@
       "fr": "Est-ce qu'il y a du vent?",
       "vocab": [
         { "fr": "du", "en": "some/any (masc.)", "uk": "якийсь, трохи (чол. р.)" },
-        { "fr": "vent", "en": "wind", "uk": "вітер" }
+        { "fr": "le vent", "en": "wind", "uk": "вітер" }
       ]
     },
     {
@@ -56,7 +56,7 @@
       "vocab": [
         { "fr": "manger", "en": "to eat", "uk": "їсти" },
         { "fr": "de la", "en": "some/any (fem.)", "uk": "якийсь, трохи (жін. р.)" },
-        { "fr": "soupe", "en": "soup", "uk": "суп" }
+        { "fr": "la soupe", "en": "soup", "uk": "суп" }
       ]
     },
     {
@@ -65,7 +65,7 @@
       "fr": "Est-ce qu'ils ont de la confiture?",
       "vocab": [
         { "fr": "de la", "en": "some/any (fem.)", "uk": "якийсь, трохи (жін. р.)" },
-        { "fr": "confiture", "en": "jam", "uk": "варення, джем" }
+        { "fr": "la confiture", "en": "jam", "uk": "варення, джем" }
       ]
     },
     {
@@ -74,8 +74,8 @@
       "fr": "Est-ce qu'il y a de l'huile dans la cuisine?",
       "vocab": [
         { "fr": "de l'", "en": "some/any (before vowel/mute h)", "uk": "якийсь, трохи (перед голосною або німим h)" },
-        { "fr": "huile", "en": "oil", "uk": "олія" },
-        { "fr": "cuisine", "en": "kitchen", "uk": "кухня" }
+        { "fr": "l'huile (f.)", "en": "oil", "uk": "олія" },
+        { "fr": "la cuisine", "en": "kitchen", "uk": "кухня" }
       ]
     },
     {
@@ -84,7 +84,7 @@
       "fr": "Est-ce que nous avons du sucre?",
       "vocab": [
         { "fr": "du", "en": "some/any (masc.)", "uk": "якийсь, трохи (чол. р.)" },
-        { "fr": "sucre", "en": "sugar", "uk": "цукор" }
+        { "fr": "le sucre", "en": "sugar", "uk": "цукор" }
       ]
     },
     {
@@ -93,7 +93,7 @@
       "fr": "Est-ce que tu as de l'argent?",
       "vocab": [
         { "fr": "de l'", "en": "some/any (before vowel/mute h)", "uk": "якийсь, трохи (перед голосною або німим h)" },
-        { "fr": "argent", "en": "money", "uk": "гроші" }
+        { "fr": "l'argent (m.)", "en": "money", "uk": "гроші" }
       ]
     }
   ]

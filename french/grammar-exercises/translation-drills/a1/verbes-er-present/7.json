@@ -10,7 +10,7 @@
       "fr": "Le professeur explique la leçon.",
       "vocab": [
         { "fr": "expliquer", "en": "to explain", "uk": "пояснювати" },
-        { "fr": "leçon", "en": "lesson", "uk": "урок" },
+        { "fr": "la leçon", "en": "lesson", "uk": "урок" },
         { "fr": "le, la prof", "en": "teacher", "uk": "викладач" }
       ]
     },
@@ -28,7 +28,7 @@
       "fr": "Tu cherches un emploi.",
       "vocab": [
         { "fr": "chercher", "en": "to look for", "uk": "шукати" },
-        { "fr": "emploi", "en": "job", "uk": "робота, посада" }
+        { "fr": "l'emploi (m.)", "en": "job", "uk": "робота, посада" }
       ]
     },
     {
@@ -37,7 +37,7 @@
       "fr": "Elle trouve la réponse.",
       "vocab": [
         { "fr": "trouver", "en": "to find", "uk": "знаходити" },
-        { "fr": "réponse", "en": "answer", "uk": "відповідь" }
+        { "fr": "la réponse", "en": "answer", "uk": "відповідь" }
       ]
     },
     {
@@ -55,7 +55,7 @@
       "fr": "Vous oubliez la réunion.",
       "vocab": [
         { "fr": "oublier", "en": "to forget", "uk": "забувати" },
-        { "fr": "réunion", "en": "meeting", "uk": "нарада, збори" }
+        { "fr": "la réunion", "en": "meeting", "uk": "нарада, збори" }
       ]
     },
     {
@@ -73,7 +73,7 @@
       "fr": "Elles présentent le projet.",
       "vocab": [
         { "fr": "présenter", "en": "to present", "uk": "представляти" },
-        { "fr": "projet", "en": "project", "uk": "проєкт" }
+        { "fr": "le projet", "en": "project", "uk": "проєкт" }
       ]
     },
     {
@@ -91,7 +91,7 @@
       "fr": "Les étudiants étudient le vocabulaire.",
       "vocab": [
         { "fr": "étudier", "en": "to study", "uk": "навчатися, вивчати" },
-        { "fr": "vocabulaire", "en": "vocabulary", "uk": "лексика, словниковий запас" },
+        { "fr": "le vocabulaire", "en": "vocabulary", "uk": "лексика, словниковий запас" },
         { "fr": "l'étudiant, l'étudiante", "en": "student", "uk": "студент" }
       ]
     }

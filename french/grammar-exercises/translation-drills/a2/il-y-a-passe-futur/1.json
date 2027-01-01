@@ -29,7 +29,7 @@
       "uk": "На вулиці було багато машин.",
       "fr": "Il y avait beaucoup de voitures dans la rue.",
       "vocab": [
-        { "fr": "rue", "en": "street", "uk": "вулиця" },
+        { "fr": "la rue", "en": "street", "uk": "вулиця" },
         { "fr": "avoir (imparfait: il avait)", "en": "had, there was", "uk": "мав, було" },
         { "fr": "beaucoup", "en": "a lot, much", "uk": "багато" },
         { "fr": "la voiture", "en": "car", "uk": "машина" }
@@ -61,7 +61,7 @@
       "uk": "У саду був кіт.",
       "fr": "Il y avait un chat dans le jardin.",
       "vocab": [
-        { "fr": "jardin", "en": "garden", "uk": "сад" },
+        { "fr": "le jardin", "en": "garden", "uk": "сад" },
         { "fr": "avoir (imparfait: il avait)", "en": "had, there was", "uk": "мав, було" },
         { "fr": "le chat", "en": "cat", "uk": "кіт" }
       ]
@@ -71,7 +71,7 @@
       "uk": "На дорогах були великі затори? (з est-ce que)",
       "fr": "Est-ce qu'il y avait beaucoup de trafic?",
       "vocab": [
-        { "fr": "trafic", "en": "traffic (Québec; France: circulation)", "uk": "рух на дорогах (у Квебеку; у Франції: circulation)" },
+        { "fr": "le trafic", "en": "traffic (Québec; France: circulation)", "uk": "рух на дорогах (у Квебеку; у Франції: circulation)" },
         { "fr": "avoir (imparfait: il avait)", "en": "had, there was", "uk": "мав, було" },
         { "fr": "beaucoup", "en": "a lot, much", "uk": "багато" }
       ]
@@ -81,7 +81,7 @@
       "uk": "Уночі автобуси не їздили.",
       "fr": "Il n'y avait pas d'autobus la nuit.",
       "vocab": [
-        { "fr": "autobus", "en": "bus", "uk": "автобус" },
+        { "fr": "l'autobus (m.)", "en": "bus", "uk": "автобус" },
         { "fr": "avoir (imparfait: il avait)", "en": "had, there was", "uk": "мав, було" },
         { "fr": "la nuit", "en": "night", "uk": "ніч" }
       ]
@@ -91,7 +91,7 @@
       "uk": "Сьогодні вранці був густий туман.",
       "fr": "Il y avait beaucoup de brouillard ce matin.",
       "vocab": [
-        { "fr": "brouillard", "en": "fog", "uk": "туман" },
+        { "fr": "le brouillard", "en": "fog", "uk": "туман" },
         { "fr": "avoir (imparfait: il avait)", "en": "had, there was", "uk": "мав, було" },
         { "fr": "beaucoup", "en": "a lot, much", "uk": "багато" },
         { "fr": "le matin", "en": "morning", "uk": "ранок" }
@@ -102,7 +102,7 @@
       "uk": "У класі було тридцять учнів.",
       "fr": "Il y avait trente élèves dans la classe.",
       "vocab": [
-        { "fr": "élève", "en": "student (school)", "uk": "учень (у школі)" },
+        { "fr": "l'élève (m./f.)", "en": "student (school)", "uk": "учень (у школі)" },
         { "fr": "avoir (imparfait: il avait)", "en": "had, there was", "uk": "мав, було" },
         { "fr": "la classe", "en": "class, classroom", "uk": "клас" }
       ]

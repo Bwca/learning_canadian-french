@@ -9,7 +9,7 @@
       "uk": "Сусід високий.",
       "fr": "Le voisin est grand.",
       "vocab": [
-        { "fr": "voisin", "en": "neighbour", "uk": "сусід" },
+        { "fr": "le voisin", "en": "neighbour", "uk": "сусід" },
         { "fr": "grand", "en": "tall", "uk": "високий" }
       ]
     },
@@ -27,7 +27,7 @@
       "uk": "Студент невисокий.",
       "fr": "L'étudiant est petit.",
       "vocab": [
-        { "fr": "étudiant", "en": "student", "uk": "студент" },
+        { "fr": "l'étudiant (m.)", "en": "student", "uk": "студент" },
         { "fr": "petit", "en": "small", "uk": "маленький, невисокий" }
       ]
     },
@@ -45,7 +45,7 @@
       "uk": "Хлопчик добрий.",
       "fr": "Le garçon est gentil.",
       "vocab": [
-        { "fr": "garçon", "en": "boy", "uk": "хлопчик" },
+        { "fr": "le garçon", "en": "boy", "uk": "хлопчик" },
         { "fr": "gentil", "en": "nice", "uk": "добрий, милий" }
       ]
     },
@@ -54,7 +54,7 @@
       "uk": "Дівчинка добра.",
       "fr": "La fille est gentille.",
       "vocab": [
-        { "fr": "fille", "en": "girl", "uk": "дівчинка / донька" },
+        { "fr": "la fille", "en": "girl", "uk": "дівчинка / донька" },
         { "fr": "gentille", "en": "nice (fem.)", "uk": "добра, мила (жін. р.)" }
       ]
     },
@@ -63,7 +63,7 @@
       "uk": "Батьки високі.",
       "fr": "Les parents sont grands.",
       "vocab": [
-        { "fr": "parents", "en": "parents", "uk": "батьки" },
+        { "fr": "les parents (m.)", "en": "parents", "uk": "батьки" },
         { "fr": "grand", "en": "tall", "uk": "високий" }
       ]
     },
@@ -81,7 +81,7 @@
       "uk": "Діти задоволені.",
       "fr": "Les enfants sont contents.",
       "vocab": [
-        { "fr": "enfant", "en": "child", "uk": "дитина" },
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" },
         { "fr": "content", "en": "happy", "uk": "задоволений, радий" }
       ]
     },
@@ -90,7 +90,7 @@
       "uk": "Актор відомий.",
       "fr": "L'acteur est célèbre.",
       "vocab": [
-        { "fr": "acteur", "en": "actor", "uk": "актор" },
+        { "fr": "l'acteur (m.)", "en": "actor", "uk": "актор" },
         { "fr": "célèbre", "en": "famous", "uk": "відомий" }
       ]
     }

@@ -10,7 +10,7 @@
       "fr": "Je déneige l'entrée.",
       "vocab": [
         { "fr": "déneiger", "en": "to clear the snow from", "uk": "розчищати від снігу" },
-        { "fr": "entrée", "en": "driveway", "uk": "під'їзна доріжка, в'їзд" }
+        { "fr": "l'entrée (f.)", "en": "driveway", "uk": "під'їзна доріжка, в'їзд" }
       ]
     },
     {
@@ -28,7 +28,7 @@
       "fr": "Il stationne l'auto devant la maison.",
       "vocab": [
         { "fr": "stationner", "en": "to park (Québec)", "uk": "паркувати (у Квебеку)" },
-        { "fr": "auto", "en": "car", "uk": "машина" },
+        { "fr": "l'auto (f.)", "en": "car", "uk": "машина" },
         { "fr": "devant", "en": "in front of", "uk": "перед" },
         { "fr": "la maison", "en": "house, home", "uk": "будинок, дім" }
       ]
@@ -66,7 +66,7 @@
       "fr": "Ils patinent à l'aréna.",
       "vocab": [
         { "fr": "patiner", "en": "to skate", "uk": "кататися на ковзанах" },
-        { "fr": "aréna", "en": "arena (Québec)", "uk": "арена, льодовий палац (у Квебеку)" }
+        { "fr": "l'aréna (m.)", "en": "arena (Québec)", "uk": "арена, льодовий палац (у Квебеку)" }
       ]
     },
     {
@@ -75,7 +75,7 @@
       "fr": "Elles magasinent au centre-ville.",
       "vocab": [
         { "fr": "magasiner", "en": "to shop (Québec)", "uk": "ходити по магазинах (у Квебеку)" },
-        { "fr": "centre-ville", "en": "downtown", "uk": "центр міста" }
+        { "fr": "le centre-ville", "en": "downtown", "uk": "центр міста" }
       ]
     },
     {

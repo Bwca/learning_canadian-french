@@ -9,7 +9,7 @@
       "uk": "Немає хліба.",
       "fr": "Il n'y a pas de pain.",
       "vocab": [
-        { "fr": "pain", "en": "bread", "uk": "хліб" }
+        { "fr": "le pain", "en": "bread", "uk": "хліб" }
       ]
     },
     {
@@ -17,7 +17,7 @@
       "uk": "Немає яблук.",
       "fr": "Il n'y a pas de pommes.",
       "vocab": [
-        { "fr": "pomme", "en": "apple", "uk": "яблуко" }
+        { "fr": "la pomme", "en": "apple", "uk": "яблуко" }
       ]
     },
     {
@@ -25,7 +25,7 @@
       "uk": "Немає молока.",
       "fr": "Il n'y a pas de lait.",
       "vocab": [
-        { "fr": "lait", "en": "milk", "uk": "молоко" }
+        { "fr": "le lait", "en": "milk", "uk": "молоко" }
       ]
     },
     {
@@ -41,7 +41,7 @@
       "uk": "Немає сиру.",
       "fr": "Il n'y a pas de fromage.",
       "vocab": [
-        { "fr": "fromage", "en": "cheese", "uk": "сир" }
+        { "fr": "le fromage", "en": "cheese", "uk": "сир" }
       ]
     },
     {
@@ -49,7 +49,7 @@
       "uk": "Немає кави.",
       "fr": "Il n'y a pas de café.",
       "vocab": [
-        { "fr": "café", "en": "coffee", "uk": "кава" }
+        { "fr": "le café", "en": "coffee", "uk": "кава" }
       ]
     },
     {
@@ -57,8 +57,8 @@
       "uk": "У парку немає дітей.",
       "fr": "Il n'y a pas d'enfants dans le parc.",
       "vocab": [
-        { "fr": "enfant", "en": "child", "uk": "дитина" },
-        { "fr": "parc", "en": "park", "uk": "парк" }
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" },
+        { "fr": "le parc", "en": "park", "uk": "парк" }
       ]
     },
     {
@@ -66,7 +66,7 @@
       "uk": "Немає столу.",
       "fr": "Il n'y a pas de table.",
       "vocab": [
-        { "fr": "table", "en": "table", "uk": "стіл" }
+        { "fr": "la table", "en": "table", "uk": "стіл" }
       ]
     },
     {
@@ -74,7 +74,7 @@
       "uk": "Немає книжок.",
       "fr": "Il n'y a pas de livres.",
       "vocab": [
-        { "fr": "livre", "en": "book", "uk": "книжка" }
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {
@@ -82,7 +82,7 @@
       "uk": "Сьогодні немає снігу.",
       "fr": "Il n'y a pas de neige aujourd'hui.",
       "vocab": [
-        { "fr": "neige", "en": "snow", "uk": "сніг" },
+        { "fr": "la neige", "en": "snow", "uk": "сніг" },
         { "fr": "aujourd'hui", "en": "today", "uk": "сьогодні" }
       ]
     }

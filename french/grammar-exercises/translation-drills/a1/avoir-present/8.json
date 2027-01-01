@@ -9,7 +9,7 @@
       "uk": "Малюкові один рік.",
       "fr": "Le bébé a un an.",
       "vocab": [
-        { "fr": "bébé", "en": "baby", "uk": "немовля, малюк" },
+        { "fr": "le bébé", "en": "baby", "uk": "немовля, малюк" },
         { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
@@ -18,7 +18,7 @@
       "uk": "Хлопчикові сім років.",
       "fr": "Le garçon a sept ans.",
       "vocab": [
-        { "fr": "garçon", "en": "boy", "uk": "хлопчик" },
+        { "fr": "le garçon", "en": "boy", "uk": "хлопчик" },
         { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },
@@ -27,7 +27,7 @@
       "uk": "Дівчинці дев'ять років.",
       "fr": "La fille a neuf ans.",
       "vocab": [
-        { "fr": "fille", "en": "girl / daughter", "uk": "дівчинка / донька" },
+        { "fr": "la fille", "en": "girl / daughter", "uk": "дівчинка / донька" },
         { "fr": "l'an (m.)", "en": "year", "uk": "рік" }
       ]
     },

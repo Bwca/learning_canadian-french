@@ -73,7 +73,7 @@
       "uk": "Діти неспокійні.",
       "fr": "Les enfants ne sont pas calmes.",
       "vocab": [
-        { "fr": "enfant", "en": "child", "uk": "дитина" },
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" },
         { "fr": "calme", "en": "calm / quiet", "uk": "спокійний, тихий" }
       ]
     },

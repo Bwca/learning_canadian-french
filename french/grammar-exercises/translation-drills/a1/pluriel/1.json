@@ -9,7 +9,7 @@
       "uk": "У мене є книжка.",
       "fr": "J'ai un livre.",
       "vocab": [
-        { "fr": "livre", "en": "book", "uk": "книжка" }
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {
@@ -17,7 +17,7 @@
       "uk": "У мене дві книжки.",
       "fr": "J'ai deux livres.",
       "vocab": [
-        { "fr": "livre", "en": "book", "uk": "книжка" }
+        { "fr": "le livre", "en": "book", "uk": "книжка" }
       ]
     },
     {
@@ -25,7 +25,7 @@
       "uk": "Стіл маленький.",
       "fr": "La table est petite.",
       "vocab": [
-        { "fr": "table", "en": "table", "uk": "стіл" },
+        { "fr": "la table", "en": "table", "uk": "стіл" },
         { "fr": "petit", "en": "small, little", "uk": "малий, маленький" }
       ]
     },
@@ -34,7 +34,7 @@
       "uk": "Столи маленькі.",
       "fr": "Les tables sont petites.",
       "vocab": [
-        { "fr": "table", "en": "table", "uk": "стіл" },
+        { "fr": "la table", "en": "table", "uk": "стіл" },
         { "fr": "petit", "en": "small", "uk": "маленький" }
       ]
     },
@@ -43,7 +43,7 @@
       "uk": "У неї є квітка.",
       "fr": "Elle a une fleur.",
       "vocab": [
-        { "fr": "fleur", "en": "flower", "uk": "квітка" }
+        { "fr": "la fleur", "en": "flower", "uk": "квітка" }
       ]
     },
     {
@@ -69,7 +69,7 @@
       "uk": "Машини червоні.",
       "fr": "Les voitures sont rouges.",
       "vocab": [
-        { "fr": "voiture", "en": "car", "uk": "машина" },
+        { "fr": "la voiture", "en": "car", "uk": "машина" },
         { "fr": "rouge", "en": "red", "uk": "червоний" }
       ]
     },

@@ -9,7 +9,7 @@
       "uk": "У тебе є машина?",
       "fr": "Est-ce que tu as une voiture?",
       "vocab": [
-        { "fr": "voiture", "en": "car", "uk": "машина" }
+        { "fr": "la voiture", "en": "car", "uk": "машина" }
       ]
     },
     {
@@ -17,7 +17,7 @@
       "uk": "У нього є комп'ютер?",
       "fr": "Est-ce qu'il a un ordinateur?",
       "vocab": [
-        { "fr": "ordinateur", "en": "computer", "uk": "комп'ютер" }
+        { "fr": "l'ordinateur (m.)", "en": "computer", "uk": "комп'ютер" }
       ]
     },
     {
@@ -25,7 +25,7 @@
       "uk": "У неї є телефон?",
       "fr": "Est-ce qu'elle a un téléphone?",
       "vocab": [
-        { "fr": "téléphone", "en": "phone", "uk": "телефон" }
+        { "fr": "le téléphone", "en": "phone", "uk": "телефон" }
       ]
     },
     {
@@ -33,7 +33,7 @@
       "uk": "У нас є час?",
       "fr": "Est-ce que nous avons le temps?",
       "vocab": [
-        { "fr": "temps", "en": "time", "uk": "час" }
+        { "fr": "le temps", "en": "time", "uk": "час" }
       ]
     },
     {
@@ -41,7 +41,7 @@
       "uk": "У вас є собака?",
       "fr": "Est-ce que vous avez un chien?",
       "vocab": [
-        { "fr": "chien", "en": "dog", "uk": "собака" }
+        { "fr": "le chien", "en": "dog", "uk": "собака" }
       ]
     },
     {
@@ -49,7 +49,7 @@
       "uk": "У них (чол.) є будинок?",
       "fr": "Est-ce qu'ils ont une maison?",
       "vocab": [
-        { "fr": "maison", "en": "house", "uk": "будинок" }
+        { "fr": "la maison", "en": "house", "uk": "будинок" }
       ]
     },
     {
@@ -57,7 +57,7 @@
       "uk": "У них (жін.) є ключі?",
       "fr": "Est-ce qu'elles ont des clés?",
       "vocab": [
-        { "fr": "clé", "en": "key", "uk": "ключ" }
+        { "fr": "la clé", "en": "key", "uk": "ключ" }
       ]
     },
     {
@@ -65,7 +65,7 @@
       "uk": "У тебе є олівець?",
       "fr": "Est-ce que tu as un crayon?",
       "vocab": [
-        { "fr": "crayon", "en": "pencil", "uk": "олівець" }
+        { "fr": "le crayon", "en": "pencil", "uk": "олівець" }
       ]
     },
     {
@@ -73,7 +73,7 @@
       "uk": "У неї є сумка?",
       "fr": "Est-ce qu'elle a un sac?",
       "vocab": [
-        { "fr": "sac", "en": "bag", "uk": "сумка" }
+        { "fr": "le sac", "en": "bag", "uk": "сумка" }
       ]
     },
     {
@@ -81,7 +81,7 @@
       "uk": "У нього є велосипед?",
       "fr": "Est-ce qu'il a un vélo?",
       "vocab": [
-        { "fr": "vélo", "en": "bike", "uk": "велосипед" }
+        { "fr": "le vélo", "en": "bike", "uk": "велосипед" }
       ]
     }
   ]

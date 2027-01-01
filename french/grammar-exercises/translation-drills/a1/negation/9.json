@@ -9,7 +9,7 @@
       "uk": "Книжка нецікава.",
       "fr": "Le livre n'est pas intéressant.",
       "vocab": [
-        { "fr": "livre", "en": "book", "uk": "книжка" },
+        { "fr": "le livre", "en": "book", "uk": "книжка" },
         { "fr": "intéressant", "en": "interesting", "uk": "цікавий" }
       ]
     },
@@ -18,7 +18,7 @@
       "uk": "Машина не нова.",
       "fr": "La voiture n'est pas nouvelle.",
       "vocab": [
-        { "fr": "voiture", "en": "car", "uk": "машина" },
+        { "fr": "la voiture", "en": "car", "uk": "машина" },
         { "fr": "nouveau", "en": "new", "uk": "новий" }
       ]
     },
@@ -27,7 +27,7 @@
       "uk": "Діти незадоволені.",
       "fr": "Les enfants ne sont pas contents.",
       "vocab": [
-        { "fr": "enfant", "en": "child", "uk": "дитина" },
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" },
         { "fr": "content", "en": "happy", "uk": "задоволений, радий" }
       ]
     },
@@ -36,7 +36,7 @@
       "uk": "Друг недобрий.",
       "fr": "L'ami n'est pas gentil.",
       "vocab": [
-        { "fr": "ami", "en": "friend", "uk": "друг" },
+        { "fr": "l'ami (m.)", "en": "friend", "uk": "друг" },
         { "fr": "gentil", "en": "nice / kind", "uk": "добрий, милий" }
       ]
     },
@@ -45,7 +45,7 @@
       "uk": "Будинок невеликий.",
       "fr": "La maison n'est pas grande.",
       "vocab": [
-        { "fr": "maison", "en": "house", "uk": "будинок" },
+        { "fr": "la maison", "en": "house", "uk": "будинок" },
         { "fr": "grand", "en": "big", "uk": "великий" }
       ]
     },
@@ -54,7 +54,7 @@
       "uk": "Черевики не чорні.",
       "fr": "Les chaussures ne sont pas noires.",
       "vocab": [
-        { "fr": "chaussure", "en": "shoe", "uk": "черевик, взуття" },
+        { "fr": "la chaussure", "en": "shoe", "uk": "черевик, взуття" },
         { "fr": "noir", "en": "black", "uk": "чорний" }
       ]
     },
@@ -63,7 +63,7 @@
       "uk": "Суп не гарячий.",
       "fr": "La soupe n'est pas chaude.",
       "vocab": [
-        { "fr": "soupe", "en": "soup", "uk": "суп" },
+        { "fr": "la soupe", "en": "soup", "uk": "суп" },
         { "fr": "chaud", "en": "hot", "uk": "гарячий" }
       ]
     },
@@ -72,7 +72,7 @@
       "uk": "Студенти не готові.",
       "fr": "Les étudiants ne sont pas prêts.",
       "vocab": [
-        { "fr": "étudiant", "en": "student", "uk": "студент" },
+        { "fr": "l'étudiant (m.)", "en": "student", "uk": "студент" },
         { "fr": "prêt", "en": "ready", "uk": "готовий" }
       ]
     },
@@ -81,7 +81,7 @@
       "uk": "Фільм не довгий.",
       "fr": "Le film n'est pas long.",
       "vocab": [
-        { "fr": "film", "en": "movie", "uk": "фільм" },
+        { "fr": "le film", "en": "movie", "uk": "фільм" },
         { "fr": "long", "en": "long", "uk": "довгий" }
       ]
     },
@@ -90,7 +90,7 @@
       "uk": "Хліб не свіжий.",
       "fr": "Le pain n'est pas frais.",
       "vocab": [
-        { "fr": "pain", "en": "bread", "uk": "хліб" },
+        { "fr": "le pain", "en": "bread", "uk": "хліб" },
         { "fr": "frais", "en": "fresh", "uk": "свіжий" }
       ]
     }

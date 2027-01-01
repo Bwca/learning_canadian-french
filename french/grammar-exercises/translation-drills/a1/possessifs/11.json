@@ -10,7 +10,7 @@
       "fr": "Son frère est médecin.",
       "vocab": [
         { "fr": "frère", "en": "brother (masc.)", "uk": "брат (чол. р.)" },
-        { "fr": "médecin", "en": "doctor", "uk": "лікар" }
+        { "fr": "le médecin", "en": "doctor", "uk": "лікар" }
       ]
     },
     {
@@ -90,7 +90,7 @@
       "uk": "Їхні діти грають у хокей.",
       "fr": "Leurs enfants jouent au hockey.",
       "vocab": [
-        { "fr": "enfant", "en": "child", "uk": "дитина" },
+        { "fr": "l'enfant (m./f.)", "en": "child", "uk": "дитина" },
         { "fr": "jouer à", "en": "to play (a sport or game)", "uk": "грати в (спорт чи гру)" },
         { "fr": "le hockey", "en": "hockey", "uk": "хокей" }
       ]

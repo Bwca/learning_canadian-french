@@ -9,8 +9,8 @@
       "uk": "У саду є дерево.",
       "fr": "Il y a un arbre dans le jardin.",
       "vocab": [
-        { "fr": "arbre", "en": "tree", "uk": "дерево" },
-        { "fr": "jardin", "en": "garden", "uk": "сад" }
+        { "fr": "l'arbre (m.)", "en": "tree", "uk": "дерево" },
+        { "fr": "le jardin", "en": "garden", "uk": "сад" }
       ]
     },
     {
@@ -18,8 +18,8 @@
       "uk": "У парку є квіти.",
       "fr": "Il y a des fleurs dans le parc.",
       "vocab": [
-        { "fr": "fleur", "en": "flower", "uk": "квітка" },
-        { "fr": "parc", "en": "park", "uk": "парк" }
+        { "fr": "la fleur", "en": "flower", "uk": "квітка" },
+        { "fr": "le parc", "en": "park", "uk": "парк" }
       ]
     },
     {
@@ -27,8 +27,8 @@
       "uk": "Біля лісу є озеро.",
       "fr": "Il y a un lac près de la forêt.",
       "vocab": [
-        { "fr": "lac", "en": "lake", "uk": "озеро" },
-        { "fr": "forêt", "en": "forest", "uk": "ліс" },
+        { "fr": "le lac", "en": "lake", "uk": "озеро" },
+        { "fr": "la forêt", "en": "forest", "uk": "ліс" },
         { "fr": "près de", "en": "near", "uk": "біля, поблизу" }
       ]
     },
@@ -38,7 +38,7 @@
       "fr": "Il y a des montagnes au loin.",
       "vocab": [
         { "fr": "au loin", "en": "in the distance", "uk": "вдалині" },
-        { "fr": "montagne", "en": "mountain", "uk": "гора" }
+        { "fr": "la montagne", "en": "mountain", "uk": "гора" }
       ]
     },
     {
@@ -46,8 +46,8 @@
       "uk": "За будинком є річка.",
       "fr": "Il y a une rivière derrière la maison.",
       "vocab": [
-        { "fr": "rivière", "en": "river", "uk": "річка" },
-        { "fr": "maison", "en": "house", "uk": "будинок" }
+        { "fr": "la rivière", "en": "river", "uk": "річка" },
+        { "fr": "la maison", "en": "house", "uk": "будинок" }
       ]
     },
     {
@@ -55,8 +55,8 @@
       "uk": "На деревах є пташки.",
       "fr": "Il y a des oiseaux dans les arbres.",
       "vocab": [
-        { "fr": "oiseau", "en": "bird", "uk": "птах" },
-        { "fr": "arbre", "en": "tree", "uk": "дерево" }
+        { "fr": "l'oiseau (m.)", "en": "bird", "uk": "птах" },
+        { "fr": "l'arbre (m.)", "en": "tree", "uk": "дерево" }
       ]
     },
     {
@@ -64,8 +64,8 @@
       "uk": "У лісі є стежка.",
       "fr": "Il y a un chemin dans la forêt.",
       "vocab": [
-        { "fr": "chemin", "en": "path", "uk": "стежка" },
-        { "fr": "forêt", "en": "forest", "uk": "ліс" }
+        { "fr": "le chemin", "en": "path", "uk": "стежка" },
+        { "fr": "la forêt", "en": "forest", "uk": "ліс" }
       ]
     },
     {
@@ -73,7 +73,7 @@
       "uk": "На небі є хмари.",
       "fr": "Il y a des nuages dans le ciel.",
       "vocab": [
-        { "fr": "nuage", "en": "cloud", "uk": "хмара" },
+        { "fr": "le nuage", "en": "cloud", "uk": "хмара" },
         { "fr": "le ciel", "en": "sky", "uk": "небо" }
       ]
     },
@@ -82,7 +82,7 @@
       "uk": "Біля міста є пляж.",
       "fr": "Il y a une plage près de la ville.",
       "vocab": [
-        { "fr": "plage", "en": "beach", "uk": "пляж" },
+        { "fr": "la plage", "en": "beach", "uk": "пляж" },
         { "fr": "près de", "en": "near", "uk": "біля, поблизу" },
         { "fr": "la ville", "en": "city, town", "uk": "місто" }
       ]
@@ -92,8 +92,8 @@
       "uk": "У полі є тварини.",
       "fr": "Il y a des animaux dans le champ.",
       "vocab": [
-        { "fr": "champ", "en": "field", "uk": "поле" },
-        { "fr": "animal", "en": "animal", "uk": "тварина" }
+        { "fr": "le champ", "en": "field", "uk": "поле" },
+        { "fr": "l'animal (m.)", "en": "animal", "uk": "тварина" }
       ]
     }
   ]

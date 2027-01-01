@@ -9,7 +9,7 @@
       "uk": "Сьогодні немає вітру.",
       "fr": "Il n'y a pas de vent aujourd'hui.",
       "vocab": [
-        { "fr": "vent", "en": "wind", "uk": "вітер" },
+        { "fr": "le vent", "en": "wind", "uk": "вітер" },
         { "fr": "aujourd'hui", "en": "today", "uk": "сьогодні" }
       ]
     },
@@ -18,7 +18,7 @@
       "uk": "Сьогодні вранці немає сонця.",
       "fr": "Il n'y a pas de soleil ce matin.",
       "vocab": [
-        { "fr": "soleil", "en": "sun", "uk": "сонце" },
+        { "fr": "le soleil", "en": "sun", "uk": "сонце" },
         { "fr": "ce matin", "en": "this morning", "uk": "сьогодні вранці" }
       ]
     },
@@ -27,7 +27,7 @@
       "uk": "Влітку немає снігу.",
       "fr": "Il n'y a pas de neige en été.",
       "vocab": [
-        { "fr": "neige", "en": "snow", "uk": "сніг" },
+        { "fr": "la neige", "en": "snow", "uk": "сніг" },
         { "fr": "en été", "en": "in summer", "uk": "влітку" }
       ]
     },
@@ -36,7 +36,7 @@
       "uk": "Цього тижня немає дощу.",
       "fr": "Il n'y a pas de pluie cette semaine.",
       "vocab": [
-        { "fr": "pluie", "en": "rain", "uk": "дощ" },
+        { "fr": "la pluie", "en": "rain", "uk": "дощ" },
         { "fr": "cette semaine", "en": "this week", "uk": "цього тижня" }
       ]
     },
@@ -45,7 +45,7 @@
       "uk": "Сьогодні ввечері немає туману.",
       "fr": "Il n'y a pas de brouillard ce soir.",
       "vocab": [
-        { "fr": "brouillard", "en": "fog", "uk": "туман" },
+        { "fr": "le brouillard", "en": "fog", "uk": "туман" },
         { "fr": "ce soir", "en": "this evening", "uk": "сьогодні ввечері" }
       ]
     },
@@ -54,8 +54,8 @@
       "uk": "На небі немає хмар.",
       "fr": "Il n'y a pas de nuages dans le ciel.",
       "vocab": [
-        { "fr": "nuage", "en": "cloud", "uk": "хмара" },
-        { "fr": "ciel", "en": "sky", "uk": "небо" }
+        { "fr": "le nuage", "en": "cloud", "uk": "хмара" },
+        { "fr": "le ciel", "en": "sky", "uk": "небо" }
       ]
     },
     {
@@ -63,8 +63,8 @@
       "uk": "На дорозі немає льоду.",
       "fr": "Il n'y a pas de glace sur la route.",
       "vocab": [
-        { "fr": "glace", "en": "ice", "uk": "лід" },
-        { "fr": "route", "en": "road", "uk": "дорога" }
+        { "fr": "la glace", "en": "ice", "uk": "лід" },
+        { "fr": "la route", "en": "road", "uk": "дорога" }
       ]
     },
     {
@@ -72,7 +72,7 @@
       "uk": "Цих вихідних немає бурі.",
       "fr": "Il n'y a pas de tempête ce week-end.",
       "vocab": [
-        { "fr": "tempête", "en": "storm", "uk": "буря" },
+        { "fr": "la tempête", "en": "storm", "uk": "буря" },
         { "fr": "ce week-end", "en": "this weekend", "uk": "цих вихідних" }
       ]
     },
@@ -81,7 +81,7 @@
       "uk": "Сьогодні немає сильного вітру.",
       "fr": "Il n'y a pas de vent fort aujourd'hui.",
       "vocab": [
-        { "fr": "vent", "en": "wind", "uk": "вітер" },
+        { "fr": "le vent", "en": "wind", "uk": "вітер" },
         { "fr": "fort", "en": "strong", "uk": "сильний" },
         { "fr": "aujourd'hui", "en": "today", "uk": "сьогодні" }
       ]
@@ -91,7 +91,7 @@
       "uk": "Взимку немає спеки.",
       "fr": "Il n'y a pas de chaleur en hiver.",
       "vocab": [
-        { "fr": "chaleur", "en": "heat", "uk": "спека" },
+        { "fr": "la chaleur", "en": "heat", "uk": "спека" },
         { "fr": "en hiver", "en": "in winter", "uk": "взимку" }
       ]
     }
